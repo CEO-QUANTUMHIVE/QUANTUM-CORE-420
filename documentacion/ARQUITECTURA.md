@@ -11,7 +11,7 @@ flowchart TB
     Dominus["Dominus - CEO general"] --> Core["QuantumCore"]
     Core --> Plano["Memoria global + trabajos + eventos + métricas"]
     Core --> Recursos["Proveedores + nubes + nodos"]
-    Core --> Meta["Registro + metagrafo"]
+    Core --> Meta["Registro + proyección de metagrafo"]
 
     Core <--> CEOWeb["CEO Fábrica Web"]
     Core <--> CEOVoz["CEO Motor de Voz"]
@@ -38,7 +38,7 @@ Gobierna un solo departamento. Mantiene su memoria colectiva, descompone objetiv
 
 ### Bus de eventos
 
-Transporta hechos durables. La primera versión usa Postgres/Supabase con bandeja de salida y entrada, consumo idempotente, reintentos y eventos fallidos. No transporta conocimiento técnico profundo.
+Transporta hechos durables. La primera versión usa Postgres/Supabase con bandeja de salida y entrada, `PublicadorDeEventos`, consumo idempotente, reintentos y eventos fallidos. No transporta conocimiento técnico profundo.
 
 Toda conexión es saliente hacia el núcleo: el departamento publica y drena su bandeja de entrada, y el núcleo nunca necesita alcanzar a un módulo que puede estar detrás de una red doméstica o apagado. El orden se garantiza sólo por entidad, y por una secuencia del productor, no por fechas de relojes ajenos.
 
@@ -60,7 +60,7 @@ Cada repositorio genera su propio `graphify-out`. El grafo representa el código
 
 ### Metagrafo
 
-Contiene relaciones de alto nivel entre departamentos, repositorios, bases, servicios, nubes, proveedores, nodos, capacidades y contratos. Apunta a la versión de cada grafo local sin fusionarlos.
+Es una proyección relacional del registro central con relaciones de alto nivel entre departamentos, repositorios, bases, servicios, nubes, proveedores, nodos, capacidades y contratos. Apunta a la versión de cada grafo local sin fusionarlos y no crea otra base de verdad.
 
 ### Base departamental
 
@@ -103,7 +103,7 @@ La lista permitida gobierna las acciones del nodo. Lo que ocurre dentro de un ag
 
 ## Despliegue inicial
 
-QuantumCore comienza como un monolito modular con interfaz y API en Cloud Run, un `ProcesadorDeFondo` disparado desde afuera, Supabase como plano durable, una GitHub App privada, proveedores mediante adaptadores y un `NodoQuantum` inicial. Cada departamento despliega de forma independiente.
+QuantumCore comienza como un monolito modular con interfaz y API en Cloud Run, un `ProcesadorDeFondo` sostenido por Supabase Cron y Cloud Scheduler autenticado, Supabase como plano durable, una GitHub App privada, proveedores mediante adaptadores y un `NodoQuantum` inicial. Cada departamento despliega de forma independiente.
 
 El ciclo de fondo no es opcional: Cloud Run escala a cero, y los vencimientos de reserva, el drenaje de bandejas, los reintentos y la reconciliación con Git no pueden depender de que llegue una petición web.
 
