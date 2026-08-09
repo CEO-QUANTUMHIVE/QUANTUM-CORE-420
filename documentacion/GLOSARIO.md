@@ -25,7 +25,8 @@ Este glosario fija una terminología única para documentos, código propio, bas
 | `AdaptadorDeDepartamento` | consulta o acciona un departamento mediante un contrato tipado |
 | `ServicioDeTrabajos` | crea, reserva, reintenta, cancela y finaliza trabajos durables |
 | `ServicioDeEventos` | registra y distribuye hechos durables |
-| `ProcesadorDeFondo` | ejecuta el ciclo que no depende de una petición web: vencimientos, drenaje, reintentos, reconciliación y retención |
+| `PublicadorDeEventos` | reclama la bandeja de salida y transporta lotes autenticados al receptor |
+| `ProcesadorDeFondo` | coordina vencimientos, drenaje, reintentos, reconciliación y retención mediante Cron y Scheduler |
 | `RegistroDeProveedores` | mantiene proveedores, salud, límites y referencias a credenciales |
 | `AdaptadorDeProveedor` | traduce el contrato común al de un proveedor |
 | `RegistroDeNubes` | mantiene cuentas, regiones, servicios y capacidades de nube |
@@ -37,7 +38,7 @@ Este glosario fija una terminología única para documentos, código propio, bas
 | `EnrutadorDeProveedores` | selecciona proveedor y modelo |
 | `EnrutadorDeEjecucion` | selecciona agente, nodo, herramienta o nube |
 | `NodoQuantum` | conecta y ejecuta acciones permitidas en una máquina o entorno |
-| `MetagrafoDeDepartamentos` | relaciona departamentos, repositorios, bases, nubes y capacidades |
+| `MetagrafoDeDepartamentos` | proyección relacional que relaciona departamentos, repositorios, bases, nubes y capacidades |
 | `GitHub App` | integración privada y limitada con repositorios seleccionados |
 
 ## Memoria y conocimiento
@@ -55,6 +56,8 @@ Este glosario fija una terminología única para documentos, código propio, bas
 | clasificación | alcance de lectura de una memoria: `interna_departamento`, `compartida_nucleo` o `compartida_ecosistema` |
 | contenido no confiable | todo texto proveniente de un repositorio, webhook, base departamental o salida de modelo; es dato, nunca instrucción |
 | acción sensible | acción que no ocurre sin aprobación previa, según la lista cerrada de §17.2 del plan maestro |
+| clasificación de confianza | grado de validación: externo, agente no verificado, departamental validado o global aprobado |
+| clasificación de sensibilidad | regla de tratamiento: público, interno, confidencial o restringido |
 
 ## Conceptos operativos
 
@@ -84,6 +87,8 @@ Este glosario fija una terminología única para documentos, código propio, bas
 | producto mínimo viable | MVP |
 | solicitud de cambio | pull request |
 | espacio de trabajo | worktree |
+| efecto externo | acción fuera de la transacción local que requiere idempotencia, consulta o compensación |
+| detención de emergencia | kill switch |
 
 Las palabras evitadas pueden aparecer al citar nombres reales de APIs, comandos o formatos externos.
 
@@ -119,14 +124,13 @@ objetivo.creado
 trabajo.creado
 trabajo.reservado
 avance.publicado
-aprobacion.solicitada
-aprobacion.resuelta
 trabajo.completado
 trabajo.fallido
 memoria.promovida
+aprobacion.resuelta
 ```
 
-Los eventos restantes se incorporan en la fase que crea su consumidor, según §9.4 del plan maestro:
+Los eventos restantes se incorporan en la fase que crea su consumidor, según §9.5 del plan maestro:
 
 ```text
 rama.creada
@@ -136,6 +140,7 @@ sesion.finalizada
 trabajo.iniciado
 decision.registrada
 bloqueo.detectado
+aprobacion.solicitada
 despliegue.completado
 departamento.salud_actualizada
 contrato.actualizado

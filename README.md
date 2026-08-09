@@ -15,11 +15,13 @@ flowchart TB
     Core --> Orquestacion["Objetivos, trabajos y aprobaciones"]
     Core --> Bus["Bus de eventos durable"]
     Core --> Recursos["Proveedores, modelos, nubes y nodos"]
-    Core --> Metagrafo["Registro, metagrafo y métricas"]
+    Core --> Metagrafo["Registro relacional, metagrafo y métricas"]
+    Core --> Guardia["Cron + Scheduler + reconciliación"]
 
     Bus <--> CEOWeb["CEO Fábrica Web"]
     Bus <--> CEOVoz["CEO Motor de Voz"]
     Bus <--> CEOVideo["CEO Catálogo de Videos"]
+    Guardia --> Bus
 
     CEOWeb --> Web["Repositorio + base + memoria + grafo"]
     CEOWeb --> AgentesWeb["OpenCode / Codex / subagentes"]
@@ -44,11 +46,11 @@ flowchart TB
 
 ## Arquitectura federada
 
-- Los **eventos** comunican qué pasó.
+- Los **eventos** comunican qué pasó mediante bandejas transaccionales, transporte HTTPS y deduplicación.
 - Los **adaptadores, API y MCP** permiten consultar o actuar.
 - La **memoria** conserva decisiones, estado y conocimiento útil.
 - Cada **grafo Graphify** explica las relaciones internas de un solo repositorio.
-- El **metagrafo** registra relaciones globales y referencias, no copia todos los grafos.
+- El **metagrafo** es una proyección del registro central: registra relaciones globales y referencias, no copia todos los grafos.
 - **Supabase/Postgres** mantiene el plano de control durable de QuantumCore.
 - Cada departamento conserva su base y su verdad de dominio.
 
@@ -56,20 +58,35 @@ No existe una base gigante ni un grafo gigante. Catálogo de Videos, Fábrica We
 
 ## Estado real
 
-El plan maestro está **pendiente de auditoría de Opus y aprobación de Sergio**. No comenzó la implementación operativa del nuevo núcleo.
+Opus emitió `APROBADO CON CAMBIOS` y, después de incorporar las correcciones, reevaluó los seis P0 como cerrados en el documento. Sergio aprobó la versión 2 el 9 de agosto de 2026 y autorizó el comienzo ordenado de la Fase 1. La implementación operativa del nuevo núcleo todavía no comenzó.
 
-Este repositorio público contiene la documentación de preauditoría. La implementación y la demostración visual permanecen en la rama local limpia hasta que Opus y Sergio aprueben el plan.
+La carpeta `interfaz/` contiene una demostración visual nueva que compila y sirve para validar la experiencia. Todavía no están conectados el servidor operativo, Supabase, la GitHub App, los CEO departamentales, los agentes, los proveedores ni las nubes. Los datos visibles son de demostración y no representan conexiones reales.
 
-La aplicación histórica se conserva por separado como fuente de piezas auditables. No se fusionará completa con la rama limpia.
+La aplicación histórica se conserva por separado como fuente de piezas auditables. No se fusionará completa con esta rama limpia.
+
+## Abrir la demostración visual
+
+```powershell
+cd interfaz
+npm.cmd install
+npm.cmd run dev
+```
+
+Luego abrir `http://localhost:3000`.
 
 ## Documentación
 
 - [`documentacion/PLAN_MAESTRO_IMPLEMENTACION.md`](documentacion/PLAN_MAESTRO_IMPLEMENTACION.md): documento rector completo, fases, seguridad y criterios de aceptación.
 - [`documentacion/INSTRUCCION_AUDITORIA_OPUS.md`](documentacion/INSTRUCCION_AUDITORIA_OPUS.md): instrucción lista para la verificación final de Opus.
+- [`documentacion/AUDITORIA_OPUS.md`](documentacion/AUDITORIA_OPUS.md): informe completo de Opus con 6 P0, 8 P1, 9 P2, pruebas y anexo de correcciones.
 - [`documentacion/PLAN_SIMPLE_QUANTUMCORE.md`](documentacion/PLAN_SIMPLE_QUANTUMCORE.md): resumen conceptual previo.
 - [`documentacion/ARQUITECTURA.md`](documentacion/ARQUITECTURA.md): fronteras entre QuantumCore y los departamentos federados.
 - [`documentacion/GLOSARIO.md`](documentacion/GLOSARIO.md): terminología obligatoria en español.
+- [`interfaz/README.md`](interfaz/README.md): uso y límites de la demostración visual.
+- [`graphify-out/`](graphify-out/): grafo aislado y reconstruible de este repositorio.
+
+El grafo Graphify se reconstruye desde este repositorio y sus etiquetas propias están en español. Su actualización estructural corre al confirmar cambios o cambiar de rama; la actualización semántica usa la clave local ignorada por Git.
 
 ## Regla de implementación
 
-No se empieza una fase si la anterior no pasa su puerta de aceptación. Ninguna pantalla, conexión o agente puede mostrarse como operativo sin datos reales y una prueba verificable de punta a punta.
+No se empieza una fase si la anterior no pasa su puerta de aceptación. Ninguna pantalla, conexión o agente puede mostrarse como operativo sin datos reales y una prueba verificable de punta a punta. El contenido recuperado es dato no confiable: sólo los controles estructurados, autenticados y autorizados pueden producir acciones.

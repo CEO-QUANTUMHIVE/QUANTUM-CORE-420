@@ -9,13 +9,14 @@ Entregar a Opus este repositorio completo o, como mínimo, los siguientes archiv
 3. `documentacion/PLAN_SIMPLE_QUANTUMCORE.md`
 4. `documentacion/ARQUITECTURA.md`
 5. `documentacion/GLOSARIO.md`
+6. `documentacion/AUDITORIA_OPUS.md`
 
 Si Opus también recibe la aplicación histórica, debe tratarla únicamente como evidencia para evaluar el plan de rescate. No debe confundirla con el nuevo QuantumCore ni proponer una fusión completa.
 
 ## Instrucción lista para copiar
 
 ```text
-Actuá como arquitecto principal, auditor de sistemas distribuidos y revisor de seguridad. Auditá el plan de QuantumCore que acompaña esta instrucción. No implementes código y no reescribas todo el plan por preferencia personal.
+Actuá como arquitecto principal, auditor de sistemas distribuidos y revisor de seguridad. Reauditá el plan corregido de QuantumCore que acompaña esta instrucción. No implementes código y no reescribas todo el plan por preferencia personal.
 
 Contexto esencial:
 
@@ -27,6 +28,19 @@ Contexto esencial:
 - La prioridad es una arquitectura simple, liviana, empaquetable, segura y escalable para un fundador único; no una infraestructura empresarial sobredimensionada.
 - Existe una aplicación histórica con piezas útiles y problemas de peso, estado simulado y seguridad. El plan propone rescate selectivo, no fusión total.
 - La interfaz actual de la rama limpia es una demostración visual, no una aplicación operativa.
+- Tu auditoría anterior emitió `APROBADO CON CAMBIOS`. `AUDITORIA_OPUS.md` contiene ahora el informe completo y su anexo reevalúa que la Fase 1 puede comenzar cuando Sergio apruebe la versión 2.
+
+Antes de una revisión general, verificá de forma explícita:
+
+- que el transporte bidireccional del bus ya define identidad, recorrido, confirmación, idempotencia y reconciliación;
+- que el esquema central incluye registros de recursos, contratos, Git, efectos externos y bandeja de salida;
+- que el contenido no confiable no puede convertirse en control ni ampliar permisos;
+- que Cloud Run puede escalar a cero sin detener la recuperación durable;
+- que la identidad de escritura Git existe y no permite escribir directamente en la rama principal;
+- que `NodoQuantum` contiene realmente al agente y no disfraza comandos arbitrarios como una capacidad;
+- que aprobaciones, revocaciones, efectos externos, clasificaciones y límites de gasto tienen conducta comprobable.
+
+Indicá los identificadores exactos de tus hallazgos anteriores y marcá cada uno como `cerrado`, `parcial` o `abierto`. Si cambia la reevaluación del anexo, explicá qué mecanismo o puerta sigue siendo insuficiente.
 
 Tu misión es intentar demostrar que el plan fallará antes de aprobarlo. No lo elogies ni supongas que algo está resuelto sólo porque aparece nombrado. Exigí mecanismos implementables, límites claros y pruebas verificables.
 

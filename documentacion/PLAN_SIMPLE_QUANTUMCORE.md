@@ -2,7 +2,7 @@
 
 > Resumen conceptual alineado con el plan maestro.
 >
-> El documento rector es [`PLAN_MAESTRO_IMPLEMENTACION.md`](PLAN_MAESTRO_IMPLEMENTACION.md). Ante cualquier diferencia, prevalece el plan maestro pendiente de auditoría de Opus y aprobación de Sergio.
+> El documento rector es [`PLAN_MAESTRO_IMPLEMENTACION.md`](PLAN_MAESTRO_IMPLEMENTACION.md). Ante cualquier diferencia, prevalece la versión 2 consolidada, aprobada por Sergio el 9 de agosto de 2026 y habilitada para comenzar la Fase 1.
 
 ## Definición
 
@@ -55,7 +55,7 @@ Sergio conserva la autoridad final. Dominus coordina a los CEO. Cada CEO adminis
 | Memoria departamental | comparte conocimiento dentro del módulo |
 | Memoria global | conserva decisiones, resúmenes y estado de toda QuantumHive |
 | Grafo aislado | explica el código y la documentación de un repositorio |
-| Metagrafo | registra relaciones globales y referencias a los grafos |
+| Metagrafo | proyecta relaciones globales desde el registro central y referencia los grafos |
 | Base departamental | conserva la verdad particular del módulo |
 | Supabase de QuantumCore | conserva el plano de control central |
 
@@ -134,7 +134,7 @@ Las marcas se incorporan mediante adaptadores. El orquestador no contiene condic
 
 - un monolito modular liviano;
 - interfaz y API en Cloud Run;
-- un ciclo de fondo disparado desde afuera, porque Cloud Run escala a cero y los vencimientos, reintentos y drenajes no pueden depender del tráfico web;
+- `ProcesadorDeFondo` sostenido por Supabase Cron y Cloud Scheduler autenticado, porque Cloud Run escala a cero y los vencimientos, reintentos y drenajes no pueden depender del tráfico web;
 - Supabase/Postgres con `pgvector`;
 - GitHub App privada;
 - un `NodoQuantum` inicial;
@@ -160,7 +160,7 @@ La demostración actual no está conectada a servicios reales y debe seguir iden
 
 ## Orden resumido
 
-1. auditar y aprobar el plan;
+1. aprobar la versión 2 consolidada y marcarla en Git;
 2. crear identidad, permisos, esquema y auditoría;
 3. implementar memoria y contexto;
 4. implementar trabajos, eventos, ciclo de fondo y `NodoQuantum`;
@@ -185,3 +185,5 @@ La primera versión está operativa sólo cuando Sergio inicia un objetivo con D
 6. No se fusiona la aplicación histórica completa.
 7. No se agrega infraestructura pesada sin métricas que la justifiquen.
 8. Los nombres propios del sistema, estados, trabajos y documentación se expresan en español.
+9. El contenido recuperado es dato; sólo un control tipado y autorizado puede producir acciones.
+10. Los límites de gasto y la revocación existen antes de ejecutar agentes reales.
