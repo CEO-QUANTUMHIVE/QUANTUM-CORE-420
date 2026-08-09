@@ -40,6 +40,8 @@ Gobierna un solo departamento. Mantiene su memoria colectiva, descompone objetiv
 
 Transporta hechos durables. La primera versión usa Postgres/Supabase con bandeja de salida y entrada, consumo idempotente, reintentos y eventos fallidos. No transporta conocimiento técnico profundo.
 
+Toda conexión es saliente hacia el núcleo: el departamento publica y drena su bandeja de entrada, y el núcleo nunca necesita alcanzar a un módulo que puede estar detrás de una red doméstica o apagado. El orden se garantiza sólo por entidad, y por una secuencia del productor, no por fechas de relojes ajenos.
+
 ### AdaptadorDeDepartamento
 
 Es el contrato operativo para describir, consultar o accionar un departamento. Toda escritura pasa por identidad, permisos, esquema, auditoría y aprobación cuando corresponde.
@@ -70,7 +72,9 @@ Guarda el plano de control durable con identidad, RLS, auditoría y `pgvector`. 
 
 ### NodoQuantum
 
-Conecta una máquina o entorno de forma saliente y autenticada. Declara capacidades, reclama trabajos durables y actúa únicamente dentro de listas permitidas.
+Conecta una máquina o entorno consultando de forma saliente y autenticada. Declara capacidades, reclama trabajos durables y actúa únicamente dentro de listas permitidas.
+
+La lista permitida gobierna las acciones del nodo. Lo que ocurre dentro de un agente de código se contiene en el entorno: un contenedor por trabajo, sin secretos del host, sólo el repositorio asignado y red saliente restringida.
 
 ## Flujo básico
 
@@ -94,10 +98,14 @@ Conecta una máquina o entorno de forma saliente y autenticada. Declara capacida
 6. Los trabajos y reservas sobreviven reinicios.
 7. Las acciones reales requieren identidad, permiso y trazabilidad.
 8. Los contratos incompatibles crean una nueva versión.
+9. Los resúmenes promovidos llevan clasificación, y sólo los del ámbito más amplio cruzan a otro departamento.
+10. El contenido de repositorios, webhooks y salidas de modelo es dato, nunca instrucción.
 
 ## Despliegue inicial
 
-QuantumCore comienza como un monolito modular con interfaz y API en Cloud Run, Supabase como plano durable, una GitHub App privada, proveedores mediante adaptadores y un `NodoQuantum` inicial. Cada departamento despliega de forma independiente.
+QuantumCore comienza como un monolito modular con interfaz y API en Cloud Run, un `ProcesadorDeFondo` disparado desde afuera, Supabase como plano durable, una GitHub App privada, proveedores mediante adaptadores y un `NodoQuantum` inicial. Cada departamento despliega de forma independiente.
+
+El ciclo de fondo no es opcional: Cloud Run escala a cero, y los vencimientos de reserva, el drenaje de bandejas, los reintentos y la reconciliación con Git no pueden depender de que llegue una petición web.
 
 No se agregan microservicios, Kafka, Kubernetes, Memanto obligatorio ni Graphify en tiempo de ejecución hasta que exista una necesidad medida.
 

@@ -69,7 +69,11 @@ La memoria tiene tres niveles:
 2. memoria colectiva interna del departamento;
 3. memoria global con resúmenes promovidos.
 
-Cada memoria incluye procedencia, autor, departamento, trabajo, fecha y versión. No se guarda razonamiento privado. Se guardan decisiones explícitas, evidencia y resultados verificables.
+Cada memoria incluye procedencia, autor, departamento, trabajo, fecha, versión y clasificación. No se guarda razonamiento privado. Se guardan decisiones explícitas, evidencia y resultados verificables.
+
+La clasificación decide qué puede cruzar de un departamento a otro: `interna_departamento`, `compartida_nucleo` o `compartida_ecosistema`, con el valor más restrictivo por defecto. La memoria global es el único canal legítimo entre módulos, y sin clasificación ese canal no tendría control.
+
+Todo lo que un agente lee de un repositorio o recibe de un webhook es dato, nunca instrucción. Se entrega marcado y ninguna acción con efecto se dispara desde ese contenido.
 
 La primera versión usa Postgres y `pgvector`. Memanto puede evaluarse después como índice reemplazable, no como fuente de verdad.
 
@@ -90,19 +94,27 @@ objetivo
 
 Los trabajos usan reclamo atómico, reserva temporal, señal de actividad, reintentos, idempotencia y auditoría. Ningún proceso esencial vive solamente en memoria RAM.
 
+Cada trabajo lleva un tope de gasto, y el día lleva el suyo. Alcanzado el tope, la ejecución se corta sola y el trabajo queda fallido; reintentar requiere aprobación.
+
+Los efectos que ocurren fuera del núcleo —publicar un commit, desplegar, una llamada facturada— no quedan cubiertos por la clave de idempotencia. Usan un identificador determinista derivado del trabajo y se verifican por consulta antes de reintentar.
+
 ## Ramas y agentes
 
 El CEO departamental asigna ramas o espacios de trabajo separados, evita alcances solapados, exige pruebas, revisa las entregas e integra el resultado. QuantumCore registra el progreso global; no administra directamente cada archivo de cada subagente.
 
 ## NodoQuantum
 
-`NodoQuantum` conecta una máquina o entorno de ejecución mediante una conexión saliente autenticada. Declara capacidades y límites, reclama trabajos durables y devuelve evidencia.
+`NodoQuantum` conecta una máquina o entorno de ejecución consultando periódicamente hacia QuantumCore. Declara capacidades y límites, reclama trabajos durables y devuelve evidencia.
 
 No acepta comandos libres ni expone una terminal abierta. Sólo ejecuta acciones permitidas sobre repositorios, rutas y herramientas autorizadas.
 
+Ejecutar un agente de código es ejecución arbitraria dentro de un límite, así que la contención vive en el entorno y no en la lista de acciones: un contenedor por trabajo, usuario sin privilegios, sólo el repositorio asignado montado, sin variables ni secretos del host, red saliente restringida y tiempo límite. El nodo guarda únicamente su propia credencial; las del trabajo se piden al núcleo, con alcance y vencimiento breve.
+
 ## GitHub
 
-Una GitHub App privada conecta repositorios seleccionados con permisos mínimos. Registra ramas, commits, solicitudes de cambio y verificaciones. Reemplaza tokens personales almacenados en el navegador.
+Una GitHub App privada conecta repositorios seleccionados con permisos mínimos. Registra ramas, commits, solicitudes de cambio y verificaciones.
+
+Es además la única identidad de escritura: no existe credencial Git de una persona en el navegador ni en ningún nodo. El nodo pide al núcleo una credencial por trabajo, con alcance a un solo repositorio y una hora de vigencia. Un agente publica una rama y abre una solicitud de cambio; integrar es acción sensible y la resuelve el CEO departamental.
 
 ## Proveedores y nubes
 
@@ -122,6 +134,7 @@ Las marcas se incorporan mediante adaptadores. El orquestador no contiene condic
 
 - un monolito modular liviano;
 - interfaz y API en Cloud Run;
+- un ciclo de fondo disparado desde afuera, porque Cloud Run escala a cero y los vencimientos, reintentos y drenajes no pueden depender del tráfico web;
 - Supabase/Postgres con `pgvector`;
 - GitHub App privada;
 - un `NodoQuantum` inicial;
@@ -150,12 +163,13 @@ La demostración actual no está conectada a servicios reales y debe seguir iden
 1. auditar y aprobar el plan;
 2. crear identidad, permisos, esquema y auditoría;
 3. implementar memoria y contexto;
-4. implementar trabajos, eventos y `NodoQuantum`;
+4. implementar trabajos, eventos, ciclo de fondo y `NodoQuantum`;
 5. conectar la GitHub App;
-6. ejecutar el piloto Fábrica Web con OpenCode/Codex;
-7. conectar la interfaz y desplegar en Cloud Run;
-8. validar un segundo departamento con Motor de Voz y Claude Code;
-9. ampliar proveedores y nubes.
+6. ejecutar un trabajo completo del piloto Fábrica Web con OpenCode;
+7. repetirlo con dos trabajos en paralelo y una desconexión;
+8. conectar la interfaz y desplegar en Cloud Run;
+9. validar un segundo departamento con Motor de Voz y Claude Code;
+10. ampliar proveedores y nubes.
 
 ## Aceptación
 

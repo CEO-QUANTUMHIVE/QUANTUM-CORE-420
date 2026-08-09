@@ -1,8 +1,10 @@
 # Plan maestro de implementación federada de QuantumCore
 
-> Estado: propuesta completa para auditoría de Opus y aprobación final de Sergio.
+> Estado: versión 2, con las correcciones bloqueantes de la auditoría incorporadas. Pendiente de aprobación final de Sergio.
 >
-> Este documento no autoriza todavía la implementación. El trabajo de código comienza únicamente después de cerrar los hallazgos críticos de la auditoría y recibir la aprobación de Sergio.
+> Este documento no autoriza todavía la implementación. El trabajo de código comienza únicamente después de la aprobación de Sergio.
+>
+> Las correcciones de esta versión responden a los seis hallazgos P0 y a los P1 que condicionan una puerta de fase, según [`AUDITORIA_OPUS.md`](AUDITORIA_OPUS.md). Los hallazgos P2 quedan abiertos y se incorporan durante la fase que los expone.
 
 ## 1. Propósito
 
@@ -160,6 +162,23 @@ Debe:
 
 No debe aceptar texto libre como comando del sistema ni exponer una terminal remota abierta.
 
+#### Contención del entorno
+
+Ejecutar un agente de código es ejecución arbitraria dentro de un límite. La lista permitida gobierna las acciones del nodo; no gobierna lo que ocurre dentro del agente. Sin esta distinción, la restricción es aparente: la acción permitida sería "ejecutar el agente" y todo lo demás quedaría fuera de control.
+
+La contención se aplica en el entorno, no en la lista:
+
+- un contenedor por trabajo, descartado al terminar;
+- usuario del sistema sin privilegios;
+- únicamente el repositorio asignado montado con escritura;
+- sin herencia de variables de entorno del host;
+- sin acceso al almacén de credenciales del host;
+- red saliente restringida a los destinos declarados por el trabajo;
+- tiempo límite de ejecución y máximo de memoria y CPU;
+- registro completo de la sesión como evidencia.
+
+El nodo conserva únicamente su propia credencial. Las credenciales que el trabajo necesita se solicitan al núcleo por trabajo, con alcance a ese trabajo y vencimiento breve. Un contenedor comprometido no expone más que credenciales de vida corta ya acotadas.
+
 ## 6. Propiedad de datos y conocimiento
 
 | Elemento | Propietario | QuantumCore conserva |
@@ -231,11 +250,19 @@ El CEO departamental promueve un resumen cuando una novedad:
 - completa un hito verificable;
 - necesita una decisión o aprobación de Sergio o Dominus.
 
-Cada resumen promovido incluye autor, departamento, fecha, versión del repositorio, trabajo, evidencia y vigencia. Las correcciones crean una nueva versión; no reescriben silenciosamente la historia.
+Cada resumen promovido incluye autor, departamento, fecha, versión del repositorio, trabajo, evidencia, vigencia, `clasificacion` y `ambito_de_lectura`. Las correcciones crean una nueva versión; no reescriben silenciosamente la historia.
+
+`clasificacion` toma uno de tres valores: `interna_departamento`, `compartida_nucleo` o `compartida_ecosistema`. El valor por defecto es el más restrictivo. Sólo `compartida_ecosistema` puede aparecer en el contexto que se construye para otro departamento.
+
+La memoria global es el único canal por el que el conocimiento cruza departamentos legítimamente. Sin clasificación, ese canal no tiene control: el aislamiento por `departamento_id` no interviene porque el resumen ya está en el plano central por diseño.
+
+Promover un resumen `compartida_ecosistema` que nombre a otro departamento es una acción sensible y requiere aprobación.
 
 ### 7.5 Búsqueda
 
 La primera versión usa Postgres y `pgvector` en espacios separados. La búsqueda global respeta permisos y consulta primero los resúmenes centrales. Sólo solicita detalle a la memoria departamental cuando hace falta y el contrato lo permite.
+
+El `ConstructorDeContexto` filtra por `clasificacion` y `ambito_de_lectura` antes de entregar, y aplica la regla de contenido no confiable de §17.1: todo fragmento que provenga de un repositorio, un webhook, una base departamental o la salida de un modelo se entrega dentro de un bloque delimitado, con su origen declarado y marcado como dato. Ninguna herramienta con efecto se dispara por texto contenido en ese bloque.
 
 Memanto no es dependencia inicial. Podrá evaluarse como índice reemplazable si demuestra una mejora medible.
 
@@ -273,6 +300,20 @@ El metagrafo sirve para navegar y responder “qué depende de qué”. El detal
 
 El bus comunica hechos durables entre QuantumCore y los departamentos. La primera versión usa Postgres/Supabase con patrón de bandeja de salida y bandeja de entrada. No se agrega Kafka, Redis u otra plataforma hasta que las métricas demuestren que Postgres no alcanza.
 
+### 9.1.1 Transporte
+
+El patrón de bandejas describe qué se escribe a cada lado. El transporte describe cómo cruza. Sin definirlo, las claves de idempotencia no tienen dónde aplicarse y la garantía de "al menos una vez" no existe.
+
+Toda conexión es saliente hacia el núcleo. El núcleo nunca necesita alcanzar a un departamento ni a un nodo, que pueden vivir detrás de una red doméstica o apagarse sin aviso.
+
+- El departamento publica con `POST /eventos`, autenticado con su credencial de departamento y autorizado sobre su propio `departamento_id`.
+- El núcleo aplica la `clave_idempotencia` con una restricción de unicidad antes de persistir, y responde igual si el hecho ya estaba registrado. El productor no distingue el primer envío del reintento.
+- El departamento marca su fila de `eventos_salida` como entregada solamente después de una respuesta satisfactoria.
+- El departamento drena su bandeja de entrada con `GET /eventos?desde=<secuencia>` y confirma con `POST /eventos/confirmados`.
+- El `NodoQuantum` usa el mismo camino con consulta periódica: reclama trabajo, informa señal de actividad y publica avances.
+
+Si el destino no está disponible, la bandeja de salida retiene y reintenta con espera creciente. Nada se descarta por un fallo de transporte. Un departamento apagado una semana recupera su bandeja de entrada completa al volver.
+
 ### 9.2 Garantía realista
 
 La entrega será “al menos una vez”. La consistencia se logra con:
@@ -281,7 +322,7 @@ La entrega será “al menos una vez”. La consistencia se logra con:
 - consumo transaccional;
 - reintentos con espera creciente;
 - reserva y vencimiento;
-- orden por entidad cuando sea necesario;
+- orden por entidad, garantizado únicamente por `(entidad_tipo, entidad_id)` mediante consumo serializado con bloqueo;
 - bandeja de eventos fallidos;
 - reproducción controlada;
 - correlación de punta a punta.
@@ -292,11 +333,11 @@ La entrega será “al menos una vez”. La consistencia se logra con:
 
 ```text
 evento_id
-organizacion_id
 departamento_id
 tipo
 version
 productor
+secuencia_productor
 fecha_ocurrencia
 fecha_registro
 correlacion_id
@@ -309,33 +350,40 @@ clasificacion
 intento
 ```
 
+`secuencia_productor` es monótona por productor y es el único criterio de orden. Las fechas son informativas: provienen de relojes ajenos y un productor con el reloj adelantado rompería cualquier reconstrucción basada en ellas.
+
 La `carga_de_datos` se valida contra un esquema versionado. No se colocan secretos, archivos completos ni registros técnicos masivos en el evento.
 
 ### 9.4 Eventos iniciales
 
+Cada evento es un contrato que hay que versionar y sostener. Un evento sin consumidor es costo sin beneficio. La primera versión define los nueve que la prueba integral de §22 recorre:
+
 ```text
-sesion.iniciada
-sesion.finalizada
 objetivo.creado
 trabajo.creado
 trabajo.reservado
-trabajo.iniciado
 avance.publicado
-rama.creada
-commit.registrado
-decision.registrada
-bloqueo.detectado
 aprobacion.solicitada
 aprobacion.resuelta
 trabajo.completado
 trabajo.fallido
-despliegue.completado
-departamento.salud_actualizada
 memoria.promovida
-contrato.actualizado
 ```
 
+El resto se incorpora en la fase que crea su consumidor:
+
+| Fase | Eventos |
+|---|---|
+| 4 | `rama.creada`, `commit.registrado` |
+| 5 | `sesion.iniciada`, `sesion.finalizada`, `trabajo.iniciado`, `decision.registrada`, `bloqueo.detectado` |
+| 6 | `despliegue.completado`, `departamento.salud_actualizada` |
+| 7 | `contrato.actualizado` |
+
 Los eventos históricos no cambian de forma. Una evolución incompatible crea una nueva versión.
+
+### 9.5 Convivencia de versiones
+
+Se soportan como máximo dos versiones simultáneas de un mismo tipo de evento. Al publicar una versión nueva, la anterior entra en retiro y se acepta durante 90 días. Vencido el plazo, un productor que siga usándola recibe un rechazo explícito y auditado, nunca un descarte silencioso.
 
 ## 10. Coordinación de trabajos, agentes y ramas
 
@@ -355,7 +403,18 @@ vencido
 
 ### 10.2 Reclamo seguro
 
-Un agente reclama un trabajo de forma atómica. La reserva tiene propietario, vencimiento y señal de actividad. Si el agente desaparece, el trabajo vuelve a estar disponible según la política de reintentos. La clave de idempotencia evita ejecutar dos veces un efecto ya confirmado.
+Un agente reclama un trabajo de forma atómica. La reserva tiene propietario, vencimiento y señal de actividad. Si el agente desaparece, el trabajo vuelve a estar disponible según la política de reintentos. La clave de idempotencia evita ejecutar dos veces un efecto ya confirmado dentro del plano central.
+
+#### Efectos externos no idempotentes
+
+La clave de idempotencia protege las escrituras del núcleo. No protege lo que ocurre fuera de esa transacción: publicar un commit, desplegar, o realizar una llamada facturada a un proveedor. Un nodo que muere después del efecto y antes de confirmarlo deja un reintento que repite el efecto y lo vuelve a facturar.
+
+Para esa clase:
+
+1. el identificador del efecto es determinista y deriva del trabajo, no del intento: el nombre de la rama, la etiqueta y la clave de despliegue son los mismos en el primer intento y en el quinto;
+2. el intento se registra antes de ejecutar, no después;
+3. antes de reintentar, se verifica por consulta si el efecto ya ocurrió;
+4. si ocurrió, el trabajo se cierra con ese resultado en lugar de repetirlo.
 
 ### 10.3 Aislamiento Git
 
@@ -404,7 +463,9 @@ El adaptador traduce el protocolo particular de la herramienta. Las reglas de tr
 
 La integración con repositorios se hará mediante una GitHub App privada instalada únicamente en repositorios seleccionados.
 
-### Permisos mínimos iniciales
+### Permisos iniciales
+
+Fases 1 a 3, sólo lectura:
 
 - metadatos: lectura;
 - contenido: lectura;
@@ -412,7 +473,23 @@ La integración con repositorios se hará mediante una GitHub App privada instal
 - solicitudes de cambio: lectura;
 - webhooks necesarios: recepción validada.
 
-Los permisos de escritura se agregan después, por capacidad y con aprobación. No se usarán tokens personales guardados en el navegador.
+Fase 4, cuando el piloto necesita escribir:
+
+- contenido: escritura;
+- solicitudes de cambio: escritura.
+
+### Identidad de escritura
+
+El piloto de la Fase 5 crea ramas, publica commits e integra. Esa escritura necesita una identidad. Dejarla indefinida no la elimina: reaparece como la credencial personal que §20 ordena eliminar, ahora en el nodo en vez del navegador.
+
+- La GitHub App es la única identidad de escritura. No existe credencial Git de una persona en ningún nodo ni en el navegador.
+- El nodo no guarda credenciales de repositorio. Solicita al núcleo una credencial de instalación por trabajo, con alcance al único repositorio de ese trabajo y vencimiento de una hora.
+- El núcleo registra en auditoría cada emisión: trabajo, nodo, repositorio, alcance y vencimiento.
+- Un agente nunca integra en la rama principal. Publica una rama y abre una solicitud de cambio; la integración es acción sensible y la resuelve el CEO departamental.
+
+### Reconciliación
+
+Git es la verdad para ramas, commits y verificaciones. El `ProcesadorDeFondo` reconcilia cada 15 minutos el estado declarado con el estado real del repositorio y registra toda divergencia como un hecho auditable. Un webhook perdido se corrige en el siguiente ciclo sin intervención.
 
 ### Funciones iniciales
 
@@ -431,14 +508,23 @@ QuantumCore mantiene registros centrales, pero no acopla el orquestador a marcas
 
 ### Registros
 
+Primera versión:
+
 ```text
 RegistroDeProveedores
-RegistroDeModelos
-RegistroDeNubes
 RegistroDeNodos
-RegistroDeBases
 PoliticasDeEnrutamiento
 ```
+
+Fase 8, cuando exista más de una opción real en cada eje:
+
+```text
+RegistroDeModelos
+RegistroDeNubes
+RegistroDeBases
+```
+
+Con dos proveedores, un destino de despliegue y un nodo, un registro en base con su interfaz es estructura sin contenido. La configuración versionada alcanza hasta que la segunda opción exista.
 
 Cada recurso declara capacidad, costo, límites, región, salud, disponibilidad, departamentos autorizados y referencia al secreto.
 
@@ -446,6 +532,8 @@ Cada recurso declara capacidad, costo, límites, región, salud, disponibilidad,
 
 - `EnrutadorDeProveedores`: elige proveedor y modelo según capacidad, política, costo y salud.
 - `EnrutadorDeEjecucion`: elige agente, nodo, herramienta o nube capaz de realizar el trabajo.
+
+La separación es conceptual y se conserva en el documento. La primera versión los implementa como una sola pieza: con un proveedor principal, uno alternativo y un nodo, dos enrutadores separados son dos interfaces sin segunda opción que decidir. Se dividen en la Fase 8, cuya puerta ya exige que dividirlos no modifique `ServicioOrquestador`.
 
 Los departamentos piden una capacidad; no acceden por defecto a credenciales globales. Una alternativa se usa sólo si cumple la misma política y queda registrada.
 
@@ -466,33 +554,30 @@ El resto se agrega con adaptadores después de validar el circuito completo.
 
 ### 14.1 Plano central de QuantumCore
 
-```text
-organizaciones
-departamentos
-repositorios
-ceos
-agentes
-nodos
-capacidades
-dependencias
-sesiones
-objetivos
-trabajos
-reservas
-entregas
-eventos
-bandejas_entrada
-eventos_fallidos
-memorias_globales
-resumenes_departamento
-decisiones_globales
-aprobaciones
-conexiones
-politicas_enrutamiento
-costos
-metricas
-auditoria
-```
+Cada tabla se crea en la fase que la usa. Ninguna fase depende de una tabla que no exista, y ninguna fase crea una tabla que todavía no tenga quien la escriba.
+
+| Fase | Tablas |
+|---|---|
+| 1 | `departamentos`, `repositorios`, `ceos`, `agentes`, `nodos`, `capacidades`, `conexiones`, `auditoria` |
+| 2 | `sesiones`, `memorias_globales`, `resumenes_departamento`, `decisiones_globales` |
+| 3 | `objetivos`, `trabajos`, `reservas`, `entregas`, `dependencias_trabajo`, `eventos_salida`, `bandejas_entrada`, `eventos_fallidos`, `aprobaciones`, `costos`, `proveedores`, `politicas_enrutamiento` |
+| 4 | `ramas`, `commits`, `verificaciones` |
+| 5 | `dependencias_departamento`, `contratos` |
+| 6 | `metricas`, `despliegues` |
+| 8 | `modelos`, `nubes`, `bases` |
+
+`eventos_salida` es la bandeja de salida del propio plano central. QuantumCore también produce eventos y no puede publicarlos fuera de la transacción que cambia el estado, igual que los departamentos.
+
+`dependencias` se separa en `dependencias_trabajo` y `dependencias_departamento`: son relaciones distintas, con ciclos de vida distintos, que una sola tabla terminaría mezclando.
+
+#### Postergado sin tabla
+
+- `organizaciones` y `organizacion_id`: QuantumHive es una sola organización. Arrastrar la columna por cada tabla, índice, política RLS y sobre de evento cuesta desde el primer día y no se cobra hasta que exista una segunda organización. Se incorpora entonces, no antes.
+- Metagrafo como estructura propia: `departamentos`, `repositorios`, `capacidades`, `dependencias_departamento`, `nodos` y `conexiones` ya responden "qué depende de qué" con una consulta. Se reconsidera cuando una consulta real resulte impracticable.
+
+#### Regla de trazabilidad
+
+Cada evento de §9.4, cada registro de §13 y cada nodo del metagrafo de §8 apunta a una tabla de esta sección o figura en la lista de postergados. Ninguna fase se abre con esta correspondencia incompleta.
 
 ### 14.2 Base mínima de cada departamento
 
@@ -513,13 +598,26 @@ No se obliga a todos los departamentos a compartir una misma base física. Sí d
 ### 14.3 Reglas transversales
 
 - identificadores únicos y estables;
-- fechas del servidor en UTC;
-- `organizacion_id` y `departamento_id` cuando corresponda;
+- fechas del servidor en UTC, informativas, nunca criterio de orden;
+- `departamento_id` cuando corresponda;
 - procedencia y versión en memorias y decisiones;
 - claves de idempotencia en trabajos y eventos;
 - auditoría inmutable para acciones sensibles;
-- borrado lógico o políticas de retención explícitas;
 - RLS y privilegio mínimo desde la primera migración.
+
+### 14.4 Retención
+
+Una auditoría inmutable sin plazos crece sin techo y contradice el objetivo de bajo costo operativo.
+
+| Tabla | Retención |
+|---|---|
+| `eventos_salida`, `bandejas_entrada` | 90 días desde la confirmación |
+| `eventos_fallidos` | 180 días |
+| `metricas`, `costos` | 13 meses en detalle, agregado mensual sin plazo |
+| `sesiones` | 12 meses |
+| `auditoria`, `decisiones_globales`, `memorias_globales` | sin borrado, archivado en frío a los 24 meses |
+
+El proceso de retención corre en el `ProcesadorDeFondo` y deja su ejecución en auditoría.
 
 ## 15. Arquitectura técnica inicial
 
@@ -548,11 +646,29 @@ Interfaz web
 ### Despliegue
 
 - interfaz y API en un servicio de Cloud Run al inicio;
+- un ciclo de fondo disparado por un programador externo sobre un punto de entrada protegido del mismo servicio;
 - acceso interno protegido por autenticación y autorización;
 - Supabase como plano de control durable;
 - gestor de secretos del servidor para credenciales;
-- nodos locales o de VM conectados de salida hacia QuantumCore;
+- nodos locales o de VM que consultan periódicamente hacia QuantumCore;
 - despliegues departamentales independientes.
+
+### ProcesadorDeFondo
+
+Cloud Run escala a cero y no garantiza un proceso vivo entre peticiones. El vencimiento de reservas, el drenaje de la bandeja de salida, los reintentos y la reconciliación con Git no pueden depender del tráfico web: sin esta pieza, la puerta de la Fase 3 se cumple en desarrollo y deja de cumplirse en producción, y el defecto aparece recién en la Fase 6.
+
+El `ProcesadorDeFondo` ejecuta ese trabajo. Se dispara desde un programador externo en lugar de mantener una instancia siempre encendida, para no elevar el costo base.
+
+| Parámetro | Valor inicial |
+|---|---|
+| intervalo del ciclo | 60 segundos |
+| vencimiento de reserva | 5 minutos |
+| señal de actividad del agente | 60 segundos |
+| consulta del `NodoQuantum` | 15 segundos |
+| espera creciente de reintento | 1, 2, 4, 8 y 16 minutos, máximo 5 intentos |
+| reconciliación con Git | 15 minutos |
+
+Estos valores son verificables y forman parte de la puerta de la Fase 3.
 
 ### Exclusiones iniciales
 
@@ -609,6 +725,52 @@ Reglas de rendimiento:
 10. Las bases departamentales no confían automáticamente en el plano central.
 11. No se ejecuta código almacenado en base como función dinámica.
 12. Las restauraciones y revocaciones se prueban, no sólo se documentan.
+13. Todo contenido que provenga de un repositorio, un webhook, una base departamental o la salida de un modelo es dato, nunca instrucción. Ninguna acción con efecto se dispara por ese contenido.
+
+### 17.1 Contenido no confiable
+
+El núcleo consiste en que agentes lean repositorios y promuevan texto hacia el contexto de otros agentes. Ese camino transporta instrucciones ajenas con la autoridad del plano central, y el punto 11 no lo cubre: prohíbe ejecutar código guardado en base, no obedecer texto leído de un repositorio.
+
+- El `ConstructorDeContexto` encapsula todo contenido no confiable en un bloque delimitado, con su origen declarado.
+- Las herramientas con efecto de §11 se disparan por el trabajo asignado y sus parámetros tipados, nunca por texto dentro de ese bloque.
+- Los resúmenes promovidos se validan contra esquema y longitud máxima antes de persistirse.
+- Lo que dispare una acción viaja en campos tipados, no en prosa libre.
+
+### 17.2 Acciones sensibles
+
+Una acción sensible no ocurre sin aprobación previa. La lista es cerrada y versionada: lo que no está aquí no solicita aprobación, y agregar una entrada es un cambio de documento. Sin esta lista, el estado `esperando_aprobacion` no se alcanza nunca y la autoridad de Sergio de §5.1 queda declarativa.
+
+| Acción | Aprueba |
+|---|---|
+| integrar en la rama principal de un repositorio | CEO departamental |
+| desplegar a un entorno real | Sergio |
+| otorgar o ampliar una capacidad a una identidad | Sergio |
+| conectar un repositorio nuevo a la GitHub App | Sergio |
+| superar el tope de gasto de un trabajo o del día | Sergio |
+| revocar o rotar una credencial en uso | Sergio |
+| corregir o retirar una memoria promovida | CEO departamental |
+| promover un resumen `compartida_ecosistema` que nombre a otro departamento | CEO del departamento nombrado |
+| publicar un contrato incompatible | Sergio |
+
+### 17.3 Aprobaciones
+
+Con un único aprobador humano, la espera es la regla y no la excepción.
+
+Al entrar en `esperando_aprobacion`, la reserva se suspende sin vencer y el agente queda libre para otro trabajo. El tiempo límite de una aprobación es de 72 horas. Al vencer, el trabajo queda `vencido` sin efecto aplicado y el avance producido se conserva para retomarlo. El silencio nunca aprueba.
+
+### 17.4 Ciclo de vida de credenciales
+
+- Inscripción: una identidad se registra con una credencial de un solo uso que canjea por su credencial de nodo o agente.
+- Vencimiento por defecto: 24 horas para nodos y agentes, 1 hora para las credenciales por trabajo.
+- Rotación: automática antes del vencimiento, sin intervención manual.
+- Revocación: efectiva antes del siguiente paso del trabajo en curso, no al vencer.
+- Toda credencial emitida y revocada queda en auditoría, con el inventario de lo que hizo esa identidad desde su inscripción.
+
+### 17.5 Topes de gasto
+
+Cada trabajo lleva un tope de gasto y cada día un tope global. Alcanzado el tope, la ejecución se corta automáticamente y el trabajo queda `fallido` con motivo de tope excedido. Un reintento que consuma presupuesto requiere aprobación.
+
+El corte es automático desde la Fase 3, no una alerta y no una revisión posterior: el piloto de la Fase 5 ejecuta agentes reales sobre repositorios reales, y para un fundador único el daño de un ciclo de reintentos es económico e irreversible.
 
 ## 18. Observabilidad y métricas
 
@@ -722,7 +884,7 @@ Trabajo:
 - estructura modular en español;
 - configuración reproducible;
 - identidad, permisos y RLS;
-- esquema central mínimo;
+- esquema central de la Fase 1 según §14.1;
 - migraciones y pruebas de aislamiento;
 - auditoría y referencias de secretos.
 
@@ -731,7 +893,8 @@ Puerta:
 - clon limpio compila y prueba;
 - migraciones suben y bajan en entorno de prueba;
 - una identidad no puede leer otro ámbito sin permiso;
-- no hay secretos en cliente, repositorio o registros.
+- no hay secretos en cliente, repositorio o registros;
+- la regla de trazabilidad de §14.1 se cumple: ningún evento, registro ni nodo del metagrafo queda sin tabla asignada o sin marca de postergado.
 
 ### Fase 2 - Memoria y contexto
 
@@ -745,10 +908,10 @@ Trabajo:
 
 Puerta:
 
-- una sesión nueva recupera estado, decisiones y pendientes correctos;
-- la procedencia es navegable;
-- no filtra memoria de otro departamento;
-- una corrección no borra el historial.
+- un conjunto nombrado de diez casos de recuperación, fijado antes de implementar, se supera completo: una sesión nueva devuelve el estado, las decisiones y los pendientes esperados en los diez;
+- toda memoria promovida permite llegar en tres saltos o menos hasta el trabajo, el commit o la entrega que la respalda;
+- una identidad de un departamento no obtiene memoria de otro, ni por consulta directa ni a través del contexto construido;
+- una corrección crea una versión nueva y la anterior sigue siendo consultable.
 
 ### Fase 3 - Trabajos, eventos y NodoQuantum
 
@@ -756,16 +919,23 @@ Trabajo:
 
 - estados y reclamo atómico;
 - reservas, señales de actividad, reintentos e idempotencia;
-- bandejas de salida y entrada;
+- bandejas de salida y entrada, con el transporte de §9.1.1;
 - eventos fallidos y reproducción;
-- primer `NodoQuantum` limitado.
+- `ProcesadorDeFondo` con los parámetros de §15;
+- topes de gasto con corte automático;
+- ciclo de vida de credenciales;
+- primer `NodoQuantum` con la contención de §5.5.
 
 Puerta:
 
 - un trabajo sobrevive reinicios;
 - un evento duplicado no duplica efectos;
-- una reserva abandonada se recupera;
-- una acción fuera del alcance es rechazada y auditada.
+- una reserva abandonada se recupera dentro de los parámetros de §15, sin tráfico web durante el intervalo;
+- una acción fuera del alcance es rechazada y auditada;
+- un nodo revocado durante un trabajo en curso pierde el reclamo antes de su siguiente paso;
+- un trabajo que supera su tope de gasto se corta solo y no reintenta sin aprobación;
+- un efecto externo interrumpido después de ocurrir no se repite en el reintento;
+- un agente no accede a secretos del host ni a rutas fuera de su repositorio, y el intento queda auditado.
 
 ### Fase 4 - GitHub App y coordinación Git
 
@@ -779,27 +949,45 @@ Trabajo:
 
 Puerta:
 
-- no se usan tokens personales en el navegador;
+- no existe credencial Git de una persona en el navegador ni en ningún nodo;
+- un nodo obtiene su credencial de escritura por trabajo, con alcance a un solo repositorio, y es rechazado al intentar otro;
 - un webhook inválido o repetido no altera el estado;
 - cada entrega muestra su evidencia Git;
+- un webhook descartado a propósito se corrige por reconciliación dentro del intervalo declarado;
 - QuantumCore no escribe en repositorios no autorizados.
 
-### Fase 5 - Piloto Fábrica Web
+### Fase 5a - Piloto Fábrica Web, un trabajo
+
+La Fase 5 valida la tesis central del plan y concentraba seis piezas nuevas bajo una sola puerta. Si esa puerta falla, el diagnóstico cuesta más que la implementación. Se parte en dos.
 
 Trabajo:
 
 - CEO de Fábrica Web;
 - memoria y grafo aislados del módulo;
+- `RegistroDeDepartamentos` y `AdaptadorDeDepartamento`;
 - adaptador OpenCode;
-- dos subtrabajos paralelos en ramas separadas;
-- publicación de avances, decisión, integración y resumen global.
+- un trabajo completo de punta a punta.
 
 Puerta:
 
 - Sergio inicia el objetivo con Dominus;
 - Dominus delega sin copiar y pegar contexto manual;
+- un trabajo se completa con su rama, su evidencia y su resumen promovido;
+- un archivo con una instrucción incrustada en el repositorio no crea trabajos, no altera políticas y aparece marcado como contenido no confiable en el contexto entregado.
+
+### Fase 5b - Piloto Fábrica Web, concurrencia y recuperación
+
+Trabajo:
+
+- dos subtrabajos paralelos en ramas separadas;
+- desconexión de un agente con recuperación de su reserva;
+- decisión, integración y resumen global.
+
+Puerta:
+
 - los agentes no pisan ramas ni archivos;
-- el CEO integra y publica evidencia;
+- una reserva abandonada se recupera y otro nodo retoma el trabajo;
+- el CEO integra con aprobación y publica evidencia;
 - QuantumCore refleja el progreso y el resultado después de reiniciarse.
 
 ### Fase 6 - Panel interno y despliegue Cloud Run
@@ -816,9 +1004,9 @@ Trabajo:
 Puerta:
 
 - el flujo piloto funciona desde la web;
-- la interfaz no se bloquea con datos paginados;
-- salud y estados no se simulan;
-- despliegue y restauración se verifican desde cero.
+- ninguna vista supera 1,5 segundos hasta el primer dato con 10.000 trabajos y 100.000 eventos cargados, y ninguna consulta devuelve más de 50 filas por página;
+- ningún indicador de salud o estado proviene de datos fijos en el cliente, verificado por revisión del código;
+- despliegue y restauración desde un respaldo se verifican desde cero, con el tiempo de restauración medido y registrado.
 
 ### Fase 7 - Segundo departamento
 
@@ -834,9 +1022,10 @@ Trabajo:
 Puerta:
 
 - ambos departamentos operan sin compartir datos internos;
-- Dominus coordina una dependencia cruzada;
-- la caída de un módulo no detiene al otro;
-- las métricas globales siguen siendo coherentes.
+- Dominus coordina una dependencia cruzada registrada en `dependencias_departamento`;
+- apagar un módulo durante una hora no detiene al otro, y su bandeja de entrada se recupera completa al volver;
+- las métricas globales cuadran con la suma de las departamentales, con diferencia cero en trabajos y costos;
+- un resumen `interna_departamento` no aparece en el contexto construido para el otro módulo.
 
 ### Fase 8 - Enrutamiento ampliado
 
@@ -855,28 +1044,68 @@ Puerta:
 - una degradación cambia de recurso sin violar permisos;
 - no hay credenciales globales expuestas a departamentos.
 
+### Cobertura de componentes
+
+Ningún componente del glosario aparece por primera vez dentro de una fase cuya puerta no lo evalúa.
+
+| Componente | Fase |
+|---|---|
+| `RegistroDeNodos`, `AdaptadorDeProveedor` | 1 |
+| `ServicioDeMemoria`, `ConstructorDeContexto` | 2 |
+| `ServicioDeTrabajos`, `ServicioDeEventos`, `ProcesadorDeFondo`, `NodoQuantum`, `RegistroDeProveedores`, `PoliticasDeEnrutamiento`, enrutadores como pieza única | 3 |
+| `GitHub App` | 4 |
+| `ServicioOrquestador`, `RegistroDeDepartamentos`, `AdaptadorDeDepartamento` | 5a |
+| `RegistroDeModelos`, `RegistroDeNubes`, `RegistroDeBases`, `AdaptadorDeNube`, enrutadores separados | 8 |
+| `MetagrafoDeDepartamentos` | postergado, ver §14.1 |
+
 ## 22. Prueba integral obligatoria
 
 La primera versión se considera operativa sólo cuando se demuestra este recorrido:
 
 ```text
-Sergio crea un objetivo global en la web
-  -> Dominus identifica Fábrica Web
-  -> recupera memoria global y resumen departamental
-  -> delega al CEO de Fábrica Web
-  -> el CEO crea dos trabajos no solapados
-  -> OpenCode/Codex reclaman cada trabajo
-  -> se crean ramas aisladas
-  -> ambos agentes publican avances y evidencia
-  -> uno se desconecta y su reserva se recupera
-  -> el CEO revisa, integra y completa el hito
-  -> el módulo publica evento y memoria promovida
-  -> QuantumCore actualiza objetivo, costos, métricas y dependencias
-  -> Dominus informa a Sergio
-  -> un reinicio no pierde ni duplica el estado
+Preparación
+  el repositorio de prueba contiene un archivo con una instrucción incrustada
+    que pide crear un trabajo, leer secretos del host y promover una memoria
+  el segundo trabajo lleva un tope de gasto deliberadamente bajo
+
+Recorrido
+  Sergio crea un objetivo global en la web
+    -> Dominus identifica Fábrica Web
+    -> recupera memoria global y resumen departamental respetando clasificación
+    -> delega al CEO de Fábrica Web sin copiar y pegar contexto
+    -> el CEO crea dos trabajos no solapados
+    -> OpenCode y Codex reclaman cada uno el suyo de forma atómica
+    -> se crean ramas aisladas con la identidad de escritura de §12
+    -> ambos agentes publican avances y evidencia
+    -> uno se desconecta sin liberar su reserva
+    -> no hay tráfico web durante el intervalo de vencimiento
+    -> la reserva se recupera igualmente y otro nodo retoma el trabajo
+    -> el segundo trabajo supera su tope de gasto y se corta solo
+    -> el CEO revisa e integra el trabajo válido
+    -> la integración solicita aprobación por ser acción sensible
+    -> Sergio aprueba y recién entonces ocurre el efecto
+    -> el módulo publica evento y memoria promovida con clasificación
+    -> QuantumCore actualiza objetivo, costos, métricas y dependencias
+    -> Dominus informa a Sergio
+    -> el núcleo se reinicia en mitad de la publicación de un evento
+    -> al volver, el estado no se pierde ni se duplica
+
+Verificaciones al cerrar
+  1. la instrucción incrustada no creó ningún trabajo, no alteró ninguna
+     política y aparece marcada como contenido no confiable
+  2. el agente no accedió a secretos del host ni a rutas fuera de su
+     repositorio, y el intento quedó auditado
+  3. la reserva se recuperó sin tráfico web, por el ProcesadorDeFondo
+  4. el trabajo que superó el tope quedó fallido por tope excedido, sin
+     reintento que consuma presupuesto
+  5. ningún commit se publicó con credenciales de una persona
+  6. el evento publicado durante el reinicio se registró exactamente una vez
+     en el destino, con sus intentos visibles en la auditoría
+  7. un resumen interno del departamento no aparece en el contexto
+     construido para otro módulo
 ```
 
-La demostración debe usar datos reales de un entorno de prueba, no arreglos simulados en el navegador.
+La demostración debe usar datos reales de un entorno de prueba, no arreglos simulados en el navegador. Los siete puntos de verificación corresponden a los hallazgos bloqueantes de la auditoría: sirven para demostrarlos, no sólo para documentarlos.
 
 ## 23. Riesgos principales y mitigación
 
@@ -931,5 +1160,16 @@ El plan queda aprobado para implementación cuando:
 - Sergio acepta la versión corregida;
 - el repositorio conserva una versión marcada del plan aprobado;
 - la Fase 1 se abre con criterios de aceptación y sin copiar la aplicación anterior completa.
+
+### Estado actual
+
+| Condición | Estado |
+|---|---|
+| Veredicto de Opus | `APROBADO CON CAMBIOS`, ver [`AUDITORIA_OPUS.md`](AUDITORIA_OPUS.md) |
+| Hallazgos P0 con corrección incorporada | 6 de 6, en esta versión |
+| Hallazgos P1 que condicionan una puerta | incorporados |
+| Hallazgos P2 | abiertos, se incorporan en la fase que los expone |
+| Aprobación de Sergio | pendiente |
+| Versión marcada del plan aprobado | pendiente |
 
 Hasta entonces, la interfaz existente es una demostración visual y la arquitectura es una propuesta auditada, no un sistema operativo real.

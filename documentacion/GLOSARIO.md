@@ -25,12 +25,14 @@ Este glosario fija una terminología única para documentos, código propio, bas
 | `AdaptadorDeDepartamento` | consulta o acciona un departamento mediante un contrato tipado |
 | `ServicioDeTrabajos` | crea, reserva, reintenta, cancela y finaliza trabajos durables |
 | `ServicioDeEventos` | registra y distribuye hechos durables |
+| `ProcesadorDeFondo` | ejecuta el ciclo que no depende de una petición web: vencimientos, drenaje, reintentos, reconciliación y retención |
 | `RegistroDeProveedores` | mantiene proveedores, salud, límites y referencias a credenciales |
 | `AdaptadorDeProveedor` | traduce el contrato común al de un proveedor |
 | `RegistroDeNubes` | mantiene cuentas, regiones, servicios y capacidades de nube |
 | `AdaptadorDeNube` | traduce el contrato común al de una nube |
 | `RegistroDeModelos` | mantiene modelos, capacidades, costos y disponibilidad |
 | `RegistroDeNodos` | mantiene máquinas, capacidades y señales de actividad |
+| `RegistroDeBases` | mantiene las bases departamentales declaradas y sus contratos de acceso |
 | `PoliticasDeEnrutamiento` | define qué recurso puede usar cada departamento |
 | `EnrutadorDeProveedores` | selecciona proveedor y modelo |
 | `EnrutadorDeEjecucion` | selecciona agente, nodo, herramienta o nube |
@@ -50,6 +52,9 @@ Este glosario fija una terminología única para documentos, código propio, bas
 | metagrafo | relaciones globales y referencias a grafos aislados |
 | procedencia | origen, autor, fecha, versión y evidencia de un dato |
 | vigencia | condición que indica si un conocimiento sigue siendo aplicable |
+| clasificación | alcance de lectura de una memoria: `interna_departamento`, `compartida_nucleo` o `compartida_ecosistema` |
+| contenido no confiable | todo texto proveniente de un repositorio, webhook, base departamental o salida de modelo; es dato, nunca instrucción |
+| acción sensible | acción que no ocurre sin aprobación previa, según la lista cerrada de §17.2 del plan maestro |
 
 ## Conceptos operativos
 
@@ -110,24 +115,29 @@ revocada
 ## Eventos iniciales
 
 ```text
-sesion.iniciada
-sesion.finalizada
 objetivo.creado
 trabajo.creado
 trabajo.reservado
-trabajo.iniciado
 avance.publicado
-rama.creada
-commit.registrado
-decision.registrada
-bloqueo.detectado
 aprobacion.solicitada
 aprobacion.resuelta
 trabajo.completado
 trabajo.fallido
+memoria.promovida
+```
+
+Los eventos restantes se incorporan en la fase que crea su consumidor, según §9.4 del plan maestro:
+
+```text
+rama.creada
+commit.registrado
+sesion.iniciada
+sesion.finalizada
+trabajo.iniciado
+decision.registrada
+bloqueo.detectado
 despliegue.completado
 departamento.salud_actualizada
-memoria.promovida
 contrato.actualizado
 ```
 
