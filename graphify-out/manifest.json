@@ -60,8 +60,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1786323392.9311259,
-    "ast_hash": "e6895acadd2b23af5a0691fafd838479",
+    "mtime": 1786331207.1696348,
+    "ast_hash": "a222bcd936bf6714b25721d870c0f1c5",
     "semantic_hash": ""
   },
   "documentacion/ARQUITECTURA.md": {
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "documentacion/FASE_1_ESTADO.md": {
-    "mtime": 1786323677.0444558,
-    "ast_hash": "50a29d86ccb472f8f986f52f9c371825",
+    "mtime": 1786331214.0655718,
+    "ast_hash": "7abe4d50d8c76459cdb756e70eb5ee31",
     "semantic_hash": ""
   },
   "herramientas/requirements.txt": {
@@ -252,6 +252,11 @@
   "pruebas/test_migracion_estatica.py": {
     "mtime": 1786323648.1861036,
     "ast_hash": "d643acf06f61d1b9d734be73cfc844ce",
+    "semantic_hash": ""
+  },
+  "documentacion/AUDITORIA_BASE_HISTORICA.md": {
+    "mtime": 1786331218.447171,
+    "ast_hash": "32d7eddfadb110280de11494405dcebb",
     "semantic_hash": ""
   }
 }

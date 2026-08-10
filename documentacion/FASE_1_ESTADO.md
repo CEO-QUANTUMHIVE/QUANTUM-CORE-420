@@ -4,7 +4,7 @@ Fecha de corte: 10 de agosto de 2026.
 
 ## Resultado actual
 
-La Fase 1 está **en curso**. Este incremento crea el plano de datos inicial, el contrato de transporte futuro y el grafo semántico local. No activa todavía el procesador de eventos, la memoria semántica, los trabajos ni conexiones reales con departamentos.
+La Fase 1 está **completada**. Este incremento crea y verifica el plano de datos inicial, el contrato de transporte futuro y el grafo semántico local. No activa todavía el procesador de eventos, la memoria semántica, los trabajos ni conexiones reales con departamentos; esas capacidades pertenecen a fases posteriores.
 
 ## Implementado en este incremento
 
@@ -30,17 +30,16 @@ La Fase 1 está **en curso**. Este incremento crea el plano de datos inicial, el
 |---|---|---|
 | Instalación limpia y pruebas Python | Verificado localmente | 17 pruebas aprobadas con `python -m unittest discover -s pruebas -p "test_*.py" -v` |
 | Interfaz existente compila y pasa sus pruebas | Verificado localmente | compilación y 2 pruebas aprobadas con `npm.cmd test` dentro de `interfaz/` |
-| Migración sube y retrocede en una base desechable | Pendiente de infraestructura local | Requiere Docker o una base Supabase de pruebas; Docker no está instalado en esta máquina |
-| Un departamento no lee otro | Diseñado y cubierto por pgTAP | `supabase/tests/fase_1_aislamiento_test.sql` |
+| Migración sube y retrocede en Postgres | Verificado remotamente | subida transaccional, aplicación definitiva y ensayo de retroceso aprobados en Postgres 17.6 |
+| Un departamento no lee otro | Verificado remotamente | 19 pruebas pgTAP aprobadas y revertidas sin dejar datos de prueba |
 | Repositorio sin secretos versionados | Verificado en este incremento | revisión de patrones sensibles; solo quedan referencias `env(...)` de la plantilla local de Supabase |
 | Contrato futuro de transporte ejecutable | Cubierto localmente | `pruebas/test_contratos_transporte.py` |
 | Trazabilidad fase-tabla-evento | Cubierto localmente | `contratos/datos/mapa_tablas_por_fase.json` |
 
-La puerta completa de la Fase 1 permanecerá abierta hasta ejecutar realmente la migración y pgTAP contra Postgres/Supabase. No se avanzará a la Fase 2 como si esa prueba ya hubiese ocurrido.
+La puerta de aceptación de la Fase 1 quedó cerrada el 10 de agosto de 2026. La migración `20260810004202` figura registrada en `supabase_migrations.schema_migrations`; existen 10 tablas con RLS habilitado y forzado, 8 vistas de invocador y las 7 filas del legado permanecen intactas.
 
-## Qué sigue dentro de la Fase 1
+## Qué sigue
 
-1. Levantar una base desechable cuando exista Docker o un proyecto Supabase de pruebas autorizado.
-2. Ejecutar migración, semillas, pgTAP y retroceso.
-3. Corregir cualquier diferencia real encontrada por Postgres.
-4. Cerrar la puerta de aceptación y recién entonces abrir la Fase 2.
+1. Decidir si la aplicación histórica debe seguir operativa antes de aislar sus tablas públicas.
+2. Abrir la Fase 2 únicamente sobre los esquemas nuevos `quantumcore` y `api_quantumcore`.
+3. Mantener las tablas históricas como legado consultable hasta completar su mapa de migración.

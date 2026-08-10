@@ -60,7 +60,9 @@ No existe una base gigante ni un grafo gigante. Catálogo de Videos, Fábrica We
 
 Opus emitió `APROBADO CON CAMBIOS` y, después de incorporar las correcciones, reevaluó los seis P0 como cerrados en el documento. Sergio aprobó la versión 2 el 9 de agosto de 2026 y autorizó el comienzo ordenado de la Fase 1.
 
-La **Fase 1 está en curso**. Ya existe el primer cimiento local: esquema central versionado, aislamiento RLS, contrato de eventos, mapa vinculante de tablas y grafo semántico sin API. La migración todavía debe ejecutarse contra una base desechable antes de cerrar la puerta de aceptación; esta máquina no tiene Docker instalado y ese punto se mantiene explícitamente pendiente.
+La **Fase 1 está completada**. El cimiento fue aplicado al proyecto Supabase remoto de QuantumCore: esquema central versionado, aislamiento RLS, contrato de eventos, mapa vinculante de tablas y grafo semántico sin API. La migración ascendente, las 19 pruebas pgTAP y el guion de retroceso fueron ejecutados contra Postgres 17.6.
+
+La base histórica se conserva sin borrar ni mover datos. Sus 24 tablas públicas y sus 7 registros existentes quedaron separados del esquema nuevo. Antes de exponer QuantumCore como servicio productivo se debe decidir si la aplicación histórica seguirá operativa o si esas tablas se aíslan; sus políticas temporales permisivas no forman parte del núcleo nuevo.
 
 La carpeta `interfaz/` contiene una demostración visual nueva que compila y sirve para validar la experiencia. Todavía no están conectados el servidor operativo, Supabase, la GitHub App, los CEO departamentales, los agentes, los proveedores ni las nubes. Los datos visibles son de demostración y no representan conexiones reales.
 
@@ -86,6 +88,7 @@ Luego abrir `http://localhost:3000`.
 - [`documentacion/GLOSARIO.md`](documentacion/GLOSARIO.md): terminología obligatoria en español.
 - [`interfaz/README.md`](interfaz/README.md): uso y límites de la demostración visual.
 - [`documentacion/FASE_1_ESTADO.md`](documentacion/FASE_1_ESTADO.md): avance real, evidencia y puerta de aceptación de la Fase 1.
+- [`documentacion/AUDITORIA_BASE_HISTORICA.md`](documentacion/AUDITORIA_BASE_HISTORICA.md): inventario remoto, piezas conservadas y límite de seguridad del legado.
 - [`contratos/`](contratos/): contratos versionados de datos y transporte.
 - [`supabase/`](supabase/): configuración, migraciones, retrocesos y pruebas de aislamiento.
 - [`herramientas/`](herramientas/): actualización local y reproducible del grafo.
