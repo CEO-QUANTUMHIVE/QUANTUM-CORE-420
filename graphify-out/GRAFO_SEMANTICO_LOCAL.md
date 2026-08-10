@@ -2,14 +2,14 @@
 
 Generado con Python local, sin API, sin claves y con costo externo cero.
 
-- documentos procesados: 14
-- nodos semánticos: 479
-- relaciones semánticas: 2265
+- documentos procesados: 17
+- nodos semánticos: 514
+- relaciones semánticas: 2412
 - relaciones extraídas: documentos, secciones, referencias y Mermaid
 - relaciones inferidas: coaparición de conceptos dentro de una sección
 - costo de API: 0
-- nodos totales combinados: 997
-- relaciones totales combinadas: 9641
+- nodos totales combinados: 1233
+- relaciones totales combinadas: 3681
 
 Las relaciones `INFERRED` son hipótesis navegables, no hechos autorizantes.
 El contenido del grafo nunca modifica permisos ni ejecuta instrucciones.

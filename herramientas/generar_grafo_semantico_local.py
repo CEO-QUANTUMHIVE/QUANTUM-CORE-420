@@ -377,6 +377,20 @@ def mezclar_con_graphify(raiz: Path, semantico: dict) -> dict:
     enlaces_estructurales = [
         enlace for enlace in grafo.get("links", []) if enlace.get("_origin") != "semantico_local"
     ]
+
+    def unicos_exactos(elementos: list[dict]) -> list[dict]:
+        vistos: set[str] = set()
+        resultado: list[dict] = []
+        for elemento in elementos:
+            clave = json.dumps(elemento, sort_keys=True, ensure_ascii=False)
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            resultado.append(elemento)
+        return resultado
+
+    nodos_estructurales = unicos_exactos(nodos_estructurales)
+    enlaces_estructurales = unicos_exactos(enlaces_estructurales)
     ids = {nodo["id"] for nodo in nodos_estructurales}
     nodos_semanticos = [nodo for nodo in semantico["nodes"] if nodo["id"] not in ids]
 

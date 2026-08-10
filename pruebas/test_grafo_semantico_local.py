@@ -77,6 +77,28 @@ flowchart LR
                 any(nodo.get("_origin") == "semantico_local" for nodo in combinado["nodes"])
             )
 
+    def test_salida_combinada_descarta_duplicados_estructurales_exactos(self) -> None:
+        with tempfile.TemporaryDirectory() as temporal:
+            raiz = Path(temporal)
+            self.crear_repositorio(raiz)
+            salida = raiz / "graphify-out"
+            salida.mkdir()
+            nodo = {"id": "nodo_ast", "label": "Nodo", "_origin": "ast"}
+            enlace = {
+                "source": "nodo_ast", "target": "nodo_ast",
+                "relation": "contains", "confidence": "EXTRACTED",
+            }
+            (salida / "graph.json").write_text(
+                json.dumps({"nodes": [nodo, nodo], "links": [enlace, enlace]}),
+                encoding="utf-8",
+            )
+
+            ejecutar(raiz, mezclar=True)
+            combinado = json.loads((salida / "graph.json").read_text(encoding="utf-8"))
+
+            self.assertEqual(sum(n["id"] == "nodo_ast" for n in combinado["nodes"]), 1)
+            self.assertEqual(sum(e == enlace for e in combinado["links"]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

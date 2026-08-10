@@ -5,8 +5,9 @@ Este contrato define el sobre común para eventos en ambos sentidos:
 - QuantumCore hacia un departamento o `NodoQuantum`;
 - un departamento o `NodoQuantum` hacia QuantumCore.
 
-La Fase 1 sólo fija y prueba el contrato. El procesador, las bandejas y los
-reintentos se implementan en la Fase 3.
+La Fase 1 fijó y probó el contrato. La Fase 3 implementó el procesador, las
+bandejas, la deduplicación, los reintentos, los eventos fallidos y la entrada
+HTTPS autenticada para `NodoQuantum`.
 
 ## Garantías representadas
 

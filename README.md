@@ -64,9 +64,11 @@ La **Fase 1 está completada**. El cimiento fue aplicado al proyecto Supabase re
 
 La **Fase 2 está completada en su capa de datos y contexto**. Supabase contiene sesiones, resúmenes departamentales, memorias globales y decisiones globales versionadas; recuperación textual y semántica con aislamiento; procedencia verificable; correcciones inmutables; confianza y sensibilidad separadas. El constructor local entrega permisos y herramientas como control inmutable y todo recuerdo como contenido no confiable. La migración `20260810043602_fase_2_memoria_contexto` quedó registrada y los diez casos fijos de recuperación pasaron contra la base remota.
 
-La base histórica fue retirada por orden explícita de Sergio. La migración `20260810035311_eliminar_tablas_legacy_quantumcore_anterior` eliminó únicamente sus 24 tablas públicas y sus 7 registros, sin respaldo y sin `CASCADE`. El núcleo nuevo quedó intacto y luego fue ampliado por la Fase 2: 14 tablas con RLS habilitado y forzado y 13 vistas `security_invoker`.
+La **Fase 3 está completada en su núcleo durable y su API de NodoQuantum**. Supabase contiene objetivos, trabajos, reservas, entregas, dependencias, bandejas de eventos, aprobaciones, efectos externos, límites, costos, proveedores y enrutamiento. `pg_cron` ejecuta el ciclo de recuperación cada minuto sin depender de tráfico web. Las rutas HTTPS autentican al nodo con Supabase Auth, conservan sólo la huella del token de reserva y vuelven a validar usuario, departamento, nodo y capacidad en cada operación. La prueba real de punta a punta completó Auth → API → reclamo → avance → entrega → Postgres.
 
-La carpeta `interfaz/` contiene una demostración visual nueva que compila y sirve para validar la experiencia. Esa interfaz todavía no consume la memoria ya aplicada en Supabase ni está conectada al servidor operativo, la GitHub App, los CEO departamentales, los agentes, los proveedores o las nubes. Los datos visibles son de demostración y no representan conexiones reales.
+La base histórica fue retirada por orden explícita de Sergio. La migración `20260810035311_eliminar_tablas_legacy_quantumcore_anterior` eliminó únicamente sus 24 tablas públicas y sus 7 registros, sin respaldo y sin `CASCADE`. El núcleo nuevo quedó intacto y, después de la Fase 3, posee 29 tablas con RLS habilitado y forzado y 28 vistas `security_invoker`.
+
+La carpeta `interfaz/` contiene una demostración visual nueva y seis rutas reales de servidor para `NodoQuantum`. La pantalla todavía muestra datos demostrativos y aún no consume memoria, trabajos ni proveedores; las rutas `/v1/trabajos/*` y `/v1/eventos/entrada` sí están conectadas al núcleo durable y pasaron una prueba HTTP real. La GitHub App, los CEO departamentales y los proveedores reales siguen desconectados hasta sus fases correspondientes.
 
 El código de la aplicación histórica permanece separado y puede consultarse como inspiración. No es una dependencia operativa, no aporta datos al núcleo nuevo y no se fusionará con esta rama limpia.
 
@@ -91,10 +93,11 @@ Luego abrir `http://localhost:3000`.
 - [`interfaz/README.md`](interfaz/README.md): uso y límites de la demostración visual.
 - [`documentacion/FASE_1_ESTADO.md`](documentacion/FASE_1_ESTADO.md): avance real, evidencia y puerta de aceptación de la Fase 1.
 - [`documentacion/FASE_2_ESTADO.md`](documentacion/FASE_2_ESTADO.md): memoria, contexto, evidencia remota y puerta de aceptación de la Fase 2.
+- [`documentacion/FASE_3_ESTADO.md`](documentacion/FASE_3_ESTADO.md): trabajos, eventos, NodoQuantum, controles duros y evidencia de punta a punta.
 - [`documentacion/AUDITORIA_BASE_HISTORICA.md`](documentacion/AUDITORIA_BASE_HISTORICA.md): alcance eliminado, autorización y verificación posterior del retiro del legado.
 - [`contratos/`](contratos/): contratos versionados de datos y transporte.
 - [`supabase/`](supabase/): configuración, migraciones, retrocesos y pruebas de aislamiento.
-- [`herramientas/`](herramientas/): actualización local y reproducible del grafo.
+- [`herramientas/`](herramientas/): validaciones locales y remotas, prueba HTTP, concurrencia y actualización reproducible del grafo.
 - [`graphify-out/`](graphify-out/): grafo aislado y reconstruible de este repositorio.
 
 El grafo Graphify se reconstruye desde este repositorio y sus etiquetas propias están en español. Sus capas estructural y semántica se actualizan localmente antes de confirmar cambios y al cambiar de rama. La capa semántica usa un script Python determinista: **no usa APIs, claves ni créditos**.

@@ -60,13 +60,13 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1786338344.7213297,
-    "ast_hash": "3917bc69a6cb8a8fd200cecfc1765e6d",
+    "mtime": 1786343019.2486482,
+    "ast_hash": "a88d85c0c8acf4b856c92b09567c2c9d",
     "semantic_hash": ""
   },
   "documentacion/ARQUITECTURA.md": {
-    "mtime": 1786313326.323083,
-    "ast_hash": "3056539d08994955401365f92dc6b9c3",
+    "mtime": 1786344696.3766828,
+    "ast_hash": "6fb808f566d72645126a7419bcc9fdfc",
     "semantic_hash": ""
   },
   "documentacion/AUDITORIA_OPUS.md": {
@@ -95,8 +95,8 @@
     "semantic_hash": ""
   },
   "interfaz/README.md": {
-    "mtime": 1786295752.8663268,
-    "ast_hash": "537bf728cdc3fb11cc88a743284d4d6e",
+    "mtime": 1786343024.0791047,
+    "ast_hash": "4de40714e7bc1619af52863e543f8c9a",
     "semantic_hash": ""
   },
   "interfaz/public/favicon.svg": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786334471.8065476,
+    "mtime": 1786344449.5117793,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -185,13 +185,13 @@
     "semantic_hash": ""
   },
   "herramientas/actualizar_grafo_local.py": {
-    "mtime": 1786323369.5477474,
-    "ast_hash": "d7f74c1a03dea68427942d8ebbea3959",
+    "mtime": 1786345222.7909858,
+    "ast_hash": "9f4dba840ca72e1e321b85cb8f8b8e87",
     "semantic_hash": ""
   },
   "herramientas/generar_grafo_semantico_local.py": {
-    "mtime": 1786323841.2910252,
-    "ast_hash": "6fc283b035907b229653b1ee3d9a2687",
+    "mtime": 1786345225.4551332,
+    "ast_hash": "843d7a40c2b10a6412aec7fa8caa6118",
     "semantic_hash": ""
   },
   "herramientas/instalar_ganchos_grafo.ps1": {
@@ -205,8 +205,8 @@
     "semantic_hash": ""
   },
   "pruebas/test_grafo_semantico_local.py": {
-    "mtime": 1786323382.793522,
-    "ast_hash": "51ff07b7995ecb1db4b009ab82a27d31",
+    "mtime": 1786345228.2132504,
+    "ast_hash": "0af08fbecc6a7f4946229d69e49041d2",
     "semantic_hash": ""
   },
   "pruebas/test_mapa_tablas.py": {
@@ -235,8 +235,8 @@
     "semantic_hash": ""
   },
   "contratos/transporte/v1/README.md": {
-    "mtime": 1786322984.0648658,
-    "ast_hash": "e461475c67afe0a950493a11859200bf",
+    "mtime": 1786343026.245473,
+    "ast_hash": "a782984eac10e733a47bd728ca63928f",
     "semantic_hash": ""
   },
   "documentacion/FASE_1_ESTADO.md": {
@@ -347,6 +347,201 @@
   "graphify-out/memory/query_20260810_043529_cu\u00e1l_es_el_alcance_exacto__las_dependencias_y_la.md": {
     "mtime": 1786336529.5519953,
     "ast_hash": "b97426cfe0d9bd4d4fb516a7c73da6f6",
+    "semantic_hash": ""
+  },
+  "contratos/trabajos/v1/casos_puerta_fase_3.json": {
+    "mtime": 1786340753.8760948,
+    "ast_hash": "98303eb6de2606b47f5e5c829fb1504a",
+    "semantic_hash": ""
+  },
+  "herramientas/probar_concurrencia_fase_3.py": {
+    "mtime": 1786341824.539366,
+    "ast_hash": "80ce05b47d98c9703f291a60d087744d",
+    "semantic_hash": ""
+  },
+  "herramientas/probar_http_nodo_fase_3.py": {
+    "mtime": 1786344359.4925768,
+    "ast_hash": "15db5b1fa508ae8b432a8d80b815d632",
+    "semantic_hash": ""
+  },
+  "herramientas/validar_api_nodo_remota.py": {
+    "mtime": 1786344538.276472,
+    "ast_hash": "4da11bf4234c4bff423adc3c0e809d9d",
+    "semantic_hash": ""
+  },
+  "herramientas/validar_fase_3_remota.py": {
+    "mtime": 1786344535.6363175,
+    "ast_hash": "1f4edcbb36cf8ddd58ad23736b32cd98",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/eventos/entrada/route.ts": {
+    "mtime": 1786343897.7290592,
+    "ast_hash": "85476f01e63f4bf1f7f68f21abcd4743",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/trabajos/avance/route.ts": {
+    "mtime": 1786343890.6506007,
+    "ast_hash": "6982a8ab9e4e596451b7b5a79ce85edf",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/trabajos/completar/route.ts": {
+    "mtime": 1786343893.3864155,
+    "ast_hash": "2ac755122238d8e77108430a9a56dec9",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/trabajos/rechazar/route.ts": {
+    "mtime": 1786343895.5377612,
+    "ast_hash": "486b775051cddf939f7c51ed8768e1b4",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/trabajos/reclamar/route.ts": {
+    "mtime": 1786343886.135044,
+    "ast_hash": "1188fda44c5eccb28bb5fc91b9708b87",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/trabajos/renovar/route.ts": {
+    "mtime": 1786343888.488293,
+    "ast_hash": "925abdf73247f7940d3ada50470f0d37",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/supabase.ts": {
+    "mtime": 1786343730.5362873,
+    "ast_hash": "a783c5f2cb32376c6fa3638e8e6543ab",
+    "semantic_hash": ""
+  },
+  "nucleo/nodo_quantum/__init__.py": {
+    "mtime": 1786340866.9362211,
+    "ast_hash": "e12162107e09b793bfcb3837b2b3f580",
+    "semantic_hash": ""
+  },
+  "nucleo/nodo_quantum/cliente_http.py": {
+    "mtime": 1786343234.2414112,
+    "ast_hash": "1990cbdc94388220c255c59ee20809ee",
+    "semantic_hash": ""
+  },
+  "nucleo/nodo_quantum/nodo.py": {
+    "mtime": 1786340871.6365292,
+    "ast_hash": "35cfd779dd1a68b4760ebc6aaf517b0f",
+    "semantic_hash": ""
+  },
+  "nucleo/nodo_quantum/perfiles.py": {
+    "mtime": 1786340869.4140065,
+    "ast_hash": "710bca3eb0d1ef71576946ffc3691b42",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/__init__.py": {
+    "mtime": 1786340847.503444,
+    "ast_hash": "6c0cdd7b973538b6d681f56d18be4925",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/procesador_de_fondo.py": {
+    "mtime": 1786340863.0554447,
+    "ast_hash": "d63e8454561b31c6cebadd83df8e6b76",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/repositorio_postgres.py": {
+    "mtime": 1786340909.8082366,
+    "ast_hash": "252b5220ac90a7c0c7032feb70fdb4ec",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/servicio_orquestador.py": {
+    "mtime": 1786343236.4463143,
+    "ast_hash": "3a0ea3d9ee3fbb57557bcb49f94159c5",
+    "semantic_hash": ""
+  },
+  "pruebas/test_api_nodo_fase_3.py": {
+    "mtime": 1786343270.4373143,
+    "ast_hash": "2173cba20d0d3a7cedebac316f620306",
+    "semantic_hash": ""
+  },
+  "pruebas/test_contrato_fase_3.py": {
+    "mtime": 1786340985.5883923,
+    "ast_hash": "60fc9575ca244f343e3ae8384e1e1de0",
+    "semantic_hash": ""
+  },
+  "pruebas/test_migracion_fase_3.py": {
+    "mtime": 1786340988.0891323,
+    "ast_hash": "429bc36cf1fbc75bcb97bb3c794f6cde",
+    "semantic_hash": ""
+  },
+  "pruebas/test_nodo_quantum.py": {
+    "mtime": 1786340992.10604,
+    "ast_hash": "7545b38cc553d1620f9355266ce84fc8",
+    "semantic_hash": ""
+  },
+  "pruebas/test_procesador_de_fondo.py": {
+    "mtime": 1786340994.5673387,
+    "ast_hash": "d0b3c434ed1464b44141b9b14b78e430",
+    "semantic_hash": ""
+  },
+  "pruebas/test_servicio_orquestador.py": {
+    "mtime": 1786340990.0631478,
+    "ast_hash": "0d2160a4e23126db917e16c3ea6bbb79",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810053504_fase_3_trabajos_eventos.sql": {
+    "mtime": 1786341474.1467178,
+    "ast_hash": "3b66f585073ba645f26915b6b1638f0b",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810060609_fase_3_api_nodo.sql": {
+    "mtime": 1786342083.0644028,
+    "ast_hash": "754c6493a12fccfc8c2262d2f488e0f3",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810061938_fase_3_puentes_rpc_nodo.sql": {
+    "mtime": 1786342812.9794645,
+    "ast_hash": "766dc93ed68815e323b07ffdcb3724ec",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810053504_fase_3_trabajos_eventos_down.sql": {
+    "mtime": 1786341358.179634,
+    "ast_hash": "f3bd8f585ba36ad9a72f0131f8254912",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810060609_fase_3_api_nodo_down.sql": {
+    "mtime": 1786342097.6775837,
+    "ast_hash": "a8f57d4e30026e1e6e9e17788474735f",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810061938_fase_3_puentes_rpc_nodo_down.sql": {
+    "mtime": 1786342815.2357447,
+    "ast_hash": "264a53cacfaa44170e10f10bc6d3db8f",
+    "semantic_hash": ""
+  },
+  "contratos/trabajos/v1/README.md": {
+    "mtime": 1786340765.0317333,
+    "ast_hash": "f1239efa9cf136c5c0d292704c98a536",
+    "semantic_hash": ""
+  },
+  "documentacion/FASE_3_ESTADO.md": {
+    "mtime": 1786345231.3148396,
+    "ast_hash": "7fffe96da9e2fb41ac1dd88e6a079854",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260810_062441_qu\u00e9_piezas_conectan_la_fase_3_de_quantumcore.md": {
+    "mtime": 1786343081.1303184,
+    "ast_hash": "79471f4e6e5fe912b596f0b4b11ba182",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810062607_fase_3_endurecer_alcance_nodo.sql": {
+    "mtime": 1786343229.4044423,
+    "ast_hash": "d2bf728587f035f03e07f6dd9e0d97ab",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810063655_fase_3_respuestas_denegacion_nodo.sql": {
+    "mtime": 1786343881.5255194,
+    "ast_hash": "491a2fab251da66a58f3293d1f45cec6",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810062607_fase_3_endurecer_alcance_nodo_down.sql": {
+    "mtime": 1786343361.7752798,
+    "ast_hash": "1d8480a934b95e94750a9c1c48fa511d",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810063655_fase_3_respuestas_denegacion_nodo_down.sql": {
+    "mtime": 1786343883.630844,
+    "ast_hash": "ad4e63d3863d78ff7a0d5e72257607da",
     "semantic_hash": ""
   }
 }

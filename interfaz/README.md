@@ -14,7 +14,9 @@ Centro operativo visual de QuantumCore. Esta primera versión permite recorrer y
 
 ## Estado real
 
-La interfaz funciona y se puede empaquetar, pero los datos visibles son demostrativos. No usa credenciales, no ejecuta trabajos reales y no escribe todavía en Supabase. Esta frontera se muestra dentro de la propia pantalla.
+La pantalla funciona y se puede empaquetar, pero sus datos visibles siguen siendo demostrativos. El servidor ya expone rutas reales y autenticadas para reclamar, renovar, avanzar, completar o rechazar trabajos y para recibir eventos de `NodoQuantum`. Esas rutas escriben en Supabase mediante RPC privadas y fueron verificadas de punta a punta; la pantalla todavía no las consume.
+
+Las claves `SUPABASE_SECRET_KEY` y `SUPABASE_PUBLISHABLE_KEY` se leen únicamente en el servidor. Nunca se usan variables `NEXT_PUBLIC_*` para la clave secreta.
 
 ## Abrir en Windows
 
@@ -35,12 +37,12 @@ npm.cmd run build
 npm.cmd test
 ```
 
-## Próxima conexión
+## Próxima conexión visual
 
-La interfaz deberá consumir contratos del servidor, no acceder directamente a proveedores ni guardar secretos en el navegador. El orden previsto es:
+La pantalla deberá consumir los contratos del servidor, no acceder directamente a proveedores ni guardar secretos en el navegador. El orden previsto es:
 
 1. identidad y permisos;
 2. API de proyectos;
-3. trabajos y eventos;
+3. trabajos y eventos en la pantalla;
 4. memoria;
 5. registro de proveedores y nubes.

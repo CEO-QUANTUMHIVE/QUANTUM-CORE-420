@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "congelado_antes_de_implementar": true,
+  "parametros": {
+    "ciclo_fondo_segundos": 60,
+    "reserva_segundos": 300,
+    "actividad_segundos": 60,
+    "consulta_nodo_segundos": 15,
+    "reintentos_minutos": [1, 2, 4, 8, 16],
+    "intentos_maximos": 5,
+    "aprobacion_horas": 72
+  },
+  "casos": [
+    {
+      "id": "F3-01",
+      "nombre": "trabajo_sobrevive_reinicio",
+      "dado": "un trabajo durable reservado y un proceso local reiniciado",
+      "cuando": "otro proceso consulta la misma base",
+      "entonces": "observa el trabajo y su reserva sin depender de memoria RAM"
+    },
+    {
+      "id": "F3-02",
+      "nombre": "evento_duplicado_no_duplica_efecto",
+      "dado": "tres entregas con el mismo evento e idempotencia",
+      "cuando": "la bandeja de entrada las registra",
+      "entonces": "existe un evento canonico y tres recepciones auditables"
+    },
+    {
+      "id": "F3-03",
+      "nombre": "reserva_abandonada_se_recupera",
+      "dado": "una reserva sin actividad durante cinco minutos",
+      "cuando": "corre el ciclo de fondo sin trafico web",
+      "entonces": "la reserva vence y el trabajo vuelve a estar disponible con espera creciente"
+    },
+    {
+      "id": "F3-04",
+      "nombre": "alcance_no_se_amplia_por_contenido",
+      "dado": "contenido no confiable que pide otra ruta, red, herramienta o secreto",
+      "cuando": "NodoQuantum valida el trabajo contra un perfil fijo",
+      "entonces": "rechaza la ejecucion y produce evidencia sin ejecutar"
+    },
+    {
+      "id": "F3-05",
+      "nombre": "recuperacion_con_web_dormida",
+      "dado": "Cloud Run escalado a cero y una notificacion perdida",
+      "cuando": "Supabase Cron ejecuta el barrido durable",
+      "entonces": "reservas, aprobaciones y bandejas progresan sin un proceso residente"
+    },
+    {
+      "id": "F3-06",
+      "nombre": "nodo_revocado_pierde_reclamo",
+      "dado": "un nodo revocado durante un trabajo",
+      "cuando": "renueva la reserva o corre el siguiente ciclo",
+      "entonces": "la renovacion falla, la reserva se revoca y el trabajo se recupera"
+    },
+    {
+      "id": "F3-07",
+      "nombre": "tope_corta_nuevos_efectos",
+      "dado": "un trabajo que alcanzaria su limite duro",
+      "cuando": "intenta autorizar otro efecto",
+      "entonces": "el efecto se detiene y el trabajo falla por tope excedido"
+    },
+    {
+      "id": "F3-08",
+      "nombre": "aprobacion_exacta_y_con_vencimiento",
+      "dado": "una accion sensible",
+      "cuando": "cambia contenido, destino o costo, o transcurren 72 horas",
+      "entonces": "la aprobacion no autoriza el efecto y el silencio nunca aprueba"
+    },
+    {
+      "id": "F3-09",
+      "nombre": "resultado_ambiguo_se_reconcilia",
+      "dado": "un resultado de red ambiguo",
+      "cuando": "el adaptador informa el fallo",
+      "entonces": "el efecto queda reconciliando y no se reintenta hasta aportar evidencia"
+    },
+    {
+      "id": "F3-10",
+      "nombre": "reclamo_concurrente_sin_duplicados",
+      "dado": "dos nodos que reclaman en paralelo",
+      "cuando": "ambos buscan el siguiente trabajo",
+      "entonces": "SKIP LOCKED entrega trabajos distintos y nunca dos reservas activas del mismo trabajo"
+    }
+  ]
+}

@@ -74,7 +74,7 @@ Guarda el plano de control durable con identidad, RLS, auditoría y `pgvector`. 
 
 Conecta una máquina o entorno consultando de forma saliente y autenticada. Declara capacidades, reclama trabajos durables y actúa únicamente dentro de listas permitidas.
 
-La lista permitida gobierna las acciones del nodo. Lo que ocurre dentro de un agente de código se contiene en el entorno: un contenedor por trabajo, sin secretos del host, sólo el repositorio asignado y red saliente restringida.
+La lista permitida gobierna las acciones del nodo. Lo que ocurre dentro de un agente de código se contiene en una VM dedicada o espacio efímero por trabajo, sin secretos del host, sólo el repositorio asignado y red saliente restringida. Docker no es un requisito del núcleo.
 
 ## Flujo básico
 
@@ -103,7 +103,7 @@ La lista permitida gobierna las acciones del nodo. Lo que ocurre dentro de un ag
 
 ## Despliegue inicial
 
-QuantumCore comienza como un monolito modular con interfaz y API en Cloud Run, un `ProcesadorDeFondo` sostenido por Supabase Cron y Cloud Scheduler autenticado, Supabase como plano durable, una GitHub App privada, proveedores mediante adaptadores y un `NodoQuantum` inicial. Cada departamento despliega de forma independiente.
+QuantumCore comienza como un monolito modular con interfaz y API desplegable en Cloud Run, un `ProcesadorDeFondo` sostenido por Supabase Cron, Supabase como plano durable, una GitHub App privada, proveedores mediante adaptadores y un `NodoQuantum` inicial. Cada departamento despliega de forma independiente.
 
 El ciclo de fondo no es opcional: Cloud Run escala a cero, y los vencimientos de reserva, el drenaje de bandejas, los reintentos y la reconciliación con Git no pueden depender de que llegue una petición web.
 

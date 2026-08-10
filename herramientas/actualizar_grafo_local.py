@@ -4,12 +4,42 @@
 from __future__ import annotations
 
 import argparse
+import json
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 from generar_grafo_semantico_local import ejecutar as generar_semantica
+
+
+def preparar_reconstruccion_limpia(raiz: Path) -> str | None:
+    """Deja sólo la capa semántica local mientras Graphify reconstruye el AST."""
+    ruta = raiz / "graphify-out" / "graph.json"
+    if not ruta.exists():
+        return None
+    original = ruta.read_text(encoding="utf-8")
+    grafo = json.loads(original)
+    nodos = [
+        nodo for nodo in grafo.get("nodes", [])
+        if nodo.get("_origin") == "semantico_local"
+    ]
+    enlaces = [
+        enlace for enlace in grafo.get("links", [])
+        if enlace.get("_origin") == "semantico_local"
+    ]
+    semilla = {
+        "nodes": nodos,
+        "hyperedges": [],
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "links": enlaces,
+    }
+    ruta.write_text(
+        json.dumps(semilla, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    return original
 
 
 def ejecutar_comando(comando: list[str], raiz: Path) -> None:
@@ -22,24 +52,32 @@ def ejecutar_comando(comando: list[str], raiz: Path) -> None:
 
 def actualizar(raiz: Path, solo_semantico: bool = False) -> None:
     raiz = raiz.resolve()
-    if not solo_semantico:
-        ejecutable = shutil.which("graphify")
-        if not ejecutable:
-            raise SystemExit(
-                "Graphify no está instalado. Ejecutá: python -m pip install -r "
-                "herramientas/requirements.txt"
+    ruta_grafo = raiz / "graphify-out" / "graph.json"
+    original = None
+    try:
+        if not solo_semantico:
+            ejecutable = shutil.which("graphify")
+            if not ejecutable:
+                raise SystemExit(
+                    "Graphify no está instalado. Ejecutá: python -m pip install -r "
+                    "herramientas/requirements.txt"
+                )
+            original = preparar_reconstruccion_limpia(raiz)
+            ejecutar_comando(
+                [ejecutable, "update", ".", "--force", "--no-cluster"],
+                raiz,
             )
-        ejecutar_comando(
-            [ejecutable, "update", ".", "--force", "--no-cluster"],
-            raiz,
-        )
 
-    semantico = generar_semantica(raiz, mezclar=True)
+        semantico = generar_semantica(raiz, mezclar=True)
 
-    if not solo_semantico:
-        ejecutable = shutil.which("graphify")
-        if ejecutable:
-            ejecutar_comando([ejecutable, "export", "html"], raiz)
+        if not solo_semantico:
+            ejecutable = shutil.which("graphify")
+            if ejecutable:
+                ejecutar_comando([ejecutable, "export", "html"], raiz)
+    except BaseException:
+        if original is not None:
+            ruta_grafo.write_text(original, encoding="utf-8")
+        raise
 
     print(
         "Grafo actualizado localmente: "

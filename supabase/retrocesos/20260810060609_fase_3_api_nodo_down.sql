@@ -1,0 +1,10 @@
+begin;
+drop function if exists api_quantumcore.nodo_ingresar_evento(uuid,uuid,uuid,jsonb);
+drop function if exists api_quantumcore.nodo_rechazar_trabajo(uuid,uuid,uuid,uuid,text,text);
+drop function if exists api_quantumcore.nodo_completar_trabajo(uuid,uuid,uuid,uuid,text,text,jsonb,jsonb);
+drop function if exists api_quantumcore.nodo_publicar_avance(uuid,uuid,uuid,uuid,text,jsonb);
+drop function if exists api_quantumcore.nodo_renovar_reserva(uuid,uuid,uuid,uuid,text);
+drop function if exists api_quantumcore.nodo_reclamar_trabajo(uuid,uuid,uuid,uuid,text);
+drop function if exists quantumcore.rechazar_trabajo(uuid,text,text,uuid,uuid);
+drop function if exists quantumcore.agente_servicio_autorizado(uuid,uuid,uuid);
+commit;
