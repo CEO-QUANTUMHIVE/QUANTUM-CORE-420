@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://quantumhive.local/contratos/transporte/v1/sobre_evento.schema.json",
+  "title": "Sobre de evento QuantumCore v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id_evento",
+    "tipo_evento",
+    "version_evento",
+    "secuencia",
+    "cursor",
+    "ocurrido_en",
+    "clave_idempotencia",
+    "origen",
+    "destino",
+    "identidad",
+    "traza_id",
+    "datos"
+  ],
+  "properties": {
+    "id_evento": { "type": "string", "format": "uuid" },
+    "tipo_evento": {
+      "type": "string",
+      "enum": [
+        "objetivo.creado",
+        "trabajo.creado",
+        "trabajo.reservado",
+        "avance.publicado",
+        "trabajo.completado",
+        "trabajo.fallido",
+        "memoria.promovida",
+        "aprobacion.resuelta"
+      ]
+    },
+    "version_evento": { "const": "1.0" },
+    "secuencia": { "type": "integer", "minimum": 1 },
+    "cursor": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9._:-]+$"
+    },
+    "ocurrido_en": { "type": "string", "format": "date-time" },
+    "clave_idempotencia": { "type": "string", "minLength": 8, "maxLength": 200 },
+    "correlacion_id": { "type": ["string", "null"], "format": "uuid" },
+    "causalidad_id": { "type": ["string", "null"], "format": "uuid" },
+    "traza_id": { "type": "string", "format": "uuid" },
+    "origen": { "$ref": "#/$defs/extremo" },
+    "destino": { "$ref": "#/$defs/extremo" },
+    "identidad": { "$ref": "#/$defs/identidad" },
+    "datos": { "type": "object" }
+  },
+  "allOf": [
+    {
+      "anyOf": [
+        {
+          "properties": {
+            "origen": { "properties": { "tipo": { "const": "quantumcore" } } }
+          }
+        },
+        {
+          "properties": {
+            "destino": { "properties": { "tipo": { "const": "quantumcore" } } }
+          }
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "extremo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tipo", "id"],
+      "properties": {
+        "tipo": { "type": "string", "enum": ["quantumcore", "departamento", "nodo"] },
+        "id": { "type": "string", "format": "uuid" }
+      }
+    },
+    "identidad": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["emisor_id", "referencia_credencial", "mecanismo", "firmado_en"],
+      "properties": {
+        "emisor_id": { "type": "string", "format": "uuid" },
+        "referencia_credencial": { "type": "string", "minLength": 3, "maxLength": 500 },
+        "mecanismo": {
+          "type": "string",
+          "enum": ["oidc", "github_app", "firma_asimetrica", "hmac_desarrollo"]
+        },
+        "firmado_en": { "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

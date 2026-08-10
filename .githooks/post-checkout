@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+if [ "${GRAPHIFY_OMITIR_GANCHO:-0}" = "1" ]; then
+  exit 0
+fi
+
+raiz="$(git rev-parse --show-toplevel)"
+python "$raiz/herramientas/actualizar_grafo_local.py" --raiz "$raiz"

@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+
+if [ "${GRAPHIFY_OMITIR_GANCHO:-0}" = "1" ]; then
+  exit 0
+fi
+
+raiz="$(git rev-parse --show-toplevel)"
+python "$raiz/herramientas/actualizar_grafo_local.py" --raiz "$raiz"
+git add -- \
+  graphify-out/.graphify_labels.json \
+  graphify-out/GRAPH_REPORT.md \
+  graphify-out/GRAFO_SEMANTICO_LOCAL.md \
+  graphify-out/graph.html \
+  graphify-out/graph.json \
+  graphify-out/manifest.json
