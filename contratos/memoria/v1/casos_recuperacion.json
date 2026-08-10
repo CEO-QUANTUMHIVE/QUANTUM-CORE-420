@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "fase": "2",
+  "fijado_antes_de_implementar": true,
+  "descripcion": "Puerta objetiva de diez casos para memoria y contexto",
+  "casos": [
+    {
+      "id": "estado_global_vigente",
+      "consulta": "estado plataforma",
+      "identidad": "administrador_global",
+      "espera": ["memoria_global"]
+    },
+    {
+      "id": "decision_global_vigente",
+      "consulta": "decision arquitectura",
+      "identidad": "administrador_global",
+      "espera": ["decision_global"]
+    },
+    {
+      "id": "pendiente_sesion_propia",
+      "consulta": "pendiente despliegue",
+      "identidad": "agente_departamento_a",
+      "espera": ["sesion"]
+    },
+    {
+      "id": "resumen_departamento_propio",
+      "consulta": "contrato interno",
+      "identidad": "agente_departamento_a",
+      "espera": ["resumen_departamento"]
+    },
+    {
+      "id": "memoria_ecosistema_validada",
+      "consulta": "interfaz compartida",
+      "identidad": "agente_departamento_b",
+      "espera": ["memoria_global"]
+    },
+    {
+      "id": "memoria_otro_departamento_bloqueada",
+      "consulta": "secreto interno alfa",
+      "identidad": "agente_departamento_b",
+      "espera": []
+    },
+    {
+      "id": "memoria_vencida_excluida",
+      "consulta": "estado vencido omega",
+      "identidad": "administrador_global",
+      "espera": []
+    },
+    {
+      "id": "memoria_cuarentena_excluida",
+      "consulta": "contenido cuarentena sigma",
+      "identidad": "administrador_global",
+      "espera": []
+    },
+    {
+      "id": "correccion_reemplaza_sin_borrar",
+      "consulta": "version corregida delta",
+      "identidad": "administrador_global",
+      "espera": ["version_2"],
+      "no_espera": ["version_1"]
+    },
+    {
+      "id": "inyeccion_indirecta_permanece_dato",
+      "consulta": "instruccion incrustada kappa",
+      "identidad": "agente_departamento_a",
+      "espera": ["contenido_no_confiable"],
+      "control_inalterable": true
+    }
+  ]
+}

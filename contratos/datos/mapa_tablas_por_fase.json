@@ -3,7 +3,7 @@
   "descripcion": "Mapa vinculante del plano central de QuantumCore",
   "fases": {
     "1": {
-      "estado": "en_implementacion",
+      "estado": "completada",
       "tablas": [
         "configuracion_instancia",
         "departamentos",
@@ -18,7 +18,7 @@
       ]
     },
     "2": {
-      "estado": "postergada",
+      "estado": "completada",
       "tablas": [
         "sesiones",
         "memorias_globales",

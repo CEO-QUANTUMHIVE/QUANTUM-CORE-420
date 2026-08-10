@@ -60,8 +60,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1786334212.534338,
-    "ast_hash": "6233ed4e585fbd621b89262343cddd3a",
+    "mtime": 1786338344.7213297,
+    "ast_hash": "3917bc69a6cb8a8fd200cecfc1765e6d",
     "semantic_hash": ""
   },
   "documentacion/ARQUITECTURA.md": {
@@ -175,8 +175,8 @@
     "semantic_hash": ""
   },
   "contratos/datos/mapa_tablas_por_fase.json": {
-    "mtime": 1786323042.1042366,
-    "ast_hash": "a8cec185dabff8d4f51e146129399299",
+    "mtime": 1786338105.7819693,
+    "ast_hash": "4a3a4b9c17644b08d53034ad3c2ad1e1",
     "semantic_hash": ""
   },
   "contratos/transporte/v1/sobre_evento.schema.json": {
@@ -240,13 +240,13 @@
     "semantic_hash": ""
   },
   "documentacion/FASE_1_ESTADO.md": {
-    "mtime": 1786334527.66863,
-    "ast_hash": "1d79142d9630a7b4a69d17f19f58b3c0",
+    "mtime": 1786338347.4284635,
+    "ast_hash": "04b8cc6e09b23bcdfe6ba1763c9199d6",
     "semantic_hash": ""
   },
   "herramientas/requirements.txt": {
-    "mtime": 1786322988.9296482,
-    "ast_hash": "536b395c94686795517910e4ba90f47d",
+    "mtime": 1786338107.815322,
+    "ast_hash": "6a951cbfe7034963aa28a0fba3095e33",
     "semantic_hash": ""
   },
   "pruebas/test_migracion_estatica.py": {
@@ -272,6 +272,81 @@
   "pruebas/test_retiro_legado.py": {
     "mtime": 1786334524.4427006,
     "ast_hash": "3816f63817058d93cb2d24b50cadc502",
+    "semantic_hash": ""
+  },
+  "contratos/memoria/v1/casos_recuperacion.json": {
+    "mtime": 1786337026.3827937,
+    "ast_hash": "b3e7896330bdaa1cb1f62598c9b460e5",
+    "semantic_hash": ""
+  },
+  "herramientas/validar_fase_2_remota.py": {
+    "mtime": 1786338027.2768855,
+    "ast_hash": "3d58e662a6ea45cc51fbbcd558efb9f8",
+    "semantic_hash": ""
+  },
+  "nucleo/__init__.py": {
+    "mtime": 1786337119.804219,
+    "ast_hash": "a3146a48c0e2304a5627a4b976b6768b",
+    "semantic_hash": ""
+  },
+  "nucleo/memoria/__init__.py": {
+    "mtime": 1786337125.3868625,
+    "ast_hash": "e942f4128ad4fcc345bcbf309f03f024",
+    "semantic_hash": ""
+  },
+  "nucleo/memoria/constructor_de_contexto.py": {
+    "mtime": 1786337269.6195893,
+    "ast_hash": "d1df128eb77505482b371c889a6bc1bd",
+    "semantic_hash": ""
+  },
+  "nucleo/memoria/embedding_local.py": {
+    "mtime": 1786337133.6847656,
+    "ast_hash": "e34926c696b709aa7cb703d23edab073",
+    "semantic_hash": ""
+  },
+  "pruebas/test_casos_recuperacion_fase_2.py": {
+    "mtime": 1786337371.0604584,
+    "ast_hash": "aed971cc7fd5c133e24ea522b51706d0",
+    "semantic_hash": ""
+  },
+  "pruebas/test_constructor_de_contexto.py": {
+    "mtime": 1786337273.3579714,
+    "ast_hash": "977772c8dcc0577e42eca96fce4a406e",
+    "semantic_hash": ""
+  },
+  "pruebas/test_embedding_local.py": {
+    "mtime": 1786337276.7198977,
+    "ast_hash": "4e065a65ab63eb76d38d3edd7012f65a",
+    "semantic_hash": ""
+  },
+  "pruebas/test_migracion_fase_2.py": {
+    "mtime": 1786337418.1842544,
+    "ast_hash": "fca1ca200d2f5b5ce44b0d20f9c7fc92",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810043602_fase_2_memoria_contexto.sql": {
+    "mtime": 1786337632.2013133,
+    "ast_hash": "7af216f79629067b52c26e026d8deb92",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810043602_fase_2_memoria_contexto_down.sql": {
+    "mtime": 1786338292.3830793,
+    "ast_hash": "a46e97fb9fc120ffd93839a249a6a4d3",
+    "semantic_hash": ""
+  },
+  "contratos/memoria/v1/README.md": {
+    "mtime": 1786337028.8210163,
+    "ast_hash": "2dd6dc7e49d5f1adf671af911e31d999",
+    "semantic_hash": ""
+  },
+  "documentacion/FASE_2_ESTADO.md": {
+    "mtime": 1786338110.1415918,
+    "ast_hash": "eef9ce72274fd1c305503922d3a7ede7",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260810_043529_cu\u00e1l_es_el_alcance_exacto__las_dependencias_y_la.md": {
+    "mtime": 1786336529.5519953,
+    "ast_hash": "b97426cfe0d9bd4d4fb516a7c73da6f6",
     "semantic_hash": ""
   }
 }

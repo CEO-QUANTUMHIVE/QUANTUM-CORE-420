@@ -38,8 +38,6 @@ La Fase 1 está **completada**. Este incremento crea y verifica el plano de dato
 
 La puerta de aceptación de la Fase 1 quedó cerrada el 10 de agosto de 2026. La migración `20260810004202` figura registrada en `supabase_migrations.schema_migrations`; existen 10 tablas con RLS habilitado y forzado y 8 vistas de invocador. Posteriormente, la migración autorizada `20260810035311` retiró las 24 tablas del QuantumCore anterior sin alterar el núcleo nuevo.
 
-## Qué sigue
+## Continuidad
 
-1. Abrir la Fase 2 únicamente sobre los esquemas nuevos `quantumcore` y `api_quantumcore`.
-2. Consultar el código histórico separado solamente como inspiración, nunca como dependencia operativa.
-3. Mantener toda capacidad nueva aislada por departamento y sin recrear las tablas retiradas.
+La Fase 2 fue completada el 10 de agosto de 2026 únicamente sobre los esquemas nuevos `quantumcore` y `api_quantumcore`. El código histórico continúa separado y se consulta solo como inspiración. Toda capacidad nueva mantiene el aislamiento por departamento y no recrea las tablas retiradas.
