@@ -826,18 +826,20 @@ La recuperación se basa en estado durable, idempotencia, reservas vencibles, re
 
 ## 20. Rescate de la aplicación anterior
 
-La aplicación anterior se conserva intacta como fuente histórica. No se copia ni se fusiona completa con la rama limpia.
+El código de la aplicación anterior se conserva separado como referencia de diseño. No se copia ni se fusiona completo con la rama limpia. Sus 24 tablas legacy de `public` fueron eliminadas, sin respaldo, mediante la migración autorizada `20260810035311_eliminar_tablas_legacy_quantumcore_anterior`; no son una fuente de datos ni una dependencia operativa.
 
-### Conservar como referencia o migrar selectivamente
+### Consultar como referencia de diseño
 
 - concepto y configuración de Cloud Run;
 - clientes y pruebas útiles de proveedores;
-- ideas del registro de conexiones;
+- ideas del registro de conexiones que también estén documentadas en el código o los documentos históricos;
 - construcción de contexto de Dominus;
 - interfaz para asociar repositorios;
 - conceptos MCP y habilidades;
 - pruebas del circuito que sigan siendo válidas;
-- migraciones de Supabase después de una auditoría tabla por tabla.
+- migraciones antiguas únicamente como evidencia de diseño, sin recrear el esquema retirado.
+
+No se migran automáticamente agentes, ideas, memorias ni configuraciones de la base anterior. Toda capacidad útil se reimplementa con los contratos, permisos y esquemas del núcleo nuevo.
 
 ### Reescribir
 
@@ -862,7 +864,7 @@ La aplicación anterior se conserva intacta como fuente histórica. No se copia 
 - constructor visual de flujos;
 - datos y activos particulares de cada producto.
 
-Nada se elimina durante el rescate sin una orden explícita de Sergio.
+Nada se elimina durante el rescate sin una orden explícita de Sergio. La única eliminación autorizada hasta esta versión fue la de las 24 tablas legacy de `public`, ejecutada el 10 de agosto de 2026.
 
 ## 21. Fases de implementación y puertas de avance
 

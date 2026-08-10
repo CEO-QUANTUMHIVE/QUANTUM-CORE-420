@@ -60,8 +60,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1786331207.1696348,
-    "ast_hash": "a222bcd936bf6714b25721d870c0f1c5",
+    "mtime": 1786334212.534338,
+    "ast_hash": "6233ed4e585fbd621b89262343cddd3a",
     "semantic_hash": ""
   },
   "documentacion/ARQUITECTURA.md": {
@@ -85,8 +85,8 @@
     "semantic_hash": ""
   },
   "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md": {
-    "mtime": 1786317200.7234058,
-    "ast_hash": "c819eb32c0a77c92257618cfd05cb318",
+    "mtime": 1786334218.8004,
+    "ast_hash": "9fa53a5f0d6fb0e4a3648d83675cbd77",
     "semantic_hash": ""
   },
   "documentacion/PLAN_SIMPLE_QUANTUMCORE.md": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786323565.1168225,
+    "mtime": 1786334471.8065476,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "documentacion/FASE_1_ESTADO.md": {
-    "mtime": 1786331214.0655718,
-    "ast_hash": "7abe4d50d8c76459cdb756e70eb5ee31",
+    "mtime": 1786334527.66863,
+    "ast_hash": "1d79142d9630a7b4a69d17f19f58b3c0",
     "semantic_hash": ""
   },
   "herramientas/requirements.txt": {
@@ -255,8 +255,23 @@
     "semantic_hash": ""
   },
   "documentacion/AUDITORIA_BASE_HISTORICA.md": {
-    "mtime": 1786331218.447171,
-    "ast_hash": "32d7eddfadb110280de11494405dcebb",
+    "mtime": 1786334209.2678728,
+    "ast_hash": "5b063e4529f46e5c225b234a5b5c234b",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810035311_eliminar_tablas_legacy_quantumcore_anterior.sql": {
+    "mtime": 1786334017.6415143,
+    "ast_hash": "f6854a27e5b88413a2dd9bb37a86ea12",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260810_035735_qu\u00e9_partes_del_quantumcore_limpio_todav\u00eda_depende.md": {
+    "mtime": 1786334255.0836072,
+    "ast_hash": "d83bedf5bac09ea48c03e898484ec670",
+    "semantic_hash": ""
+  },
+  "pruebas/test_retiro_legado.py": {
+    "mtime": 1786334524.4427006,
+    "ast_hash": "3816f63817058d93cb2d24b50cadc502",
     "semantic_hash": ""
   }
 }
