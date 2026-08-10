@@ -600,8 +600,8 @@
     "semantic_hash": ""
   },
   "supabase/migrations/20260810160000_fase_5a_piloto_fabrica_web.sql": {
-    "mtime": 1786379940.8370955,
-    "ast_hash": "404257143ee7957cf445d63adf6fd34a",
+    "mtime": 1786381224.6401546,
+    "ast_hash": "10b57d3b4a1042bf65147bd5523b1429",
     "semantic_hash": ""
   },
   "supabase/retrocesos/20260810160000_fase_5a_piloto_fabrica_web_down.sql": {

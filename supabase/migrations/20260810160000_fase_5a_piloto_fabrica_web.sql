@@ -3,7 +3,7 @@ begin;
 -- ── Fase 5a: Piloto Fábrica Web ───────────────────────────────────────────
 -- Tablas: dependencias_departamento, servicios, contratos,
 --         versiones_contrato, referencias_grafo
--- Funciones: crear_objetivo, delegar_a_ceo, registrar_resumen_promovido
+-- Funciones: crear_objetivo, delegar_a_ceo
 -- ─────────────────────────────────────────────────────────────────────────
 
 create table quantumcore.dependencias_departamento (
@@ -289,5 +289,24 @@ as $$
     p_departamento_destino, p_instruccion
   );
 $$;
+
+-- Privilegios
+
+revoke all on function quantumcore.crear_objetivo(uuid,uuid,text,text,text,text) from public, anon, authenticated;
+revoke all on function quantumcore.delegar_a_ceo(uuid,uuid,uuid,jsonb) from public, anon, authenticated;
+revoke all on function api_quantumcore.crear_objetivo(uuid,uuid,text,text,text,text) from public, anon, authenticated;
+revoke all on function api_quantumcore.delegar_a_ceo(uuid,uuid,uuid,jsonb) from public, anon, authenticated;
+
+grant execute on function quantumcore.crear_objetivo(uuid,uuid,text,text,text,text) to service_role;
+grant execute on function quantumcore.delegar_a_ceo(uuid,uuid,uuid,jsonb) to service_role;
+grant execute on function api_quantumcore.crear_objetivo(uuid,uuid,text,text,text,text) to service_role;
+grant execute on function api_quantumcore.delegar_a_ceo(uuid,uuid,uuid,jsonb) to service_role;
+
+grant select on quantumcore.dependencias_departamento, quantumcore.contratos,
+  quantumcore.versiones_contrato, quantumcore.servicios, quantumcore.referencias_grafo
+  to authenticated;
+grant all on quantumcore.dependencias_departamento, quantumcore.contratos,
+  quantumcore.versiones_contrato, quantumcore.servicios, quantumcore.referencias_grafo
+  to service_role;
 
 commit;
