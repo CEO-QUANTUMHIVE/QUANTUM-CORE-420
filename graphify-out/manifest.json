@@ -593,5 +593,25 @@
     "mtime": 1786373225.1735005,
     "ast_hash": "ddabb3dc0814821fc00a2a24c6dae63d",
     "semantic_hash": ""
+  },
+  "herramientas/aplicar_migracion_fase_5a.py": {
+    "mtime": 1786379975.0035436,
+    "ast_hash": "ddb49d6af347aabf5e16c03302a8c8be",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810160000_fase_5a_piloto_fabrica_web.sql": {
+    "mtime": 1786379940.8370955,
+    "ast_hash": "404257143ee7957cf445d63adf6fd34a",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810160000_fase_5a_piloto_fabrica_web_down.sql": {
+    "mtime": 1786379958.1629038,
+    "ast_hash": "16059ffe68d08e5f6349b518b308bb9a",
+    "semantic_hash": ""
+  },
+  "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md": {
+    "mtime": 1786378669.5033624,
+    "ast_hash": "5e3873ed932bd47f08b19519994a6c5b",
+    "semantic_hash": ""
   }
 }
