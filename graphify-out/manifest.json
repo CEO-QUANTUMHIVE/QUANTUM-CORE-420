@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786344449.5117793,
+    "mtime": 1786373284.6013374,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -245,8 +245,8 @@
     "semantic_hash": ""
   },
   "herramientas/requirements.txt": {
-    "mtime": 1786338107.815322,
-    "ast_hash": "6a951cbfe7034963aa28a0fba3095e33",
+    "mtime": 1786373004.9693353,
+    "ast_hash": "879a076d392e7bdee3053a1039398679",
     "semantic_hash": ""
   },
   "pruebas/test_migracion_estatica.py": {
@@ -542,6 +542,56 @@
   "supabase/retrocesos/20260810063655_fase_3_respuestas_denegacion_nodo_down.sql": {
     "mtime": 1786343883.630844,
     "ast_hash": "ad4e63d3863d78ff7a0d5e72257607da",
+    "semantic_hash": ""
+  },
+  "herramientas/aplicar_migracion_fase_4.py": {
+    "mtime": 1786373143.5680766,
+    "ast_hash": "c97552317463d081791ac97bdf5b0026",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/github/webhook/route.ts": {
+    "mtime": 1786372975.8899145,
+    "ast_hash": "0bdc6b224a65e6be7718a89b6003db6a",
+    "semantic_hash": ""
+  },
+  "nucleo/github_app/__init__.py": {
+    "mtime": 1786372615.2515802,
+    "ast_hash": "acd08a36195d947259770d29e9a9a24d",
+    "semantic_hash": ""
+  },
+  "nucleo/github_app/cliente.py": {
+    "mtime": 1786372671.1488876,
+    "ast_hash": "e239dce954277d203f4821fa7d79d936",
+    "semantic_hash": ""
+  },
+  "nucleo/github_app/conciliador.py": {
+    "mtime": 1786372688.754427,
+    "ast_hash": "87a7b8b55c1618d4f8bcc4a01de5b3d5",
+    "semantic_hash": ""
+  },
+  "nucleo/github_app/webhook.py": {
+    "mtime": 1786372621.8882046,
+    "ast_hash": "bb4b908a3e3e0d5e5d47ce06cba94cc2",
+    "semantic_hash": ""
+  },
+  "pruebas/test_github_app.py": {
+    "mtime": 1786372823.78006,
+    "ast_hash": "e59438119276a59115733ba117b8f762",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810143346_fase_4_github_app.sql": {
+    "mtime": 1786372604.1655812,
+    "ast_hash": "2104ea8d630781da29bc4b6bb16e0cad",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810143346_fase_4_github_app_down.sql": {
+    "mtime": 1786373196.8765368,
+    "ast_hash": "93f89b2688c8c41515239ac05822da48",
+    "semantic_hash": ""
+  },
+  "documentacion/FASE_4_ESTADO.md": {
+    "mtime": 1786373225.1735005,
+    "ast_hash": "ddabb3dc0814821fc00a2a24c6dae63d",
     "semantic_hash": ""
   }
 }

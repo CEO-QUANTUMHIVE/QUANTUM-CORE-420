@@ -1,3 +1,4 @@
+cryptography>=42,<45
 graphifyy==0.8.38
 jsonschema==4.26.0
 psycopg[binary]>=3.2,<4
