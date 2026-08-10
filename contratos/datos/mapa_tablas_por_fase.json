@@ -1,0 +1,122 @@
+{
+  "version_plan": "2",
+  "descripcion": "Mapa vinculante del plano central de QuantumCore",
+  "fases": {
+    "1": {
+      "estado": "en_implementacion",
+      "tablas": [
+        "configuracion_instancia",
+        "departamentos",
+        "repositorios",
+        "ceos",
+        "agentes",
+        "nodos",
+        "capacidades",
+        "conexiones",
+        "referencias_credenciales",
+        "auditoria"
+      ]
+    },
+    "2": {
+      "estado": "postergada",
+      "tablas": [
+        "sesiones",
+        "memorias_globales",
+        "resumenes_departamento",
+        "decisiones_globales"
+      ]
+    },
+    "3": {
+      "estado": "postergada",
+      "tablas": [
+        "objetivos",
+        "trabajos",
+        "reservas",
+        "entregas",
+        "dependencias_trabajo",
+        "eventos",
+        "eventos_salida",
+        "eventos_entrada",
+        "eventos_fallidos",
+        "aprobaciones",
+        "efectos_externos",
+        "limites_gasto",
+        "costos",
+        "proveedores",
+        "politicas_enrutamiento"
+      ]
+    },
+    "4": {
+      "estado": "postergada",
+      "tablas": ["ramas", "commits", "verificaciones"]
+    },
+    "5a": {
+      "estado": "postergada",
+      "tablas": [
+        "dependencias_departamento",
+        "servicios",
+        "contratos",
+        "versiones_contrato",
+        "referencias_grafo"
+      ]
+    },
+    "6": {
+      "estado": "postergada",
+      "tablas": ["metricas", "despliegues"]
+    },
+    "8": {
+      "estado": "postergada",
+      "tablas": ["modelos", "nubes", "bases_registradas"]
+    }
+  },
+  "eventos_iniciales": {
+    "objetivo.creado": {
+      "fase": "3",
+      "tabla_entidad": "objetivos",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    },
+    "trabajo.creado": {
+      "fase": "3",
+      "tabla_entidad": "trabajos",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    },
+    "trabajo.reservado": {
+      "fase": "3",
+      "tabla_entidad": "reservas",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    },
+    "avance.publicado": {
+      "fase": "3",
+      "tabla_entidad": "entregas",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    },
+    "trabajo.completado": {
+      "fase": "3",
+      "tabla_entidad": "trabajos",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    },
+    "trabajo.fallido": {
+      "fase": "3",
+      "tabla_entidad": "trabajos",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    },
+    "memoria.promovida": {
+      "fase": "2",
+      "tabla_entidad": "memorias_globales",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    },
+    "aprobacion.resuelta": {
+      "fase": "3",
+      "tabla_entidad": "aprobaciones",
+      "tabla_evento": "eventos",
+      "tabla_transporte": "eventos_salida"
+    }
+  }
+}

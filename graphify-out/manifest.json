@@ -60,8 +60,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1786316735.4764116,
-    "ast_hash": "1976b3d34dfd7610db59ba5611e9b84a",
+    "mtime": 1786334212.534338,
+    "ast_hash": "6233ed4e585fbd621b89262343cddd3a",
     "semantic_hash": ""
   },
   "documentacion/ARQUITECTURA.md": {
@@ -85,8 +85,8 @@
     "semantic_hash": ""
   },
   "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md": {
-    "mtime": 1786317200.7234058,
-    "ast_hash": "c819eb32c0a77c92257618cfd05cb318",
+    "mtime": 1786334218.8004,
+    "ast_hash": "9fa53a5f0d6fb0e4a3648d83675cbd77",
     "semantic_hash": ""
   },
   "documentacion/PLAN_SIMPLE_QUANTUMCORE.md": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786317059.3433616,
+    "mtime": 1786334471.8065476,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -162,6 +162,116 @@
   "interfaz/public/window.svg": {
     "mtime": 1785570815.4967513,
     "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  },
+  ".githooks/post-checkout": {
+    "mtime": 1786323376.6794083,
+    "ast_hash": "943b611d379d55f3f190096b5b95a772",
+    "semantic_hash": ""
+  },
+  ".githooks/pre-commit": {
+    "mtime": 1786323837.0897577,
+    "ast_hash": "e3fd45336944e452e184f3cc904e39bb",
+    "semantic_hash": ""
+  },
+  "contratos/datos/mapa_tablas_por_fase.json": {
+    "mtime": 1786323042.1042366,
+    "ast_hash": "a8cec185dabff8d4f51e146129399299",
+    "semantic_hash": ""
+  },
+  "contratos/transporte/v1/sobre_evento.schema.json": {
+    "mtime": 1786322981.2206154,
+    "ast_hash": "31d2347cf5ea169425777d58e761ed68",
+    "semantic_hash": ""
+  },
+  "herramientas/actualizar_grafo_local.py": {
+    "mtime": 1786323369.5477474,
+    "ast_hash": "d7f74c1a03dea68427942d8ebbea3959",
+    "semantic_hash": ""
+  },
+  "herramientas/generar_grafo_semantico_local.py": {
+    "mtime": 1786323841.2910252,
+    "ast_hash": "6fc283b035907b229653b1ee3d9a2687",
+    "semantic_hash": ""
+  },
+  "herramientas/instalar_ganchos_grafo.ps1": {
+    "mtime": 1786323379.4423392,
+    "ast_hash": "c469a81d6602985f375685dc97d0c312",
+    "semantic_hash": ""
+  },
+  "pruebas/test_contratos_transporte.py": {
+    "mtime": 1786322994.8339808,
+    "ast_hash": "f1b37af7dff88bae1298ac90485a00fe",
+    "semantic_hash": ""
+  },
+  "pruebas/test_grafo_semantico_local.py": {
+    "mtime": 1786323382.793522,
+    "ast_hash": "51ff07b7995ecb1db4b009ab82a27d31",
+    "semantic_hash": ""
+  },
+  "pruebas/test_mapa_tablas.py": {
+    "mtime": 1786323044.3571498,
+    "ast_hash": "956b0cfe77edfd608ac6812b9d918b71",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810004202_fase_1_cimiento_plano_control.sql": {
+    "mtime": 1786322817.9922824,
+    "ast_hash": "9676dde41033416906feaad49642f667",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260810004202_fase_1_cimiento_plano_control_down.sql": {
+    "mtime": 1786322848.5434334,
+    "ast_hash": "3744871347b4f4dc26ac9542db478fb3",
+    "semantic_hash": ""
+  },
+  "supabase/seed.sql": {
+    "mtime": 1786322851.418027,
+    "ast_hash": "1d6620b00fae5bfaa1ded7bff2dd69d0",
+    "semantic_hash": ""
+  },
+  "supabase/tests/fase_1_aislamiento_test.sql": {
+    "mtime": 1786322911.1026852,
+    "ast_hash": "b5e87445396f1733e5227ca48183617a",
+    "semantic_hash": ""
+  },
+  "contratos/transporte/v1/README.md": {
+    "mtime": 1786322984.0648658,
+    "ast_hash": "e461475c67afe0a950493a11859200bf",
+    "semantic_hash": ""
+  },
+  "documentacion/FASE_1_ESTADO.md": {
+    "mtime": 1786334527.66863,
+    "ast_hash": "1d79142d9630a7b4a69d17f19f58b3c0",
+    "semantic_hash": ""
+  },
+  "herramientas/requirements.txt": {
+    "mtime": 1786322988.9296482,
+    "ast_hash": "536b395c94686795517910e4ba90f47d",
+    "semantic_hash": ""
+  },
+  "pruebas/test_migracion_estatica.py": {
+    "mtime": 1786323648.1861036,
+    "ast_hash": "d643acf06f61d1b9d734be73cfc844ce",
+    "semantic_hash": ""
+  },
+  "documentacion/AUDITORIA_BASE_HISTORICA.md": {
+    "mtime": 1786334209.2678728,
+    "ast_hash": "5b063e4529f46e5c225b234a5b5c234b",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260810035311_eliminar_tablas_legacy_quantumcore_anterior.sql": {
+    "mtime": 1786334017.6415143,
+    "ast_hash": "f6854a27e5b88413a2dd9bb37a86ea12",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260810_035735_qu\u00e9_partes_del_quantumcore_limpio_todav\u00eda_depende.md": {
+    "mtime": 1786334255.0836072,
+    "ast_hash": "d83bedf5bac09ea48c03e898484ec670",
+    "semantic_hash": ""
+  },
+  "pruebas/test_retiro_legado.py": {
+    "mtime": 1786334524.4427006,
+    "ast_hash": "3816f63817058d93cb2d24b50cadc502",
     "semantic_hash": ""
   }
 }

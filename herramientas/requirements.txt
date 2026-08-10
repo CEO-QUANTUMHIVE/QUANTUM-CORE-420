@@ -1,0 +1,2 @@
+graphifyy==0.8.38
+jsonschema==4.26.0

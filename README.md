@@ -58,11 +58,15 @@ No existe una base gigante ni un grafo gigante. Catálogo de Videos, Fábrica We
 
 ## Estado real
 
-Opus emitió `APROBADO CON CAMBIOS` y, después de incorporar las correcciones, reevaluó los seis P0 como cerrados en el documento. Sergio aprobó la versión 2 el 9 de agosto de 2026 y autorizó el comienzo ordenado de la Fase 1. La implementación operativa del nuevo núcleo todavía no comenzó.
+Opus emitió `APROBADO CON CAMBIOS` y, después de incorporar las correcciones, reevaluó los seis P0 como cerrados en el documento. Sergio aprobó la versión 2 el 9 de agosto de 2026 y autorizó el comienzo ordenado de la Fase 1.
+
+La **Fase 1 está completada**. El cimiento fue aplicado al proyecto Supabase remoto de QuantumCore: esquema central versionado, aislamiento RLS, contrato de eventos, mapa vinculante de tablas y grafo semántico sin API. La migración ascendente, las 19 pruebas pgTAP y el guion de retroceso fueron ejecutados contra Postgres 17.6.
+
+La base histórica fue retirada por orden explícita de Sergio. La migración `20260810035311_eliminar_tablas_legacy_quantumcore_anterior` eliminó únicamente sus 24 tablas públicas y sus 7 registros, sin respaldo y sin `CASCADE`. El núcleo nuevo quedó intacto: 10 tablas con RLS habilitado y forzado y 8 vistas `security_invoker`.
 
 La carpeta `interfaz/` contiene una demostración visual nueva que compila y sirve para validar la experiencia. Todavía no están conectados el servidor operativo, Supabase, la GitHub App, los CEO departamentales, los agentes, los proveedores ni las nubes. Los datos visibles son de demostración y no representan conexiones reales.
 
-La aplicación histórica se conserva por separado como fuente de piezas auditables. No se fusionará completa con esta rama limpia.
+El código de la aplicación histórica permanece separado y puede consultarse como inspiración. No es una dependencia operativa, no aporta datos al núcleo nuevo y no se fusionará con esta rama limpia.
 
 ## Abrir la demostración visual
 
@@ -83,9 +87,20 @@ Luego abrir `http://localhost:3000`.
 - [`documentacion/ARQUITECTURA.md`](documentacion/ARQUITECTURA.md): fronteras entre QuantumCore y los departamentos federados.
 - [`documentacion/GLOSARIO.md`](documentacion/GLOSARIO.md): terminología obligatoria en español.
 - [`interfaz/README.md`](interfaz/README.md): uso y límites de la demostración visual.
+- [`documentacion/FASE_1_ESTADO.md`](documentacion/FASE_1_ESTADO.md): avance real, evidencia y puerta de aceptación de la Fase 1.
+- [`documentacion/AUDITORIA_BASE_HISTORICA.md`](documentacion/AUDITORIA_BASE_HISTORICA.md): alcance eliminado, autorización y verificación posterior del retiro del legado.
+- [`contratos/`](contratos/): contratos versionados de datos y transporte.
+- [`supabase/`](supabase/): configuración, migraciones, retrocesos y pruebas de aislamiento.
+- [`herramientas/`](herramientas/): actualización local y reproducible del grafo.
 - [`graphify-out/`](graphify-out/): grafo aislado y reconstruible de este repositorio.
 
-El grafo Graphify se reconstruye desde este repositorio y sus etiquetas propias están en español. Su actualización estructural corre al confirmar cambios o cambiar de rama; la actualización semántica usa la clave local ignorada por Git.
+El grafo Graphify se reconstruye desde este repositorio y sus etiquetas propias están en español. Sus capas estructural y semántica se actualizan localmente antes de confirmar cambios y al cambiar de rama. La capa semántica usa un script Python determinista: **no usa APIs, claves ni créditos**.
+
+Para activar los ganchos versionados en una copia nueva:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File herramientas/instalar_ganchos_grafo.ps1
+```
 
 ## Regla de implementación
 
