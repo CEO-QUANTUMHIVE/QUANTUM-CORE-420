@@ -6,11 +6,24 @@ base y exige siempre un alcance departamental explícito.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from hashlib import sha256
 import json
-from typing import Any, Protocol
+from typing import TYPE_CHECKING, Any, Mapping, Protocol
 from uuid import UUID
+
+from nucleo.memoria.constructor_de_contexto import (
+    AutoridadContexto,
+    ConstructorDeContexto,
+    ElementoMemoria,
+)
+
+if TYPE_CHECKING:
+    from .registro_departamentos import RegistroDeDepartamentos
+
+ORIGENES_DE_RESUMEN = frozenset(
+    {"trabajo", "commit", "entrega", "sesion", "documento", "evento"}
+)
 
 
 class RepositorioDeTrabajos(Protocol):
@@ -23,6 +36,12 @@ class RepositorioDeTrabajos(Protocol):
     def publicar_avance(self, **datos: Any) -> bool: ...
 
     def completar_trabajo(self, **datos: Any) -> UUID | None: ...
+
+    def crear_objetivo(self, **datos: Any) -> str: ...
+
+    def delegar_a_ceo(self, **datos: Any) -> str: ...
+
+    def registrar_resumen_promovido(self, **datos: Any) -> str: ...
 
 
 @dataclass(frozen=True)
@@ -39,6 +58,32 @@ class SolicitudDeTrabajo:
     prioridad: int = 50
 
 
+@dataclass(frozen=True)
+class SolicitudDeObjetivo:
+    departamento_id: UUID | str
+    actor_usuario_id: UUID | str
+    titulo: str
+    descripcion: str
+    resultado_esperado: str
+    clave_idempotencia: str
+
+
+@dataclass(frozen=True)
+class SolicitudDeDelegacion:
+    """Delegación de un objetivo al CEO de un departamento.
+
+    No lleva una instrucción escrita a mano: lleva la autoridad del trabajo y
+    los recuerdos recuperados. La carga la arma el `ConstructorDeContexto`.
+    """
+
+    objetivo_id: UUID | str
+    departamento_destino: UUID | str
+    actor_usuario_id: UUID | str
+    accion: str
+    autoridad: AutoridadContexto
+    elementos: tuple[ElementoMemoria, ...] = field(default=())
+
+
 def huella_token(token: str) -> str:
     if len(token) < 32:
         raise ValueError("el token de reserva debe tener al menos 32 caracteres")
@@ -50,9 +95,109 @@ def huella_contenido(contenido: Any) -> str:
     return sha256(canonico.encode("utf-8")).hexdigest()
 
 
+def _a_diccionario(carga: Mapping[str, object]) -> dict[str, Any]:
+    """Convierte la carga inmutable del constructor en algo serializable.
+
+    El constructor devuelve `MappingProxyType` anidados para que nadie altere
+    el control después de armado. Para transportarlo hace falta un diccionario
+    común, pero se copia: el original sigue siendo inmutable.
+    """
+    return {
+        clave: dict(valor) if isinstance(valor, Mapping) else valor
+        for clave, valor in carga.items()
+    }
+
+
 class ServicioOrquestador:
-    def __init__(self, repositorio: RepositorioDeTrabajos) -> None:
+    def __init__(
+        self,
+        repositorio: RepositorioDeTrabajos,
+        registro_departamentos: "RegistroDeDepartamentos | None" = None,
+        constructor_de_contexto: ConstructorDeContexto | None = None,
+    ) -> None:
         self._repositorio = repositorio
+        self._registro = registro_departamentos
+        self._constructor = constructor_de_contexto or ConstructorDeContexto()
+
+    # ── Objetivos y delegación ────────────────────────────────────────────
+
+    def crear_objetivo(self, solicitud: SolicitudDeObjetivo) -> str:
+        if not solicitud.titulo.strip():
+            raise ValueError("el objetivo requiere título")
+        if not solicitud.resultado_esperado.strip():
+            raise ValueError("el objetivo requiere un resultado esperado")
+        if len(solicitud.clave_idempotencia) < 8:
+            raise ValueError("la clave de idempotencia es demasiado corta")
+        return self._repositorio.crear_objetivo(
+            actor_usuario_id=solicitud.actor_usuario_id,
+            departamento_id=solicitud.departamento_id,
+            titulo=solicitud.titulo,
+            descripcion=solicitud.descripcion,
+            resultado_esperado=solicitud.resultado_esperado,
+            clave_idempotencia=solicitud.clave_idempotencia,
+        )
+
+    def delegar_a_departamento(self, solicitud: SolicitudDeDelegacion) -> str:
+        """Delega un objetivo al CEO de un departamento.
+
+        El contexto se construye; no se pega a mano. El trabajo durable se crea
+        antes de avisar al departamento: si el adaptador falla, el trabajo ya
+        existe y lo recupera el ciclo de fondo.
+        """
+        if self._registro is None:
+            raise RuntimeError("el registro de departamentos no está configurado")
+        if not solicitud.accion.strip():
+            raise ValueError("la delegación requiere una acción")
+
+        departamento = str(solicitud.departamento_destino)
+        adaptador = self._registro.obtener_adaptador(departamento)
+        carga = self._constructor.construir(solicitud.autoridad, solicitud.elementos)
+
+        trabajo_id = self._repositorio.delegar_a_ceo(
+            actor_usuario_id=solicitud.actor_usuario_id,
+            objetivo_id=solicitud.objetivo_id,
+            departamento_destino=solicitud.departamento_destino,
+            instruccion=_a_diccionario(carga),
+        )
+        adaptador.accionar(solicitud.accion, _a_diccionario(carga))
+        return trabajo_id
+
+    def promover_resumen(
+        self,
+        *,
+        actor_usuario_id: UUID | str,
+        departamento_id: UUID | str,
+        repositorio_id: UUID | str,
+        titulo: str,
+        contenido: str,
+        origen_tipo: str,
+        origen_id: str,
+        evidencia: list[dict[str, Any]],
+        clasificacion_confianza: str,
+        clasificacion_sensibilidad: str,
+        ambito_lectura: str,
+    ) -> str:
+        if not titulo.strip():
+            raise ValueError("el resumen requiere título")
+        if not contenido.strip():
+            raise ValueError("el resumen requiere contenido")
+        if not evidencia:
+            raise ValueError("un resumen promovido requiere evidencia")
+        if origen_tipo not in ORIGENES_DE_RESUMEN:
+            raise ValueError(f"origen desconocido: {origen_tipo}")
+        return self._repositorio.registrar_resumen_promovido(
+            actor_usuario_id=actor_usuario_id,
+            departamento_id=departamento_id,
+            repositorio_id=repositorio_id,
+            titulo=titulo,
+            contenido=contenido,
+            origen_tipo=origen_tipo,
+            origen_id=origen_id,
+            evidencia=evidencia,
+            clasificacion_confianza=clasificacion_confianza,
+            clasificacion_sensibilidad=clasificacion_sensibilidad,
+            ambito_lectura=ambito_lectura,
+        )
 
     def crear_trabajo(self, solicitud: SolicitudDeTrabajo) -> dict[str, Any]:
         self._validar_solicitud(solicitud)

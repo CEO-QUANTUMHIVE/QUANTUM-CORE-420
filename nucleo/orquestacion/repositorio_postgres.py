@@ -92,3 +92,45 @@ class RepositorioPostgres:
             "select row_to_json(d) from api_quantumcore.departamentos_conectados d",
             (),
         )
+
+    def crear_objetivo(self, **datos: Any) -> str:
+        objetivo = self._uno(
+            "select api_quantumcore.crear_objetivo(%s,%s,%s,%s,%s,%s)",
+            (
+                datos["actor_usuario_id"], datos["departamento_id"], datos["titulo"],
+                datos["descripcion"], datos["resultado_esperado"], datos["clave_idempotencia"],
+            ),
+        )
+        if objetivo is None:
+            raise RuntimeError("no se pudo crear el objetivo")
+        return str(objetivo)
+
+    def delegar_a_ceo(self, **datos: Any) -> str:
+        trabajo = self._uno(
+            "select api_quantumcore.delegar_a_ceo(%s,%s,%s,%s::jsonb)",
+            (
+                datos["actor_usuario_id"], datos["objetivo_id"],
+                datos["departamento_destino"], json.dumps(datos["instruccion"]),
+            ),
+        )
+        if trabajo is None:
+            raise RuntimeError("no se pudo delegar al CEO departamental")
+        return str(trabajo)
+
+    def registrar_resumen_promovido(self, **datos: Any) -> str:
+        resumen = self._uno(
+            """
+            select api_quantumcore.registrar_resumen_promovido(
+              %s,%s,%s,%s,%s,%s,%s,%s::jsonb,%s,%s,%s
+            )
+            """,
+            (
+                datos["actor_usuario_id"], datos["departamento_id"], datos["repositorio_id"],
+                datos["titulo"], datos["contenido"], datos["origen_tipo"], datos["origen_id"],
+                json.dumps(datos["evidencia"]), datos["clasificacion_confianza"],
+                datos["clasificacion_sensibilidad"], datos["ambito_lectura"],
+            ),
+        )
+        if resumen is None:
+            raise RuntimeError("no se pudo promover el resumen")
+        return str(resumen)

@@ -1545,6 +1545,22 @@
       "_origin": "ast"
     },
     {
+      "id": "delegaciones_route",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "delegaciones_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
       "id": "entrada_route",
       "label": "route.ts",
       "file_type": "code",
@@ -1598,6 +1614,78 @@
       "file_type": "code",
       "source_file": "interfaz/app/v1/github/webhook/route.ts",
       "source_location": "L64",
+      "_origin": "ast"
+    },
+    {
+      "id": "crear_route",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "crear_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "promover_route",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "promover_route_origenes",
+      "label": "ORIGENES",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "promover_route_confianzas",
+      "label": "CONFIANZAS",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "promover_route_sensibilidades",
+      "label": "SENSIBILIDADES",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "promover_route_ambitos",
+      "label": "AMBITOS",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "promover_route_opcion",
+      "label": "opcion()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "promover_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L15",
       "_origin": "ast"
     },
     {
@@ -3817,6 +3905,30 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_repositorio_postgres_repositoriopostgres_crear_objetivo",
+      "label": ".crear_objetivo()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L96",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_repositorio_postgres_repositoriopostgres_delegar_a_ceo",
+      "label": ".delegar_a_ceo()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L108",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_repositorio_postgres_repositoriopostgres_registrar_resumen_promovido",
+      "label": ".registrar_resumen_promovido()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L120",
+      "_origin": "ast"
+    },
+    {
       "id": "orquestacion_repositorio_postgres_rationale_1",
       "label": "Adaptador PostgreSQL del orquestador.  Acepta una fábrica de conexiones para no",
       "file_type": "rationale",
@@ -3837,7 +3949,7 @@
       "label": "RepositorioDeTrabajos",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L16",
+      "source_location": "L29",
       "_origin": "ast"
     },
     {
@@ -3845,7 +3957,7 @@
       "label": ".crear_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L17",
+      "source_location": "L30",
       "_origin": "ast"
     },
     {
@@ -3853,7 +3965,7 @@
       "label": "Any",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L17",
+      "source_location": "L30",
       "_origin": "ast"
     },
     {
@@ -3861,7 +3973,7 @@
       "label": ".reclamar_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L19",
+      "source_location": "L32",
       "_origin": "ast"
     },
     {
@@ -3869,7 +3981,7 @@
       "label": ".renovar_reserva()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L21",
+      "source_location": "L34",
       "_origin": "ast"
     },
     {
@@ -3877,7 +3989,7 @@
       "label": ".publicar_avance()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L23",
+      "source_location": "L36",
       "_origin": "ast"
     },
     {
@@ -3885,7 +3997,7 @@
       "label": ".completar_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L25",
+      "source_location": "L38",
       "_origin": "ast"
     },
     {
@@ -3893,7 +4005,31 @@
       "label": "UUID",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L25",
+      "source_location": "L38",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_repositoriodetrabajos_crear_objetivo",
+      "label": ".crear_objetivo()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_repositoriodetrabajos_delegar_a_ceo",
+      "label": ".delegar_a_ceo()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L42",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_repositoriodetrabajos_registrar_resumen_promovido",
+      "label": ".registrar_resumen_promovido()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L44",
       "_origin": "ast"
     },
     {
@@ -3901,7 +4037,23 @@
       "label": "SolicitudDeTrabajo",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L29",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "label": "SolicitudDeObjetivo",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L62",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "label": "SolicitudDeDelegacion",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L72",
       "_origin": "ast"
     },
     {
@@ -3909,7 +4061,7 @@
       "label": "huella_token()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L42",
+      "source_location": "L87",
       "_origin": "ast"
     },
     {
@@ -3917,7 +4069,15 @@
       "label": "huella_contenido()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L48",
+      "source_location": "L93",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_a_diccionario",
+      "label": "_a_diccionario()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L98",
       "_origin": "ast"
     },
     {
@@ -3925,7 +4085,7 @@
       "label": "ServicioOrquestador",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L53",
+      "source_location": "L111",
       "_origin": "ast"
     },
     {
@@ -3933,7 +4093,39 @@
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L54",
+      "source_location": "L112",
+      "_origin": "ast"
+    },
+    {
+      "id": "constructordecontexto",
+      "label": "ConstructorDeContexto",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L112",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_servicioorquestador_crear_objetivo",
+      "label": ".crear_objetivo()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L124",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_servicioorquestador_delegar_a_departamento",
+      "label": ".delegar_a_departamento()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L140",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_servicioorquestador_promover_resumen",
+      "label": ".promover_resumen()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L165",
       "_origin": "ast"
     },
     {
@@ -3941,7 +4133,7 @@
       "label": ".crear_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L57",
+      "source_location": "L202",
       "_origin": "ast"
     },
     {
@@ -3949,7 +4141,7 @@
       "label": ".reclamar_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L72",
+      "source_location": "L217",
       "_origin": "ast"
     },
     {
@@ -3957,7 +4149,7 @@
       "label": ".renovar_reserva()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L91",
+      "source_location": "L236",
       "_origin": "ast"
     },
     {
@@ -3965,7 +4157,7 @@
       "label": ".publicar_avance()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L96",
+      "source_location": "L241",
       "_origin": "ast"
     },
     {
@@ -3973,7 +4165,7 @@
       "label": ".completar_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L105",
+      "source_location": "L250",
       "_origin": "ast"
     },
     {
@@ -3981,7 +4173,7 @@
       "label": "._validar_solicitud()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L124",
+      "source_location": "L269",
       "_origin": "ast"
     },
     {
@@ -3990,6 +4182,30 @@
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
       "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_rationale_73",
+      "label": "Delegación de un objetivo al CEO de un departamento.      No lleva una instrucci",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_rationale_99",
+      "label": "Convierte la carga inmutable del constructor en algo serializable.      El const",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L99",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servicio_orquestador_rationale_141",
+      "label": "Delega un objetivo al CEO de un departamento.          El contexto se construye;",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L141",
       "_origin": "ast"
     },
     {
@@ -4534,6 +4750,278 @@
       "file_type": "code",
       "source_file": "pruebas/test_contratos_transporte.py",
       "source_location": "L77",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a",
+      "label": "test_delegacion_fase_5a.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "label": "RepoDelegacion",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L29",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L30",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_crear_trabajo",
+      "label": ".crear_trabajo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L35",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_reclamar_trabajo",
+      "label": ".reclamar_trabajo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L38",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_renovar_reserva",
+      "label": ".renovar_reserva()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_publicar_avance",
+      "label": ".publicar_avance()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_completar_trabajo",
+      "label": ".completar_trabajo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_crear_objetivo",
+      "label": ".crear_objetivo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_delegar_a_ceo",
+      "label": ".delegar_a_ceo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L55",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_repodelegacion_registrar_resumen_promovido",
+      "label": ".registrar_resumen_promovido()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L60",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_autoridad",
+      "label": "autoridad()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L66",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_elemento",
+      "label": "elemento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L75",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_armar",
+      "label": "armar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L94",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_objetivo_valido",
+      "label": "objetivo_valido()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L113",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_crear_objetivo_persiste_en_el_repositorio",
+      "label": "test_crear_objetivo_persiste_en_el_repositorio()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L126",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_objetivo_sin_titulo_se_rechaza",
+      "label": "test_objetivo_sin_titulo_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L133",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_objetivo_con_clave_de_idempotencia_corta_se_rechaza",
+      "label": "test_objetivo_con_clave_de_idempotencia_corta_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L139",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_delegar_crea_el_trabajo_y_avisa_al_departamento",
+      "label": "test_delegar_crea_el_trabajo_y_avisa_al_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L147",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_el_trabajo_durable_se_crea_antes_de_avisar_al_departamento",
+      "label": "test_el_trabajo_durable_se_crea_antes_de_avisar_al_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L154",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_la_carga_separa_control_de_contenido_no_confiable",
+      "label": "test_la_carga_separa_control_de_contenido_no_confiable()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L167",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_el_control_es_una_estructura_y_no_texto_pegado_a_mano",
+      "label": "test_el_control_es_una_estructura_y_no_texto_pegado_a_mano()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L178",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_cada_elemento_recuperado_viaja_marcado_como_no_confiable",
+      "label": "test_cada_elemento_recuperado_viaja_marcado_como_no_confiable()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L188",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_la_carga_conserva_la_procedencia_de_cada_fuente",
+      "label": "test_la_carga_conserva_la_procedencia_de_cada_fuente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L196",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_un_recuerdo_de_otro_departamento_no_entra_en_la_carga",
+      "label": "test_un_recuerdo_de_otro_departamento_no_entra_en_la_carga()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L204",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "label": "test_delegar_sin_adaptador_registrado_propaga_el_error()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L211",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_delegar_sin_registro_configurado_lanza",
+      "label": "test_delegar_sin_registro_configurado_lanza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L227",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_promover",
+      "label": "promover()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L243",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_promover_resumen_persiste",
+      "label": "test_promover_resumen_persiste()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L261",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_promover_sin_evidencia_se_rechaza",
+      "label": "test_promover_sin_evidencia_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L267",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_promover_sin_contenido_se_rechaza",
+      "label": "test_promover_sin_contenido_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L273",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_test_promover_con_origen_desconocido_se_rechaza",
+      "label": "test_promover_con_origen_desconocido_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L279",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_rationale_1",
+      "label": "Pruebas de la delegación de la Fase 5a.  Criterio central de la puerta: Dominus",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_delegacion_fase_5a_rationale_155",
+      "label": "Si el adaptador falla, el trabajo ya existe y lo recupera el ciclo de fondo.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L155",
       "_origin": "ast"
     },
     {
@@ -20504,6 +20992,85 @@
       "weight": 1.0
     },
     {
+      "source": "delegaciones_route",
+      "target": "servidor_supabase",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route",
+      "target": "servidor_supabase_autenticar",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route",
+      "target": "servidor_supabase_cuerpojson",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route",
+      "target": "servidor_supabase_errordeentrada",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route",
+      "target": "servidor_supabase_rpc",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route",
+      "target": "servidor_supabase_uuid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route",
+      "target": "delegaciones_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
       "source": "entrada_route",
       "target": "servidor_supabase",
       "relation": "imports_from",
@@ -20696,6 +21263,229 @@
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/v1/github/webhook/route.ts",
       "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "servidor_supabase",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "servidor_supabase_autenticar",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "servidor_supabase_cuerpojson",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "servidor_supabase_rpc",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "servidor_supabase_texto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "servidor_supabase_uuid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route",
+      "target": "crear_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase_autenticar",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase_cuerpojson",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase_errordeentrada",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase_rpc",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase_texto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "servidor_supabase_uuid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "promover_route_origenes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "promover_route_confianzas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "promover_route_sensibilidades",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "promover_route_ambitos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "promover_route_opcion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route",
+      "target": "promover_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route_post",
+      "target": "promover_route_opcion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -24196,7 +24986,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo",
+      "target": "orquestacion_adaptador_departamento",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -24206,12 +24996,42 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_adaptador_opencode",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_procesador_de_fondo",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -25430,6 +26250,63 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_crear_objetivo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_crear_objetivo",
+      "target": "nucleo_orquestacion_repositorio_postgres_py_any",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_delegar_a_ceo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_delegar_a_ceo",
+      "target": "nucleo_orquestacion_repositorio_postgres_py_any",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_registrar_resumen_promovido",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_registrar_resumen_promovido",
+      "target": "nucleo_orquestacion_repositorio_postgres_py_any",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
       "source": "orquestacion_repositorio_postgres_repositoriopostgres_crear_trabajo",
       "target": "orquestacion_repositorio_postgres_repositoriopostgres_uno",
       "relation": "calls",
@@ -25500,6 +26377,36 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_crear_objetivo",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_uno",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_delegar_a_ceo",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_uno",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_registrar_resumen_promovido",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_uno",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
       "source": "orquestacion_repositorio_postgres_rationale_1",
       "target": "orquestacion_repositorio_postgres",
       "relation": "rationale_for",
@@ -25560,11 +26467,31 @@
     },
     {
       "source": "orquestacion_servicio_orquestador",
+      "target": "nucleo_memoria_constructor_de_contexto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
       "target": "orquestacion_servicio_orquestador_repositoriodetrabajos",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L16",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -25573,7 +26500,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L16",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -25582,7 +26509,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L17",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -25592,7 +26519,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L17",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -25602,7 +26529,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L17",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -25611,7 +26538,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L19",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -25621,7 +26548,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L19",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -25631,7 +26558,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L19",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -25640,7 +26567,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L21",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -25650,7 +26577,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L21",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -25659,7 +26586,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L23",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -25669,7 +26596,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L23",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -25678,7 +26605,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L25",
+      "source_location": "L38",
       "weight": 1.0
     },
     {
@@ -25688,7 +26615,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L25",
+      "source_location": "L38",
       "weight": 1.0
     },
     {
@@ -25698,7 +26625,64 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L25",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos",
+      "target": "orquestacion_servicio_orquestador_repositoriodetrabajos_crear_objetivo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos_crear_objetivo",
+      "target": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos",
+      "target": "orquestacion_servicio_orquestador_repositoriodetrabajos_delegar_a_ceo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos_delegar_a_ceo",
+      "target": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos",
+      "target": "orquestacion_servicio_orquestador_repositoriodetrabajos_registrar_resumen_promovido",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos_registrar_resumen_promovido",
+      "target": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -25707,7 +26691,25 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L29",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -25716,7 +26718,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L42",
+      "source_location": "L87",
       "weight": 1.0
     },
     {
@@ -25725,7 +26727,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L48",
+      "source_location": "L93",
       "weight": 1.0
     },
     {
@@ -25735,7 +26737,26 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L48",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_servicio_orquestador_a_diccionario",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_a_diccionario",
+      "target": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L98",
       "weight": 1.0
     },
     {
@@ -25744,7 +26765,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L53",
+      "source_location": "L111",
       "weight": 1.0
     },
     {
@@ -25753,7 +26774,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L54",
+      "source_location": "L112",
       "weight": 1.0
     },
     {
@@ -25763,7 +26784,84 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L54",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_init",
+      "target": "constructordecontexto",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador_crear_objetivo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_crear_objetivo",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador_delegar_a_departamento",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_delegar_a_departamento",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador_promover_resumen",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_promover_resumen",
+      "target": "nucleo_orquestacion_servicio_orquestador_py_uuid",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_promover_resumen",
+      "target": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L165",
       "weight": 1.0
     },
     {
@@ -25772,7 +26870,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L57",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -25782,7 +26880,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L57",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -25792,7 +26890,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L57",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -25801,7 +26899,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L72",
+      "source_location": "L217",
       "weight": 1.0
     },
     {
@@ -25811,7 +26909,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L72",
+      "source_location": "L217",
       "weight": 1.0
     },
     {
@@ -25821,7 +26919,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L72",
+      "source_location": "L217",
       "weight": 1.0
     },
     {
@@ -25830,7 +26928,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L91",
+      "source_location": "L236",
       "weight": 1.0
     },
     {
@@ -25840,7 +26938,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L91",
+      "source_location": "L236",
       "weight": 1.0
     },
     {
@@ -25849,7 +26947,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L96",
+      "source_location": "L241",
       "weight": 1.0
     },
     {
@@ -25859,7 +26957,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L96",
+      "source_location": "L241",
       "weight": 1.0
     },
     {
@@ -25869,7 +26967,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L96",
+      "source_location": "L241",
       "weight": 1.0
     },
     {
@@ -25878,7 +26976,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L105",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -25888,7 +26986,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L105",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -25898,7 +26996,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L105",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -25908,7 +27006,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L105",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -25917,7 +27015,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L124",
+      "source_location": "L269",
       "weight": 1.0
     },
     {
@@ -25927,7 +27025,47 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L124",
+      "source_location": "L269",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_init",
+      "target": "constructordecontexto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_delegar_a_departamento",
+      "target": "orquestacion_servicio_orquestador_repositoriodetrabajos_delegar_a_ceo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_delegar_a_departamento",
+      "target": "orquestacion_servicio_orquestador_a_diccionario",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador_promover_resumen",
+      "target": "orquestacion_servicio_orquestador_repositoriodetrabajos_registrar_resumen_promovido",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L188",
       "weight": 1.0
     },
     {
@@ -25937,7 +27075,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L58",
+      "source_location": "L203",
       "weight": 1.0
     },
     {
@@ -25947,7 +27085,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L88",
+      "source_location": "L233",
       "weight": 1.0
     },
     {
@@ -25957,7 +27095,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L93",
+      "source_location": "L238",
       "weight": 1.0
     },
     {
@@ -25967,7 +27105,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L101",
+      "source_location": "L246",
       "weight": 1.0
     },
     {
@@ -25977,7 +27115,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
-      "source_location": "L117",
+      "source_location": "L262",
       "weight": 1.0
     },
     {
@@ -25987,6 +27125,33 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_rationale_73",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_rationale_99",
+      "target": "orquestacion_servicio_orquestador_a_diccionario",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_rationale_141",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador_delegar_a_departamento",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L141",
       "weight": 1.0
     },
     {
@@ -27317,6 +28482,753 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_contratos_transporte.py",
       "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "uuid",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "nucleo_memoria_constructor_de_contexto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "nucleo_orquestacion_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "nucleo_orquestacion_servicio_orquestador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_crear_trabajo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_reclamar_trabajo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_renovar_reserva",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_publicar_avance",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_completar_trabajo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_crear_objetivo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_delegar_a_ceo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_registrar_resumen_promovido",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_autoridad",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_objetivo_valido",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_crear_objetivo_persiste_en_el_repositorio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_objetivo_sin_titulo_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_objetivo_con_clave_de_idempotencia_corta_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_delegar_crea_el_trabajo_y_avisa_al_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L147",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_el_trabajo_durable_se_crea_antes_de_avisar_al_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_la_carga_separa_control_de_contenido_no_confiable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_el_control_es_una_estructura_y_no_texto_pegado_a_mano",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_cada_elemento_recuperado_viaja_marcado_como_no_confiable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L188",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_la_carga_conserva_la_procedencia_de_cada_fuente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_un_recuerdo_de_otro_departamento_no_entra_en_la_carga",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L204",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L211",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_delegar_sin_registro_configurado_lanza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L227",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_promover",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L243",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_promover_resumen_persiste",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_promover_sin_evidencia_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L267",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_promover_sin_contenido_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L273",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_delegacion_fase_5a_test_promover_con_origen_desconocido_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L279",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "pruebas_test_delegacion_fase_5a_autoridad",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_crear_objetivo_persiste_en_el_repositorio",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_crear_objetivo_persiste_en_el_repositorio",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_crear_objetivo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_crear_objetivo_persiste_en_el_repositorio",
+      "target": "pruebas_test_delegacion_fase_5a_objetivo_valido",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_objetivo_sin_titulo_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_objetivo_sin_titulo_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_crear_objetivo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_objetivo_sin_titulo_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_objetivo_valido",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_objetivo_con_clave_de_idempotencia_corta_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_objetivo_con_clave_de_idempotencia_corta_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion_crear_objetivo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_objetivo_con_clave_de_idempotencia_corta_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_objetivo_valido",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_crea_el_trabajo_y_avisa_al_departamento",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_crea_el_trabajo_y_avisa_al_departamento",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_el_trabajo_durable_se_crea_antes_de_avisar_al_departamento",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_el_trabajo_durable_se_crea_antes_de_avisar_al_departamento",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_la_carga_separa_control_de_contenido_no_confiable",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_la_carga_separa_control_de_contenido_no_confiable",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_el_control_es_una_estructura_y_no_texto_pegado_a_mano",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_el_control_es_una_estructura_y_no_texto_pegado_a_mano",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_cada_elemento_recuperado_viaja_marcado_como_no_confiable",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_cada_elemento_recuperado_viaja_marcado_como_no_confiable",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_la_carga_conserva_la_procedencia_de_cada_fuente",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_la_carga_conserva_la_procedencia_de_cada_fuente",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_un_recuerdo_de_otro_departamento_no_entra_en_la_carga",
+      "target": "pruebas_test_delegacion_fase_5a_elemento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_un_recuerdo_de_otro_departamento_no_entra_en_la_carga",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "target": "pruebas_test_delegacion_fase_5a_autoridad",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L220",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_registro_configurado_lanza",
+      "target": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_registro_configurado_lanza",
+      "target": "pruebas_test_delegacion_fase_5a_autoridad",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L234",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_resumen_persiste",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L262",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_resumen_persiste",
+      "target": "pruebas_test_delegacion_fase_5a_promover",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L263",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_sin_evidencia_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L268",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_sin_evidencia_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_promover",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L270",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_sin_contenido_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L274",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_sin_contenido_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_promover",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L276",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_con_origen_desconocido_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L280",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_promover_con_origen_desconocido_se_rechaza",
+      "target": "pruebas_test_delegacion_fase_5a_promover",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L282",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_rationale_1",
+      "target": "pruebas_test_delegacion_fase_5a",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_rationale_155",
+      "target": "pruebas_test_delegacion_fase_5a_test_el_trabajo_durable_se_crea_antes_de_avisar_al_departamento",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -31817,7 +33729,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo",
+      "target": "orquestacion_adaptador_departamento",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -31827,12 +33739,42 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_adaptador_opencode",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_procesador_de_fondo",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_registro_departamentos",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -32037,7 +33979,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo_procesadordefondo",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -32047,12 +33989,72 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_procesador_de_fondo_procesadordefondo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -32063,6 +34065,46 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/registro_departamentos.py",
       "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -32133,6 +34175,106 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_constructor_de_contexto.py",
       "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -32563,6 +34705,166 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_constructor_de_contexto.py",
       "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_autoridad",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_elemento",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_armar",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_objetivo_valido",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_adaptador_registrado_propaga_el_error",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L215",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_registro_configurado_lanza",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_test_delegar_sin_registro_configurado_lanza",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L229",
       "weight": 1.0
     },
     {
@@ -33107,6 +35409,294 @@
       "weight": 0.8
     },
     {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_uuid",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "constructordecontexto",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_uuid",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "constructordecontexto",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_uuid",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "constructordecontexto",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_repositoriodetrabajos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_any",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_servicio_orquestador_py_uuid",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "constructordecontexto",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/servicio_orquestador.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
       "source": "pruebas_test_adaptador_departamento_adaptadorfalso",
       "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
       "relation": "uses",
@@ -33131,6 +35721,87 @@
       "confidence": "INFERRED",
       "source_file": "pruebas/test_adaptador_departamento.py",
       "source_location": "L14",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L13",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L13",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L14",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L14",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L23",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_delegacion_fase_5a_repodelegacion",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_delegacion_fase_5a.py",
+      "source_location": "L24",
       "weight": 0.8
     },
     {
@@ -33800,6 +36471,50 @@
       "weight": 0.8
     },
     {
+      "source": "delegaciones_route_post",
+      "target": "servidor_supabase_autenticar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route_post",
+      "target": "servidor_supabase_cuerpojson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route_post",
+      "target": "servidor_supabase_uuid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "delegaciones_route_post",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/delegaciones/route.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
       "source": "entrada_route_post",
       "target": "servidor_supabase_autenticar",
       "relation": "calls",
@@ -33874,6 +36589,116 @@
       "confidence_score": 1.0,
       "source_file": "interfaz/app/v1/github/webhook/route.ts",
       "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route_post",
+      "target": "servidor_supabase_autenticar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route_post",
+      "target": "servidor_supabase_cuerpojson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route_post",
+      "target": "servidor_supabase_uuid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route_post",
+      "target": "servidor_supabase_texto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "crear_route_post",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route_post",
+      "target": "servidor_supabase_autenticar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route_post",
+      "target": "servidor_supabase_cuerpojson",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route_post",
+      "target": "servidor_supabase_uuid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route_post",
+      "target": "servidor_supabase_texto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "promover_route_post",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/resumenes/promover/route.ts",
+      "source_location": "L37",
       "weight": 1.0
     },
     {

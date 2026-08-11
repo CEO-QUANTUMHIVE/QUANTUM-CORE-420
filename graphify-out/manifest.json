@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786373284.6013374,
+    "mtime": 1786467104.240919,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -430,8 +430,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/__init__.py": {
-    "mtime": 1786340847.503444,
-    "ast_hash": "6c0cdd7b973538b6d681f56d18be4925",
+    "mtime": 1786466922.6841285,
+    "ast_hash": "adb59cd26aa7227d6715185e81c51736",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/procesador_de_fondo.py": {
@@ -440,13 +440,13 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/repositorio_postgres.py": {
-    "mtime": 1786466596.911208,
-    "ast_hash": "6b7bbe1e5112ac739a071ae04b7b4994",
+    "mtime": 1786466909.7706268,
+    "ast_hash": "508ad463ed748c972ea246e43d6e99da",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/servicio_orquestador.py": {
-    "mtime": 1786343236.4463143,
-    "ast_hash": "3a0ea3d9ee3fbb57557bcb49f94159c5",
+    "mtime": 1786466873.2463121,
+    "ast_hash": "0775826016da02cdc6b849363a14dd18",
     "semantic_hash": ""
   },
   "pruebas/test_api_nodo_fase_3.py": {
@@ -667,6 +667,26 @@
   "pruebas/test_adaptador_opencode.py": {
     "mtime": 1786466668.0191066,
     "ast_hash": "afb4996b6d3c16a8f689fbc43d79a33e",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/delegaciones/route.ts": {
+    "mtime": 1786466939.3585918,
+    "ast_hash": "9bce4300da9ab06a3293548accb59f74",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/objetivos/crear/route.ts": {
+    "mtime": 1786466935.5323224,
+    "ast_hash": "50162f01b502702c09838657ca914252",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/resumenes/promover/route.ts": {
+    "mtime": 1786466965.6436393,
+    "ast_hash": "4a2f72af8a40b44faf639a317d49e661",
+    "semantic_hash": ""
+  },
+  "pruebas/test_delegacion_fase_5a.py": {
+    "mtime": 1786466802.529881,
+    "ast_hash": "d294fd253f36f95eda8ca02636518b14",
     "semantic_hash": ""
   }
 }

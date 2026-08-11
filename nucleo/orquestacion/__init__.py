@@ -1,6 +1,23 @@
 """Orquestación durable de QuantumCore."""
 
+from .adaptador_departamento import AdaptadorDeDepartamento
+from .adaptador_opencode import AdaptadorOpenCode
 from .procesador_de_fondo import ProcesadorDeFondo
-from .servicio_orquestador import ServicioOrquestador
+from .registro_departamentos import RegistroDeDepartamentos
+from .servicio_orquestador import (
+    ServicioOrquestador,
+    SolicitudDeDelegacion,
+    SolicitudDeObjetivo,
+    SolicitudDeTrabajo,
+)
 
-__all__ = ["ProcesadorDeFondo", "ServicioOrquestador"]
+__all__ = [
+    "AdaptadorDeDepartamento",
+    "AdaptadorOpenCode",
+    "ProcesadorDeFondo",
+    "RegistroDeDepartamentos",
+    "ServicioOrquestador",
+    "SolicitudDeDelegacion",
+    "SolicitudDeObjetivo",
+    "SolicitudDeTrabajo",
+]
