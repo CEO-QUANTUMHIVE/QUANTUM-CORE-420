@@ -929,6 +929,70 @@
       "_origin": "ast"
     },
     {
+      "id": "herramientas_iniciar_panel",
+      "label": "iniciar_panel.py",
+      "file_type": "code",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_leer_variables",
+      "label": "leer_variables()",
+      "file_type": "code",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_escribir_env_de_interfaz",
+      "label": "escribir_env_de_interfaz()",
+      "file_type": "code",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L61",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_py_path",
+      "label": "Path",
+      "file_type": "code",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L61",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L82",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_rationale_1",
+      "label": "Levanta el panel con las variables del .env.local de la raíz.  Next busca su `.e",
+      "file_type": "rationale",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_rationale_29",
+      "label": "Lee el .env.local admitiendo valores de una línea y bloques PEM.",
+      "file_type": "rationale",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L29",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_rationale_62",
+      "label": "Copia las variables al .env.local que lee Vite.      Las rutas del panel corren",
+      "file_type": "rationale",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L62",
+      "_origin": "ast"
+    },
+    {
       "id": "herramientas_instalar_ganchos_grafo",
       "label": "instalar_ganchos_grafo.ps1",
       "file_type": "code",
@@ -1305,6 +1369,30 @@
       "_origin": "ast"
     },
     {
+      "id": "app_navegacion",
+      "label": "Navegacion.tsx",
+      "file_type": "code",
+      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_navegacion_pestanas",
+      "label": "PESTANAS",
+      "file_type": "code",
+      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_navegacion_navegacion",
+      "label": "Navegacion()",
+      "file_type": "code",
+      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_location": "L10",
+      "_origin": "ast"
+    },
+    {
       "id": "sites_preview_skeletonpreview",
       "label": "SkeletonPreview.tsx",
       "file_type": "code",
@@ -1406,6 +1494,134 @@
       "file_type": "code",
       "source_file": "interfaz/app/chatgpt-auth.ts",
       "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_departamento",
+      "label": "Departamento",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_repositoriogithub",
+      "label": "RepositorioGitHub",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_paginadepartamentos",
+      "label": "PaginaDepartamentos()",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_tarjeta",
+      "label": "tarjeta",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L185",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_etiqueta",
+      "label": "etiqueta",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L189",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_campo",
+      "label": "campo",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L193",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_pista",
+      "label": "pista",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L198",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_page_mensaje",
+      "label": "mensaje",
+      "file_type": "code",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L200",
+      "_origin": "ast"
+    },
+    {
+      "id": "dominus_page",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "dominus_page_turno",
+      "label": "Turno",
+      "file_type": "code",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "dominus_page_cerebro",
+      "label": "Cerebro",
+      "file_type": "code",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "dominus_page_paginadominus",
+      "label": "PaginaDominus()",
+      "file_type": "code",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "dominus_page_selector",
+      "label": "selector",
+      "file_type": "code",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L190",
+      "_origin": "ast"
+    },
+    {
+      "id": "dominus_page_boton",
+      "label": "boton",
+      "file_type": "code",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L195",
+      "_origin": "ast"
+    },
+    {
+      "id": "dominus_page_aviso",
+      "label": "aviso",
+      "file_type": "code",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L200",
       "_origin": "ast"
     },
     {
@@ -1545,6 +1761,22 @@
       "_origin": "ast"
     },
     {
+      "id": "cerebros_route",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "cerebros_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
       "id": "delegaciones_route",
       "label": "route.ts",
       "file_type": "code",
@@ -1558,6 +1790,78 @@
       "file_type": "code",
       "source_file": "interfaz/app/v1/delegaciones/route.ts",
       "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_route",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_route_departamentoconectado",
+      "label": "DepartamentoConectado",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_route_consultarvista",
+      "label": "consultarVista()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "departamentos_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "conversar_route",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "conversar_route_roles",
+      "label": "ROLES",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "conversar_route_normalizar",
+      "label": "normalizar()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "conversar_route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L45",
       "_origin": "ast"
     },
     {
@@ -1630,6 +1934,22 @@
       "file_type": "code",
       "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
       "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "repositorios_github_route",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "repositorios_github_route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L4",
       "_origin": "ast"
     },
     {
@@ -1862,6 +2182,230 @@
       "file_type": "code",
       "source_file": "interfaz/examples/d1/db/schema.ts",
       "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros",
+      "label": "cerebros.ts",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_rol",
+      "label": "Rol",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_mensaje",
+      "label": "Mensaje",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_cerebro",
+      "label": "Cerebro",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_catalogo",
+      "label": "CATALOGO",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_preferencia",
+      "label": "PREFERENCIA",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L91",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_errordecerebro",
+      "label": "ErrorDeCerebro",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L93",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_clave",
+      "label": "clave()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L95",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_estadisponible",
+      "label": "estaDisponible()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L99",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_cerebrosdisponibles",
+      "label": "cerebrosDisponibles()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L103",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_catalogoconestado",
+      "label": "catalogoConEstado()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L107",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_elegir",
+      "label": "elegir()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L118",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_roles_api",
+      "label": "ROLES_API",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L141",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_conversarcompatible",
+      "label": "conversarCompatible()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L147",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_conversargemini",
+      "label": "conversarGemini()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L189",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_conversar",
+      "label": "conversar()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L247",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github",
+      "label": "github.ts",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github_errordegithub",
+      "label": "ErrorDeGitHub",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github_base64url",
+      "label": "base64url()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github_jwtdelaapp",
+      "label": "jwtDeLaApp()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github_tokendeinstalacion",
+      "label": "tokenDeInstalacion()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github_repositoriogithub",
+      "label": "RepositorioGitHub",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github_listarrepositorios",
+      "label": "listarRepositorios()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L76",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_github_instalacionconfigurada",
+      "label": "instalacionConfigurada()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L106",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_panel",
+      "label": "panel.ts",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_panel_panelnoautorizado",
+      "label": "PanelNoAutorizado",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_panel_verificarpanel",
+      "label": "verificarPanel()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_panel_panelestaabierto",
+      "label": "panelEstaAbierto()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L36",
       "_origin": "ast"
     },
     {
@@ -20889,6 +21433,140 @@
       "weight": 1.0
     },
     {
+      "source": "herramientas_iniciar_panel",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "re",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "herramientas_iniciar_panel_leer_variables",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "herramientas_iniciar_panel_escribir_env_de_interfaz",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_escribir_env_de_interfaz",
+      "target": "herramientas_iniciar_panel_py_path",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "herramientas_iniciar_panel_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_main",
+      "target": "herramientas_iniciar_panel_leer_variables",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_main",
+      "target": "herramientas_iniciar_panel_escribir_env_de_interfaz",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_rationale_1",
+      "target": "herramientas_iniciar_panel",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_rationale_29",
+      "target": "herramientas_iniciar_panel_leer_variables",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_rationale_62",
+      "target": "herramientas_iniciar_panel_escribir_env_de_interfaz",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
       "source": "herramientas_probar_concurrencia_fase_3",
       "target": "concurrent_futures",
       "relation": "imports_from",
@@ -21943,6 +22621,34 @@
       "weight": 1.0
     },
     {
+      "source": "app_navegacion",
+      "target": "link",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_navegacion",
+      "target": "app_navegacion_pestanas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_navegacion",
+      "target": "app_navegacion_navegacion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
       "source": "sites_preview_skeletonpreview",
       "target": "react_loading_skeleton",
       "relation": "imports_from",
@@ -22152,6 +22858,192 @@
       "weight": 1.0
     },
     {
+      "source": "departamentos_page",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "app_navegacion",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "app_navegacion_navegacion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_repositoriogithub",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_paginadepartamentos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_tarjeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L185",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_etiqueta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_campo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L193",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_pista",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_page",
+      "target": "departamentos_page_mensaje",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/departamentos/page.tsx",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "app_navegacion",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "app_navegacion_navegacion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "dominus_page_turno",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "dominus_page_cerebro",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "dominus_page_paginadominus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "dominus_page_selector",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "dominus_page_boton",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "dominus_page",
+      "target": "dominus_page_aviso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/dominus/page.tsx",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
       "source": "app_layout",
       "target": "next",
       "relation": "imports_from",
@@ -22327,6 +23219,65 @@
       "weight": 1.0
     },
     {
+      "source": "cerebros_route",
+      "target": "servidor_cerebros",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "cerebros_route",
+      "target": "servidor_cerebros_catalogoconestado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "cerebros_route",
+      "target": "servidor_panel",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "cerebros_route",
+      "target": "servidor_panel_panelnoautorizado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "cerebros_route",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "cerebros_route",
+      "target": "cerebros_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
       "source": "delegaciones_route",
       "target": "servidor_supabase",
       "relation": "imports_from",
@@ -22403,6 +23354,269 @@
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/v1/delegaciones/route.ts",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_github",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_github_instalacionconfigurada",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_panel",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_panel_panelnoautorizado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_supabase",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_supabase_errordeentrada",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_supabase_rpc",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "servidor_supabase_texto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "departamentos_route_departamentoconectado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "departamentos_route_consultarvista",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "departamentos_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route",
+      "target": "departamentos_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route_get",
+      "target": "departamentos_route_consultarvista",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_cerebros",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_cerebros_conversar",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_cerebros_errordecerebro",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_cerebros_mensaje",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_cerebros_rol",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_panel",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_panel_panelnoautorizado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "conversar_route_roles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "conversar_route_normalizar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route",
+      "target": "conversar_route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route_post",
+      "target": "conversar_route_normalizar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -22677,6 +23891,75 @@
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route",
+      "target": "servidor_github",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route",
+      "target": "servidor_github_errordegithub",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route",
+      "target": "servidor_github_listarrepositorios",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route",
+      "target": "servidor_panel",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route",
+      "target": "servidor_panel_panelnoautorizado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route",
+      "target": "repositorios_github_route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -23500,6 +24783,381 @@
       "confidence": "EXTRACTED",
       "source_file": "interfaz/examples/d1/db/schema.ts",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "server_only",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_rol",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_mensaje",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_cerebro",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_catalogo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_preferencia",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_errordecerebro",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_clave",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_estadisponible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_cerebrosdisponibles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_catalogoconestado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_elegir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_roles_api",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_conversarcompatible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L147",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_conversargemini",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_conversar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L247",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_estadisponible",
+      "target": "servidor_cerebros_clave",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_elegir",
+      "target": "servidor_cerebros_estadisponible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversarcompatible",
+      "target": "servidor_cerebros_clave",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversargemini",
+      "target": "servidor_cerebros_clave",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversar",
+      "target": "servidor_cerebros_elegir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversar",
+      "target": "servidor_cerebros_estadisponible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversar",
+      "target": "servidor_cerebros_conversargemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L269",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversar",
+      "target": "servidor_cerebros_conversarcompatible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L270",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "server_only",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "servidor_github_errordegithub",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "servidor_github_base64url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "servidor_github_jwtdelaapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "servidor_github_tokendeinstalacion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "servidor_github_repositoriogithub",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "servidor_github_listarrepositorios",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github",
+      "target": "servidor_github_instalacionconfigurada",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github_jwtdelaapp",
+      "target": "servidor_github_base64url",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github_tokendeinstalacion",
+      "target": "servidor_github_jwtdelaapp",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_github_listarrepositorios",
+      "target": "servidor_github_tokendeinstalacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/github.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_panel",
+      "target": "server_only",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_panel",
+      "target": "servidor_panel_panelnoautorizado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_panel",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_panel",
+      "target": "servidor_panel_panelestaabierto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/panel.ts",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -41285,6 +42943,28 @@
       "weight": 0.8
     },
     {
+      "source": "cerebros_route_get",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "cerebros_route_get",
+      "target": "servidor_cerebros_catalogoconestado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/cerebros/route.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
       "source": "delegaciones_route_post",
       "target": "servidor_supabase_autenticar",
       "relation": "calls",
@@ -41326,6 +43006,94 @@
       "confidence_score": 1.0,
       "source_file": "interfaz/app/v1/delegaciones/route.ts",
       "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route_get",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route_get",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route_post",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route_post",
+      "target": "servidor_supabase_texto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route_post",
+      "target": "servidor_github_instalacionconfigurada",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "departamentos_route_post",
+      "target": "servidor_supabase_respuestaerror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/departamentos/route.ts",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route_post",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "conversar_route_post",
+      "target": "servidor_cerebros_conversar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/dominus/conversar/route.ts",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -41458,6 +43226,28 @@
       "confidence_score": 1.0,
       "source_file": "interfaz/app/v1/objetivos/crear/route.ts",
       "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route_get",
+      "target": "servidor_panel_verificarpanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "repositorios_github_route_get",
+      "target": "servidor_github_listarrepositorios",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/repositorios-github/route.ts",
+      "source_location": "L7",
       "weight": 1.0
     },
     {

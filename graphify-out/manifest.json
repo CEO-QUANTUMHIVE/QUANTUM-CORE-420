@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786467104.240919,
+    "mtime": 1786474940.5638707,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -732,6 +732,86 @@
   "pruebas/test_enrutador_proveedores.py": {
     "mtime": 1786473099.1209836,
     "ast_hash": "8a71d6555977c8f44a212c893bf3cff5",
+    "semantic_hash": ""
+  },
+  ".claude/launch.json": {
+    "mtime": 1786474036.0538344,
+    "ast_hash": "eb17f45f24605209b33491ea1a710957",
+    "semantic_hash": ""
+  },
+  "herramientas/iniciar_panel.py": {
+    "mtime": 1786474225.6101625,
+    "ast_hash": "233663d89cb3c57e859689c9425230a6",
+    "semantic_hash": ""
+  },
+  "interfaz/app/Navegacion.tsx": {
+    "mtime": 1786473940.242357,
+    "ast_hash": "a4ec19ac80bee4de659f47b1a52d9413",
+    "semantic_hash": ""
+  },
+  "interfaz/app/departamentos/page.tsx": {
+    "mtime": 1786473780.6997714,
+    "ast_hash": "01ec35a88c5d1a2f01d259e5c5ac53c6",
+    "semantic_hash": ""
+  },
+  "interfaz/app/dominus/page.tsx": {
+    "mtime": 1786473730.976374,
+    "ast_hash": "d9c138f021e5e92fe77dabf852d57dbd",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/cerebros/route.ts": {
+    "mtime": 1786473278.5158806,
+    "ast_hash": "c741f412d71c4d9e84f769b204db4612",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/departamentos/route.ts": {
+    "mtime": 1786474879.9213743,
+    "ast_hash": "3ca828422bb07c6ab076e66e2ea4bfb6",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/dominus/conversar/route.ts": {
+    "mtime": 1786473304.4102721,
+    "ast_hash": "02806c096931f080c4e5346653df5c6b",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/repositorios-github/route.ts": {
+    "mtime": 1786473667.9966083,
+    "ast_hash": "fc13d318b426612bf99fed19b0ce8195",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/cerebros.ts": {
+    "mtime": 1786473252.8537295,
+    "ast_hash": "e1c3982a3866d8659897c6e860c671d5",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/github.ts": {
+    "mtime": 1786474663.3254642,
+    "ast_hash": "7929ff90c9b3fa06668416f5bffc6c26",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/panel.ts": {
+    "mtime": 1786473274.4303038,
+    "ast_hash": "61adc9f5477d5be56919ffe0ebd4ae13",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260811120000_fase_5a_alta_de_departamentos.sql": {
+    "mtime": 1786473356.4848547,
+    "ast_hash": "d5835dbfa20e232a21c9401563bcf235",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260811140000_fase_5a_puentes_publicos.sql": {
+    "mtime": 1786474847.8715565,
+    "ast_hash": "750b7125188dfc535e0ab20784acd453",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260811120000_fase_5a_alta_de_departamentos_down.sql": {
+    "mtime": 1786473368.241242,
+    "ast_hash": "53b9ce73155c0acf1305656240b744d7",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260811140000_fase_5a_puentes_publicos_down.sql": {
+    "mtime": 1786474861.5775907,
+    "ast_hash": "4de4e585a9959e30841e29a4657f7b81",
     "semantic_hash": ""
   }
 }
