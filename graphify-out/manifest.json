@@ -633,5 +633,20 @@
     "mtime": 1786426126.6872294,
     "ast_hash": "321478fdcb7a3a830e2a7b438634f3d5",
     "semantic_hash": ""
+  },
+  "herramientas/validar_github_app.py": {
+    "mtime": 1786428436.3700068,
+    "ast_hash": "1fd7dd6c5eece6a1fd253db49b2bbc02",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_departamento.py": {
+    "mtime": 1786466431.961362,
+    "ast_hash": "ce3b8f401febfb6e52487e925d71b104",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_departamento.py": {
+    "mtime": 1786466399.1753862,
+    "ast_hash": "00cc0d5ceee7ca157463ad0a80c0bca4",
+    "semantic_hash": ""
   }
 }

@@ -1233,6 +1233,78 @@
       "_origin": "ast"
     },
     {
+      "id": "herramientas_validar_github_app",
+      "label": "validar_github_app.py",
+      "file_type": "code",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_cargar_variables",
+      "label": "cargar_variables()",
+      "file_type": "code",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L30",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_normalizar_pem",
+      "label": "normalizar_pem()",
+      "file_type": "code",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L66",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_informar_permisos",
+      "label": "informar_permisos()",
+      "file_type": "code",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L90",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_rationale_1",
+      "label": "Verifica que la GitHub App esté configurada y pueda emitir tokens.  Lee .env.loc",
+      "file_type": "rationale",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_rationale_31",
+      "label": "Lee .env.local admitiendo valores de una línea y bloques PEM multilínea.",
+      "file_type": "rationale",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_rationale_67",
+      "label": "Convierte una clave con \\\\n escapados en un PEM real.",
+      "file_type": "rationale",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L67",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_validar_github_app_rationale_74",
+      "label": "Consulta los datos públicos de la instalación con el JWT de la App.",
+      "file_type": "rationale",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
       "id": "sites_preview_skeletonpreview",
       "label": "SkeletonPreview.tsx",
       "file_type": "code",
@@ -3193,6 +3265,94 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_adaptador_departamento",
+      "label": "adaptador_departamento.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "label": "AdaptadorDeDepartamento",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_adaptadordedepartamento_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_adaptador_departamento_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_adaptadordedepartamento_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_adaptadordedepartamento_accionar",
+      "label": ".accionar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_rationale_1",
+      "label": "Contrato de integración con un departamento federado.  Un `AdaptadorDeDepartamen",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_rationale_25",
+      "label": "Contrato operativo para describir, consultar o accionar un departamento.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_rationale_28",
+      "label": "Devuelve la identidad y las capacidades declaradas del departamento.          Re",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_rationale_37",
+      "label": "Lee un recurso del departamento sin modificar su estado.          Args:",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L37",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_departamento_rationale_49",
+      "label": "Solicita una acción al departamento.          Args:             accion: acción d",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L49",
+      "_origin": "ast"
+    },
+    {
       "id": "orquestacion_procesador_de_fondo",
       "label": "procesador_de_fondo.py",
       "file_type": "code",
@@ -3526,6 +3686,158 @@
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
       "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento",
+      "label": "test_adaptador_departamento.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "label": "AdaptadorFalso",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorfalso_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorfalso_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorfalso_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorfalso_accionar",
+      "label": ".accionar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorincompleto",
+      "label": "AdaptadorIncompleto",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorincompleto_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_adaptadorincompleto_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_test_el_falso_cumple_el_protocolo",
+      "label": "test_el_falso_cumple_el_protocolo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L51",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_test_un_adaptador_sin_accionar_no_cumple_el_protocolo",
+      "label": "test_un_adaptador_sin_accionar_no_cumple_el_protocolo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L55",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_test_describir_declara_departamento_y_capacidades",
+      "label": "test_describir_declara_departamento_y_capacidades()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_test_consultar_no_modifica_estado",
+      "label": "test_consultar_no_modifica_estado()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L66",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_test_accionar_recibe_un_registro_de_control_estructurado",
+      "label": "test_accionar_recibe_un_registro_de_control_estructurado()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L72",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_test_el_protocolo_no_se_puede_instanciar",
+      "label": "test_el_protocolo_no_se_puede_instanciar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L82",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_rationale_1",
+      "label": "Pruebas del protocolo AdaptadorDeDepartamento.  El adaptador traduce el protocol",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_rationale_18",
+      "label": "Implementación mínima del protocolo, con registro de llamadas.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_departamento_rationale_42",
+      "label": "Le falta `accionar`: no debe cumplir el protocolo.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L42",
       "_origin": "ast"
     },
     {
@@ -19036,6 +19348,178 @@
       "weight": 1.0
     },
     {
+      "source": "herramientas_validar_github_app",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "re",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "urllib_error",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "urllib_request",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "herramientas_validar_github_app_cargar_variables",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "herramientas_validar_github_app_normalizar_pem",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "herramientas_validar_github_app_informar_permisos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app",
+      "target": "herramientas_validar_github_app_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app_main",
+      "target": "herramientas_validar_github_app_cargar_variables",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app_main",
+      "target": "herramientas_validar_github_app_normalizar_pem",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app_main",
+      "target": "herramientas_validar_github_app_informar_permisos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app_rationale_1",
+      "target": "herramientas_validar_github_app",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app_rationale_31",
+      "target": "herramientas_validar_github_app_cargar_variables",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app_rationale_67",
+      "target": "herramientas_validar_github_app_normalizar_pem",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_validar_github_app_rationale_74",
+      "target": "herramientas_validar_github_app_informar_permisos",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/validar_github_app.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
       "source": "sites_preview_skeletonpreview",
       "target": "react_loading_skeleton",
       "relation": "imports_from",
@@ -23140,6 +23624,136 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_adaptador_departamento",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "target": "protocol",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_adaptadordedepartamento_describir",
+      "target": "nucleo_orquestacion_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_adaptadordedepartamento_consultar",
+      "target": "nucleo_orquestacion_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento_accionar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_adaptadordedepartamento_accionar",
+      "target": "nucleo_orquestacion_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_rationale_1",
+      "target": "orquestacion_adaptador_departamento",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_rationale_25",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_rationale_28",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento_describir",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_rationale_37",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento_consultar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_departamento_rationale_49",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento_accionar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_departamento.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
       "source": "orquestacion_procesador_de_fondo",
       "target": "typing",
       "relation": "imports_from",
@@ -24041,6 +24655,319 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "nucleo_orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso_describir",
+      "target": "pruebas_test_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso_consultar",
+      "target": "pruebas_test_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso_accionar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso_accionar",
+      "target": "pruebas_test_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_adaptadorincompleto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorincompleto",
+      "target": "pruebas_test_adaptador_departamento_adaptadorincompleto_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorincompleto_describir",
+      "target": "pruebas_test_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorincompleto",
+      "target": "pruebas_test_adaptador_departamento_adaptadorincompleto_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorincompleto_consultar",
+      "target": "pruebas_test_adaptador_departamento_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_test_el_falso_cumple_el_protocolo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_test_un_adaptador_sin_accionar_no_cumple_el_protocolo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_test_describir_declara_departamento_y_capacidades",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_test_consultar_no_modifica_estado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_test_accionar_recibe_un_registro_de_control_estructurado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "pruebas_test_adaptador_departamento_test_el_protocolo_no_se_puede_instanciar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_el_falso_cumple_el_protocolo",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_un_adaptador_sin_accionar_no_cumple_el_protocolo",
+      "target": "pruebas_test_adaptador_departamento_adaptadorincompleto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_describir_declara_departamento_y_capacidades",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_describir_declara_departamento_y_capacidades",
+      "target": "pruebas_test_adaptador_departamento_adaptadorincompleto_describir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_consultar_no_modifica_estado",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_consultar_no_modifica_estado",
+      "target": "pruebas_test_adaptador_departamento_adaptadorincompleto_consultar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_accionar_recibe_un_registro_de_control_estructurado",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_accionar_recibe_un_registro_de_control_estructurado",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso_accionar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_rationale_1",
+      "target": "pruebas_test_adaptador_departamento",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_rationale_18",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_rationale_42",
+      "target": "pruebas_test_adaptador_departamento_adaptadorincompleto",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
@@ -29002,6 +29929,16 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_adaptador_departamento",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_constructor_de_contexto",
       "target": "memoria_constructor_de_contexto_autoridadcontexto",
       "relation": "imports",
@@ -29279,6 +30216,16 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/validar_fase_5a_promocion_remota.py",
       "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_test_el_protocolo_no_se_puede_instanciar",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L84",
       "weight": 1.0
     },
     {
@@ -29739,6 +30686,33 @@
       "confidence": "INFERRED",
       "source_file": "nucleo/nodo_quantum/nodo.py",
       "source_location": "L12",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L14",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_py_any",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L14",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_adaptador_departamento_adaptadorincompleto",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_adaptador_departamento.py",
+      "source_location": "L14",
       "weight": 0.8
     },
     {
