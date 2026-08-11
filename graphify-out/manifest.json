@@ -610,8 +610,28 @@
     "semantic_hash": ""
   },
   "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md": {
-    "mtime": 1786378669.5033624,
-    "ast_hash": "5e3873ed932bd47f08b19519994a6c5b",
+    "mtime": 1786425876.5349827,
+    "ast_hash": "d42787e39101428aa13b2fae38d28ec0",
+    "semantic_hash": ""
+  },
+  "herramientas/aplicar_migracion_fase_5a_promocion.py": {
+    "mtime": 1786426143.774362,
+    "ast_hash": "c2ff5ba406c920ff2f9399efaa6e4b3f",
+    "semantic_hash": ""
+  },
+  "herramientas/validar_fase_5a_promocion_remota.py": {
+    "mtime": 1786426286.171832,
+    "ast_hash": "15f9c6fcfe33163827bc2837fa1d84a2",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260811090000_fase_5a_promocion_y_registro.sql": {
+    "mtime": 1786426117.1519725,
+    "ast_hash": "071b4075c56a173a5a5e8d58c1d05eb0",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260811090000_fase_5a_promocion_y_registro_down.sql": {
+    "mtime": 1786426126.6872294,
+    "ast_hash": "321478fdcb7a3a830e2a7b438634f3d5",
     "semantic_hash": ""
   }
 }
