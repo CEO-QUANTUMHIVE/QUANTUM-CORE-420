@@ -3353,6 +3353,86 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_adaptador_opencode",
+      "label": "adaptador_opencode.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_errordeconexion",
+      "label": "ErrorDeConexion",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "label": "AdaptadorOpenCode",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L29",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_adaptadoropencode_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_adaptador_opencode_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_adaptadoropencode_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_adaptadoropencode_accionar",
+      "label": ".accionar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_adaptadoropencode_pedir",
+      "label": "._pedir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L63",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_rationale_1",
+      "label": "Adaptador del CEO departamental basado en OpenCode.  OpenCode expone una API HTT",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_rationale_25",
+      "label": "El departamento no respondió o devolvió un error de transporte.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
       "id": "orquestacion_procesador_de_fondo",
       "label": "procesador_de_fondo.py",
       "file_type": "code",
@@ -4062,6 +4142,118 @@
       "file_type": "rationale",
       "source_file": "pruebas/test_adaptador_departamento.py",
       "source_location": "L42",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode",
+      "label": "test_adaptador_opencode.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_adaptador",
+      "label": "adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_respuesta",
+      "label": "respuesta()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_cumple_el_protocolo",
+      "label": "test_cumple_el_protocolo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L35",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_describir_consulta_el_departamento",
+      "label": "test_describir_consulta_el_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_consultar_envia_recurso_y_parametros",
+      "label": "test_consultar_envia_recurso_y_parametros()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_accionar_envia_el_control_bajo_su_propia_clave",
+      "label": "test_accionar_envia_el_control_bajo_su_propia_clave()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L56",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_el_endpoint_no_duplica_barras",
+      "label": "test_el_endpoint_no_duplica_barras()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L66",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_lleva_el_token_en_la_cabecera_y_no_en_la_url",
+      "label": "test_lleva_el_token_en_la_cabecera_y_no_en_la_url()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L72",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_error_http_se_convierte_en_error_de_conexion",
+      "label": "test_error_http_se_convierte_en_error_de_conexion()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L80",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_error_de_red_se_convierte_en_error_de_conexion",
+      "label": "test_error_de_red_se_convierte_en_error_de_conexion()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L88",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_el_contenido_no_confiable_se_transporta_sin_ejecutarse",
+      "label": "test_el_contenido_no_confiable_se_transporta_sin_ejecutarse()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L94",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_test_el_token_no_aparece_al_representar_el_adaptador",
+      "label": "test_el_token_no_aparece_al_representar_el_adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L105",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_opencode_rationale_1",
+      "label": "Pruebas del AdaptadorOpenCode.  Se parchea `urllib.request.urlopen` y no los mét",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L1",
       "_origin": "ast"
     },
     {
@@ -24162,6 +24354,217 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_adaptador_opencode",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode",
+      "target": "urllib_error",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode",
+      "target": "urllib_request",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_errordeconexion",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_describir",
+      "target": "nucleo_orquestacion_adaptador_opencode_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_consultar",
+      "target": "nucleo_orquestacion_adaptador_opencode_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode_accionar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_accionar",
+      "target": "nucleo_orquestacion_adaptador_opencode_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode_pedir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_pedir",
+      "target": "nucleo_orquestacion_adaptador_opencode_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_describir",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode_pedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_consultar",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode_pedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_accionar",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode_pedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_adaptadoropencode_pedir",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_rationale_1",
+      "target": "orquestacion_adaptador_opencode",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_rationale_25",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
       "source": "orquestacion_procesador_de_fondo",
       "target": "typing",
       "relation": "imports_from",
@@ -25897,6 +26300,343 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_adaptador_departamento.py",
       "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "urllib_error",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "nucleo_orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "nucleo_orquestacion_adaptador_opencode",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_respuesta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_cumple_el_protocolo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_describir_consulta_el_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_consultar_envia_recurso_y_parametros",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_accionar_envia_el_control_bajo_su_propia_clave",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_el_endpoint_no_duplica_barras",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_lleva_el_token_en_la_cabecera_y_no_en_la_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_error_http_se_convierte_en_error_de_conexion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_error_de_red_se_convierte_en_error_de_conexion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_el_contenido_no_confiable_se_transporta_sin_ejecutarse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "pruebas_test_adaptador_opencode_test_el_token_no_aparece_al_representar_el_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_cumple_el_protocolo",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_describir_consulta_el_departamento",
+      "target": "pruebas_test_adaptador_opencode_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_describir_consulta_el_departamento",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_consultar_envia_recurso_y_parametros",
+      "target": "pruebas_test_adaptador_opencode_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_consultar_envia_recurso_y_parametros",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_accionar_envia_el_control_bajo_su_propia_clave",
+      "target": "pruebas_test_adaptador_opencode_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_accionar_envia_el_control_bajo_su_propia_clave",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_el_endpoint_no_duplica_barras",
+      "target": "pruebas_test_adaptador_opencode_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_el_endpoint_no_duplica_barras",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_lleva_el_token_en_la_cabecera_y_no_en_la_url",
+      "target": "pruebas_test_adaptador_opencode_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_lleva_el_token_en_la_cabecera_y_no_en_la_url",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_error_http_se_convierte_en_error_de_conexion",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_error_de_red_se_convierte_en_error_de_conexion",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_el_contenido_no_confiable_se_transporta_sin_ejecutarse",
+      "target": "pruebas_test_adaptador_opencode_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_el_contenido_no_confiable_se_transporta_sin_ejecutarse",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_test_el_token_no_aparece_al_representar_el_adaptador",
+      "target": "pruebas_test_adaptador_opencode_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_rationale_1",
+      "target": "pruebas_test_adaptador_opencode",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -31336,6 +32076,36 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_constructor_de_contexto",
       "target": "memoria_constructor_de_contexto_autoridadcontexto",
       "relation": "imports",
@@ -31683,6 +32453,16 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_adaptador_departamento.py",
       "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_opencode_adaptador",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_opencode.py",
+      "source_location": "L20",
       "weight": 1.0
     },
     {

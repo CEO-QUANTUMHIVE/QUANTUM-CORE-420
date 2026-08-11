@@ -658,5 +658,15 @@
     "mtime": 1786466510.1943567,
     "ast_hash": "ad98b1906f078200cf24147175ae6d01",
     "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_opencode.py": {
+    "mtime": 1786466687.6807497,
+    "ast_hash": "1b5fd7a24e8ac3adfb80ab886692e1f8",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_opencode.py": {
+    "mtime": 1786466668.0191066,
+    "ast_hash": "afb4996b6d3c16a8f689fbc43d79a33e",
+    "semantic_hash": ""
   }
 }
