@@ -4209,6 +4209,486 @@
       "_origin": "ast"
     },
     {
+      "id": "proveedores_init",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_init_rationale_1",
+      "label": "Enrutamiento de proveedores y modelos de IA.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_compatible_openai",
+      "label": "adaptador_compatible_openai.py",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "label": "AdaptadorCompatibleOpenAI",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_conversar",
+      "label": ".conversar()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_proveedores_adaptador_compatible_openai_py_mensaje",
+      "label": "Mensaje",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_proveedores_adaptador_compatible_openai_py_respuesta",
+      "label": "Respuesta",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_interpretar",
+      "label": "._interpretar()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L85",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_compatible_openai_rationale_1",
+      "label": "Adaptador para cualquier proveedor con API compatible con OpenAI.  Cubre con un",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_compatible_openai_rationale_27",
+      "label": "Habla el dialecto `/chat/completions` de OpenAI.      Args:         nombre: iden",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_gemini",
+      "label": "adaptador_gemini.py",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_gemini_adaptadorgemini",
+      "label": "AdaptadorGemini",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
+      "label": ".conversar()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_proveedores_adaptador_gemini_py_mensaje",
+      "label": "Mensaje",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_proveedores_adaptador_gemini_py_respuesta",
+      "label": "Respuesta",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_gemini_adaptadorgemini_interpretar",
+      "label": "._interpretar()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_gemini_rationale_1",
+      "label": "Adaptador de Google Gemini.  Gemini no usa el dialecto de OpenAI: los turnos van",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor",
+      "label": "adaptador_proveedor.py",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_mensaje",
+      "label": "Mensaje",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_mensaje_post_init",
+      "label": ".__post_init__()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_respuesta",
+      "label": "Respuesta",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_errordeproveedor",
+      "label": "ErrorDeProveedor",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "label": "AdaptadorDeProveedor",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_adaptadordeproveedor_conversar",
+      "label": ".conversar()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L49",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_rationale_1",
+      "label": "Contrato común de un proveedor de modelos.  El orquestador pide una capacidad —c",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_rationale_17",
+      "label": "Un turno de conversación.      `rol` es 'sistema', 'usuario' o 'asistente'. Se u",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_rationale_42",
+      "label": "El proveedor falló o no está disponible.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L42",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_rationale_47",
+      "label": "Traduce el contrato común al de un proveedor concreto.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_proveedor_rationale_56",
+      "label": "Devuelve la respuesta del modelo a una conversación.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L56",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador",
+      "label": "enrutador.py",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_ningunproveedordisponible",
+      "label": "NingunProveedorDisponible",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_eleccion",
+      "label": "Eleccion",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_resultadodeenrutamiento",
+      "label": "ResultadoDeEnrutamiento",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_enrutadordeproveedores",
+      "label": "EnrutadorDeProveedores",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_enrutadordeproveedores_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "registrodeproveedores",
+      "label": "RegistroDeProveedores",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "label": ".elegir()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_enrutadordeproveedores_modelo_por_defecto",
+      "label": "._modelo_por_defecto()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L70",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "label": ".conversar()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L82",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_proveedores_enrutador_py_mensaje",
+      "label": "Mensaje",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L82",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_rationale_1",
+      "label": "Selección de proveedor y modelo para una conversación.  Sergio elige el cerebro;",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_rationale_22",
+      "label": "Ningún proveedor tiene credencial o todos fallaron.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_enrutador_rationale_51",
+      "label": "Resuelve qué cerebro se usa, con o sin elección explícita.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L51",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro",
+      "label": "registro.py",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_proveedornoregistrado",
+      "label": "ProveedorNoRegistrado",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_proveedordeclarado",
+      "label": "ProveedorDeclarado",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores",
+      "label": "RegistroDeProveedores",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L113",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L116",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_declarar_personalizado",
+      "label": ".declarar_personalizado()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L122",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_todos",
+      "label": "._todos()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L130",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_esta_disponible",
+      "label": ".esta_disponible()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L133",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_listar_disponibles",
+      "label": ".listar_disponibles()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L143",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_listar_todos",
+      "label": ".listar_todos()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L146",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_obtener",
+      "label": ".obtener()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L152",
+      "_origin": "ast"
+    },
+    {
+      "id": "adaptadordeproveedor",
+      "label": "AdaptadorDeProveedor",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L152",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_rationale_1",
+      "label": "Registro de proveedores de modelos disponibles.  Un proveedor queda disponible c",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_rationale_24",
+      "label": "El proveedor no existe o no tiene credencial configurada.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_rationale_114",
+      "label": "Descubre qué proveedores tienen credencial y arma su adaptador.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L114",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_rationale_123",
+      "label": "Agrega un proveedor que no está en el catálogo.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L123",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_rationale_147",
+      "label": "Todos los del catálogo, disponibles o no, para mostrar qué falta.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L147",
+      "_origin": "ast"
+    },
+    {
       "id": "pruebas_test_adaptador_departamento",
       "label": "test_adaptador_departamento.py",
       "file_type": "code",
@@ -5062,6 +5542,246 @@
       "file_type": "code",
       "source_file": "pruebas/test_embedding_local.py",
       "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores",
+      "label": "test_enrutador_proveedores.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_respuesta_openai",
+      "label": "respuesta_openai()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_respuesta_gemini",
+      "label": "respuesta_gemini()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L38",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_un_rol_desconocido_se_rechaza",
+      "label": "test_un_rol_desconocido_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L57",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "label": "adaptador_groq()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L64",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_el_adaptador_compatible_cumple_el_protocolo",
+      "label": "test_el_adaptador_compatible_cumple_el_protocolo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L70",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_traduce_los_roles_al_vocabulario_de_la_api",
+      "label": "test_traduce_los_roles_al_vocabulario_de_la_api()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_devuelve_texto_modelo_y_consumo",
+      "label": "test_devuelve_texto_modelo_y_consumo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L81",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_la_clave_no_aparece_en_la_representacion",
+      "label": "test_la_clave_no_aparece_en_la_representacion()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L89",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_un_error_http_se_convierte_en_error_de_proveedor",
+      "label": "test_un_error_http_se_convierte_en_error_de_proveedor()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L93",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_una_conversacion_vacia_se_rechaza",
+      "label": "test_una_conversacion_vacia_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L102",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_gemini_separa_el_sistema_de_los_turnos",
+      "label": "test_gemini_separa_el_sistema_de_los_turnos()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L109",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_gemini_no_pone_la_clave_en_la_url",
+      "label": "test_gemini_no_pone_la_clave_en_la_url()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L117",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_gemini_informa_cuando_lo_bloquean",
+      "label": "test_gemini_informa_cuando_lo_bloquean()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L125",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_un_proveedor_con_clave_queda_disponible",
+      "label": "test_un_proveedor_con_clave_queda_disponible()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L139",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_un_proveedor_sin_clave_no_esta_disponible",
+      "label": "test_un_proveedor_sin_clave_no_esta_disponible()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L145",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_azure_necesita_ademas_su_endpoint",
+      "label": "test_azure_necesita_ademas_su_endpoint()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L149",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_obtener_un_proveedor_sin_clave_dice_que_falta",
+      "label": "test_obtener_un_proveedor_sin_clave_dice_que_falta()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L157",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_se_puede_declarar_un_proveedor_propio",
+      "label": "test_se_puede_declarar_un_proveedor_propio()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L162",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_el_catalogo_devuelve_un_adaptador_gemini_para_gemini",
+      "label": "test_el_catalogo_devuelve_un_adaptador_gemini_para_gemini()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L173",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_enrutador",
+      "label": "enrutador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L180",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_respeta_el_cerebro_que_eligio_sergio",
+      "label": "test_respeta_el_cerebro_que_eligio_sergio()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L184",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_respeta_tambien_el_modelo_elegido",
+      "label": "test_respeta_tambien_el_modelo_elegido()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L189",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_sin_eleccion_aplica_el_orden_de_preferencia",
+      "label": "test_sin_eleccion_aplica_el_orden_de_preferencia()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L194",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_elegir_un_proveedor_sin_credencial_falla",
+      "label": "test_elegir_un_proveedor_sin_credencial_falla()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L198",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_sin_ningun_proveedor_configurado_avisa",
+      "label": "test_sin_ningun_proveedor_configurado_avisa()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L203",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_conversar_usa_el_proveedor_elegido",
+      "label": "test_conversar_usa_el_proveedor_elegido()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L208",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_si_el_elegido_falla_pasa_a_la_alternativa_y_lo_registra",
+      "label": "test_si_el_elegido_falla_pasa_a_la_alternativa_y_lo_registra()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L216",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_se_puede_prohibir_la_alternativa",
+      "label": "test_se_puede_prohibir_la_alternativa()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L238",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_rationale_1",
+      "label": "Pruebas del router de cerebros de Dominus.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L1",
       "_origin": "ast"
     },
     {
@@ -27770,6 +28490,1075 @@
       "weight": 1.0
     },
     {
+      "source": "proveedores_init",
+      "target": "proveedores_adaptador_compatible_openai",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_adaptador_gemini",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_enrutador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_registro",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init_rationale_1",
+      "target": "proveedores_init",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "urllib_error",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "urllib_request",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "proveedores_adaptador_proveedor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_conversar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_conversar",
+      "target": "nucleo_proveedores_adaptador_compatible_openai_py_mensaje",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_conversar",
+      "target": "nucleo_proveedores_adaptador_compatible_openai_py_respuesta",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_interpretar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_interpretar",
+      "target": "nucleo_proveedores_adaptador_compatible_openai_py_respuesta",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_conversar",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_interpretar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_interpretar",
+      "target": "nucleo_proveedores_adaptador_compatible_openai_py_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_rationale_1",
+      "target": "proveedores_adaptador_compatible_openai",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_rationale_27",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "urllib_error",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "urllib_parse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "urllib_request",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "proveedores_adaptador_proveedor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
+      "target": "nucleo_proveedores_adaptador_gemini_py_mensaje",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
+      "target": "nucleo_proveedores_adaptador_gemini_py_respuesta",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini_interpretar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini_interpretar",
+      "target": "nucleo_proveedores_adaptador_gemini_py_respuesta",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini_interpretar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini_interpretar",
+      "target": "nucleo_proveedores_adaptador_gemini_py_respuesta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_rationale_1",
+      "target": "proveedores_adaptador_gemini",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_mensaje",
+      "target": "proveedores_adaptador_proveedor_mensaje_post_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_errordeproveedor",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "target": "protocol",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor_conversar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_adaptadordeproveedor_conversar",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_adaptadordeproveedor_conversar",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_rationale_1",
+      "target": "proveedores_adaptador_proveedor",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_rationale_17",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_rationale_42",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_rationale_47",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_proveedor_rationale_56",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor_conversar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_proveedor.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_adaptador_proveedor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_registro",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_enrutador_ningunproveedordisponible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_ningunproveedordisponible",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_enrutador_eleccion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_enrutador_resultadodeenrutamiento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_init",
+      "target": "registrodeproveedores",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "target": "proveedores_enrutador_eleccion",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores_modelo_por_defecto",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "target": "nucleo_proveedores_enrutador_py_mensaje",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "target": "proveedores_enrutador_resultadodeenrutamiento",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "target": "proveedores_enrutador_eleccion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "target": "proveedores_enrutador_enrutadordeproveedores_modelo_por_defecto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "target": "proveedores_enrutador_ningunproveedordisponible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "target": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "target": "proveedores_enrutador_eleccion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "target": "proveedores_enrutador_enrutadordeproveedores_modelo_por_defecto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "target": "proveedores_enrutador_resultadodeenrutamiento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_conversar",
+      "target": "proveedores_enrutador_ningunproveedordisponible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_rationale_1",
+      "target": "proveedores_enrutador",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_rationale_22",
+      "target": "proveedores_enrutador_ningunproveedordisponible",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_rationale_51",
+      "target": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_compatible_openai",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_gemini",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_proveedor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_proveedornoregistrado",
+      "target": "keyerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_declarar_personalizado",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_declarar_personalizado",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_todos",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_todos",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_esta_disponible",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_listar_disponibles",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_listar_disponibles",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_listar_todos",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_listar_todos",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_obtener",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_obtener",
+      "target": "adaptadordeproveedor",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_esta_disponible",
+      "target": "proveedores_registro_registrodeproveedores_todos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_listar_disponibles",
+      "target": "proveedores_registro_registrodeproveedores_todos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_listar_disponibles",
+      "target": "proveedores_registro_registrodeproveedores_esta_disponible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_listar_todos",
+      "target": "proveedores_registro_registrodeproveedores_todos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_obtener",
+      "target": "proveedores_registro_registrodeproveedores_todos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_obtener",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_obtener",
+      "target": "proveedores_registro_registrodeproveedores_esta_disponible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_rationale_1",
+      "target": "proveedores_registro",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_rationale_24",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_rationale_114",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_rationale_123",
+      "target": "proveedores_registro_registrodeproveedores_declarar_personalizado",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_rationale_147",
+      "target": "proveedores_registro_registrodeproveedores_listar_todos",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L147",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_adaptador_departamento",
       "target": "typing",
       "relation": "imports_from",
@@ -29910,6 +31699,537 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_embedding_local.py",
       "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "nucleo_proveedores_adaptador_compatible_openai",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "nucleo_proveedores_adaptador_gemini",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "nucleo_proveedores_adaptador_proveedor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "nucleo_proveedores_enrutador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "nucleo_proveedores_registro",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_openai",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_gemini",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_un_rol_desconocido_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_el_adaptador_compatible_cumple_el_protocolo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_traduce_los_roles_al_vocabulario_de_la_api",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_devuelve_texto_modelo_y_consumo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_la_clave_no_aparece_en_la_representacion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_un_error_http_se_convierte_en_error_de_proveedor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_una_conversacion_vacia_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_gemini_separa_el_sistema_de_los_turnos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_gemini_no_pone_la_clave_en_la_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_gemini_informa_cuando_lo_bloquean",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_un_proveedor_con_clave_queda_disponible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_un_proveedor_sin_clave_no_esta_disponible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_azure_necesita_ademas_su_endpoint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_obtener_un_proveedor_sin_clave_dice_que_falta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_se_puede_declarar_un_proveedor_propio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L162",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_el_catalogo_devuelve_un_adaptador_gemini_para_gemini",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L173",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_respeta_el_cerebro_que_eligio_sergio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L184",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_respeta_tambien_el_modelo_elegido",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L189",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_sin_eleccion_aplica_el_orden_de_preferencia",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_elegir_un_proveedor_sin_credencial_falla",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_sin_ningun_proveedor_configurado_avisa",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L203",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_conversar_usa_el_proveedor_elegido",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L208",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_si_el_elegido_falla_pasa_a_la_alternativa_y_lo_registra",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L216",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_se_puede_prohibir_la_alternativa",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L238",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_el_adaptador_compatible_cumple_el_protocolo",
+      "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_traduce_los_roles_al_vocabulario_de_la_api",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_openai",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_traduce_los_roles_al_vocabulario_de_la_api",
+      "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_devuelve_texto_modelo_y_consumo",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_openai",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_devuelve_texto_modelo_y_consumo",
+      "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_la_clave_no_aparece_en_la_representacion",
+      "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_un_error_http_se_convierte_en_error_de_proveedor",
+      "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_una_conversacion_vacia_se_rechaza",
+      "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_gemini_separa_el_sistema_de_los_turnos",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_gemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_gemini_no_pone_la_clave_en_la_url",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_gemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_respeta_el_cerebro_que_eligio_sergio",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L185",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_respeta_tambien_el_modelo_elegido",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_sin_eleccion_aplica_el_orden_de_preferencia",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_elegir_un_proveedor_sin_credencial_falla",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_sin_ningun_proveedor_configurado_avisa",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_conversar_usa_el_proveedor_elegido",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_openai",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L209",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_conversar_usa_el_proveedor_elegido",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_si_el_elegido_falla_pasa_a_la_alternativa_y_lo_registra",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L230",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_se_puede_prohibir_la_alternativa",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_rationale_1",
+      "target": "pruebas_test_enrutador_proveedores",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -34932,6 +37252,46 @@
       "weight": 1.0
     },
     {
+      "source": "proveedores_init",
+      "target": "proveedores_adaptador_compatible_openai",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_adaptador_gemini",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_enrutador",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_registro",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
       "source": "herramientas_aplicar_migracion_fase_4",
       "target": "herramientas_validar_fase_2_remota_cargar_configuracion",
       "relation": "imports",
@@ -35262,6 +37622,216 @@
       "weight": 1.0
     },
     {
+      "source": "proveedores_init",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_enrutador_ningunproveedordisponible",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_init",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/__init__.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_adaptador_departamento",
       "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
       "relation": "imports",
@@ -35439,6 +38009,106 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_embedding_local.py",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_enrutador_ningunproveedordisponible",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -36159,6 +38829,146 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_embedding_local.py",
       "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_un_rol_desconocido_se_rechaza",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_adaptador_groq",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_gemini_separa_el_sistema_de_los_turnos",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_gemini_no_pone_la_clave_en_la_url",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_gemini_informa_cuando_lo_bloquean",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_un_proveedor_con_clave_queda_disponible",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_un_proveedor_sin_clave_no_esta_disponible",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_azure_necesita_ademas_su_endpoint",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L150",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_obtener_un_proveedor_sin_clave_dice_que_falta",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_se_puede_declarar_un_proveedor_propio",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L163",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_se_puede_declarar_un_proveedor_propio",
+      "target": "proveedores_registro_proveedordeclarado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_el_catalogo_devuelve_un_adaptador_gemini_para_gemini",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_enrutador",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L181",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_enrutador",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L181",
       "weight": 1.0
     },
     {
@@ -37068,6 +39878,546 @@
       "confidence": "INFERRED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
       "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_compatible_openai_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_compatible_openai_py_respuesta",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_compatible_openai_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_compatible_openai_py_respuesta",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_compatible_openai_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_compatible_openai_py_respuesta",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_gemini_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_gemini_py_respuesta",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_gemini_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_gemini_py_respuesta",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_gemini_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_adaptador_gemini_py_respuesta",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_ningunproveedordisponible",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_eleccion",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_resultadodeenrutamiento",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "registrodeproveedores",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_enrutador_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_ningunproveedordisponible",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_eleccion",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_resultadodeenrutamiento",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "registrodeproveedores",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_enrutador_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_ningunproveedordisponible",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_eleccion",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_resultadodeenrutamiento",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "registrodeproveedores",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_enrutador_py_mensaje",
+      "target": "proveedores_adaptador_proveedor_respuesta",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L15",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_ningunproveedordisponible",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_eleccion",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_resultadodeenrutamiento",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "registrodeproveedores",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_enrutador_py_mensaje",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_ningunproveedordisponible",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_eleccion",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_resultadodeenrutamiento",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_proveedores_enrutador_py_mensaje",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L16",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_proveedornoregistrado",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_proveedordeclarado",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
+      "source": "adaptadordeproveedor",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_proveedornoregistrado",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_proveedordeclarado",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "adaptadordeproveedor",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L19",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_proveedornoregistrado",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_proveedordeclarado",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "adaptadordeproveedor",
+      "target": "proveedores_adaptador_proveedor_adaptadordeproveedor",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L20",
       "weight": 0.8
     },
     {
@@ -38515,6 +41865,94 @@
       "confidence_score": 1.0,
       "source_file": "interfaz/examples/d1/app/api/notes/route.ts",
       "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_conversar",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai_interpretar",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini_interpretar",
+      "target": "proveedores_adaptador_proveedor_errordeproveedor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_elegir",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_enrutador_enrutadordeproveedores_modelo_por_defecto",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/enrutador.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_obtener",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_obtener",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L174",
       "weight": 1.0
     },
     {

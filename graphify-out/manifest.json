@@ -698,5 +698,40 @@
     "mtime": 1786467349.7237976,
     "ast_hash": "76f4a99d9195106d988649aae7b821de",
     "semantic_hash": ""
+  },
+  "nucleo/proveedores/__init__.py": {
+    "mtime": 1786472933.949833,
+    "ast_hash": "50dee4e4f289188b03c4c54f53d870f0",
+    "semantic_hash": ""
+  },
+  "nucleo/proveedores/adaptador_compatible_openai.py": {
+    "mtime": 1786472962.2124577,
+    "ast_hash": "0ffdf2167443b4b9b8173473bf733d01",
+    "semantic_hash": ""
+  },
+  "nucleo/proveedores/adaptador_gemini.py": {
+    "mtime": 1786472976.1225357,
+    "ast_hash": "e56780a5b2845f127e240672ab433731",
+    "semantic_hash": ""
+  },
+  "nucleo/proveedores/adaptador_proveedor.py": {
+    "mtime": 1786472940.618709,
+    "ast_hash": "5d7457d7addc5c872197bf7279a72eeb",
+    "semantic_hash": ""
+  },
+  "nucleo/proveedores/enrutador.py": {
+    "mtime": 1786473046.403014,
+    "ast_hash": "1676911f011ecc075802d32344c8a18c",
+    "semantic_hash": ""
+  },
+  "nucleo/proveedores/registro.py": {
+    "mtime": 1786473020.3099003,
+    "ast_hash": "0dd64b09b3f79901c9a8dc3a59ce2694",
+    "semantic_hash": ""
+  },
+  "pruebas/test_enrutador_proveedores.py": {
+    "mtime": 1786473099.1209836,
+    "ast_hash": "8a71d6555977c8f44a212c893bf3cff5",
+    "semantic_hash": ""
   }
 }

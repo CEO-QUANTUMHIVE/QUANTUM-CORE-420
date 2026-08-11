@@ -1,0 +1,183 @@
+"""Registro de proveedores de modelos disponibles.
+
+Un proveedor queda disponible con sólo poner su clave en el entorno: el
+catálogo ya conoce la URL base y los modelos habituales de cada uno. No hace
+falta configurar nada más.
+
+Los proveedores que no hablan el dialecto de OpenAI ni el de Gemini —AWS
+Bedrock con SigV4, Oracle OCI con su propia firma— no están acá. Se alcanzan
+a través de OpenRouter o de un proxy compatible, y se declaran como un
+proveedor personalizado.
+"""
+
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass, field
+
+from .adaptador_compatible_openai import AdaptadorCompatibleOpenAI
+from .adaptador_gemini import AdaptadorGemini
+from .adaptador_proveedor import AdaptadorDeProveedor
+
+
+class ProveedorNoRegistrado(KeyError):
+    """El proveedor no existe o no tiene credencial configurada."""
+
+
+@dataclass(frozen=True)
+class ProveedorDeclarado:
+    codigo: str
+    nombre: str
+    dialecto: str          # 'compatible_openai' o 'gemini'
+    url_base: str
+    variable_clave: str
+    modelos: tuple[str, ...]
+    notas: str = ""
+
+
+CATALOGO: tuple[ProveedorDeclarado, ...] = (
+    ProveedorDeclarado(
+        codigo="groq",
+        nombre="Groq",
+        dialecto="compatible_openai",
+        url_base="https://api.groq.com/openai/v1",
+        variable_clave="GROQ_API_KEY",
+        modelos=(
+            "openai/gpt-oss-120b",
+            "openai/gpt-oss-20b",
+            "llama-3.3-70b-versatile",
+            "moonshotai/kimi-k2-instruct",
+        ),
+        notas="El más rápido. Es el que ya usa el Motor de Voz.",
+    ),
+    ProveedorDeclarado(
+        codigo="openai",
+        nombre="OpenAI",
+        dialecto="compatible_openai",
+        url_base="https://api.openai.com/v1",
+        variable_clave="OPENAI_API_KEY",
+        modelos=("gpt-5", "gpt-5-mini", "gpt-4.1", "o4-mini"),
+    ),
+    ProveedorDeclarado(
+        codigo="openrouter",
+        nombre="OpenRouter",
+        dialecto="compatible_openai",
+        url_base="https://openrouter.ai/api/v1",
+        variable_clave="OPENROUTER_API_KEY",
+        modelos=(
+            "anthropic/claude-sonnet-4.5",
+            "google/gemini-2.5-pro",
+            "openai/gpt-5",
+            "meta-llama/llama-3.3-70b-instruct",
+        ),
+        notas="Puerta única a cientos de modelos, incluidos los de AWS y Oracle.",
+    ),
+    ProveedorDeclarado(
+        codigo="gemini",
+        nombre="Google Gemini",
+        dialecto="gemini",
+        url_base="https://generativelanguage.googleapis.com/v1beta",
+        variable_clave="GOOGLE_API_KEY",
+        modelos=("gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.0-flash"),
+    ),
+    ProveedorDeclarado(
+        codigo="alibaba",
+        nombre="Alibaba DashScope",
+        dialecto="compatible_openai",
+        url_base="https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+        variable_clave="DASHSCOPE_API_KEY",
+        modelos=("qwen-max", "qwen-plus", "qwen-turbo"),
+    ),
+    ProveedorDeclarado(
+        codigo="deepseek",
+        nombre="DeepSeek",
+        dialecto="compatible_openai",
+        url_base="https://api.deepseek.com/v1",
+        variable_clave="DEEPSEEK_API_KEY",
+        modelos=("deepseek-chat", "deepseek-reasoner"),
+    ),
+    ProveedorDeclarado(
+        codigo="azure",
+        nombre="Azure OpenAI",
+        dialecto="compatible_openai",
+        url_base="",  # sale de AZURE_OPENAI_ENDPOINT
+        variable_clave="AZURE_OPENAI_API_KEY",
+        modelos=(),   # el modelo es el nombre del despliegue
+        notas="Requiere AZURE_OPENAI_ENDPOINT. El modelo es el nombre del despliegue.",
+    ),
+)
+
+POR_CODIGO = {p.codigo: p for p in CATALOGO}
+
+
+class RegistroDeProveedores:
+    """Descubre qué proveedores tienen credencial y arma su adaptador."""
+
+    def __init__(self, entorno: dict[str, str] | None = None) -> None:
+        self._entorno = dict(os.environ) if entorno is None else dict(entorno)
+        self._personalizados: dict[str, ProveedorDeclarado] = {}
+
+    # ── Declaración ───────────────────────────────────────────────────────
+
+    def declarar_personalizado(self, proveedor: ProveedorDeclarado) -> None:
+        """Agrega un proveedor que no está en el catálogo."""
+        if proveedor.dialecto not in {"compatible_openai", "gemini"}:
+            raise ValueError(f"dialecto desconocido: {proveedor.dialecto}")
+        self._personalizados[proveedor.codigo] = proveedor
+
+    # ── Consulta ──────────────────────────────────────────────────────────
+
+    def _todos(self) -> dict[str, ProveedorDeclarado]:
+        return {**POR_CODIGO, **self._personalizados}
+
+    def esta_disponible(self, codigo: str) -> bool:
+        declarado = self._todos().get(codigo)
+        if declarado is None:
+            return False
+        if not (self._entorno.get(declarado.variable_clave) or "").strip():
+            return False
+        if codigo == "azure":
+            return bool((self._entorno.get("AZURE_OPENAI_ENDPOINT") or "").strip())
+        return True
+
+    def listar_disponibles(self) -> list[ProveedorDeclarado]:
+        return [p for p in self._todos().values() if self.esta_disponible(p.codigo)]
+
+    def listar_todos(self) -> list[ProveedorDeclarado]:
+        """Todos los del catálogo, disponibles o no, para mostrar qué falta."""
+        return list(self._todos().values())
+
+    # ── Construcción del adaptador ────────────────────────────────────────
+
+    def obtener(self, codigo: str) -> AdaptadorDeProveedor:
+        declarado = self._todos().get(codigo)
+        if declarado is None:
+            raise ProveedorNoRegistrado(f"proveedor desconocido: {codigo}")
+        if not self.esta_disponible(codigo):
+            raise ProveedorNoRegistrado(
+                f"{codigo} no tiene credencial: falta {declarado.variable_clave}"
+                + (" o AZURE_OPENAI_ENDPOINT" if codigo == "azure" else "")
+            )
+
+        clave = self._entorno[declarado.variable_clave].strip()
+
+        if declarado.dialecto == "gemini":
+            return AdaptadorGemini(
+                nombre=declarado.codigo, clave=clave, url_base=declarado.url_base
+            )
+
+        url_base = declarado.url_base
+        if codigo == "azure":
+            punto = self._entorno["AZURE_OPENAI_ENDPOINT"].strip().rstrip("/")
+            version = self._entorno.get("AZURE_OPENAI_API_VERSION", "2024-10-21")
+            url_base = f"{punto}/openai/deployments"
+            return AdaptadorCompatibleOpenAI(
+                nombre=declarado.codigo,
+                url_base=url_base,
+                clave=clave,
+                cabeceras_extra={"api-key": clave, "x-api-version": version},
+            )
+
+        return AdaptadorCompatibleOpenAI(
+            nombre=declarado.codigo, url_base=url_base, clave=clave
+        )
