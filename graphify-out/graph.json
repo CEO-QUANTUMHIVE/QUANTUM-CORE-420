@@ -3417,6 +3417,214 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_registro_departamentos",
+      "label": "registro_departamentos.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_departamentodesconocido",
+      "label": "DepartamentoDesconocido",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "keyerror",
+      "label": "KeyError",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "label": "DepartamentoNoRegistrado",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_departamentoduplicado",
+      "label": "DepartamentoDuplicado",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L35",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_departamentonodisponible",
+      "label": "DepartamentoNoDisponible",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_repositoriodedepartamentos",
+      "label": "RepositorioDeDepartamentos",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L43",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_repositoriodedepartamentos_listar_departamentos_conectados",
+      "label": ".listar_departamentos_conectados()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_registro_departamentos_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_departamentoregistrado",
+      "label": "DepartamentoRegistrado",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_departamentoregistrado_esta_operativo",
+      "label": ".esta_operativo()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "label": "RegistroDeDepartamentos",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L66",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L67",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos_listar",
+      "label": ".listar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos_obtener",
+      "label": ".obtener()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L76",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos_registrar_adaptador",
+      "label": ".registrar_adaptador()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
+      "id": "adaptadordedepartamento",
+      "label": "AdaptadorDeDepartamento",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos_obtener_adaptador",
+      "label": ".obtener_adaptador()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L94",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos_desregistrar_adaptador",
+      "label": ".desregistrar_adaptador()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L108",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_registrodedepartamentos_construir",
+      "label": "._construir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L114",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_texto_o_nulo",
+      "label": "_texto_o_nulo()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L127",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_rationale_1",
+      "label": "Registro de departamentos, responsables y conexiones.  La fuente de verdad es la",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_rationale_28",
+      "label": "El departamento no existe en el plano de control.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_rationale_32",
+      "label": "El departamento existe pero no tiene un adaptador registrado.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_rationale_36",
+      "label": "Ya hay un adaptador registrado para ese departamento.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_registro_departamentos_rationale_40",
+      "label": "El departamento o su conexión no admiten trabajo en este momento.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
       "id": "orquestacion_repositorio_postgres",
       "label": "repositorio_postgres.py",
       "file_type": "code",
@@ -3457,11 +3665,19 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_repositorio_postgres_repositoriopostgres_todos",
+      "label": "._todos()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
       "id": "orquestacion_repositorio_postgres_repositoriopostgres_crear_trabajo",
       "label": ".crear_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L27",
+      "source_location": "L35",
       "_origin": "ast"
     },
     {
@@ -3469,7 +3685,7 @@
       "label": ".reclamar_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L45",
+      "source_location": "L53",
       "_origin": "ast"
     },
     {
@@ -3477,7 +3693,7 @@
       "label": ".renovar_reserva()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L58",
+      "source_location": "L66",
       "_origin": "ast"
     },
     {
@@ -3485,7 +3701,7 @@
       "label": ".publicar_avance()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L64",
+      "source_location": "L72",
       "_origin": "ast"
     },
     {
@@ -3493,7 +3709,7 @@
       "label": ".completar_trabajo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L70",
+      "source_location": "L78",
       "_origin": "ast"
     },
     {
@@ -3501,7 +3717,7 @@
       "label": "UUID",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L70",
+      "source_location": "L78",
       "_origin": "ast"
     },
     {
@@ -3509,7 +3725,15 @@
       "label": ".procesar_ciclo_fondo()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L79",
+      "source_location": "L87",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_repositorio_postgres_repositoriopostgres_listar_departamentos_conectados",
+      "label": ".listar_departamentos_conectados()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L90",
       "_origin": "ast"
     },
     {
@@ -4998,6 +5222,190 @@
       "file_type": "code",
       "source_file": "pruebas/test_procesador_de_fondo.py",
       "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos",
+      "label": "test_registro_departamentos.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_fila",
+      "label": "fila()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_repositoriofalso",
+      "label": "RepositorioFalso",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L38",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_repositoriofalso_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_repositoriofalso_listar_departamentos_conectados",
+      "label": ".listar_departamentos_conectados()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L43",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_registro",
+      "label": "registro()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_registrar_y_obtener_adaptador",
+      "label": "test_registrar_y_obtener_adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L54",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_obtener_adaptador_no_registrado_lanza",
+      "label": "test_obtener_adaptador_no_registrado_lanza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L61",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_registrar_departamento_inexistente_lanza",
+      "label": "test_registrar_departamento_inexistente_lanza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L67",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_registrar_dos_veces_lanza",
+      "label": "test_registrar_dos_veces_lanza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_registrar_algo_que_no_cumple_el_protocolo_lanza",
+      "label": "test_registrar_algo_que_no_cumple_el_protocolo_lanza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L80",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_desregistrar_libera_el_lugar",
+      "label": "test_desregistrar_libera_el_lugar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L86",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_desregistrar_inexistente_no_lanza",
+      "label": "test_desregistrar_inexistente_no_lanza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L94",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_departamento_que_no_esta_activo_no_entrega_adaptador",
+      "label": "test_departamento_que_no_esta_activo_no_entrega_adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L101",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_conexion_revocada_no_entrega_adaptador",
+      "label": "test_conexion_revocada_no_entrega_adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L110",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_la_revocacion_hace_efecto_sin_volver_a_registrar",
+      "label": "test_la_revocacion_hace_efecto_sin_volver_a_registrar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L119",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_departamento_sin_conexion_no_entrega_adaptador",
+      "label": "test_departamento_sin_conexion_no_entrega_adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L130",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_listar_devuelve_los_departamentos_de_la_base",
+      "label": "test_listar_devuelve_los_departamentos_de_la_base()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L139",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_listar_conserva_responsable_y_conexion",
+      "label": "test_listar_conserva_responsable_y_conexion()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L145",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_obtener_departamento_sin_ceo_conserva_el_resto",
+      "label": "test_obtener_departamento_sin_ceo_conserva_el_resto()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L152",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_test_obtener_departamento_inexistente_lanza",
+      "label": "test_obtener_departamento_inexistente_lanza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L159",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_rationale_1",
+      "label": "Pruebas de RegistroDeDepartamentos.  El registro mantiene departamentos, respons",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_departamentos_rationale_120",
+      "label": "El estado se revalida en cada llamada, no sólo al registrar (§17.6).",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L120",
       "_origin": "ast"
     },
     {
@@ -23867,6 +24275,479 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_registro_departamentos",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentodesconocido",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentodesconocido",
+      "target": "keyerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "target": "keyerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentoduplicado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentoduplicado",
+      "target": "valueerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentonodisponible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentonodisponible",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_repositoriodedepartamentos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_repositoriodedepartamentos",
+      "target": "protocol",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_repositoriodedepartamentos",
+      "target": "orquestacion_registro_departamentos_repositoriodedepartamentos_listar_departamentos_conectados",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_repositoriodedepartamentos_listar_departamentos_conectados",
+      "target": "nucleo_orquestacion_registro_departamentos_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentoregistrado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentoregistrado",
+      "target": "orquestacion_registro_departamentos_departamentoregistrado_esta_operativo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_init",
+      "target": "orquestacion_registro_departamentos_repositoriodedepartamentos",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_listar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_listar",
+      "target": "orquestacion_registro_departamentos_departamentoregistrado",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_obtener",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_obtener",
+      "target": "orquestacion_registro_departamentos_departamentoregistrado",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_registrar_adaptador",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_registrar_adaptador",
+      "target": "adaptadordedepartamento",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_obtener_adaptador",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_obtener_adaptador",
+      "target": "adaptadordedepartamento",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_desregistrar_adaptador",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_construir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_construir",
+      "target": "nucleo_orquestacion_registro_departamentos_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_construir",
+      "target": "orquestacion_registro_departamentos_departamentoregistrado",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_texto_o_nulo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_texto_o_nulo",
+      "target": "nucleo_orquestacion_registro_departamentos_py_any",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_listar",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_construir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_listar",
+      "target": "orquestacion_registro_departamentos_repositoriodedepartamentos_listar_departamentos_conectados",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_obtener",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_listar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_obtener",
+      "target": "orquestacion_registro_departamentos_departamentodesconocido",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_registrar_adaptador",
+      "target": "orquestacion_registro_departamentos_departamentoduplicado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_registrar_adaptador",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_obtener",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_obtener_adaptador",
+      "target": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_obtener_adaptador",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos_obtener",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_obtener_adaptador",
+      "target": "orquestacion_registro_departamentos_departamentonodisponible",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_construir",
+      "target": "orquestacion_registro_departamentos_departamentoregistrado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos_construir",
+      "target": "orquestacion_registro_departamentos_texto_o_nulo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_rationale_1",
+      "target": "orquestacion_registro_departamentos",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_rationale_28",
+      "target": "orquestacion_registro_departamentos_departamentodesconocido",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_rationale_32",
+      "target": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_rationale_36",
+      "target": "orquestacion_registro_departamentos_departamentoduplicado",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_registro_departamentos_rationale_40",
+      "target": "orquestacion_registro_departamentos_departamentonodisponible",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
       "source": "orquestacion_repositorio_postgres",
       "target": "contextlib",
       "relation": "imports_from",
@@ -23965,11 +24846,30 @@
     },
     {
       "source": "orquestacion_repositorio_postgres_repositoriopostgres",
-      "target": "orquestacion_repositorio_postgres_repositoriopostgres_crear_trabajo",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_todos",
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
       "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_todos",
+      "target": "nucleo_orquestacion_repositorio_postgres_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_crear_trabajo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -23979,7 +24879,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L27",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -23989,7 +24889,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L27",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -23998,7 +24898,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L45",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -24008,7 +24908,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L45",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -24018,7 +24918,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L45",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -24027,7 +24927,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L58",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -24037,7 +24937,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L58",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -24046,7 +24946,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L64",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -24056,7 +24956,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L64",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -24065,7 +24965,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L70",
+      "source_location": "L78",
       "weight": 1.0
     },
     {
@@ -24075,7 +24975,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L70",
+      "source_location": "L78",
       "weight": 1.0
     },
     {
@@ -24085,7 +24985,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L70",
+      "source_location": "L78",
       "weight": 1.0
     },
     {
@@ -24094,7 +24994,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L79",
+      "source_location": "L87",
       "weight": 1.0
     },
     {
@@ -24104,7 +25004,26 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L79",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_listar_departamentos_conectados",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_listar_departamentos_conectados",
+      "target": "nucleo_orquestacion_repositorio_postgres_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L90",
       "weight": 1.0
     },
     {
@@ -24114,7 +25033,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L28",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -24124,7 +25043,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L46",
+      "source_location": "L54",
       "weight": 1.0
     },
     {
@@ -24134,7 +25053,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L59",
+      "source_location": "L67",
       "weight": 1.0
     },
     {
@@ -24144,7 +25063,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L65",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -24154,7 +25073,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L71",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -24164,7 +25083,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/repositorio_postgres.py",
-      "source_location": "L80",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_repositorio_postgres_repositoriopostgres_listar_departamentos_conectados",
+      "target": "orquestacion_repositorio_postgres_repositoriopostgres_todos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/repositorio_postgres.py",
+      "source_location": "L91",
       "weight": 1.0
     },
     {
@@ -27263,6 +28192,464 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "nucleo_orquestacion_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso_listar_departamentos_conectados",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_registrar_y_obtener_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_obtener_adaptador_no_registrado_lanza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_registrar_departamento_inexistente_lanza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_registrar_dos_veces_lanza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_registrar_algo_que_no_cumple_el_protocolo_lanza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_desregistrar_libera_el_lugar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_desregistrar_inexistente_no_lanza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_departamento_que_no_esta_activo_no_entrega_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_conexion_revocada_no_entrega_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_la_revocacion_hace_efecto_sin_volver_a_registrar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_departamento_sin_conexion_no_entrega_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_listar_devuelve_los_departamentos_de_la_base",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_listar_conserva_responsable_y_conexion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_obtener_departamento_sin_ceo_conserva_el_resto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_registro_departamentos_test_obtener_departamento_inexistente_lanza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso_init",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_registro",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_registrar_y_obtener_adaptador",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_obtener_adaptador_no_registrado_lanza",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_registrar_departamento_inexistente_lanza",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_registrar_dos_veces_lanza",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_registrar_algo_que_no_cumple_el_protocolo_lanza",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_desregistrar_libera_el_lugar",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_desregistrar_inexistente_no_lanza",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_departamento_que_no_esta_activo_no_entrega_adaptador",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_departamento_que_no_esta_activo_no_entrega_adaptador",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_conexion_revocada_no_entrega_adaptador",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_conexion_revocada_no_entrega_adaptador",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_la_revocacion_hace_efecto_sin_volver_a_registrar",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_la_revocacion_hace_efecto_sin_volver_a_registrar",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_departamento_sin_conexion_no_entrega_adaptador",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_departamento_sin_conexion_no_entrega_adaptador",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_listar_devuelve_los_departamentos_de_la_base",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_listar_devuelve_los_departamentos_de_la_base",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_listar_conserva_responsable_y_conexion",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_obtener_departamento_sin_ceo_conserva_el_resto",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_obtener_departamento_sin_ceo_conserva_el_resto",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_obtener_departamento_inexistente_lanza",
+      "target": "pruebas_test_registro_departamentos_registro",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_rationale_1",
+      "target": "pruebas_test_registro_departamentos",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_rationale_120",
+      "target": "pruebas_test_registro_departamentos_test_la_revocacion_hace_efecto_sin_volver_a_registrar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_retiro_legado",
       "target": "pathlib",
       "relation": "imports_from",
@@ -29929,6 +31316,16 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_registro_departamentos",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_adaptador_departamento",
       "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
       "relation": "imports",
@@ -30116,6 +31513,66 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_procesador_de_fondo.py",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentodesconocido",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentoduplicado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentonodisponible",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -30449,6 +31906,106 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_registro_departamentos_registro",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_registrar_y_obtener_adaptador",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_registrar_departamento_inexistente_lanza",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_registrar_dos_veces_lanza",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_desregistrar_libera_el_lugar",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_conexion_revocada_no_entrega_adaptador",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_conexion_revocada_no_entrega_adaptador",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_la_revocacion_hace_efecto_sin_volver_a_registrar",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_la_revocacion_hace_efecto_sin_volver_a_registrar",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_departamento_sin_conexion_no_entrega_adaptador",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_servicio_orquestador_solicitud_valida",
       "target": "orquestacion_servicio_orquestador_solicituddetrabajo",
       "relation": "calls",
@@ -30686,6 +32243,87 @@
       "confidence": "INFERRED",
       "source_file": "nucleo/nodo_quantum/nodo.py",
       "source_location": "L12",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentodesconocido",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentoduplicado",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentonodisponible",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_registro_departamentos_repositoriodedepartamentos",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "nucleo_orquestacion_registro_departamentos_py_any",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_registro_departamentos_departamentoregistrado",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "adaptadordedepartamento",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "nucleo/orquestacion/registro_departamentos.py",
+      "source_location": "L21",
       "weight": 0.8
     },
     {
@@ -31310,6 +32948,60 @@
       "weight": 0.8
     },
     {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "orquestacion_registro_departamentos_departamentodesconocido",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "orquestacion_registro_departamentos_departamentoduplicado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "orquestacion_registro_departamentos_departamentonodisponible",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "orquestacion_registro_departamentos_departamentonoregistrado",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L11",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_repositoriofalso",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L18",
+      "weight": 0.8
+    },
+    {
       "source": "pruebas_test_servicio_orquestador_repositoriofalso",
       "target": "orquestacion_servicio_orquestador_servicioorquestador",
       "relation": "uses",
@@ -31886,6 +33578,28 @@
       "confidence_score": 1.0,
       "source_file": "pruebas/test_github_app.py",
       "source_location": "L339",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_departamento_que_no_esta_activo_no_entrega_adaptador",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_departamentos_test_departamento_que_no_esta_activo_no_entrega_adaptador",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "pruebas/test_registro_departamentos.py",
+      "source_location": "L104",
       "weight": 1.0
     },
     {

@@ -24,6 +24,14 @@ class RepositorioPostgres:
             conexion.commit()
         return None if fila is None else fila[0]
 
+    def _todos(self, consulta: str, parametros: tuple[Any, ...]) -> list[Any]:
+        with closing(self._abrir_conexion()) as conexion:
+            with conexion.cursor() as cursor:
+                cursor.execute(consulta, parametros)
+                filas = cursor.fetchall()
+            conexion.commit()
+        return [fila[0] for fila in filas]
+
     def crear_trabajo(self, **datos: Any) -> dict[str, Any]:
         fila = self._uno(
             """
@@ -78,3 +86,9 @@ class RepositorioPostgres:
 
     def procesar_ciclo_fondo(self) -> dict[str, Any]:
         return self._uno("select quantumcore.procesar_ciclo_fondo()", ())
+
+    def listar_departamentos_conectados(self) -> list[dict[str, Any]]:
+        return self._todos(
+            "select row_to_json(d) from api_quantumcore.departamentos_conectados d",
+            (),
+        )

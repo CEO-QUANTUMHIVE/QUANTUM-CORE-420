@@ -440,8 +440,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/repositorio_postgres.py": {
-    "mtime": 1786340909.8082366,
-    "ast_hash": "252b5220ac90a7c0c7032feb70fdb4ec",
+    "mtime": 1786466596.911208,
+    "ast_hash": "6b7bbe1e5112ac739a071ae04b7b4994",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/servicio_orquestador.py": {
@@ -647,6 +647,16 @@
   "pruebas/test_adaptador_departamento.py": {
     "mtime": 1786466399.1753862,
     "ast_hash": "00cc0d5ceee7ca157463ad0a80c0bca4",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/registro_departamentos.py": {
+    "mtime": 1786466552.1317556,
+    "ast_hash": "0e619ba38b26960a116664cae2129311",
+    "semantic_hash": ""
+  },
+  "pruebas/test_registro_departamentos.py": {
+    "mtime": 1786466510.1943567,
+    "ast_hash": "ad98b1906f078200cf24147175ae6d01",
     "semantic_hash": ""
   }
 }
