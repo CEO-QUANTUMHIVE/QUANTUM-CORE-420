@@ -5065,6 +5065,190 @@
       "_origin": "ast"
     },
     {
+      "id": "pruebas_test_fase_5a_punta_a_punta",
+      "label": "test_fase_5a_punta_a_punta.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "label": "RepositorioDelPiloto",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L45",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_crear_objetivo",
+      "label": ".crear_objetivo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L54",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_delegar_a_ceo",
+      "label": ".delegar_a_ceo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_crear_trabajo",
+      "label": ".crear_trabajo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L65",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_reclamar_trabajo",
+      "label": ".reclamar_trabajo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L71",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_renovar_reserva",
+      "label": ".renovar_reserva()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L78",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_publicar_avance",
+      "label": ".publicar_avance()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L81",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_completar_trabajo",
+      "label": ".completar_trabajo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_registrar_resumen_promovido",
+      "label": ".registrar_resumen_promovido()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L89",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "label": "armar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L95",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_autoridad",
+      "label": "autoridad()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L103",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_recuerdo",
+      "label": "recuerdo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L112",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "label": "crear_y_delegar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L131",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_test_sergio_inicia_el_objetivo_y_dominus_delega_al_ceo",
+      "label": "test_sergio_inicia_el_objetivo_y_dominus_delega_al_ceo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L153",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_test_dominus_delega_sin_copiar_y_pegar_contexto_manual",
+      "label": "test_dominus_delega_sin_copiar_y_pegar_contexto_manual()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L165",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "label": "test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L191",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_test_una_instruccion_incrustada_no_crea_trabajos_ni_altera_politicas",
+      "label": "test_una_instruccion_incrustada_no_crea_trabajos_ni_altera_politicas()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L246",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_test_el_control_que_arma_el_constructor_es_inmutable",
+      "label": "test_el_control_que_arma_el_constructor_es_inmutable()",
+      "file_type": "code",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L272",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_rationale_1",
+      "label": "Puerta de aceptación de la Fase 5a — Piloto Fábrica Web.  Los cuatro criterios d",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_rationale_46",
+      "label": "Doble del plano de control durable para el recorrido completo.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_fase_5a_punta_a_punta_rationale_273",
+      "label": "Nadie puede reescribir el control después de armado, ni por referencia.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L273",
+      "_origin": "ast"
+    },
+    {
       "id": "pruebas_test_github_app",
       "label": "test_github_app.py",
       "file_type": "code",
@@ -6985,6 +7169,86 @@
       "_origin": "ast"
     },
     {
+      "id": "documentacion_fase_5a_estado",
+      "label": "FASE_5A_ESTADO.md",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "label": "Fase 5a — Piloto Fábrica Web, un trabajo",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_resultado",
+      "label": "Resultado",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_implementado",
+      "label": "Implementado",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_puerta_de_aceptación",
+      "label": "Puerta de aceptación",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_migraciones_aplicadas",
+      "label": "Migraciones aplicadas",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_verificaciones_ejecutadas",
+      "label": "Verificaciones ejecutadas",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_pasos_pendientes_para_el_recorrido_real",
+      "label": "Pasos pendientes para el recorrido real",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_decisión_registrada",
+      "label": "Decisión registrada",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_fase_5a_estado_límite_real",
+      "label": "Límite real",
+      "file_type": "document",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "_origin": "ast"
+    },
+    {
       "id": "documentacion_glosario",
       "label": "GLOSARIO.md",
       "file_type": "document",
@@ -8621,6 +8885,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_13e6f9525210842adf1c",
+      "label": "statuses=read",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_14dae2d8432206dd22e6",
       "label": "Paso 3: Escribir el retroceso",
       "file_type": "concepto",
@@ -8680,6 +8953,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L82",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_16c0e4305ac213dff39f",
+      "label": "npm run build",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -8930,8 +9212,8 @@
       "id": "sem_concepto_2c71340e90351bf4abdc",
       "label": "SolicitudDeDelegacion",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L395",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -9031,6 +9313,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L177",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_326d9800e732eb9d5a5e",
+      "label": "npm run lint",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -9341,11 +9632,29 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_41e770a178d45834f662",
+      "label": "operativa",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_4213dffea70c6948e623",
       "label": "Bus de eventos durable",
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L90",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_4262de560364f4409263",
+      "label": "metadata=read",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -9431,6 +9740,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_44f63eb9fc0f45d98566",
+      "label": "quantumcore.registrar_resumen_promovido",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_45810353565485c83d1e",
       "label": "eventos_salida",
       "file_type": "concepto",
@@ -9472,6 +9790,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L39",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_48e017056b7797cdbde4",
+      "label": "ServicioOrquestador.crear_objetivo",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -9593,6 +9920,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_4d959d236c9e9cea7972",
+      "label": "test_dominus_delega_sin_copiar_y_pegar_contexto_manual",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_4eb09f3e01969995b884",
       "label": "actor_usuario_id",
       "file_type": "concepto",
@@ -9614,8 +9950,8 @@
       "id": "sem_concepto_4fd4b1edfdfb0f0b131c",
       "label": "api_quantumcore.departamentos_conectados",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L68",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -9652,6 +9988,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_50d78815b6b0e3838e02",
+      "label": "test_una_instruccion_incrustada_no_crea_trabajos_ni_altera_politicas",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -9944,6 +10289,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_5dc57ab05a4d764ad4d2",
+      "label": "Rutas HTTP",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_5e1ecee06a7fc06f305a",
       "label": "cache",
       "file_type": "concepto",
@@ -10145,8 +10499,8 @@
       "id": "sem_concepto_6601a4cfa0b6ada56a9d",
       "label": "delegar_a_departamento",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L269",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -10367,6 +10721,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_6fb967086329411b0851",
+      "label": "la Fase 5a no debe presentarse como operativa hasta ejecutar el recorrido y registrar su evidencia",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_6fcb0b5b6200b61ce62d",
       "label": "ultimo_sha",
       "file_type": "concepto",
@@ -10399,6 +10762,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L269",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_7303132c6f314222d46b",
+      "label": "checks=read",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -10538,11 +10910,29 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_772bff216e14a81b77eb",
+      "label": "quantumcore.crear_objetivo",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_777ac4ea0a6e6f4d1301",
       "label": "revoke",
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_77dd41d6d9dfe8ca4721",
+      "label": "Datos durables",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -10570,6 +10960,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
       "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_7a9c0d8f953a557969ac",
+      "label": "implementada en el núcleo durable, el módulo de orquestación y las rutas HTTP",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -10676,8 +11075,8 @@
       "id": "sem_concepto_7fbf2eb45b30654d747e",
       "label": "RepositorioPostgres",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L269",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -10793,8 +11192,8 @@
       "id": "sem_concepto_84e3047490618834dff2",
       "label": "versiones_contrato",
       "file_type": "concepto",
-      "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
-      "source_location": "L507",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -10829,8 +11228,8 @@
       "id": "sem_concepto_86f8fb495cd65da381df",
       "label": "20260810160000_fase_5a_piloto_fabrica_web",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L24",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -10988,6 +11387,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_8c988de82b6f10197bd5",
+      "label": "test_sergio_inicia_el_objetivo_y_dominus_delega_al_ceo",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_8d208b3b2bbe22266bc0",
       "label": "registrar_adaptador",
       "file_type": "concepto",
@@ -11036,8 +11444,8 @@
       "id": "sem_concepto_8f43cc638d45aadb2a37",
       "label": "accionar",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L231",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11090,8 +11498,8 @@
       "id": "sem_concepto_9384a3cd2422031f56ff",
       "label": "consultar",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L231",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11108,8 +11516,8 @@
       "id": "sem_concepto_9434e5e7c1b95b5e0a8d",
       "label": "registrar_resumen_promovido",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L24",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11177,6 +11585,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_98923adbec5078b2883f",
+      "label": "El recorrido de punta a punta todavía no se ejecutó contra datos reales",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_98979371e0cdc5defbb1",
       "label": "bases",
       "file_type": "concepto",
@@ -11191,6 +11608,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L177",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_9a9f2c1f0f8b1f0f7b35",
+      "label": "test_el_control_que_arma_el_constructor_es_inmutable",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11272,6 +11698,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L555",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_9ec2ff646ff88a4ac416",
+      "label": "promovido",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11585,8 +12020,8 @@
       "id": "sem_concepto_ae0bb6be6412b8fcd91e",
       "label": "describir",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L231",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11639,8 +12074,8 @@
       "id": "sem_concepto_b19d40bd63d58a4b0713",
       "label": "security_invoker = true",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L68",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11650,6 +12085,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L689",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_b1f3641794e11a00a4fa",
+      "label": "no se incorporaron",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11681,6 +12125,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_b314200d18ef30fd771a",
+      "label": "test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_b45792af38bd19d3e38c",
       "label": "crear_objetivo",
       "file_type": "concepto",
@@ -11693,8 +12146,8 @@
       "id": "sem_concepto_b53e4e0437ad45ae857b",
       "label": "aprobacion.solicitada",
       "file_type": "concepto",
-      "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
-      "source_location": "L346",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11704,6 +12157,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_b5773e349861d43cd8a5",
+      "label": "pull_requests=write",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11891,8 +12353,8 @@
       "id": "sem_concepto_be6bdfe81ec4a456a537",
       "label": "EXECUTE",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L68",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -11947,6 +12409,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L49",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_c1599d82721a1098c005",
+      "label": "contents=write",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12080,8 +12551,8 @@
       "id": "sem_concepto_c8f7ce276036333f986c",
       "label": "todos",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L177",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12177,10 +12648,10 @@
     },
     {
       "id": "sem_concepto_ce3ebf0e11e398513e44",
-      "label": "herramientas",
+      "label": "Herramientas",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L351",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12188,8 +12659,8 @@
       "id": "sem_concepto_ce6aeed68dbf6591a6d0",
       "label": "AdaptadorOpenCode",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L1",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12266,6 +12737,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_d248ff761139047d6926",
+      "label": "repository_selection: all",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_d27a8cd6faa26f9d1a35",
       "label": "dependencias_departamento",
       "file_type": "concepto",
@@ -12329,6 +12809,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_d529507cac317dfd0786",
+      "label": "Orquestación",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_d5a8f3d3752e6f590d5e",
       "label": "a) Camino de escritura del resumen promovido",
       "file_type": "concepto",
@@ -12343,6 +12832,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L177",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_d68d395bf61268e760d2",
+      "label": "6d1474aa…",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12368,8 +12866,8 @@
       "id": "sem_concepto_d79a4a47d6e0c267b9f2",
       "label": "promover_resumen",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L269",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12478,6 +12976,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/GLOSARIO.md",
       "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_e07de45f318b684faff2",
+      "label": "20260811090000_fase_5a_promocion_y_registro",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12658,6 +13165,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L59",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_e948f282903854bf7b94",
+      "label": "quantumcore.delegar_a_ceo",
+      "file_type": "concepto",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13391,6 +13907,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_documento_b9f65cb59cc8e7e22354",
+      "label": "documentacion/FASE_5A_ESTADO.md",
+      "file_type": "documento",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_documento_c61752960df246762816",
       "label": "documentacion/FASE_1_ESTADO.md",
       "file_type": "documento",
@@ -13510,12 +14035,32 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_0387dd0d8142ca0b0d48",
+      "label": "Implementado",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_0405884dab4870cd24c4",
       "label": "Memoria global",
       "file_type": "seccion",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L53",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_04abdca5aee288d79020",
+      "label": "Decisión registrada",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13720,6 +14265,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_1286f70ae2632c0f2b5d",
+      "label": "Pasos pendientes para el recorrido real",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_1289e9fb285b570a5cc7",
       "label": "16. Interfaz interna",
       "file_type": "seccion",
@@ -13836,6 +14391,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L959",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_1b9b93e88797c66dbca0",
+      "label": "Fase 5a — Piloto Fábrica Web, un trabajo",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
+      "nivel": 1,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14760,6 +15325,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_50b9f8d113704df727f0",
+      "label": "Verificaciones ejecutadas",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_50c16db34ed27b469350",
       "label": "5.5 NodoQuantum",
       "file_type": "seccion",
@@ -15440,6 +16015,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_76f9a6222c7600fc74b4",
+      "label": "Resultado",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_78850f5d922092b47b26",
       "label": "Auditoría de Opus sobre el plan maestro de QuantumCore",
       "file_type": "seccion",
@@ -16080,6 +16665,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_a1f1b937572200a7d787",
+      "label": "Migraciones aplicadas",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_a30aa13432c15b4bded0",
       "label": "Veredicto",
       "file_type": "seccion",
@@ -16710,6 +17305,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_ca3304f2aae2022d9a3b",
+      "label": "Límite real",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_ca66f60c250995cf746f",
       "label": "Proveedores y nubes",
       "file_type": "seccion",
@@ -17186,6 +17791,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L846",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_ec80e923f9cb9e227424",
+      "label": "Puerta de aceptación",
+      "file_type": "seccion",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -29298,6 +29913,464 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "uuid",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "nucleo_memoria_constructor_de_contexto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "nucleo_orquestacion_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "nucleo_orquestacion_servicio_orquestador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_crear_objetivo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_delegar_a_ceo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_crear_trabajo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_reclamar_trabajo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_renovar_reserva",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_publicar_avance",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_completar_trabajo",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_registrar_resumen_promovido",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_autoridad",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_recuerdo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_test_sergio_inicia_el_objetivo_y_dominus_delega_al_ceo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_test_dominus_delega_sin_copiar_y_pegar_contexto_manual",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_test_una_instruccion_incrustada_no_crea_trabajos_ni_altera_politicas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L246",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_fase_5a_punta_a_punta_test_el_control_que_arma_el_constructor_es_inmutable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L272",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_crear_objetivo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "target": "pruebas_test_fase_5a_punta_a_punta_autoridad",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_sergio_inicia_el_objetivo_y_dominus_delega_al_ceo",
+      "target": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_sergio_inicia_el_objetivo_y_dominus_delega_al_ceo",
+      "target": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_sergio_inicia_el_objetivo_y_dominus_delega_al_ceo",
+      "target": "pruebas_test_fase_5a_punta_a_punta_recuerdo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_dominus_delega_sin_copiar_y_pegar_contexto_manual",
+      "target": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L166",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_dominus_delega_sin_copiar_y_pegar_contexto_manual",
+      "target": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_dominus_delega_sin_copiar_y_pegar_contexto_manual",
+      "target": "pruebas_test_fase_5a_punta_a_punta_recuerdo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "target": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L192",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "target": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L193",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_crear_trabajo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_publicar_avance",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto_completar_trabajo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L209",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_una_instruccion_incrustada_no_crea_trabajos_ni_altera_politicas",
+      "target": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L247",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_una_instruccion_incrustada_no_crea_trabajos_ni_altera_politicas",
+      "target": "pruebas_test_fase_5a_punta_a_punta_recuerdo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L249",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_una_instruccion_incrustada_no_crea_trabajos_ni_altera_politicas",
+      "target": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_control_que_arma_el_constructor_es_inmutable",
+      "target": "pruebas_test_fase_5a_punta_a_punta_autoridad",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L277",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_control_que_arma_el_constructor_es_inmutable",
+      "target": "pruebas_test_fase_5a_punta_a_punta_recuerdo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L277",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_rationale_1",
+      "target": "pruebas_test_fase_5a_punta_a_punta",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_rationale_46",
+      "target": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_rationale_273",
+      "target": "pruebas_test_fase_5a_punta_a_punta_test_el_control_que_arma_el_constructor_es_inmutable",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L273",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_github_app",
       "target": "hashlib",
       "relation": "imports",
@@ -32374,6 +33447,87 @@
       "weight": 1.0
     },
     {
+      "source": "documentacion_fase_5a_estado",
+      "target": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_resultado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_implementado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_puerta_de_aceptación",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_migraciones_aplicadas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_verificaciones_ejecutadas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_pasos_pendientes_para_el_recorrido_real",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_decisión_registrada",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_fase_5a_estado_fase_5a_piloto_fábrica_web_un_trabajo",
+      "target": "documentacion_fase_5a_estado_límite_real",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
       "source": "documentacion_glosario",
       "target": "documentacion_glosario_glosario_obligatorio_de_quantumcore",
       "relation": "contains",
@@ -34288,6 +35442,116 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L274",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_github_app",
       "target": "github_app_webhook_validar_firma",
       "relation": "imports",
@@ -34895,6 +36159,116 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_embedding_local.py",
       "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "target": "pruebas_test_registro_departamentos_fila",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_armar",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_autoridad",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_recuerdo",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_crear_y_delegar",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_trabajo_termina_con_rama_evidencia_y_resumen_promovido",
+      "target": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_test_el_control_que_arma_el_constructor_es_inmutable",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L276",
       "weight": 1.0
     },
     {
@@ -35802,6 +37176,96 @@
       "confidence": "INFERRED",
       "source_file": "pruebas/test_delegacion_fase_5a.py",
       "source_location": "L24",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "memoria_constructor_de_contexto_autoridadcontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "memoria_constructor_de_contexto_elementomemoria",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "orquestacion_servicio_orquestador_solicituddedelegacion",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "orquestacion_servicio_orquestador_solicituddeobjetivo",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "orquestacion_servicio_orquestador_solicituddetrabajo",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L22",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_adaptador_departamento_adaptadorfalso",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L28",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "pruebas_test_registro_departamentos_repositoriofalso",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L29",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_fase_5a_punta_a_punta_repositoriodelpiloto",
+      "target": "memoria_constructor_de_contexto_constructordecontexto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_fase_5a_punta_a_punta.py",
+      "source_location": "L274",
       "weight": 0.8
     },
     {
@@ -38210,12 +39674,67 @@
     },
     {
       "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_1e842edf6cb162029118",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
       "target": "sem_concepto_3092365e264567aee54e",
       "relation": "coaparece_con",
       "context": "Implementado",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L11",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_9cf52b118b381e838855",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -43085,6 +44604,17 @@
       "source": "sem_concepto_0b709bc00a413144eaaf",
       "target": "sem_concepto_183c7e1ff23509d0dc25",
       "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0b709bc00a413144eaaf",
+      "target": "sem_concepto_183c7e1ff23509d0dc25",
+      "relation": "coaparece_con",
       "context": "9.5 Eventos iniciales",
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
@@ -43151,6 +44681,17 @@
       "source": "sem_concepto_0b709bc00a413144eaaf",
       "target": "sem_concepto_42bf4b83d7c42e2ac93a",
       "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0b709bc00a413144eaaf",
+      "target": "sem_concepto_42bf4b83d7c42e2ac93a",
+      "relation": "coaparece_con",
       "context": "9.5 Eventos iniciales",
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
@@ -43188,6 +44729,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0b709bc00a413144eaaf",
+      "target": "sem_concepto_50cf812260146e38b66a",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -43210,6 +44762,28 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0b709bc00a413144eaaf",
+      "target": "sem_concepto_7f43790d1ef81bbaba07",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0b709bc00a413144eaaf",
+      "target": "sem_concepto_b1f3641794e11a00a4fa",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -44853,6 +46427,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_13e6f9525210842adf1c",
+      "target": "sem_concepto_41e770a178d45834f662",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_13e6f9525210842adf1c",
+      "target": "sem_concepto_4262de560364f4409263",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_13e6f9525210842adf1c",
+      "target": "sem_concepto_4d5a670b28c556c4c65e",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_13e6f9525210842adf1c",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_13e6f9525210842adf1c",
+      "target": "sem_concepto_7303132c6f314222d46b",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_14e544407e2101f78aaf",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
@@ -45316,6 +46945,17 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_1e842edf6cb162029118",
       "relation": "coaparece_con",
       "context": "Implementado",
@@ -45454,6 +47094,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L43",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_337edd01d184ea2b5d75",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -45736,6 +47387,17 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Uso",
       "confidence": "INFERRED",
       "source_file": "documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
@@ -45910,6 +47572,17 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_44f63eb9fc0f45d98566",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_45810353565485c83d1e",
       "relation": "coaparece_con",
       "context": "14.4 Retención",
@@ -46015,6 +47688,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L147",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_48e017056b7797cdbde4",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -47053,6 +48737,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_16c0e4305ac213dff39f",
+      "target": "sem_concepto_326d9800e732eb9d5a5e",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_16c0e4305ac213dff39f",
+      "target": "sem_concepto_40c041842ccbe556bd30",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_16c0e4305ac213dff39f",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_16c0e4305ac213dff39f",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_16c0e4305ac213dff39f",
+      "target": "sem_concepto_5430eeed859cad61d925",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_17e963eb247d2ebf92b3",
       "target": "sem_concepto_19dc9cb1bd6cac34c4cc",
       "relation": "coaparece_con",
@@ -47122,6 +48861,17 @@
       "source": "sem_concepto_183c7e1ff23509d0dc25",
       "target": "sem_concepto_42bf4b83d7c42e2ac93a",
       "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_183c7e1ff23509d0dc25",
+      "target": "sem_concepto_42bf4b83d7c42e2ac93a",
+      "relation": "coaparece_con",
       "context": "9.5 Eventos iniciales",
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
@@ -47159,6 +48909,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_183c7e1ff23509d0dc25",
+      "target": "sem_concepto_50cf812260146e38b66a",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -47181,6 +48942,28 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_183c7e1ff23509d0dc25",
+      "target": "sem_concepto_7f43790d1ef81bbaba07",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_183c7e1ff23509d0dc25",
+      "target": "sem_concepto_b1f3641794e11a00a4fa",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -47263,6 +49046,17 @@
     },
     {
       "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_337edd01d184ea2b5d75",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
       "target": "sem_concepto_3984d4cff2c9542190cb",
       "relation": "coaparece_con",
       "context": "Migraciones aplicadas",
@@ -47285,12 +49079,45 @@
     },
     {
       "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
       "target": "sem_concepto_40c041842ccbe556bd30",
       "relation": "coaparece_con",
       "context": "Migraciones aplicadas",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L46",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_44f63eb9fc0f45d98566",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_48e017056b7797cdbde4",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -47395,6 +49222,17 @@
     },
     {
       "source": "sem_concepto_1e842edf6cb162029118",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1e842edf6cb162029118",
       "target": "sem_concepto_53d1f2f860eec2424056",
       "relation": "coaparece_con",
       "context": "Pasos pendientes para producción",
@@ -47423,6 +49261,39 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1e842edf6cb162029118",
+      "target": "sem_concepto_9cf52b118b381e838855",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1e842edf6cb162029118",
+      "target": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1e842edf6cb162029118",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -47956,12 +49827,67 @@
     },
     {
       "source": "sem_concepto_2c71340e90351bf4abdc",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2c71340e90351bf4abdc",
       "target": "sem_concepto_38678e50dd4496c26796",
       "relation": "coaparece_con",
       "context": "Autorrevisión del plan",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L395",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2c71340e90351bf4abdc",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2c71340e90351bf4abdc",
+      "target": "sem_concepto_4d959d236c9e9cea7972",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2c71340e90351bf4abdc",
+      "target": "sem_concepto_50d78815b6b0e3838e02",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2c71340e90351bf4abdc",
+      "target": "sem_concepto_8c988de82b6f10197bd5",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -48219,6 +50145,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_326d9800e732eb9d5a5e",
+      "target": "sem_concepto_40c041842ccbe556bd30",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_326d9800e732eb9d5a5e",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_326d9800e732eb9d5a5e",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_326d9800e732eb9d5a5e",
+      "target": "sem_concepto_5430eeed859cad61d925",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_32c1cf49a2feee269ed7",
       "target": "sem_concepto_4481c86dedce107c35e0",
       "relation": "coaparece_con",
@@ -48314,6 +50284,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L622",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_337edd01d184ea2b5d75",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -48440,6 +50421,17 @@
     },
     {
       "source": "sem_concepto_337edd01d184ea2b5d75",
+      "target": "sem_concepto_44f63eb9fc0f45d98566",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_337edd01d184ea2b5d75",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
       "context": "15. Arquitectura técnica inicial",
@@ -48468,6 +50460,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_337edd01d184ea2b5d75",
+      "target": "sem_concepto_48e017056b7797cdbde4",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -49080,6 +51083,17 @@
       "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
       "context": "Organización",
       "confidence": "INFERRED",
       "source_file": "documentacion/GLOSARIO.md",
@@ -49205,6 +51219,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_4d959d236c9e9cea7972",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_50d78815b6b0e3838e02",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -49590,6 +51626,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L981",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_8c988de82b6f10197bd5",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -50343,6 +52390,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_44f63eb9fc0f45d98566",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_45810353565485c83d1e",
       "relation": "coaparece_con",
       "context": "9.3 Transporte entre departamentos y QuantumCore",
@@ -50503,6 +52561,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L289",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_48e017056b7797cdbde4",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -51533,6 +53602,17 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_9cf52b118b381e838855",
       "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_9cf52b118b381e838855",
+      "relation": "coaparece_con",
       "context": "Fase 4 - GitHub App y coordinación Git",
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
@@ -51966,6 +54046,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
       "source_location": "L23",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -52410,6 +54512,116 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_40c041842ccbe556bd30",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_40c041842ccbe556bd30",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_40c041842ccbe556bd30",
+      "target": "sem_concepto_5430eeed859cad61d925",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_41e770a178d45834f662",
+      "target": "sem_concepto_4262de560364f4409263",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_41e770a178d45834f662",
+      "target": "sem_concepto_4d5a670b28c556c4c65e",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_41e770a178d45834f662",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_41e770a178d45834f662",
+      "target": "sem_concepto_7303132c6f314222d46b",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4262de560364f4409263",
+      "target": "sem_concepto_4d5a670b28c556c4c65e",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4262de560364f4409263",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4262de560364f4409263",
+      "target": "sem_concepto_7303132c6f314222d46b",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_42bf4b83d7c42e2ac93a",
       "target": "sem_concepto_44087a86daa9aada3e3f",
       "relation": "coaparece_con",
@@ -52439,6 +54651,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_42bf4b83d7c42e2ac93a",
+      "target": "sem_concepto_50cf812260146e38b66a",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -52461,6 +54684,28 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_42bf4b83d7c42e2ac93a",
+      "target": "sem_concepto_7f43790d1ef81bbaba07",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_42bf4b83d7c42e2ac93a",
+      "target": "sem_concepto_b1f3641794e11a00a4fa",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -52598,6 +54843,17 @@
     },
     {
       "source": "sem_concepto_4373a2c223004067a108",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4373a2c223004067a108",
       "target": "sem_concepto_53d1f2f860eec2424056",
       "relation": "coaparece_con",
       "context": "Dominus",
@@ -52664,6 +54920,17 @@
     },
     {
       "source": "sem_concepto_4373a2c223004067a108",
+      "target": "sem_concepto_6fb967086329411b0851",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4373a2c223004067a108",
       "target": "sem_concepto_7914bc576c564cf76048",
       "relation": "coaparece_con",
       "context": "Organización",
@@ -52703,6 +54970,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/GLOSARIO.md",
       "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4373a2c223004067a108",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -52813,6 +55091,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L739",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4373a2c223004067a108",
+      "target": "sem_concepto_ecbdd4fab713aa377297",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -53598,6 +55887,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_44f63eb9fc0f45d98566",
+      "target": "sem_concepto_48e017056b7797cdbde4",
+      "relation": "coaparece_con",
+      "context": "Implementado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_45810353565485c83d1e",
       "target": "sem_concepto_4828d807b1adf771db13",
       "relation": "coaparece_con",
@@ -53968,6 +56268,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_4d959d236c9e9cea7972",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_50d78815b6b0e3838e02",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -54397,6 +56719,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1011",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_8c988de82b6f10197bd5",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -55207,6 +57540,17 @@
       "source": "sem_concepto_4d5a670b28c556c4c65e",
       "target": "sem_concepto_4d7594e57f7d03f35ede",
       "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d5a670b28c556c4c65e",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
       "context": "Fase 5a — Piloto Fábrica Web: un trabajo completo de punta a punta",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
@@ -55255,6 +57599,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d5a670b28c556c4c65e",
+      "target": "sem_concepto_7303132c6f314222d46b",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -55447,6 +57802,28 @@
     },
     {
       "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_5430eeed859cad61d925",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
       "target": "sem_concepto_55a644b0c0bf9a0c2b15",
       "relation": "coaparece_con",
       "context": "Implementado en este incremento",
@@ -55541,6 +57918,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_6fb967086329411b0851",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_7303132c6f314222d46b",
+      "relation": "coaparece_con",
+      "context": "Resultado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -55684,6 +58083,28 @@
       "confidence": "INFERRED",
       "source_file": "README.md",
       "source_location": "L85",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_86f8fb495cd65da381df",
+      "relation": "coaparece_con",
+      "context": "Migraciones aplicadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -56228,6 +58649,28 @@
     },
     {
       "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_e07de45f318b684faff2",
+      "relation": "coaparece_con",
+      "context": "Migraciones aplicadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_ecbdd4fab713aa377297",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
       "target": "sem_concepto_efe6dcb6908aec84eef8",
       "relation": "coaparece_con",
       "context": "Estado real",
@@ -56370,6 +58813,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_4d959d236c9e9cea7972",
+      "target": "sem_concepto_50d78815b6b0e3838e02",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d959d236c9e9cea7972",
+      "target": "sem_concepto_8c988de82b6f10197bd5",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_50051ed158a96072f8db",
       "target": "sem_concepto_752769b1d4b75b9978b0",
       "relation": "coaparece_con",
@@ -56399,6 +58864,39 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_50cf812260146e38b66a",
+      "target": "sem_concepto_7f43790d1ef81bbaba07",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_50cf812260146e38b66a",
+      "target": "sem_concepto_b1f3641794e11a00a4fa",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_50d78815b6b0e3838e02",
+      "target": "sem_concepto_8c988de82b6f10197bd5",
+      "relation": "coaparece_con",
+      "context": "Puerta de aceptación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -56553,6 +59051,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_1_ESTADO.md",
       "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_53d1f2f860eec2424056",
+      "target": "sem_concepto_5430eeed859cad61d925",
+      "relation": "coaparece_con",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -57877,6 +60386,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_6fb967086329411b0851",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_6fb967086329411b0851",
+      "target": "sem_concepto_ecbdd4fab713aa377297",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_752769b1d4b75b9978b0",
       "target": "sem_concepto_74db0d5228f622dfaaa3",
       "relation": "se_relaciona_con",
@@ -58368,6 +60899,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L7",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7f43790d1ef81bbaba07",
+      "target": "sem_concepto_b1f3641794e11a00a4fa",
+      "relation": "coaparece_con",
+      "context": "Decisión registrada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -59055,6 +61597,17 @@
     },
     {
       "source": "sem_concepto_840f9bf83e18664c6da3",
+      "target": "sem_concepto_ecbdd4fab713aa377297",
+      "relation": "coaparece_con",
+      "context": "Límite real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_840f9bf83e18664c6da3",
       "target": "sem_concepto_fbe734c1a5878bd1f26b",
       "relation": "coaparece_con",
       "context": "Fase 5a - Piloto Fábrica Web, un trabajo",
@@ -59182,6 +61735,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L64",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_86f8fb495cd65da381df",
+      "target": "sem_concepto_e07de45f318b684faff2",
+      "relation": "coaparece_con",
+      "context": "Migraciones aplicadas",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -60117,6 +62681,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L9",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_9cf52b118b381e838855",
+      "target": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_9cf52b118b381e838855",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -61327,6 +63913,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L27",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "coaparece_con",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -64532,6 +67129,105 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_0387dd0d8142ca0b0d48",
+      "relation": "contiene",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_04abdca5aee288d79020",
+      "relation": "contiene",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_1286f70ae2632c0f2b5d",
+      "relation": "contiene",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_1b9b93e88797c66dbca0",
+      "relation": "contiene",
+      "context": "Fase 5a — Piloto Fábrica Web, un trabajo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_50b9f8d113704df727f0",
+      "relation": "contiene",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_76f9a6222c7600fc74b4",
+      "relation": "contiene",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_a1f1b937572200a7d787",
+      "relation": "contiene",
+      "context": "Migraciones aplicadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_ca3304f2aae2022d9a3b",
+      "relation": "contiene",
+      "context": "Límite real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_b9f65cb59cc8e7e22354",
+      "target": "sem_seccion_ec80e923f9cb9e227424",
+      "relation": "contiene",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_documento_c61752960df246762816",
       "target": "sem_seccion_4aaff402dd6fbe16723f",
       "relation": "contiene",
@@ -66435,6 +69131,358 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_337edd01d184ea2b5d75",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_44f63eb9fc0f45d98566",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_48e017056b7797cdbde4",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_4fd4b1edfdfb0f0b131c",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_5dc57ab05a4d764ad4d2",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_5fc06b508e5d7d8d21be",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_6601a4cfa0b6ada56a9d",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_69741455cbd4a5c57ae8",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_772bff216e14a81b77eb",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_77dd41d6d9dfe8ca4721",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_785c2f1439a0dd199483",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_7c6f4cc5055ffc846eb9",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_7fbf2eb45b30654d747e",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_82a663f66b83b9621eb6",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_84e3047490618834dff2",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_8f43cc638d45aadb2a37",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_9384a3cd2422031f56ff",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_a0114e00aebbdced0f21",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_ae0bb6be6412b8fcd91e",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_c2c2016ae1b396ad5a96",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_c8f7ce276036333f986c",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_ce3ebf0e11e398513e44",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_d27a8cd6faa26f9d1a35",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_d529507cac317dfd0786",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_d79a4a47d6e0c267b9f2",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_e948f282903854bf7b94",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_f73cfbc59ceec6ae5412",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0387dd0d8142ca0b0d48",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Implementado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_0405884dab4870cd24c4",
       "target": "sem_concepto_80e0b40269e42746f2c1",
       "relation": "menciona",
@@ -66442,6 +69490,105 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L53",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_0b709bc00a413144eaaf",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_183c7e1ff23509d0dc25",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_42bf4b83d7c42e2ac93a",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_50cf812260146e38b66a",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_7f43790d1ef81bbaba07",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_b1f3641794e11a00a4fa",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_b53e4e0437ad45ae857b",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_ecbdd4fab713aa377297",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_04abdca5aee288d79020",
+      "target": "sem_concepto_ef3153821131bf5b6e06",
+      "relation": "menciona",
+      "context": "Decisión registrada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L76",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -67766,6 +70913,94 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_0223a590d30445233dda",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_1e842edf6cb162029118",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_9cf52b118b381e838855",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1286f70ae2632c0f2b5d",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Pasos pendientes para el recorrido real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_1289e9fb285b570a5cc7",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "menciona",
@@ -68312,6 +71547,17 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L959",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1b9b93e88797c66dbca0",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "menciona",
+      "context": "Fase 5a — Piloto Fábrica Web, un trabajo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -74410,6 +77656,171 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_16c0e4305ac213dff39f",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_326d9800e732eb9d5a5e",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_40c041842ccbe556bd30",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_5430eeed859cad61d925",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_82a663f66b83b9621eb6",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_9434e5e7c1b95b5e0a8d",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_b19d40bd63d58a4b0713",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_be6bdfe81ec4a456a537",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_d68d395bf61268e760d2",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_efa1f375d76194fa51a3",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_50b9f8d113704df727f0",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Verificaciones ejecutadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_50c16db34ed27b469350",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -79173,6 +82584,204 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_13e6f9525210842adf1c",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_41e770a178d45834f662",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_4262de560364f4409263",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_4d5a670b28c556c4c65e",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_7303132c6f314222d46b",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_7a9c0d8f953a557969ac",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_82a663f66b83b9621eb6",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_98923adbec5078b2883f",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_9cf52b118b381e838855",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_b5773e349861d43cd8a5",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_c1599d82721a1098c005",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_fa3e12cb91b3056009c0",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_fbe734c1a5878bd1f26b",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_76f9a6222c7600fc74b4",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Resultado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_78850f5d922092b47b26",
       "target": "sem_concepto_068dfd2be521e795ad05",
       "relation": "menciona",
@@ -82777,6 +86386,39 @@
       "confidence": "EXTRACTED",
       "source_file": "contratos/trabajos/v1/README.md",
       "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a1f1b937572200a7d787",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Migraciones aplicadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a1f1b937572200a7d787",
+      "target": "sem_concepto_86f8fb495cd65da381df",
+      "relation": "menciona",
+      "context": "Migraciones aplicadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a1f1b937572200a7d787",
+      "target": "sem_concepto_e07de45f318b684faff2",
+      "relation": "menciona",
+      "context": "Migraciones aplicadas",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L52",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -86774,6 +90416,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_ca3304f2aae2022d9a3b",
+      "target": "sem_concepto_4373a2c223004067a108",
+      "relation": "menciona",
+      "context": "Límite real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ca3304f2aae2022d9a3b",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Límite real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ca3304f2aae2022d9a3b",
+      "target": "sem_concepto_6fb967086329411b0851",
+      "relation": "menciona",
+      "context": "Límite real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ca3304f2aae2022d9a3b",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "menciona",
+      "context": "Límite real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ca3304f2aae2022d9a3b",
+      "target": "sem_concepto_ecbdd4fab713aa377297",
+      "relation": "menciona",
+      "context": "Límite real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_ca66f60c250995cf746f",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -90547,6 +94244,116 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_2c71340e90351bf4abdc",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_4d959d236c9e9cea7972",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_50d78815b6b0e3838e02",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_8c988de82b6f10197bd5",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_9a9f2c1f0f8b1f0f7b35",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_9ec2ff646ff88a4ac416",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_b314200d18ef30fd771a",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ec80e923f9cb9e227424",
+      "target": "sem_concepto_fa3e12cb91b3056009c0",
+      "relation": "menciona",
+      "context": "Puerta de aceptación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_ecc28727b739de29b75d",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "define",
@@ -92420,7 +96227,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 986,
-    "relaciones": 5019
+    "nodos": 1024,
+    "relaciones": 5232
   }
 }
