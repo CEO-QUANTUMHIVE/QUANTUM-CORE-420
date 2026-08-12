@@ -808,5 +808,10 @@
     "mtime": 1786499530.706157,
     "ast_hash": "823db70434d2310bf8cceb80a2fb69ed",
     "semantic_hash": ""
+  },
+  "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {
+    "mtime": 1786500928.4017239,
+    "ast_hash": "80998eca4d02c149fd9ea133ab86cbe8",
+    "semantic_hash": ""
   }
 }
