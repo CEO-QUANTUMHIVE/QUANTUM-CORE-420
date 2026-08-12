@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/page.tsx": {
-    "mtime": 1786295324.8965755,
-    "ast_hash": "f603b1268dc9ce3243d98cd5f256a576",
+    "mtime": 1786499548.0122764,
+    "ast_hash": "c25eeaf26c4dcab565c5b6210105a823",
     "semantic_hash": ""
   },
   "interfaz/eslint.config.mjs": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786474940.5638707,
+    "mtime": 1786499664.4536946,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -720,13 +720,13 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/enrutador.py": {
-    "mtime": 1786473046.403014,
-    "ast_hash": "1676911f011ecc075802d32344c8a18c",
+    "mtime": 1786499403.0958068,
+    "ast_hash": "bed6d19355dc32e7159bece1aafe6151",
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1786473020.3099003,
-    "ast_hash": "0dd64b09b3f79901c9a8dc3a59ce2694",
+    "mtime": 1786499403.0958068,
+    "ast_hash": "484fb21410dacd53bf9541b63972069e",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
@@ -742,21 +742,6 @@
   "herramientas/iniciar_panel.py": {
     "mtime": 1786474225.6101625,
     "ast_hash": "233663d89cb3c57e859689c9425230a6",
-    "semantic_hash": ""
-  },
-  "interfaz/app/Navegacion.tsx": {
-    "mtime": 1786473940.242357,
-    "ast_hash": "a4ec19ac80bee4de659f47b1a52d9413",
-    "semantic_hash": ""
-  },
-  "interfaz/app/departamentos/page.tsx": {
-    "mtime": 1786473780.6997714,
-    "ast_hash": "01ec35a88c5d1a2f01d259e5c5ac53c6",
-    "semantic_hash": ""
-  },
-  "interfaz/app/dominus/page.tsx": {
-    "mtime": 1786473730.976374,
-    "ast_hash": "d9c138f021e5e92fe77dabf852d57dbd",
     "semantic_hash": ""
   },
   "interfaz/app/v1/cerebros/route.ts": {
@@ -780,8 +765,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/cerebros.ts": {
-    "mtime": 1786473252.8537295,
-    "ast_hash": "e1c3982a3866d8659897c6e860c671d5",
+    "mtime": 1786499403.0624387,
+    "ast_hash": "9d233b6c2320a677c234339e0cf02080",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/github.ts": {
@@ -812,6 +797,16 @@
   "supabase/retrocesos/20260811140000_fase_5a_puentes_publicos_down.sql": {
     "mtime": 1786474861.5775907,
     "ast_hash": "4de4e585a9959e30841e29a4657f7b81",
+    "semantic_hash": ""
+  },
+  "interfaz/app/DepartamentosPanel.tsx": {
+    "mtime": 1786499530.7229123,
+    "ast_hash": "2878779286b01a68fe7e750ba929c75f",
+    "semantic_hash": ""
+  },
+  "interfaz/app/DominusChat.tsx": {
+    "mtime": 1786499530.706157,
+    "ast_hash": "823db70434d2310bf8cceb80a2fb69ed",
     "semantic_hash": ""
   }
 }

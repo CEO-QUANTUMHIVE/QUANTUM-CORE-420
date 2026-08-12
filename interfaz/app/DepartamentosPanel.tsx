@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Navegacion } from "../Navegacion";
 
 type Departamento = {
   departamento_id: string;
@@ -20,7 +19,7 @@ type RepositorioGitHub = {
   privado: boolean;
 };
 
-export default function PaginaDepartamentos() {
+export function DepartamentosPanel() {
   const [departamentos, setDepartamentos] = useState<Departamento[]>([]);
   const [repositorios, setRepositorios] = useState<RepositorioGitHub[]>([]);
   const [nombre, setNombre] = useState("");
@@ -91,15 +90,7 @@ export default function PaginaDepartamentos() {
   }
 
   return (
-    <div style={{ minHeight: "100vh" }}>
-      <Navegacion actual="departamentos" />
-
-      <div style={{ maxWidth: 880, margin: "0 auto", padding: "26px 24px 60px" }}>
-        <h1 style={{ fontSize: 21, margin: "0 0 6px" }}>Departamentos</h1>
-        <p style={{ color: "var(--suave)", margin: "0 0 26px", lineHeight: 1.6 }}>
-          Cada departamento tiene su repositorio, su CEO y su conexión. Dominus delega acá,
-          nunca directamente a un subagente.
-        </p>
+    <div>
 
         <div style={tarjeta}>
           <h2 style={{ fontSize: 15, margin: "0 0 16px" }}>Conectar uno nuevo</h2>
@@ -177,7 +168,6 @@ export default function PaginaDepartamentos() {
             ))}
           </div>
         )}
-      </div>
     </div>
   );
 }

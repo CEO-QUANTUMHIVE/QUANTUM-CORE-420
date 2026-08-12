@@ -34,11 +34,12 @@ export const CATALOGO: Cerebro[] = [
     variableClave: "GROQ_API_KEY",
     modelos: [
       "openai/gpt-oss-120b",
-      "openai/gpt-oss-20b",
       "llama-3.3-70b-versatile",
-      "moonshotai/kimi-k2-instruct",
+      "qwen/qwen3.6-27b",
+      "openai/gpt-oss-20b",
+      "llama-3.1-8b-instant",
     ],
-    notas: "El más rápido. Es el que ya usa el Motor de Voz.",
+    notas: "El más rápido. Mismo proveedor que el Motor de Voz.",
   },
   {
     codigo: "openai",
@@ -71,6 +72,15 @@ export const CATALOGO: Cerebro[] = [
     modelos: ["gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.0-flash"],
   },
   {
+    codigo: "azure",
+    nombre: "Azure OpenAI",
+    dialecto: "compatible_openai",
+    urlBase: "",
+    variableClave: "AZURE_OPENAI_API_KEY",
+    modelos: [],
+    notas: "El modelo es el nombre del despliegue de tu recurso Azure.",
+  },
+  {
     codigo: "alibaba",
     nombre: "Alibaba DashScope",
     dialecto: "compatible_openai",
@@ -88,7 +98,7 @@ export const CATALOGO: Cerebro[] = [
   },
 ];
 
-export const PREFERENCIA = ["groq", "openrouter", "openai", "gemini", "deepseek", "alibaba"];
+export const PREFERENCIA = ["groq", "azure", "alibaba", "gemini", "openrouter", "deepseek", "openai"];
 
 export class ErrorDeCerebro extends Error {}
 

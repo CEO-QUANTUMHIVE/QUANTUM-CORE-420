@@ -44,11 +44,12 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         variable_clave="GROQ_API_KEY",
         modelos=(
             "openai/gpt-oss-120b",
-            "openai/gpt-oss-20b",
             "llama-3.3-70b-versatile",
-            "moonshotai/kimi-k2-instruct",
+            "qwen/qwen3.6-27b",
+            "openai/gpt-oss-20b",
+            "llama-3.1-8b-instant",
         ),
-        notas="El más rápido. Es el que ya usa el Motor de Voz.",
+        notas="El más rápido. Mismo proveedor que el Motor de Voz.",
     ),
     ProveedorDeclarado(
         codigo="openai",

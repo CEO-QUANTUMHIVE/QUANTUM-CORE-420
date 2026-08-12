@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Navegacion } from "../Navegacion";
 
 type Turno = { rol: "usuario" | "asistente"; contenido: string; cerebro?: string; modelo?: string };
 type Cerebro = {
@@ -13,7 +12,7 @@ type Cerebro = {
   variable_clave: string;
 };
 
-export default function PaginaDominus() {
+export function DominusChat() {
   const [cerebros, setCerebros] = useState<Cerebro[]>([]);
   const [cerebro, setCerebro] = useState("");
   const [modelo, setModelo] = useState("");
@@ -84,10 +83,7 @@ export default function PaginaDominus() {
   }
 
   return (
-    <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
-      <Navegacion actual="dominus" />
-
-      <div style={{ flex: 1, display: "flex", flexDirection: "column", maxWidth: 880, width: "100%", margin: "0 auto", padding: "0 24px 24px" }}>
+    <div style={{ display: "flex", flexDirection: "column", height: "min(70vh, 640px)" }}>
         <div style={{ display: "flex", gap: 12, alignItems: "center", padding: "18px 0", flexWrap: "wrap" }}>
           <span style={{ color: "var(--suave)", fontSize: 13 }}>Cerebro</span>
           <select
@@ -183,7 +179,6 @@ export default function PaginaDominus() {
           </button>
         </div>
       </div>
-    </div>
   );
 }
 

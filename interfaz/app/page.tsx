@@ -2,6 +2,9 @@
 
 import { FormEvent, useMemo, useState } from "react";
 
+import { DepartamentosPanel } from "./DepartamentosPanel";
+import { DominusChat } from "./DominusChat";
+
 type Area =
   | "Centro"
   | "Proyectos"
@@ -263,18 +266,8 @@ export default function Inicio() {
           )}
 
           {areaActiva === "Conversación" && (
-            <Seccion titulo={`Conversación con ${proyectoActivo}`} bajada="La conversación mantiene el contexto del proyecto activo y registra las decisiones útiles en la memoria unificada.">
-              <div className="conversacion">
-                <div className="mensajes">
-                  <div className="mensaje-sistema"><span>Q</span><p>Estoy usando el contexto aislado de <b>{proyectoActivo}</b>. La respuesta que ves es demostrativa hasta conectar el adaptador del proyecto.</p></div>
-                  <div className="mensaje-usuario"><p>Mostrame qué decisiones faltan para conectar este proyecto.</p><span>SP</span></div>
-                  <div className="mensaje-sistema"><span>Q</span><div><p>Para completar la conexión faltan tres decisiones:</p><ol><li>Definir las operaciones permitidas del adaptador.</li><li>Elegir qué eventos publica al bus.</li><li>Marcar qué memoria puede consultar o escribir.</li></ol></div></div>
-                </div>
-                <form className="compositor" onSubmit={crearTrabajo}>
-                  <input value={entrada} onChange={(evento) => setEntrada(evento.target.value)} placeholder="Escribí una instrucción o pregunta…" aria-label="Mensaje" />
-                  <button type="submit">Enviar <span>↗</span></button>
-                </form>
-              </div>
+            <Seccion titulo="Dominus" bajada="El CEO general. Elegí con qué cerebro razona; la conversación sale al proveedor de verdad.">
+              <DominusChat />
             </Seccion>
           )}
 
@@ -301,8 +294,9 @@ export default function Inicio() {
           )}
 
           {areaActiva === "Conexiones" && (
-            <Seccion titulo="Proveedores y nubes" bajada="Un registro central decide qué proveedor o nube usar. Las claves permanecen fuera del código y todavía no hay credenciales conectadas.">
-              <div className="tarjetas-conexiones">
+            <Seccion titulo="Departamentos y proveedores" bajada="Cada departamento tiene su repositorio, su CEO y su conexión. Dominus delega acá, nunca directamente a un subagente.">
+              <DepartamentosPanel />
+              <div className="tarjetas-conexiones" style={{ marginTop: 32 }}>
                 {conexiones.map((conexion) => <article key={conexion.nombre}><span className="logo-conexion">{conexion.sigla}</span><div><h3>{conexion.nombre}</h3><p>{conexion.clase}</p></div><span className={conexion.estado === "Diseñado" ? "conexion-disenada" : "conexion-pendiente"}>{conexion.estado}</span><button type="button" disabled>Configurar</button></article>)}
               </div>
               <div className="aviso-seguridad"><span>⌾</span><div><b>Credenciales protegidas desde el inicio</b><p>La interfaz nunca mostrará claves completas. La conexión real se habilitará cuando exista el almacén de secretos y el registro de auditoría.</p></div></div>

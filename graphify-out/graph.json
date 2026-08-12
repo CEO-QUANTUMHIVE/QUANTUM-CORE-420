@@ -1369,27 +1369,131 @@
       "_origin": "ast"
     },
     {
-      "id": "app_navegacion",
-      "label": "Navegacion.tsx",
+      "id": "app_departamentospanel",
+      "label": "DepartamentosPanel.tsx",
       "file_type": "code",
-      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
       "source_location": "L1",
       "_origin": "ast"
     },
     {
-      "id": "app_navegacion_pestanas",
-      "label": "PESTANAS",
+      "id": "app_departamentospanel_departamento",
+      "label": "Departamento",
       "file_type": "code",
-      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
       "source_location": "L5",
       "_origin": "ast"
     },
     {
-      "id": "app_navegacion_navegacion",
-      "label": "Navegacion()",
+      "id": "app_departamentospanel_repositoriogithub",
+      "label": "RepositorioGitHub",
       "file_type": "code",
-      "source_file": "interfaz/app/Navegacion.tsx",
-      "source_location": "L10",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_departamentospanel_departamentospanel",
+      "label": "DepartamentosPanel()",
+      "file_type": "code",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_departamentospanel_tarjeta",
+      "label": "tarjeta",
+      "file_type": "code",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L175",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_departamentospanel_etiqueta",
+      "label": "etiqueta",
+      "file_type": "code",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L179",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_departamentospanel_campo",
+      "label": "campo",
+      "file_type": "code",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L183",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_departamentospanel_pista",
+      "label": "pista",
+      "file_type": "code",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L188",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_departamentospanel_mensaje",
+      "label": "mensaje",
+      "file_type": "code",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L190",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_dominuschat",
+      "label": "DominusChat.tsx",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_dominuschat_turno",
+      "label": "Turno",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_dominuschat_cerebro",
+      "label": "Cerebro",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_dominuschat_dominuschat",
+      "label": "DominusChat()",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_dominuschat_selector",
+      "label": "selector",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L185",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_dominuschat_boton",
+      "label": "boton",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L190",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_dominuschat_aviso",
+      "label": "aviso",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L195",
       "_origin": "ast"
     },
     {
@@ -1497,134 +1601,6 @@
       "_origin": "ast"
     },
     {
-      "id": "departamentos_page",
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L1",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_departamento",
-      "label": "Departamento",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L6",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_repositoriogithub",
-      "label": "RepositorioGitHub",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L15",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_paginadepartamentos",
-      "label": "PaginaDepartamentos()",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L23",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_tarjeta",
-      "label": "tarjeta",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L185",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_etiqueta",
-      "label": "etiqueta",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L189",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_campo",
-      "label": "campo",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L193",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_pista",
-      "label": "pista",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L198",
-      "_origin": "ast"
-    },
-    {
-      "id": "departamentos_page_mensaje",
-      "label": "mensaje",
-      "file_type": "code",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L200",
-      "_origin": "ast"
-    },
-    {
-      "id": "dominus_page",
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L1",
-      "_origin": "ast"
-    },
-    {
-      "id": "dominus_page_turno",
-      "label": "Turno",
-      "file_type": "code",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L6",
-      "_origin": "ast"
-    },
-    {
-      "id": "dominus_page_cerebro",
-      "label": "Cerebro",
-      "file_type": "code",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L7",
-      "_origin": "ast"
-    },
-    {
-      "id": "dominus_page_paginadominus",
-      "label": "PaginaDominus()",
-      "file_type": "code",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L16",
-      "_origin": "ast"
-    },
-    {
-      "id": "dominus_page_selector",
-      "label": "selector",
-      "file_type": "code",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L190",
-      "_origin": "ast"
-    },
-    {
-      "id": "dominus_page_boton",
-      "label": "boton",
-      "file_type": "code",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L195",
-      "_origin": "ast"
-    },
-    {
-      "id": "dominus_page_aviso",
-      "label": "aviso",
-      "file_type": "code",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L200",
-      "_origin": "ast"
-    },
-    {
       "id": "app_layout",
       "label": "layout.tsx",
       "file_type": "code",
@@ -1677,7 +1653,7 @@
       "label": "Area",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L5",
+      "source_location": "L8",
       "_origin": "ast"
     },
     {
@@ -1685,7 +1661,7 @@
       "label": "Trabajo",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L13",
+      "source_location": "L16",
       "_origin": "ast"
     },
     {
@@ -1693,7 +1669,7 @@
       "label": "areas",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L21",
+      "source_location": "L24",
       "_origin": "ast"
     },
     {
@@ -1701,7 +1677,7 @@
       "label": "proyectos",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L30",
+      "source_location": "L33",
       "_origin": "ast"
     },
     {
@@ -1709,7 +1685,7 @@
       "label": "memorias",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L37",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -1717,7 +1693,7 @@
       "label": "conexiones",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L55",
+      "source_location": "L58",
       "_origin": "ast"
     },
     {
@@ -1725,7 +1701,7 @@
       "label": "trabajosIniciales",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L64",
+      "source_location": "L67",
       "_origin": "ast"
     },
     {
@@ -1733,7 +1709,7 @@
       "label": "Estado()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L70",
+      "source_location": "L73",
       "_origin": "ast"
     },
     {
@@ -1741,7 +1717,7 @@
       "label": "Inicio()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L74",
+      "source_location": "L77",
       "_origin": "ast"
     },
     {
@@ -1749,7 +1725,7 @@
       "label": "CabeceraPanel()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L317",
+      "source_location": "L311",
       "_origin": "ast"
     },
     {
@@ -1757,7 +1733,7 @@
       "label": "Seccion()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L321",
+      "source_location": "L315",
       "_origin": "ast"
     },
     {
@@ -2229,7 +2205,7 @@
       "label": "PREFERENCIA",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L91",
+      "source_location": "L101",
       "_origin": "ast"
     },
     {
@@ -2237,7 +2213,7 @@
       "label": "ErrorDeCerebro",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L93",
+      "source_location": "L103",
       "_origin": "ast"
     },
     {
@@ -2245,7 +2221,7 @@
       "label": "clave()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L95",
+      "source_location": "L105",
       "_origin": "ast"
     },
     {
@@ -2253,7 +2229,7 @@
       "label": "estaDisponible()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L99",
+      "source_location": "L109",
       "_origin": "ast"
     },
     {
@@ -2261,7 +2237,7 @@
       "label": "cerebrosDisponibles()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L103",
+      "source_location": "L113",
       "_origin": "ast"
     },
     {
@@ -2269,7 +2245,7 @@
       "label": "catalogoConEstado()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L107",
+      "source_location": "L117",
       "_origin": "ast"
     },
     {
@@ -2277,7 +2253,7 @@
       "label": "elegir()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L118",
+      "source_location": "L128",
       "_origin": "ast"
     },
     {
@@ -2285,7 +2261,7 @@
       "label": "ROLES_API",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L141",
+      "source_location": "L151",
       "_origin": "ast"
     },
     {
@@ -2293,7 +2269,7 @@
       "label": "conversarCompatible()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L147",
+      "source_location": "L157",
       "_origin": "ast"
     },
     {
@@ -2301,7 +2277,7 @@
       "label": "conversarGemini()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L189",
+      "source_location": "L199",
       "_origin": "ast"
     },
     {
@@ -2309,7 +2285,7 @@
       "label": "conversar()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L247",
+      "source_location": "L257",
       "_origin": "ast"
     },
     {
@@ -5074,7 +5050,7 @@
     },
     {
       "id": "proveedores_enrutador_rationale_1",
-      "label": "Selección de proveedor y modelo para una conversación.  Sergio elige el cerebro;",
+      "label": "Selección de proveedor y modelo para una conversación.  Sergio elige el cerebr",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/enrutador.py",
       "source_location": "L1",
@@ -5125,7 +5101,7 @@
       "label": "RegistroDeProveedores",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L113",
+      "source_location": "L114",
       "_origin": "ast"
     },
     {
@@ -5133,7 +5109,7 @@
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "_origin": "ast"
     },
     {
@@ -5141,7 +5117,7 @@
       "label": ".declarar_personalizado()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L122",
+      "source_location": "L123",
       "_origin": "ast"
     },
     {
@@ -5149,7 +5125,7 @@
       "label": "._todos()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L130",
+      "source_location": "L131",
       "_origin": "ast"
     },
     {
@@ -5157,7 +5133,7 @@
       "label": ".esta_disponible()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L133",
+      "source_location": "L134",
       "_origin": "ast"
     },
     {
@@ -5165,7 +5141,7 @@
       "label": ".listar_disponibles()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L143",
+      "source_location": "L144",
       "_origin": "ast"
     },
     {
@@ -5173,7 +5149,7 @@
       "label": ".listar_todos()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L146",
+      "source_location": "L147",
       "_origin": "ast"
     },
     {
@@ -5181,7 +5157,7 @@
       "label": ".obtener()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "_origin": "ast"
     },
     {
@@ -5189,12 +5165,12 @@
       "label": "AdaptadorDeProveedor",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "_origin": "ast"
     },
     {
       "id": "proveedores_registro_rationale_1",
-      "label": "Registro de proveedores de modelos disponibles.  Un proveedor queda disponible c",
+      "label": "Registro de proveedores de modelos disponibles.  Un proveedor queda disponible",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
       "source_location": "L1",
@@ -5209,27 +5185,27 @@
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_114",
+      "id": "proveedores_registro_rationale_115",
       "label": "Descubre qué proveedores tienen credencial y arma su adaptador.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L114",
+      "source_location": "L115",
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_123",
+      "id": "proveedores_registro_rationale_124",
       "label": "Agrega un proveedor que no está en el catálogo.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L123",
+      "source_location": "L124",
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_147",
+      "id": "proveedores_registro_rationale_148",
       "label": "Todos los del catálogo, disponibles o no, para mostrar qué falta.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L147",
+      "source_location": "L148",
       "_origin": "ast"
     },
     {
@@ -22621,31 +22597,149 @@
       "weight": 1.0
     },
     {
-      "source": "app_navegacion",
-      "target": "link",
+      "source": "app_departamentospanel",
+      "target": "react",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
       "source_location": "L3",
       "weight": 1.0
     },
     {
-      "source": "app_navegacion",
-      "target": "app_navegacion_pestanas",
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_departamento",
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/Navegacion.tsx",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
       "source_location": "L5",
       "weight": 1.0
     },
     {
-      "source": "app_navegacion",
-      "target": "app_navegacion_navegacion",
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_repositoriogithub",
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/Navegacion.tsx",
-      "source_location": "L10",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_departamentospanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_tarjeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_etiqueta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_campo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_pista",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L188",
+      "weight": 1.0
+    },
+    {
+      "source": "app_departamentospanel",
+      "target": "app_departamentospanel_mensaje",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DepartamentosPanel.tsx",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
+      "target": "app_dominuschat_turno",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
+      "target": "app_dominuschat_cerebro",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
+      "target": "app_dominuschat_dominuschat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
+      "target": "app_dominuschat_selector",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L185",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
+      "target": "app_dominuschat_boton",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
+      "target": "app_dominuschat_aviso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L195",
       "weight": 1.0
     },
     {
@@ -22858,192 +22952,6 @@
       "weight": 1.0
     },
     {
-      "source": "departamentos_page",
-      "target": "react",
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L3",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "app_navegacion",
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L4",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "app_navegacion_navegacion",
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L4",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_departamento",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_repositoriogithub",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L15",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_paginadepartamentos",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L23",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_tarjeta",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L185",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_etiqueta",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L189",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_campo",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L193",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_pista",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L198",
-      "weight": 1.0
-    },
-    {
-      "source": "departamentos_page",
-      "target": "departamentos_page_mensaje",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/departamentos/page.tsx",
-      "source_location": "L200",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "react",
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L3",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "app_navegacion",
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L4",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "app_navegacion_navegacion",
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L4",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "dominus_page_turno",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "dominus_page_cerebro",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L7",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "dominus_page_paginadominus",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L16",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "dominus_page_selector",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L190",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "dominus_page_boton",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L195",
-      "weight": 1.0
-    },
-    {
-      "source": "dominus_page",
-      "target": "dominus_page_aviso",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "interfaz/app/dominus/page.tsx",
-      "source_location": "L200",
-      "weight": 1.0
-    },
-    {
       "source": "app_layout",
       "target": "next",
       "relation": "imports_from",
@@ -23121,11 +23029,51 @@
     },
     {
       "source": "app_page",
+      "target": "app_departamentospanel",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_page",
+      "target": "app_departamentospanel_departamentospanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_page",
+      "target": "app_dominuschat",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_page",
+      "target": "app_dominuschat_dominuschat",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_page",
       "target": "app_page_area",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L5",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -23134,7 +23082,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L13",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -23143,7 +23091,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L21",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -23152,7 +23100,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L30",
+      "source_location": "L33",
       "weight": 1.0
     },
     {
@@ -23161,7 +23109,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L37",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -23170,7 +23118,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L55",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -23179,7 +23127,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L64",
+      "source_location": "L67",
       "weight": 1.0
     },
     {
@@ -23188,7 +23136,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L70",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -23197,7 +23145,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L74",
+      "source_location": "L77",
       "weight": 1.0
     },
     {
@@ -23206,7 +23154,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L317",
+      "source_location": "L311",
       "weight": 1.0
     },
     {
@@ -23215,7 +23163,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L321",
+      "source_location": "L315",
       "weight": 1.0
     },
     {
@@ -24837,7 +24785,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L91",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -24846,7 +24794,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L93",
+      "source_location": "L103",
       "weight": 1.0
     },
     {
@@ -24855,7 +24803,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L95",
+      "source_location": "L105",
       "weight": 1.0
     },
     {
@@ -24864,7 +24812,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L99",
+      "source_location": "L109",
       "weight": 1.0
     },
     {
@@ -24873,7 +24821,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L103",
+      "source_location": "L113",
       "weight": 1.0
     },
     {
@@ -24882,7 +24830,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L107",
+      "source_location": "L117",
       "weight": 1.0
     },
     {
@@ -24891,7 +24839,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L118",
+      "source_location": "L128",
       "weight": 1.0
     },
     {
@@ -24900,7 +24848,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L141",
+      "source_location": "L151",
       "weight": 1.0
     },
     {
@@ -24909,7 +24857,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L147",
+      "source_location": "L157",
       "weight": 1.0
     },
     {
@@ -24918,7 +24866,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L189",
+      "source_location": "L199",
       "weight": 1.0
     },
     {
@@ -24927,7 +24875,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L247",
+      "source_location": "L257",
       "weight": 1.0
     },
     {
@@ -24937,7 +24885,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L100",
+      "source_location": "L110",
       "weight": 1.0
     },
     {
@@ -24947,7 +24895,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L123",
+      "source_location": "L133",
       "weight": 1.0
     },
     {
@@ -24957,7 +24905,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L156",
+      "source_location": "L166",
       "weight": 1.0
     },
     {
@@ -24967,7 +24915,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L214",
+      "source_location": "L224",
       "weight": 1.0
     },
     {
@@ -24977,7 +24925,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L253",
+      "source_location": "L263",
       "weight": 1.0
     },
     {
@@ -24987,7 +24935,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L259",
+      "source_location": "L269",
       "weight": 1.0
     },
     {
@@ -24997,7 +24945,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L269",
+      "source_location": "L279",
       "weight": 1.0
     },
     {
@@ -25007,7 +24955,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L270",
+      "source_location": "L280",
       "weight": 1.0
     },
     {
@@ -30985,7 +30933,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L113",
+      "source_location": "L114",
       "weight": 1.0
     },
     {
@@ -30994,7 +30942,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "weight": 1.0
     },
     {
@@ -31003,7 +30951,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L122",
+      "source_location": "L123",
       "weight": 1.0
     },
     {
@@ -31013,7 +30961,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L122",
+      "source_location": "L123",
       "weight": 1.0
     },
     {
@@ -31022,7 +30970,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L130",
+      "source_location": "L131",
       "weight": 1.0
     },
     {
@@ -31032,7 +30980,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L130",
+      "source_location": "L131",
       "weight": 1.0
     },
     {
@@ -31041,7 +30989,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L133",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -31050,7 +30998,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L143",
+      "source_location": "L144",
       "weight": 1.0
     },
     {
@@ -31060,7 +31008,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L143",
+      "source_location": "L144",
       "weight": 1.0
     },
     {
@@ -31069,7 +31017,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L146",
+      "source_location": "L147",
       "weight": 1.0
     },
     {
@@ -31079,7 +31027,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L146",
+      "source_location": "L147",
       "weight": 1.0
     },
     {
@@ -31088,7 +31036,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "weight": 1.0
     },
     {
@@ -31098,7 +31046,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "weight": 1.0
     },
     {
@@ -31108,7 +31056,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L134",
+      "source_location": "L135",
       "weight": 1.0
     },
     {
@@ -31118,7 +31066,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L144",
+      "source_location": "L145",
       "weight": 1.0
     },
     {
@@ -31128,7 +31076,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L144",
+      "source_location": "L145",
       "weight": 1.0
     },
     {
@@ -31138,7 +31086,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L148",
+      "source_location": "L149",
       "weight": 1.0
     },
     {
@@ -31148,7 +31096,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -31158,7 +31106,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L155",
+      "source_location": "L156",
       "weight": 1.0
     },
     {
@@ -31168,7 +31116,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L156",
+      "source_location": "L157",
       "weight": 1.0
     },
     {
@@ -31190,30 +31138,30 @@
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_114",
+      "source": "proveedores_registro_rationale_115",
       "target": "proveedores_registro_registrodeproveedores",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L114",
+      "source_location": "L115",
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_123",
+      "source": "proveedores_registro_rationale_124",
       "target": "proveedores_registro_registrodeproveedores_declarar_personalizado",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L123",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_147",
+      "source": "proveedores_registro_rationale_148",
       "target": "proveedores_registro_registrodeproveedores_listar_todos",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L147",
+      "source_location": "L148",
       "weight": 1.0
     },
     {
@@ -43731,7 +43679,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L165",
+      "source_location": "L166",
       "weight": 1.0
     },
     {
@@ -43742,7 +43690,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L174",
+      "source_location": "L175",
       "weight": 1.0
     },
     {

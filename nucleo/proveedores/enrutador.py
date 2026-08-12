@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from .adaptador_proveedor import ErrorDeProveedor, Mensaje, Respuesta
 from .registro import ProveedorNoRegistrado, RegistroDeProveedores
 
-PREFERENCIA_POR_DEFECTO = ("groq", "openrouter", "openai", "gemini", "deepseek", "alibaba")
+PREFERENCIA_POR_DEFECTO = ("groq", "azure", "alibaba", "gemini", "openrouter", "deepseek", "openai")
 
 
 class NingunProveedorDisponible(RuntimeError):
