@@ -710,8 +710,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_gemini.py": {
-    "mtime": 1786472976.1225357,
-    "ast_hash": "e56780a5b2845f127e240672ab433731",
+    "mtime": 1786656504.7229483,
+    "ast_hash": "4f4f7a46690dc7c156c47117a0a894cd",
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_proveedor.py": {
@@ -720,18 +720,18 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/enrutador.py": {
-    "mtime": 1786499403.0958068,
-    "ast_hash": "bed6d19355dc32e7159bece1aafe6151",
+    "mtime": 1786656504.7279484,
+    "ast_hash": "bfb9f544aee6790e0a2f9834ffcb7f64",
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1786499403.0958068,
-    "ast_hash": "484fb21410dacd53bf9541b63972069e",
+    "mtime": 1786656504.7249453,
+    "ast_hash": "abc3f57c00191fd544bfd86b28c1f647",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
-    "mtime": 1786473099.1209836,
-    "ast_hash": "8a71d6555977c8f44a212c893bf3cff5",
+    "mtime": 1786656542.7307332,
+    "ast_hash": "d0669c4efa5d227c9a5e9aa3d2ef91e9",
     "semantic_hash": ""
   },
   ".claude/launch.json": {
@@ -740,8 +740,8 @@
     "semantic_hash": ""
   },
   "herramientas/iniciar_panel.py": {
-    "mtime": 1786474225.6101625,
-    "ast_hash": "233663d89cb3c57e859689c9425230a6",
+    "mtime": 1786656473.113501,
+    "ast_hash": "1c349184ef6da632ffe98baaa737c642",
     "semantic_hash": ""
   },
   "interfaz/app/v1/cerebros/route.ts": {
@@ -765,8 +765,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/cerebros.ts": {
-    "mtime": 1786499403.0624387,
-    "ast_hash": "9d233b6c2320a677c234339e0cf02080",
+    "mtime": 1786656431.2549777,
+    "ast_hash": "eae79e77c34594e6288313fd467361ef",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/github.ts": {

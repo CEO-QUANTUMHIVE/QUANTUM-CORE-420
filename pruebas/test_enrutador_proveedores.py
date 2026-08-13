@@ -244,3 +244,37 @@ def test_se_puede_prohibir_la_alternativa():
             enrutador({"GROQ_API_KEY": "c", "OPENAI_API_KEY": "c"}).conversar(
                 CONVERSACION, permitir_alternativa=False
             )
+
+
+# ── Vertex AI ─────────────────────────────────────────────────────────────
+
+def test_vertex_necesita_token_y_proyecto():
+    assert not RegistroDeProveedores({"GCP_ACCESS_TOKEN": "t"}).esta_disponible("vertex")
+    assert not RegistroDeProveedores({"GCP_PROJECT": "p"}).esta_disponible("vertex")
+    assert RegistroDeProveedores({"GCP_ACCESS_TOKEN": "t", "GCP_PROJECT": "p"}).esta_disponible("vertex")
+
+
+def test_vertex_arma_la_url_del_proyecto_y_la_region():
+    registro = RegistroDeProveedores(
+        {"GCP_ACCESS_TOKEN": "token-falso", "GCP_PROJECT": "mi-proyecto", "GCP_LOCATION": "us-east4"}
+    )
+    with patch("urllib.request.urlopen", return_value=respuesta_gemini()) as abrir:
+        registro.obtener("vertex").conversar(CONVERSACION, "gemini-2.5-flash")
+    peticion = abrir.call_args[0][0]
+    assert "us-east4-aiplatform.googleapis.com" in peticion.full_url
+    assert "projects/mi-proyecto/locations/us-east4" in peticion.full_url
+
+
+def test_vertex_autentica_con_bearer_y_no_con_clave_de_api():
+    registro = RegistroDeProveedores({"GCP_ACCESS_TOKEN": "token-falso", "GCP_PROJECT": "p"})
+    with patch("urllib.request.urlopen", return_value=respuesta_gemini()) as abrir:
+        registro.obtener("vertex").conversar(CONVERSACION, "gemini-2.5-flash")
+    peticion = abrir.call_args[0][0]
+    assert peticion.get_header("Authorization") == "Bearer token-falso"
+    assert peticion.get_header("X-goog-api-key") is None
+    assert "token-falso" not in peticion.full_url
+
+
+def test_vertex_entra_en_la_preferencia_despues_de_groq():
+    entorno = {"GCP_ACCESS_TOKEN": "t", "GCP_PROJECT": "p", "OPENAI_API_KEY": "c"}
+    assert enrutador(entorno).elegir().proveedor == "vertex"

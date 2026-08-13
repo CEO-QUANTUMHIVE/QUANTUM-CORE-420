@@ -82,6 +82,15 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         modelos=("gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.0-flash"),
     ),
     ProveedorDeclarado(
+        codigo="vertex",
+        nombre="Google Vertex AI",
+        dialecto="vertex",
+        url_base="",  # se arma con GCP_PROJECT y GCP_LOCATION
+        variable_clave="GCP_ACCESS_TOKEN",
+        modelos=("gemini-2.5-flash", "gemini-2.5-pro"),
+        notas="Usa los créditos de GCP. El token sale de gcloud y dura una hora.",
+    ),
+    ProveedorDeclarado(
         codigo="alibaba",
         nombre="Alibaba DashScope",
         dialecto="compatible_openai",
@@ -122,7 +131,7 @@ class RegistroDeProveedores:
 
     def declarar_personalizado(self, proveedor: ProveedorDeclarado) -> None:
         """Agrega un proveedor que no está en el catálogo."""
-        if proveedor.dialecto not in {"compatible_openai", "gemini"}:
+        if proveedor.dialecto not in {"compatible_openai", "gemini", "vertex"}:
             raise ValueError(f"dialecto desconocido: {proveedor.dialecto}")
         self._personalizados[proveedor.codigo] = proveedor
 
@@ -139,6 +148,8 @@ class RegistroDeProveedores:
             return False
         if codigo == "azure":
             return bool((self._entorno.get("AZURE_OPENAI_ENDPOINT") or "").strip())
+        if codigo == "vertex":
+            return bool((self._entorno.get("GCP_PROJECT") or "").strip())
         return True
 
     def listar_disponibles(self) -> list[ProveedorDeclarado]:
@@ -158,9 +169,18 @@ class RegistroDeProveedores:
             raise ProveedorNoRegistrado(
                 f"{codigo} no tiene credencial: falta {declarado.variable_clave}"
                 + (" o AZURE_OPENAI_ENDPOINT" if codigo == "azure" else "")
+                + (" o GCP_PROJECT" if codigo == "vertex" else "")
             )
 
         clave = self._entorno[declarado.variable_clave].strip()
+
+        if declarado.dialecto == "vertex":
+            return AdaptadorGemini(
+                nombre=declarado.codigo,
+                clave=clave,
+                proyecto=self._entorno["GCP_PROJECT"].strip(),
+                region=(self._entorno.get("GCP_LOCATION") or "us-east4").strip(),
+            )
 
         if declarado.dialecto == "gemini":
             return AdaptadorGemini(

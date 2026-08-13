@@ -79,13 +79,39 @@ def escribir_env_de_interfaz(variables: dict[str, str]) -> Path:
     return destino
 
 
+def token_de_gcloud() -> str:
+    """Pide a gcloud un token de acceso para Vertex AI.
+
+    Vertex no usa una clave de API: usa la sesión de `gcloud`. El token dura
+    una hora, así que se pide en cada arranque. Si vence, el panel devuelve un
+    401 con la pista de reiniciar. Para producción hace falta una cuenta de
+    servicio, no la sesión personal.
+    """
+    try:
+        salida = subprocess.run(
+            ["gcloud", "auth", "print-access-token"],
+            capture_output=True, text=True, timeout=30, shell=(os.name == "nt"),
+        )
+    except Exception:
+        return ""
+    return salida.stdout.strip() if salida.returncode == 0 else ""
+
+
 def main() -> None:
     variables = leer_variables()
+
+    if (variables.get("GCP_PROJECT") or "").strip():
+        token = token_de_gcloud()
+        if token:
+            variables["GCP_ACCESS_TOKEN"] = token
+
     entorno = {**os.environ, **variables}
     escribir_env_de_interfaz(variables)
 
     cerebros = {
         "Groq": "GROQ_API_KEY",
+        "Vertex AI": "GCP_ACCESS_TOKEN",
+        "Azure": "AZURE_OPENAI_API_KEY",
         "OpenAI": "OPENAI_API_KEY",
         "OpenRouter": "OPENROUTER_API_KEY",
         "Gemini": "GOOGLE_API_KEY",

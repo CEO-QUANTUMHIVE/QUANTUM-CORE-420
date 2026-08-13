@@ -961,16 +961,24 @@
       "_origin": "ast"
     },
     {
-      "id": "herramientas_iniciar_panel_main",
-      "label": "main()",
+      "id": "herramientas_iniciar_panel_token_de_gcloud",
+      "label": "token_de_gcloud()",
       "file_type": "code",
       "source_file": "herramientas/iniciar_panel.py",
       "source_location": "L82",
       "_origin": "ast"
     },
     {
+      "id": "herramientas_iniciar_panel_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L100",
+      "_origin": "ast"
+    },
+    {
       "id": "herramientas_iniciar_panel_rationale_1",
-      "label": "Levanta el panel con las variables del .env.local de la raíz.  Next busca su `.e",
+      "label": "Levanta el panel con las variables del .env.local de la raíz.  Next busca su `",
       "file_type": "rationale",
       "source_file": "herramientas/iniciar_panel.py",
       "source_location": "L1",
@@ -986,10 +994,18 @@
     },
     {
       "id": "herramientas_iniciar_panel_rationale_62",
-      "label": "Copia las variables al .env.local que lee Vite.      Las rutas del panel corren",
+      "label": "Copia las variables al .env.local que lee Vite.      Las rutas del panel corre",
       "file_type": "rationale",
       "source_file": "herramientas/iniciar_panel.py",
       "source_location": "L62",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_iniciar_panel_rationale_83",
+      "label": "Pide a gcloud un token de acceso para Vertex AI.      Vertex no usa una clave",
+      "file_type": "rationale",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L83",
       "_origin": "ast"
     },
     {
@@ -2205,7 +2221,7 @@
       "label": "PREFERENCIA",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L101",
+      "source_location": "L110",
       "_origin": "ast"
     },
     {
@@ -2213,7 +2229,7 @@
       "label": "ErrorDeCerebro",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L103",
+      "source_location": "L112",
       "_origin": "ast"
     },
     {
@@ -2221,7 +2237,7 @@
       "label": "clave()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L105",
+      "source_location": "L114",
       "_origin": "ast"
     },
     {
@@ -2229,7 +2245,7 @@
       "label": "estaDisponible()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L109",
+      "source_location": "L118",
       "_origin": "ast"
     },
     {
@@ -2237,7 +2253,7 @@
       "label": "cerebrosDisponibles()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L113",
+      "source_location": "L126",
       "_origin": "ast"
     },
     {
@@ -2245,7 +2261,7 @@
       "label": "catalogoConEstado()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L117",
+      "source_location": "L130",
       "_origin": "ast"
     },
     {
@@ -2253,7 +2269,7 @@
       "label": "elegir()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L128",
+      "source_location": "L141",
       "_origin": "ast"
     },
     {
@@ -2261,7 +2277,7 @@
       "label": "ROLES_API",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L151",
+      "source_location": "L164",
       "_origin": "ast"
     },
     {
@@ -2269,7 +2285,7 @@
       "label": "conversarCompatible()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L157",
+      "source_location": "L170",
       "_origin": "ast"
     },
     {
@@ -2277,7 +2293,7 @@
       "label": "conversarGemini()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L199",
+      "source_location": "L212",
       "_origin": "ast"
     },
     {
@@ -2285,7 +2301,7 @@
       "label": "conversar()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L257",
+      "source_location": "L284",
       "_origin": "ast"
     },
     {
@@ -4825,11 +4841,19 @@
       "_origin": "ast"
     },
     {
+      "id": "proveedores_adaptador_gemini_adaptadorgemini_es_vertex",
+      "label": ".es_vertex()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L37",
+      "_origin": "ast"
+    },
+    {
       "id": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
       "label": ".conversar()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L28",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -4837,7 +4861,7 @@
       "label": "Mensaje",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L28",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -4845,7 +4869,7 @@
       "label": "Respuesta",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L28",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -4853,15 +4877,23 @@
       "label": "._interpretar()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L84",
+      "source_location": "L108",
       "_origin": "ast"
     },
     {
       "id": "proveedores_adaptador_gemini_rationale_1",
-      "label": "Adaptador de Google Gemini.  Gemini no usa el dialecto de OpenAI: los turnos van",
+      "label": "Adaptador de Google Gemini.  Gemini no usa el dialecto de OpenAI: los turnos v",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
       "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_adaptador_gemini_rationale_24",
+      "label": "Habla `generateContent`, en su versión pública o la de Vertex.      Vertex usa",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L24",
       "_origin": "ast"
     },
     {
@@ -5101,7 +5133,7 @@
       "label": "RegistroDeProveedores",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L114",
+      "source_location": "L123",
       "_origin": "ast"
     },
     {
@@ -5109,7 +5141,7 @@
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L117",
+      "source_location": "L126",
       "_origin": "ast"
     },
     {
@@ -5117,7 +5149,7 @@
       "label": ".declarar_personalizado()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L123",
+      "source_location": "L132",
       "_origin": "ast"
     },
     {
@@ -5125,7 +5157,7 @@
       "label": "._todos()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L131",
+      "source_location": "L140",
       "_origin": "ast"
     },
     {
@@ -5133,7 +5165,7 @@
       "label": ".esta_disponible()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L134",
+      "source_location": "L143",
       "_origin": "ast"
     },
     {
@@ -5141,7 +5173,7 @@
       "label": ".listar_disponibles()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L144",
+      "source_location": "L155",
       "_origin": "ast"
     },
     {
@@ -5149,7 +5181,7 @@
       "label": ".listar_todos()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L147",
+      "source_location": "L158",
       "_origin": "ast"
     },
     {
@@ -5157,7 +5189,7 @@
       "label": ".obtener()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L164",
       "_origin": "ast"
     },
     {
@@ -5165,7 +5197,7 @@
       "label": "AdaptadorDeProveedor",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L164",
       "_origin": "ast"
     },
     {
@@ -5185,27 +5217,27 @@
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_115",
-      "label": "Descubre qué proveedores tienen credencial y arma su adaptador.",
-      "file_type": "rationale",
-      "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L115",
-      "_origin": "ast"
-    },
-    {
       "id": "proveedores_registro_rationale_124",
-      "label": "Agrega un proveedor que no está en el catálogo.",
+      "label": "Descubre qué proveedores tienen credencial y arma su adaptador.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
       "source_location": "L124",
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_148",
+      "id": "proveedores_registro_rationale_133",
+      "label": "Agrega un proveedor que no está en el catálogo.",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L133",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_rationale_159",
       "label": "Todos los del catálogo, disponibles o no, para mostrar qué falta.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L148",
+      "source_location": "L159",
       "_origin": "ast"
     },
     {
@@ -6294,6 +6326,38 @@
       "file_type": "code",
       "source_file": "pruebas/test_enrutador_proveedores.py",
       "source_location": "L238",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_vertex_necesita_token_y_proyecto",
+      "label": "test_vertex_necesita_token_y_proyecto()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L251",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_vertex_arma_la_url_del_proyecto_y_la_region",
+      "label": "test_vertex_arma_la_url_del_proyecto_y_la_region()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L257",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_vertex_autentica_con_bearer_y_no_con_clave_de_api",
+      "label": "test_vertex_autentica_con_bearer_y_no_con_clave_de_api()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L268",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_enrutador_proveedores_test_vertex_entra_en_la_preferencia_despues_de_groq",
+      "label": "test_vertex_entra_en_la_preferencia_despues_de_groq()",
+      "file_type": "code",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L278",
       "_origin": "ast"
     },
     {
@@ -22441,11 +22505,20 @@
     },
     {
       "source": "herramientas_iniciar_panel",
-      "target": "herramientas_iniciar_panel_main",
+      "target": "herramientas_iniciar_panel_token_de_gcloud",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/iniciar_panel.py",
       "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel",
+      "target": "herramientas_iniciar_panel_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -22455,7 +22528,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/iniciar_panel.py",
-      "source_location": "L83",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_main",
+      "target": "herramientas_iniciar_panel_token_de_gcloud",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L104",
       "weight": 1.0
     },
     {
@@ -22465,7 +22548,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/iniciar_panel.py",
-      "source_location": "L85",
+      "source_location": "L109",
       "weight": 1.0
     },
     {
@@ -22493,6 +22576,15 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/iniciar_panel.py",
       "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_iniciar_panel_rationale_83",
+      "target": "herramientas_iniciar_panel_token_de_gcloud",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/iniciar_panel.py",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -25738,7 +25830,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L101",
+      "source_location": "L110",
       "weight": 1.0
     },
     {
@@ -25747,7 +25839,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L103",
+      "source_location": "L112",
       "weight": 1.0
     },
     {
@@ -25756,7 +25848,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L105",
+      "source_location": "L114",
       "weight": 1.0
     },
     {
@@ -25765,7 +25857,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L109",
+      "source_location": "L118",
       "weight": 1.0
     },
     {
@@ -25774,7 +25866,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L113",
+      "source_location": "L126",
       "weight": 1.0
     },
     {
@@ -25783,7 +25875,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L117",
+      "source_location": "L130",
       "weight": 1.0
     },
     {
@@ -25792,7 +25884,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L128",
+      "source_location": "L141",
       "weight": 1.0
     },
     {
@@ -25801,7 +25893,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L151",
+      "source_location": "L164",
       "weight": 1.0
     },
     {
@@ -25810,7 +25902,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L157",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -25819,7 +25911,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L199",
+      "source_location": "L212",
       "weight": 1.0
     },
     {
@@ -25828,7 +25920,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L257",
+      "source_location": "L284",
       "weight": 1.0
     },
     {
@@ -25838,7 +25930,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L110",
+      "source_location": "L119",
       "weight": 1.0
     },
     {
@@ -25848,7 +25940,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L133",
+      "source_location": "L146",
       "weight": 1.0
     },
     {
@@ -25858,7 +25950,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L166",
+      "source_location": "L179",
       "weight": 1.0
     },
     {
@@ -25868,7 +25960,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L224",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -25878,7 +25970,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L263",
+      "source_location": "L290",
       "weight": 1.0
     },
     {
@@ -25888,7 +25980,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L269",
+      "source_location": "L296",
       "weight": 1.0
     },
     {
@@ -25898,7 +25990,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L279",
+      "source_location": "L306",
       "weight": 1.0
     },
     {
@@ -25908,7 +26000,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L280",
+      "source_location": "L307",
       "weight": 1.0
     },
     {
@@ -31313,11 +31405,20 @@
     },
     {
       "source": "proveedores_adaptador_gemini_adaptadorgemini",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini_es_vertex",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_adaptadorgemini",
       "target": "proveedores_adaptador_gemini_adaptadorgemini_conversar",
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L28",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -31327,7 +31428,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L28",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -31337,7 +31438,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L28",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -31346,7 +31447,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L84",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -31356,7 +31457,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L84",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -31366,7 +31467,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L82",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -31376,7 +31477,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L99",
+      "source_location": "L123",
       "weight": 1.0
     },
     {
@@ -31386,6 +31487,15 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_adaptador_gemini_rationale_24",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/adaptador_gemini.py",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -31886,7 +31996,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L114",
+      "source_location": "L123",
       "weight": 1.0
     },
     {
@@ -31895,7 +32005,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L117",
+      "source_location": "L126",
       "weight": 1.0
     },
     {
@@ -31904,7 +32014,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L123",
+      "source_location": "L132",
       "weight": 1.0
     },
     {
@@ -31914,7 +32024,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L123",
+      "source_location": "L132",
       "weight": 1.0
     },
     {
@@ -31923,7 +32033,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L131",
+      "source_location": "L140",
       "weight": 1.0
     },
     {
@@ -31933,7 +32043,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L131",
+      "source_location": "L140",
       "weight": 1.0
     },
     {
@@ -31942,7 +32052,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L134",
+      "source_location": "L143",
       "weight": 1.0
     },
     {
@@ -31951,7 +32061,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L144",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -31961,7 +32071,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L144",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -31970,7 +32080,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L147",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -31980,7 +32090,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L147",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -31989,7 +32099,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L164",
       "weight": 1.0
     },
     {
@@ -31999,7 +32109,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L164",
       "weight": 1.0
     },
     {
@@ -32009,7 +32119,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L135",
+      "source_location": "L144",
       "weight": 1.0
     },
     {
@@ -32019,7 +32129,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L145",
+      "source_location": "L156",
       "weight": 1.0
     },
     {
@@ -32029,7 +32139,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L145",
+      "source_location": "L156",
       "weight": 1.0
     },
     {
@@ -32039,7 +32149,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L149",
+      "source_location": "L160",
       "weight": 1.0
     },
     {
@@ -32049,7 +32159,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L154",
+      "source_location": "L165",
       "weight": 1.0
     },
     {
@@ -32059,7 +32169,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L156",
+      "source_location": "L167",
       "weight": 1.0
     },
     {
@@ -32069,7 +32179,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L157",
+      "source_location": "L168",
       "weight": 1.0
     },
     {
@@ -32091,17 +32201,8 @@
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_115",
-      "target": "proveedores_registro_registrodeproveedores",
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L115",
-      "weight": 1.0
-    },
-    {
       "source": "proveedores_registro_rationale_124",
-      "target": "proveedores_registro_registrodeproveedores_declarar_personalizado",
+      "target": "proveedores_registro_registrodeproveedores",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
@@ -32109,12 +32210,21 @@
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_148",
+      "source": "proveedores_registro_rationale_133",
+      "target": "proveedores_registro_registrodeproveedores_declarar_personalizado",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_rationale_159",
       "target": "proveedores_registro_registrodeproveedores_listar_todos",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L148",
+      "source_location": "L159",
       "weight": 1.0
     },
     {
@@ -34593,6 +34703,42 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_vertex_necesita_token_y_proyecto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L251",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_vertex_arma_la_url_del_proyecto_y_la_region",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L257",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_vertex_autentica_con_bearer_y_no_con_clave_de_api",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L268",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores",
+      "target": "pruebas_test_enrutador_proveedores_test_vertex_entra_en_la_preferencia_despues_de_groq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L278",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_enrutador_proveedores_test_el_adaptador_compatible_cumple_el_protocolo",
       "target": "pruebas_test_enrutador_proveedores_adaptador_groq",
       "relation": "calls",
@@ -34780,6 +34926,36 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_enrutador_proveedores.py",
       "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_vertex_arma_la_url_del_proyecto_y_la_region",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_gemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_vertex_autentica_con_bearer_y_no_con_clave_de_api",
+      "target": "pruebas_test_enrutador_proveedores_respuesta_gemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L270",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_vertex_entra_en_la_preferencia_despues_de_groq",
+      "target": "pruebas_test_enrutador_proveedores_enrutador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L280",
       "weight": 1.0
     },
     {
@@ -41711,6 +41887,36 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_enrutador_proveedores_test_vertex_necesita_token_y_proyecto",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L252",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_vertex_arma_la_url_del_proyecto_y_la_region",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L258",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_enrutador_proveedores_test_vertex_autentica_con_bearer_y_no_con_clave_de_api",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_enrutador_proveedores.py",
+      "source_location": "L269",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_fase_5a_punta_a_punta_armar",
       "target": "orquestacion_registro_departamentos_registrodedepartamentos",
       "relation": "calls",
@@ -44768,7 +44974,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L78",
+      "source_location": "L102",
       "weight": 1.0
     },
     {
@@ -44779,7 +44985,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/proveedores/adaptador_gemini.py",
-      "source_location": "L88",
+      "source_location": "L112",
       "weight": 1.0
     },
     {
@@ -44812,7 +45018,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L166",
+      "source_location": "L178",
       "weight": 1.0
     },
     {
@@ -44823,7 +45029,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L175",
+      "source_location": "L195",
       "weight": 1.0
     },
     {

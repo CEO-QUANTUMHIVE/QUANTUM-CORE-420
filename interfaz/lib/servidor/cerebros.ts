@@ -18,7 +18,7 @@ export type Mensaje = { rol: Rol; contenido: string };
 export type Cerebro = {
   codigo: string;
   nombre: string;
-  dialecto: "compatible_openai" | "gemini";
+  dialecto: "compatible_openai" | "gemini" | "vertex";
   urlBase: string;
   variableClave: string;
   modelos: string[];
@@ -72,6 +72,15 @@ export const CATALOGO: Cerebro[] = [
     modelos: ["gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.0-flash"],
   },
   {
+    codigo: "vertex",
+    nombre: "Google Vertex AI",
+    dialecto: "vertex",
+    urlBase: "",
+    variableClave: "GCP_ACCESS_TOKEN",
+    modelos: ["gemini-2.5-flash", "gemini-2.5-pro"],
+    notas: "Usa los créditos de GCP. El token sale de gcloud y dura una hora.",
+  },
+  {
     codigo: "azure",
     nombre: "Azure OpenAI",
     dialecto: "compatible_openai",
@@ -98,7 +107,7 @@ export const CATALOGO: Cerebro[] = [
   },
 ];
 
-export const PREFERENCIA = ["groq", "azure", "alibaba", "gemini", "openrouter", "deepseek", "openai"];
+export const PREFERENCIA = ["groq", "vertex", "azure", "alibaba", "gemini", "openrouter", "deepseek", "openai"];
 
 export class ErrorDeCerebro extends Error {}
 
@@ -107,7 +116,11 @@ function clave(cerebro: Cerebro): string {
 }
 
 export function estaDisponible(cerebro: Cerebro): boolean {
-  return clave(cerebro).length > 0;
+  if (clave(cerebro).length === 0) return false;
+  // Azure y Vertex necesitan además saber contra qué recurso hablan.
+  if (cerebro.codigo === "azure") return (process.env.AZURE_OPENAI_ENDPOINT ?? "").trim().length > 0;
+  if (cerebro.codigo === "vertex") return (process.env.GCP_PROJECT ?? "").trim().length > 0;
+  return true;
 }
 
 export function cerebrosDisponibles(): Cerebro[] {
@@ -218,17 +231,31 @@ async function conversarGemini(
     cuerpo.systemInstruction = { parts: [{ text: sistema.join("\n\n") }] };
   }
 
-  const url = `${cerebro.urlBase.replace(/\/$/, "")}/models/${encodeURIComponent(modelo)}:generateContent`;
+  // Vertex habla el mismo dialecto que Gemini; cambian la URL y la
+  // autenticación. Gemini usa su clave; Vertex, un token de gcloud.
+  const esVertex = cerebro.dialecto === "vertex";
+  const proyecto = (process.env.GCP_PROJECT ?? "").trim();
+  const region = (process.env.GCP_LOCATION ?? "us-east4").trim();
+
+  const url = esVertex
+    ? `https://${region}-aiplatform.googleapis.com/v1/projects/${proyecto}/locations/${region}/publishers/google/models/${encodeURIComponent(modelo)}:generateContent`
+    : `${cerebro.urlBase.replace(/\/$/, "")}/models/${encodeURIComponent(modelo)}:generateContent`;
+
   const respuesta = await fetch(url, {
     method: "POST",
-    headers: { "x-goog-api-key": clave(cerebro), "content-type": "application/json" },
+    headers: esVertex
+      ? { authorization: `Bearer ${clave(cerebro)}`, "content-type": "application/json" }
+      : { "x-goog-api-key": clave(cerebro), "content-type": "application/json" },
     body: JSON.stringify(cuerpo),
     cache: "no-store",
   });
 
   if (!respuesta.ok) {
     const detalle = (await respuesta.text()).slice(0, 400);
-    throw new ErrorDeCerebro(`gemini_${respuesta.status}: ${detalle}`);
+    const pista = esVertex && respuesta.status === 401
+      ? " — el token de gcloud vence en una hora; reiniciá el panel"
+      : "";
+    throw new ErrorDeCerebro(`${cerebro.codigo}_${respuesta.status}: ${detalle}${pista}`);
   }
 
   const datos = (await respuesta.json()) as {
@@ -240,7 +267,7 @@ async function conversarGemini(
   const texto = partes.map((p) => p.text ?? "").join("");
   if (!texto) {
     const motivo = datos.promptFeedback?.blockReason;
-    throw new ErrorDeCerebro(`gemini: sin texto${motivo ? ` (bloqueado: ${motivo})` : ""}`);
+    throw new ErrorDeCerebro(`${cerebro.codigo}: sin texto${motivo ? ` (bloqueado: ${motivo})` : ""}`);
   }
   return {
     texto,
@@ -275,7 +302,7 @@ export async function conversar(
   for (const candidato of candidatos) {
     try {
       const salida =
-        candidato.cerebro.dialecto === "gemini"
+        candidato.cerebro.dialecto === "gemini" || candidato.cerebro.dialecto === "vertex"
           ? await conversarGemini(candidato.cerebro, mensajes, candidato.modelo, temperatura)
           : await conversarCompatible(candidato.cerebro, mensajes, candidato.modelo, temperatura);
       return {

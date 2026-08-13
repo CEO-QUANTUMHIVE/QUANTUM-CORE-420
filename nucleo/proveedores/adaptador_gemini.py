@@ -21,9 +21,21 @@ TIEMPO_LIMITE_SEGUNDOS = 120
 
 @dataclass(frozen=True)
 class AdaptadorGemini:
+    """Habla `generateContent`, en su versión pública o la de Vertex.
+
+    Vertex usa el mismo cuerpo pero otra URL y otra autenticación: en vez de
+    la clave de API va un token de gcloud como Bearer.
+    """
+
     nombre: str = "gemini"
     clave: str = field(default="", repr=False)
     url_base: str = URL_BASE
+    proyecto: str = ""
+    region: str = ""
+
+    @property
+    def es_vertex(self) -> bool:
+        return bool(self.proyecto)
 
     def conversar(
         self,
@@ -59,12 +71,24 @@ class AdaptadorGemini:
 
         # La clave va en cabecera, no en la URL: una URL con credencial
         # termina en registros, historiales y capturas.
+        if self.es_vertex:
+            region = self.region or "us-east4"
+            url = (
+                f"https://{region}-aiplatform.googleapis.com/v1/projects/"
+                f"{self.proyecto}/locations/{region}/publishers/google/models/"
+                f"{urllib.parse.quote(modelo)}:generateContent"
+            )
+            autenticacion = {"Authorization": f"Bearer {self.clave}"}
+        else:
+            url = f"{self.url_base.rstrip('/')}/models/{urllib.parse.quote(modelo)}:generateContent"
+            autenticacion = {"x-goog-api-key": self.clave}
+
         peticion = urllib.request.Request(
-            f"{self.url_base.rstrip('/')}/models/{urllib.parse.quote(modelo)}:generateContent",
+            url,
             data=json.dumps(cuerpo).encode(),
             method="POST",
             headers={
-                "x-goog-api-key": self.clave,
+                **autenticacion,
                 "Content-Type": "application/json",
                 "Accept": "application/json",
             },
