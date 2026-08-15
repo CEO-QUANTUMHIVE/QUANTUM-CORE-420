@@ -838,5 +838,20 @@
     "mtime": 1786757975.100159,
     "ast_hash": "3f7c369303eed3009609dc96317b0360",
     "semantic_hash": ""
+  },
+  "herramientas/ceo_departamental.py": {
+    "mtime": 1786762915.4252234,
+    "ast_hash": "b95a4396ac08c8fd24421f699f95900a",
+    "semantic_hash": ""
+  },
+  "nucleo/nodo_quantum/ejecutor_de_agente.py": {
+    "mtime": 1786762768.4748638,
+    "ast_hash": "529bffb71e9a73c1d3c6b90130f95f5a",
+    "semantic_hash": ""
+  },
+  "pruebas/test_ejecutor_de_agente.py": {
+    "mtime": 1786762742.3308215,
+    "ast_hash": "b70d5aaa5785e47ffc112dada12a0271",
+    "semantic_hash": ""
   }
 }
