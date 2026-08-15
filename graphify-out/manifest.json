@@ -840,8 +840,8 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1786762915.4252234,
-    "ast_hash": "b95a4396ac08c8fd24421f699f95900a",
+    "mtime": 1786776321.5594983,
+    "ast_hash": "88cdd68cfbc226a32ea23a9dc7f248c5",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
@@ -852,6 +852,26 @@
   "pruebas/test_ejecutor_de_agente.py": {
     "mtime": 1786762742.3308215,
     "ast_hash": "b70d5aaa5785e47ffc112dada12a0271",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260815010000_dominus_crea_objetivos_globales.sql": {
+    "mtime": 1786765345.7349315,
+    "ast_hash": "e77551532b99c1bedb75fe8ae8bbf29b",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260815020000_delegar_asigna_repositorio.sql": {
+    "mtime": 1786776388.1084554,
+    "ast_hash": "0060469acd3fbd61b26c5c4049a9bb5b",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260815010000_dominus_crea_objetivos_globales_down.sql": {
+    "mtime": 1786776408.1018233,
+    "ast_hash": "b8c5e255924e0662049841cc4b817c81",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260815020000_delegar_asigna_repositorio_down.sql": {
+    "mtime": 1786776408.029673,
+    "ast_hash": "0d9f13501fb3ba57dab8fd34678daf60",
     "semantic_hash": ""
   }
 }

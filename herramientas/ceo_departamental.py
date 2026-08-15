@@ -18,6 +18,7 @@ probar.
 from __future__ import annotations
 
 import argparse
+import os
 import secrets
 import sys
 import time
@@ -30,6 +31,7 @@ import psycopg
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
 
+from herramientas.iniciar_panel import leer_variables as leer_variables_del_entorno  # noqa: E402
 from herramientas.validar_fase_2_remota import cargar_configuracion  # noqa: E402
 from nucleo.nodo_quantum.ejecutor_de_agente import EjecutorDeAgente  # noqa: E402
 from nucleo.nodo_quantum.nodo import NodoQuantum  # noqa: E402
@@ -130,8 +132,27 @@ def main() -> None:
     analizador.add_argument("codigo", help="código del departamento, p. ej. motor-de-voz")
     analizador.add_argument("directorio", help="ruta local del repositorio del departamento")
     analizador.add_argument("--modelo", default="sonnet", help="modelo de Claude Code")
+    analizador.add_argument(
+        "--paga", choices=["suscripcion", "aws", "gcp"], default="suscripcion",
+        help="quién paga el trabajo del agente: la suscripción (límite de 5 horas), "
+             "los créditos de AWS por Bedrock, o los de GCP por Vertex",
+    )
     analizador.add_argument("--un-ciclo", action="store_true", help="una pasada y termina")
     argumentos = analizador.parse_args()
+
+    # El backend de Claude Code se elige por entorno, no por cuenta: es el
+    # mismo usuario en los tres casos, cambia quién factura los tokens.
+    if argumentos.paga == "aws":
+        os.environ["CLAUDE_CODE_USE_BEDROCK"] = "1"
+        os.environ.setdefault("AWS_REGION", "us-east-1")
+    elif argumentos.paga == "gcp":
+        os.environ["CLAUDE_CODE_USE_VERTEX"] = "1"
+        # Claude en Vertex vive en us-east5, no en la región de Gemini.
+        os.environ.setdefault("CLOUD_ML_REGION", "us-east5")
+        proyecto = leer_variables_del_entorno().get("GCP_PROJECT", "")
+        if not proyecto:
+            raise SystemExit("Falta GCP_PROJECT en .env.local para usar Vertex.")
+        os.environ["ANTHROPIC_VERTEX_PROJECT_ID"] = proyecto
 
     directorio = Path(argumentos.directorio)
     if not (directorio / ".git").is_dir():
@@ -176,7 +197,11 @@ def main() -> None:
     )
 
     print(f"CEO de {departamento['nombre']} ({argumentos.codigo})")
+    paga = {"suscripcion": "tu suscripción (límite de 5 h)",
+            "aws": "créditos de AWS (Bedrock)",
+            "gcp": "créditos de GCP (Vertex)"}[argumentos.paga]
     print(f"  agente      {departamento['agente_codigo']} con Claude Code / {argumentos.modelo}")
+    print(f"  paga        {paga}")
     print(f"  repositorio {directorio}")
     print(f"  ramas       {departamento['prefijo_rama']}*  (main está prohibido)")
     print()
