@@ -3889,6 +3889,222 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_adaptador_agente_ssh",
+      "label": "adaptador_agente_ssh.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_errordeagenteremoto",
+      "label": "ErrorDeAgenteRemoto",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "label": "AdaptadorAgenteSSH",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L45",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L77",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_adaptador_agente_ssh_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L77",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L89",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_accionar",
+      "label": ".accionar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L92",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_argumentos",
+      "label": "._argumentos()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L97",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "label": "._ejecutar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L107",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_interpretar",
+      "label": "._interpretar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L134",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_rationale_1",
+      "label": "Adaptador de un agente de código que vive en otra máquina, por SSH.  Sirve para",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_rationale_41",
+      "label": "No se pudo alcanzar la máquina o el agente falló allá.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_agente_ssh_rationale_46",
+      "label": "Ejecuta un agente de código en una máquina remota.      Args:         departamen",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code",
+      "label": "adaptador_claude_code.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_errordeagente",
+      "label": "ErrorDeAgente",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L29",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "label": "AdaptadorClaudeCode",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_adaptadorclaudecode_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_adaptador_claude_code_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_adaptadorclaudecode_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L58",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "label": ".accionar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L67",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_adaptadorclaudecode_ejecutar",
+      "label": "._ejecutar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_rationale_1",
+      "label": "Adaptador de Claude Code como CEO o agente de un departamento.  Claude Code co",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_rationale_30",
+      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L30",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_rationale_35",
+      "label": "Invoca Claude Code en modo no interactivo dentro de un repositorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L35",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_rationale_47",
+      "label": "Declara el agente y su alcance. No lo ejecuta.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_rationale_59",
+      "label": "Lee sin modificar. Corre en modo plan, que no permite escribir.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_rationale_68",
+      "label": "Pide una acción al agente dentro de su repositorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
       "id": "orquestacion_adaptador_departamento",
       "label": "adaptador_departamento.py",
       "file_type": "code",
@@ -4054,6 +4270,62 @@
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_opencode.py",
       "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_peticion_de_agente",
+      "label": "peticion_de_agente.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_peticion_de_agente_armar_peticion",
+      "label": "armar_peticion()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_peticion_de_agente_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_peticion_de_agente_armar_consulta",
+      "label": "armar_consulta()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L61",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_peticion_de_agente_rationale_1",
+      "label": "Armado de la petición que recibe un agente de código.  La usan todos los adaptad",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_peticion_de_agente_rationale_25",
+      "label": "Convierte una carga del ConstructorDeContexto en la petición del agente.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_peticion_de_agente_rationale_62",
+      "label": "Petición de sólo lectura.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L62",
       "_origin": "ast"
     },
     {
@@ -5238,6 +5510,278 @@
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
       "source_location": "L159",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh",
+      "label": "test_adaptador_agente_ssh.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "label": "adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_salida",
+      "label": "salida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_cumple_el_protocolo_de_departamento",
+      "label": "test_cumple_el_protocolo_de_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_describir_avisa_que_la_conexion_es_entrante",
+      "label": "test_describir_avisa_que_la_conexion_es_entrante()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_la_peticion_viaja_por_entrada_estandar_y_no_en_la_linea_de_comandos",
+      "label": "test_la_peticion_viaja_por_entrada_estandar_y_no_en_la_linea_de_comandos()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_nunca_pide_contrasena",
+      "label": "test_nunca_pide_contrasena()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L54",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_usa_la_clave_y_el_puerto_indicados",
+      "label": "test_usa_la_clave_y_el_puerto_indicados()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L61",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_un_directorio_con_espacios_no_rompe_el_shell_remoto",
+      "label": "test_un_directorio_con_espacios_no_rompe_el_shell_remoto()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L69",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_devuelve_el_resultado_del_agente",
+      "label": "test_devuelve_el_resultado_del_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L76",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_una_salida_de_texto_plano_tambien_sirve",
+      "label": "test_una_salida_de_texto_plano_tambien_sirve()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L83",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_maquina_inalcanzable_lo_dice_con_claridad",
+      "label": "test_maquina_inalcanzable_lo_dice_con_claridad()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L90",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_salida_vacia_no_se_confunde_con_exito",
+      "label": "test_salida_vacia_no_se_confunde_con_exito()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L100",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_el_prefijo_de_rama_se_le_impone_al_agente_remoto",
+      "label": "test_el_prefijo_de_rama_se_le_impone_al_agente_remoto()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L106",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_test_el_contenido_no_confiable_llega_marcado",
+      "label": "test_el_contenido_no_confiable_llega_marcado()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L114",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_agente_ssh_rationale_1",
+      "label": "Pruebas del adaptador de agente remoto por SSH.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code",
+      "label": "test_adaptador_claude_code.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_adaptador",
+      "label": "adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_salida",
+      "label": "salida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_cumple_el_protocolo_de_departamento",
+      "label": "test_cumple_el_protocolo_de_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L49",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_describir_declara_el_agente_y_su_alcance",
+      "label": "test_describir_declara_el_agente_y_su_alcance()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L53",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_describir_no_ejecuta_el_agente",
+      "label": "test_describir_no_ejecuta_el_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L61",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_accionar_invoca_claude_en_modo_no_interactivo",
+      "label": "test_accionar_invoca_claude_en_modo_no_interactivo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L69",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_corre_dentro_del_repositorio_del_departamento",
+      "label": "test_corre_dentro_del_repositorio_del_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L78",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_devuelve_el_resultado_y_el_costo",
+      "label": "test_devuelve_el_resultado_y_el_costo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_un_fallo_del_agente_se_informa_sin_inventar_exito",
+      "label": "test_un_fallo_del_agente_se_informa_sin_inventar_exito()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L92",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_si_el_proceso_falla_lanza_error_de_agente",
+      "label": "test_si_el_proceso_falla_lanza_error_de_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L98",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_una_salida_que_no_es_json_lanza_error",
+      "label": "test_una_salida_que_no_es_json_lanza_error()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L108",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "label": "test_el_contenido_no_confiable_va_marcado_y_separado()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L120",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "label": "test_el_prefijo_de_rama_se_le_impone_al_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L135",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_consultar_corre_en_modo_de_solo_lectura",
+      "label": "test_consultar_corre_en_modo_de_solo_lectura()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L143",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_accionar_respeta_el_tiempo_limite",
+      "label": "test_accionar_respeta_el_tiempo_limite()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L151",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_test_el_modelo_se_puede_elegir",
+      "label": "test_el_modelo_se_puede_elegir()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L157",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_claude_code_rationale_1",
+      "label": "Pruebas del AdaptadorClaudeCode.  Claude Code corre con la suscripción de Sergio",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L1",
       "_origin": "ast"
     },
     {
@@ -28972,7 +29516,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_departamento",
+      "target": "orquestacion_adaptador_agente_ssh",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -28982,7 +29526,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_opencode",
+      "target": "orquestacion_adaptador_claude_code",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -28992,7 +29536,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo",
+      "target": "orquestacion_adaptador_departamento",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -29002,7 +29546,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_registro_departamentos",
+      "target": "orquestacion_adaptador_opencode",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -29012,12 +29556,32 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_procesador_de_fondo",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_registro_departamentos",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -29027,6 +29591,521 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "shlex",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "orquestacion_peticion_de_agente",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "orquestacion_adaptador_agente_ssh_errordeagenteremoto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_errordeagenteremoto",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_describir",
+      "target": "nucleo_orquestacion_adaptador_agente_ssh_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_consultar",
+      "target": "nucleo_orquestacion_adaptador_agente_ssh_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_accionar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_accionar",
+      "target": "nucleo_orquestacion_adaptador_agente_ssh_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_argumentos",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "target": "nucleo_orquestacion_adaptador_agente_ssh_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_interpretar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_interpretar",
+      "target": "nucleo_orquestacion_adaptador_agente_ssh_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_consultar",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_accionar",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_argumentos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "target": "orquestacion_adaptador_agente_ssh_errordeagenteremoto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_ejecutar",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_interpretar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_interpretar",
+      "target": "orquestacion_adaptador_agente_ssh_errordeagenteremoto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_rationale_1",
+      "target": "orquestacion_adaptador_agente_ssh",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_rationale_41",
+      "target": "orquestacion_adaptador_agente_ssh_errordeagenteremoto",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_rationale_46",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "orquestacion_peticion_de_agente",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "orquestacion_adaptador_claude_code_errordeagente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_errordeagente",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_describir",
+      "target": "nucleo_orquestacion_adaptador_claude_code_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_consultar",
+      "target": "nucleo_orquestacion_adaptador_claude_code_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "target": "nucleo_orquestacion_adaptador_claude_code_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_ejecutar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_ejecutar",
+      "target": "nucleo_orquestacion_adaptador_claude_code_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_consultar",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_ejecutar",
+      "target": "orquestacion_adaptador_claude_code_errordeagente",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_rationale_1",
+      "target": "orquestacion_adaptador_claude_code",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_rationale_30",
+      "target": "orquestacion_adaptador_claude_code_errordeagente",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_rationale_35",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_rationale_47",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_describir",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_rationale_59",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_consultar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_rationale_68",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -29368,6 +30447,91 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode.py",
       "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente_armar_peticion",
+      "target": "nucleo_orquestacion_peticion_de_agente_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente_armar_consulta",
+      "target": "nucleo_orquestacion_peticion_de_agente_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente_rationale_1",
+      "target": "orquestacion_peticion_de_agente",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente_rationale_25",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_peticion_de_agente_rationale_62",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/peticion_de_agente.py",
+      "source_location": "L62",
       "weight": 1.0
     },
     {
@@ -32225,6 +33389,834 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
       "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "nucleo_orquestacion_adaptador_agente_ssh",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "nucleo_orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_cumple_el_protocolo_de_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_describir_avisa_que_la_conexion_es_entrante",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_la_peticion_viaja_por_entrada_estandar_y_no_en_la_linea_de_comandos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_nunca_pide_contrasena",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_usa_la_clave_y_el_puerto_indicados",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_un_directorio_con_espacios_no_rompe_el_shell_remoto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_devuelve_el_resultado_del_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_una_salida_de_texto_plano_tambien_sirve",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_maquina_inalcanzable_lo_dice_con_claridad",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_salida_vacia_no_se_confunde_con_exito",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_el_prefijo_de_rama_se_le_impone_al_agente_remoto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "pruebas_test_adaptador_agente_ssh_test_el_contenido_no_confiable_llega_marcado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_cumple_el_protocolo_de_departamento",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_describir_avisa_que_la_conexion_es_entrante",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_la_peticion_viaja_por_entrada_estandar_y_no_en_la_linea_de_comandos",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_la_peticion_viaja_por_entrada_estandar_y_no_en_la_linea_de_comandos",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_nunca_pide_contrasena",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_nunca_pide_contrasena",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_usa_la_clave_y_el_puerto_indicados",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_usa_la_clave_y_el_puerto_indicados",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_un_directorio_con_espacios_no_rompe_el_shell_remoto",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_un_directorio_con_espacios_no_rompe_el_shell_remoto",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_devuelve_el_resultado_del_agente",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_devuelve_el_resultado_del_agente",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_una_salida_de_texto_plano_tambien_sirve",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_una_salida_de_texto_plano_tambien_sirve",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_maquina_inalcanzable_lo_dice_con_claridad",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_salida_vacia_no_se_confunde_con_exito",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_salida_vacia_no_se_confunde_con_exito",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_el_prefijo_de_rama_se_le_impone_al_agente_remoto",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_el_prefijo_de_rama_se_le_impone_al_agente_remoto",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_el_contenido_no_confiable_llega_marcado",
+      "target": "pruebas_test_adaptador_agente_ssh_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_test_el_contenido_no_confiable_llega_marcado",
+      "target": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_rationale_1",
+      "target": "pruebas_test_adaptador_agente_ssh",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "nucleo_orquestacion_adaptador_claude_code",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "nucleo_orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_cumple_el_protocolo_de_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_describir_declara_el_agente_y_su_alcance",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_describir_no_ejecuta_el_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_accionar_invoca_claude_en_modo_no_interactivo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_corre_dentro_del_repositorio_del_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_devuelve_el_resultado_y_el_costo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_un_fallo_del_agente_se_informa_sin_inventar_exito",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_si_el_proceso_falla_lanza_error_de_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_una_salida_que_no_es_json_lanza_error",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_consultar_corre_en_modo_de_solo_lectura",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_accionar_respeta_el_tiempo_limite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "pruebas_test_adaptador_claude_code_test_el_modelo_se_puede_elegir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_cumple_el_protocolo_de_departamento",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_describir_declara_el_agente_y_su_alcance",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_describir_no_ejecuta_el_agente",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_accionar_invoca_claude_en_modo_no_interactivo",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_accionar_invoca_claude_en_modo_no_interactivo",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_corre_dentro_del_repositorio_del_departamento",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_corre_dentro_del_repositorio_del_departamento",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_devuelve_el_resultado_y_el_costo",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_devuelve_el_resultado_y_el_costo",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_un_fallo_del_agente_se_informa_sin_inventar_exito",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_un_fallo_del_agente_se_informa_sin_inventar_exito",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_si_el_proceso_falla_lanza_error_de_agente",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_una_salida_que_no_es_json_lanza_error",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_consultar_corre_en_modo_de_solo_lectura",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_consultar_corre_en_modo_de_solo_lectura",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_accionar_respeta_el_tiempo_limite",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_accionar_respeta_el_tiempo_limite",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_el_modelo_se_puede_elegir",
+      "target": "pruebas_test_adaptador_claude_code_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L158",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_test_el_modelo_se_puede_elegir",
+      "target": "pruebas_test_adaptador_claude_code_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_rationale_1",
+      "target": "pruebas_test_adaptador_claude_code",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -40118,7 +42110,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_departamento",
+      "target": "orquestacion_adaptador_agente_ssh",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -40128,7 +42120,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_opencode",
+      "target": "orquestacion_adaptador_claude_code",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -40138,7 +42130,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo",
+      "target": "orquestacion_adaptador_departamento",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -40148,7 +42140,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_registro_departamentos",
+      "target": "orquestacion_adaptador_opencode",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -40158,12 +42150,32 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_procesador_de_fondo",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_registro_departamentos",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -40408,7 +42420,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -40418,7 +42430,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -40428,7 +42440,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo_procesadordefondo",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -40438,7 +42450,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -40448,12 +42460,32 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_procesador_de_fondo_procesadordefondo",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -40463,7 +42495,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L7",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -40473,7 +42505,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L7",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -40483,7 +42515,47 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L7",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -40744,6 +42816,66 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
       "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "orquestacion_adaptador_agente_ssh_errordeagenteremoto",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "orquestacion_adaptador_claude_code_errordeagente",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -41434,6 +43566,26 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/validar_fase_5a_promocion_remota.py",
       "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_agente_ssh_adaptador",
+      "target": "orquestacion_adaptador_agente_ssh_adaptadoragentessh",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_agente_ssh.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_claude_code_adaptador",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_claude_code.py",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -44942,6 +47094,39 @@
       "confidence_score": 1.0,
       "source_file": "interfaz/examples/d1/app/api/notes/route.ts",
       "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_consultar",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_agente_ssh_adaptadoragentessh_accionar",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_agente_ssh.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L69",
       "weight": 1.0
     },
     {

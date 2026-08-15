@@ -430,8 +430,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/__init__.py": {
-    "mtime": 1786466922.6841285,
-    "ast_hash": "adb59cd26aa7227d6715185e81c51736",
+    "mtime": 1786758159.1608849,
+    "ast_hash": "fa3b11fce5be307f3f946942a5d720b7",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/procesador_de_fondo.py": {
@@ -812,6 +812,31 @@
   "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {
     "mtime": 1786500928.4017239,
     "ast_hash": "80998eca4d02c149fd9ea133ab86cbe8",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_agente_ssh.py": {
+    "mtime": 1786758069.3908188,
+    "ast_hash": "78757843e9e31bb5b461eefccfbf27af",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_claude_code.py": {
+    "mtime": 1786758031.191708,
+    "ast_hash": "53ffa5b05a9f8896d696c5ff374e5f2c",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/peticion_de_agente.py": {
+    "mtime": 1786758016.0998142,
+    "ast_hash": "be0753ede90ab9c4a01b95af19f6f2f1",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_agente_ssh.py": {
+    "mtime": 1786758099.6373882,
+    "ast_hash": "7dd34b6ec797abc030733de45e797ae3",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_claude_code.py": {
+    "mtime": 1786757975.100159,
+    "ast_hash": "3f7c369303eed3009609dc96317b0360",
     "semantic_hash": ""
   }
 }

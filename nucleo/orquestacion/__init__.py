@@ -1,5 +1,7 @@
 """Orquestación durable de QuantumCore."""
 
+from .adaptador_agente_ssh import AdaptadorAgenteSSH
+from .adaptador_claude_code import AdaptadorClaudeCode
 from .adaptador_departamento import AdaptadorDeDepartamento
 from .adaptador_opencode import AdaptadorOpenCode
 from .procesador_de_fondo import ProcesadorDeFondo
@@ -12,6 +14,8 @@ from .servicio_orquestador import (
 )
 
 __all__ = [
+    "AdaptadorAgenteSSH",
+    "AdaptadorClaudeCode",
     "AdaptadorDeDepartamento",
     "AdaptadorOpenCode",
     "ProcesadorDeFondo",
