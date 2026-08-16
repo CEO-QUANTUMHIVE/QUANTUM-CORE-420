@@ -7,7 +7,38 @@ Está ordenada por lo que más caro sale.
 
 ---
 
-## 1. Tragarse las fallas del agente
+## 1. Buscar el cerco de código antes de intentar leer el JSON
+
+**Qué pasé.** `AdaptadorModeloDirecto._leer_json` sacaba los cercos de código
+**antes** de probar si la respuesta ya era JSON:
+
+```python
+cerco = re.search(r"```(?:json)?\s*(.+?)```", limpio, re.DOTALL)
+```
+
+El agente devuelve `{"archivos": [{"ruta": "README.md", "contenido": "..."}]}`,
+y adentro de `contenido` viaja el archivo entero. Casi todo README trae un
+bloque de comandos. Ese `re.search` **no busca el envoltorio de la respuesta:
+busca el primer cerco que haya en cualquier lado**, y se llevaba el bloque de
+adentro del README. Medido: la respuesta era JSON válido de 2.488 caracteres,
+y lo que se intentaba parsear era `"\npip install -r requirements.txt\n"`.
+
+Todo trabajo de documentación fallaba, siempre, en dos segundos.
+
+**Lo caro no fue el bug: fue el diagnóstico.** Como la falla no quedaba
+escrita en ningún lado (ver la trampa 2), se dedujo el problema de los
+síntomas indirectos y se anotaron en este cuaderno dos causas que no eran, y
+en el hilo de continuidad un bloqueo que no existía.
+
+**Regla.** Probá el texto **tal cual** primero: la respuesta correcta ya es
+JSON. Recién si no parsea, sacá el envoltorio —y sólo si envuelve la respuesta
+entera, con el regex anclado en `^` y `$`—, y después probá de la primera
+llave a la última. Nunca busques una marca de formato en el medio de un texto
+que contiene archivos: el archivo también tiene marcas de formato.
+
+---
+
+## 2. Tragarse las fallas del agente
 
 **Qué pasé.** `NodoQuantum` no capturaba las excepciones del ejecutor. Cuando
 el agente fallaba, la excepción subía, el trabajo quedaba reservado y la
@@ -19,13 +50,39 @@ salida de su terminal, en vez de hacer que el sistema registrara su propia
 falla. Eso es tirarle el trabajo de diagnóstico al usuario.
 
 **Regla.** Si algo puede fallar en una máquina que no es la tuya, tiene que
-dejar el motivo escrito donde se pueda leer después. `nodo.py` ahora publica
-el rechazo con el motivo, y `ceo_departamental.py` lo guarda con
+dejar el motivo escrito donde se pueda leer después. `nodo.py` publica el
+rechazo con el motivo, y `ceo_departamental.py` lo manda con
 `quantumcore.rechazar_trabajo`.
+
+**Y no alcanzó, porque la escritura no escribe.** El 16 de agosto se
+comprobó que `rechazar_trabajo` **nunca** llega a guardar nada cuando lo
+llama el CEO departamental. Exige esto:
+
+```sql
+where t.id = p_trabajo_id and r.huella_token = p_huella_token
+  and r.nodo_id = p_nodo_id and r.estado = 'activa' and r.vence_en > now()
+```
+
+El CEO corre sin nodo, así que manda `p_nodo_id = NULL`, y la reserva
+también se creó con `nodo_id` nulo. En SQL `NULL = NULL` **no es verdadero,
+es nulo**: la fila nunca coincide. La función devuelve `false` sin levantar
+excepción, `_uno` no mira el booleano, y el motivo queda sólo en la pantalla
+de quien lo corrió. Es exactamente lo que esta trampa venía a evitar.
+
+Por eso cinco trabajos gastaron sus cinco intentos sin dejar un solo rastro
+del porqué. En la base sólo se ven cinco `trabajo.reservado` y ningún
+rechazo. `completar_trabajo` no tiene esa compuerta —autoriza por huella
+sola—, así que la entrega sí funciona: falla únicamente el camino del error.
+
+**Regla de verdad.** Una función que puede negarse en silencio devolviendo
+`false` **tiene que ser mirada por quien la llama**. Y una prueba de que
+«las fallas quedan escritas» sólo vale si se leyó la fila desde la base
+después de provocar una falla real. Ver el estado de este arreglo en
+`ESTADO_ACTUAL_Y_CONTINUIDAD.md`.
 
 ---
 
-## 2. Una verificación que se borraba a sí misma
+## 3. Una verificación que se borraba a sí misma
 
 **Qué pasé.** `validar_memoria_remota.py` terminaba comprobando que una
 reserva ya consumida no deja escribir. Esa prueba provoca un error a
@@ -42,7 +99,7 @@ que se ve desde adentro de algo que después se borra.
 
 ---
 
-## 3. Leer una variable de entorno donde no existe todavía
+## 4. Leer una variable de entorno donde no existe todavía
 
 **Qué pasé.** Puse la guardia del panel en `app/layout.tsx`, un componente de
 servidor. Dentro del contenedor, `process.env.PANEL_TOKEN` queda resuelto al
@@ -63,7 +120,7 @@ una ruta. `PuertaDelPanel` hace exactamente eso.
 
 ---
 
-## 4. Traer una biblioteca de tipos entera para arreglar dos errores
+## 5. Traer una biblioteca de tipos entera para arreglar dos errores
 
 **Qué pasé.** `next build` no compilaba por `worker/index.ts` y `db/index.ts`,
 que usan tipos de Cloudflare. Instalé `@cloudflare/workers-types` y lo puse en
@@ -77,7 +134,7 @@ declaraciones no aplican.
 
 ---
 
-## 5. Bajarle el contador de intentos a un trabajo
+## 6. Bajarle el contador de intentos a un trabajo
 
 **Qué pasé.** Para reintentar un trabajo trabado le puse `intento_actual = 0`.
 `reclamar_trabajo` emite un evento con clave de idempotencia
@@ -98,7 +155,7 @@ where id = '...';
 
 ---
 
-## 6. Devolver un trabajo a `pendiente` sin liberar su reserva
+## 7. Devolver un trabajo a `pendiente` sin liberar su reserva
 
 **Qué pasé.** `update trabajos set estado='pendiente'` a mano, dejando la
 reserva en `activa`. El siguiente reclamo choca contra
@@ -121,7 +178,7 @@ devuelve los trabajos a la cola con espera creciente.
 
 ---
 
-## 7. Creerle a `row_to_json` sobre una función que devuelve un tipo compuesto
+## 8. Creerle a `row_to_json` sobre una función que devuelve un tipo compuesto
 
 **Qué pasé.** El nodo reclamaba así:
 
@@ -147,7 +204,7 @@ where r.huella_token = %s and r.estado = 'activa'
 
 ---
 
-## 8. Un `$` adentro de `.env.local`
+## 9. Un `$` adentro de `.env.local`
 
 **Qué pasé.** La clave del panel era `$Ergio1993`. Vite expande `$Ergio1993`
 como el nombre de otra variable, que no existe, así que **el secreto llegaba
@@ -159,7 +216,7 @@ acordate.
 
 ---
 
-## 9. `Python-urllib` está en la lista negra de Cloudflare
+## 10. `Python-urllib` está en la lista negra de Cloudflare
 
 **Qué pasé.** El adaptador de proveedores en Python recibía `403` de Groq con
 `browser_signature_banned`. Perdí un rato buscando el problema en la clave.
@@ -170,20 +227,31 @@ en TypeScript nunca tuvo el problema porque `fetch` manda uno.
 
 ---
 
-## 10. Pedirle salida estructurada a un modelo que razona
+## 11. Culpar al modelo de un bug propio
 
-**Qué pasé.** `openai/gpt-oss-120b` gastó **4.441 tokens de salida** para
-devolver **874 caracteres** de texto: casi todo se fue en razonamiento
-interno, que Groq cuenta y no devuelve. El JSON con el contenido del archivo
-llegaba cortado a la mitad y el trabajo se perdía entero.
+**Qué pasé.** Esta entrada decía que `openai/gpt-oss-120b` gastaba el
+presupuesto en razonamiento interno y devolvía el JSON «cortado a la mitad»,
+y mandaba cambiar de modelo. **Era mentira, y estuvo escrita acá haciendo
+daño**: el 16 de agosto se midió el mismo modelo con la misma consigna y
+devolvió `finish_reason=stop`, 2.249 tokens de salida y un JSON entero y
+válido de 2.488 caracteres. Nunca estuvo cortado. Lo que fallaba era nuestro
+parseo (trampa 1).
 
-**Regla.** Para salida estructurada —JSON, archivos, parches— usá un modelo
-directo, no uno de razonamiento. `llama-3.3-70b-versatile` sirve. Y si el
-formato depende de que la respuesta llegue completa, dejá margen de tokens.
+`llama-3.3-70b-versatile` «funcionaba» sólo por casualidad: escribía READMEs
+sin bloques de comandos, así que no disparaba el bug del cerco.
+
+**Regla.** Antes de anotar «el modelo se porta mal», mirá `finish_reason` y
+el largo de la respuesta. Si dice `stop` y el texto está completo, el
+problema es tuyo. Un diagnóstico equivocado en este cuaderno cuesta más caro
+que el bug, porque el que venga después lo cree.
+
+Lo que sí quedó comprobado y sigue valiendo: Groq cuenta los tokens de
+razonamiento y no los devuelve, así que para salida estructurada conviene
+dejar margen holgado de tokens. `maximo_tokens` está en 24.000 por eso.
 
 ---
 
-## 11. Desplegar sin mirar la cuota de la región
+## 12. Desplegar sin mirar la cuota de la región
 
 **Qué pasé.** Desplegué a `southamerica-east1` porque es la más cerca. Cloud
 Build armó el contenedor entero —varios minutos— y recién ahí falló con
@@ -193,7 +261,7 @@ Build armó el contenedor entero —varios minutos— y recién ahí falló con
 
 ---
 
-## 12. Prometer que otro camino era más corto
+## 13. Prometer que otro camino era más corto
 
 **Qué pasé.** Ante una traba de Google, propuse Vercel diciendo que era más
 rápido. No lo era: arrancaba de cero y terminaba contra la misma pared, porque
@@ -204,7 +272,7 @@ es de la plataforma o del paso. Cambiar de nube no saltea una autorización.
 
 ---
 
-## 13. Leer el repositorio archivo por archivo
+## 14. Leer el repositorio archivo por archivo
 
 **Qué pasé.** Buscaba cada cosa abriendo archivos y encadenando `grep`,
 quemando contexto de Sergio en cada búsqueda, teniendo el grafo al lado.

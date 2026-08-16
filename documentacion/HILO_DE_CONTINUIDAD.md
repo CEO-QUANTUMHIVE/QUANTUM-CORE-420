@@ -1,7 +1,7 @@
 # Hilo de continuidad
 
 Para arrancar una sesión nueva sin reconstruir nada. Fecha: 16 de agosto de 2026.
-Rama: `codex/fase-4-coordinacion-git`, commit `1bf5efd`, pusheada.
+Rama: `codex/fase-4-coordinacion-git`, pusheada.
 
 ---
 
@@ -25,46 +25,56 @@ Rama: `codex/fase-4-coordinacion-git`, commit `1bf5efd`, pusheada.
 | **Dominus lee memoria** | Cita resúmenes reales y contesta «no tengo esa información» cuando no está en su contexto |
 | **Memoria del departamento** | `validar_memoria_remota.py` recorre delegar → reclamar → promover → entregar → leer, y confirma desde otra conexión |
 | **Proveedores desde Python** | Groq responde. Antes daba 403 por la firma de `urllib` |
-| **Las fallas quedan escritas** | El nodo publica el rechazo con el motivo |
+| **El circuito cierra** | El CEO reclama, el agente escribe, promueve resumen y entrega. Trabajo `3c4f4f70`, completado al primer intento: reserva `consumida`, entrega `aceptada`, resumen de 589 caracteres, rama `quantumcore/cierre-de-circuito-guia-de-instalacion`, commit `83421d3` |
 | **Dos departamentos** | `motor-de-voz` y `fabrica-de-agentes`, con repositorio, CEO y conexión |
 | **Pruebas** | 202 de Python, 16 del panel. `lint` y `build` limpios |
 
 ---
 
-## El bloqueo abierto, y es uno solo
+## El bloqueo que estaba anotado acá no existía
 
-**El CEO reclama el trabajo pero el proceso lo lee como vacío.**
+Decía: «el CEO reclama el trabajo pero el proceso lo lee como vacío», y que la
+misma función andaba llamada directo y no desde la línea de comando.
 
-Corriendo `ceo_departamental.py`, el trabajo queda `reservado` en la base con
-reserva activa —o sea: el reclamo funcionó— pero el proceso imprime «No había
-trabajos pendientes» y no ejecuta nada.
+**`reclamar()` siempre estuvo bien.** Se instrumentó contra la base real,
+adentro de una transacción que se deshace: `reclamar_trabajo` devuelve el
+trabajo, la huella guardada es idéntica a la enviada, y la lectura de vuelta
+trae la fila. Ninguna diferencia entre llamarlo directo o por línea de comando.
 
-Ya se descartó una causa: `reclamar` usaba
-`select row_to_json(t) from quantumcore.reclamar_trabajo(...) t`, que devuelve
-una fila de nulos aunque la reserva se cree. Se reescribió para preguntar «qué
-reservé yo» por la huella del token, y **así funciona cuando se lo llama
-directo**:
+Lo que pasaba era otra cosa. Los trabajos fallaban de verdad, en dos segundos,
+y **la falla no se podía escribir** (trampa 2). Sin rastro, el trabajo quedaba
+`reservado` hasta que la reserva vencía a los cinco minutos, el ciclo de fondo
+lo devolvía a la cola con espera creciente, y a los cinco intentos moría como
+`intentos_agotados`. Con todos los trabajos agotados, «No había trabajos
+pendientes» **era la respuesta correcta**: no quedaba ninguno pendiente. Y como
+el bucle seguía reclamando, en la base se veía a la vez un trabajo `reservado`
+con reserva activa. De esas dos cosas ciertas y simultáneas salió un bloqueo
+inventado.
 
-```
-reclamar -> id=abcaec76 | titulo=Redactar el README de la Fabrica
-```
+La causa real era el parseo de la respuesta del agente: ver la trampa 1. Está
+arreglada y probada.
 
-Desde la línea de comando sigue sin funcionar. Misma función, mismo código.
-Esa diferencia es lo que falta entender.
-
-**Por dónde seguir:** instrumentar `ClienteDeControlPostgres.reclamar` con la
-huella y el resultado de las dos consultas, correr el CEO, y comparar con la
-llamada directa. La respuesta está en esa diferencia.
-
-Cuando eso ande, el circuito cierra: el agente escribe el README, promueve el
-resumen y entrega. Con eso la Fase 5a deja de estar aprobada con dobles.
+**Lo que queda abierto de acá:** `rechazar_trabajo` sigue sin poder guardar un
+rechazo pedido por el CEO departamental, porque compara `r.nodo_id = p_nodo_id`
+con los dos lados en `NULL`. Mientras siga así, un trabajo que falle vuelve a
+morir sin dejar el motivo escrito. El detalle está en la trampa 2. Es una
+migración de una línea, pero cambia quién está autorizado a rechazar, así que
+la decide Sergio (ver «Decisiones pendientes»).
 
 ---
 
 ## Qué falta, en orden
 
-### 0. Cerrar el circuito
-El bloqueo de arriba. Nada más importa hasta que un trabajo se ejecute.
+### 0. Que un rechazo quede escrito
+El circuito ya cierra cuando el trabajo sale bien. Falta que cierre cuando sale
+mal: hoy `rechazar_trabajo` devuelve `false` en silencio y el motivo se pierde.
+Hasta que eso ande, cualquier falla nueva vuelve a diagnosticarse a ciegas.
+
+También conviene, en el mismo movimiento, que `publicar_rechazo` y
+`publicar_resultado` **miren lo que devuelve la función** en vez de confiar.
+Y que el nodo renueve la reserva: el perfil permite 1.800 segundos de trabajo
+y la reserva dura 300, así que un agente lento pierde la entrega aunque haya
+hecho todo bien. `quantumcore.renovar_reserva` existe y no lo llama nadie.
 
 ### 1. Sesiones que no se borran
 La tabla `sesiones` existe y está vacía; el chat guarda los turnos sólo en el
@@ -101,6 +111,17 @@ crear —la red existe, falta la instancia—.
 ---
 
 ## Decisiones pendientes de Sergio
+
+0. **Quién puede rechazar un trabajo.** Para que el CEO departamental pueda
+   dejar escrito por qué falló hay dos caminos:
+   **(a)** que `rechazar_trabajo` autorice igual que `completar_trabajo` —por
+   la huella de la reserva y nada más—, cambiando `r.nodo_id = p_nodo_id` por
+   `is not distinct from` y sacando la exigencia de nodo y usuario. Es una
+   migración corta y deja el rechazo tan exigente como la entrega, que ya
+   funciona así. **(b)** darle al CEO una identidad de nodo de verdad, con
+   `capacidades` y salud, que es lo que la Fase 3 tenía en mente. Es más
+   trabajo y toca el modelo de identidad.
+   Como afecta permisos sobre la base de producción, no se tocó.
 
 1. **El system prompt de Dominus lo inventó el asistente.** Vive en
    `interfaz/app/v1/dominus/conversar/route.ts`. Sergio tiene uno escrito.

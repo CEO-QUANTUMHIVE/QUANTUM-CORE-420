@@ -965,8 +965,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_modelo_directo.py": {
-    "mtime": 1786863485.1055932,
-    "ast_hash": "dee6629568eb27e60cece15ea520bfa8",
+    "mtime": 1786902224.8920078,
+    "ast_hash": "df26d3ecce8ef4b5ae45fb51eba12d12",
     "semantic_hash": ""
   },
   "supabase/migrations/20260815030000_dominus_delega_desde_el_chat.sql": {
@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1786865127.29062,
-    "ast_hash": "054424e9d78b7e8e5aa197c3ec133124",
+    "mtime": 1786902556.1412048,
+    "ast_hash": "d808d3c70ed90d0dbb07fd7acc47fffd",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1005,8 +1005,13 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1786865381.2112918,
-    "ast_hash": "5664f29ce1d3bacb5853a0b3cc615694",
+    "mtime": 1786902616.5370288,
+    "ast_hash": "7acdea90a7e6b4e70f93d6733cf71043",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_modelo_directo.py": {
+    "mtime": 1786902180.8594136,
+    "ast_hash": "02d93efdf141746ee08f9f6be3346bfb",
     "semantic_hash": ""
   }
 }

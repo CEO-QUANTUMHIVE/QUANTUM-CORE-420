@@ -191,23 +191,40 @@ class AdaptadorModeloDirecto:
 
     @staticmethod
     def _leer_json(texto: str) -> dict[str, Any]:
-        """Saca el objeto JSON de la respuesta, con o sin cercos de código."""
+        """Saca el objeto JSON de la respuesta, con o sin cercos de código.
+
+        Se prueba primero el texto tal cual, porque la respuesta correcta ya
+        es JSON. Antes se buscaba un cerco de código **antes** de intentar
+        leerlo, y el contenido de los archivos propuestos casi siempre trae
+        sus propios cercos: en un README con un bloque de comandos, lo que se
+        leía era ese bloque en vez del JSON de afuera. La respuesta era
+        válida y el trabajo se perdía igual.
+
+        El orden es: tal cual, después sin el envoltorio —sólo si envuelve la
+        respuesta **entera**—, y por último de la primera llave a la última,
+        para el modelo que saluda antes de contestar.
+        """
         limpio = texto.strip()
-        cerco = re.search(r"```(?:json)?\s*(.+?)```", limpio, re.DOTALL)
-        if cerco:
-            limpio = cerco.group(1).strip()
-        else:
-            inicio, fin = limpio.find("{"), limpio.rfind("}")
-            if inicio >= 0 and fin > inicio:
-                limpio = limpio[inicio:fin + 1]
-        try:
-            datos = json.loads(limpio)
-        except json.JSONDecodeError as error:
-            raise ErrorDeAgente(
-                f"el agente no devolvió JSON legible: {texto[:300]}") from error
-        if not isinstance(datos, dict):
-            raise ErrorDeAgente("el agente devolvió algo que no es un objeto")
-        return datos
+        intentos = [limpio]
+
+        envoltorio = re.match(r"^`{3}(?:json)?\s*(.*?)\s*`{3}$", limpio, re.DOTALL)
+        if envoltorio:
+            intentos.append(envoltorio.group(1).strip())
+
+        inicio, fin = limpio.find("{"), limpio.rfind("}")
+        if inicio >= 0 and fin > inicio:
+            intentos.append(limpio[inicio:fin + 1])
+
+        for intento in intentos:
+            try:
+                datos = json.loads(intento)
+            except json.JSONDecodeError:
+                continue
+            if not isinstance(datos, dict):
+                raise ErrorDeAgente("el agente devolvió algo que no es un objeto")
+            return datos
+
+        raise ErrorDeAgente(f"el agente no devolvió JSON legible: {texto[:300]}")
 
     def _validar_archivos(self, crudos: Any) -> list[tuple[str, str]]:
         """Cada ruta tiene que caer adentro del repositorio. Sin excepciones."""
