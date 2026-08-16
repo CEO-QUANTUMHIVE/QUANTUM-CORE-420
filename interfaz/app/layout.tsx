@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { PuertaDelPanel } from "./PuertaDelPanel";
 
 const geistSans = Geist({
   variable: "--fuente-sans",
@@ -24,7 +25,9 @@ export const metadata: Metadata = {
 export default function DisposicionRaiz({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>{children}</body>
+      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <PuertaDelPanel>{children}</PuertaDelPanel>
+      </body>
     </html>
   );
 }

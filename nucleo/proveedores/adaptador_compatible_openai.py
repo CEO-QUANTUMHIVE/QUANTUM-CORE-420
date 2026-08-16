@@ -61,6 +61,12 @@ class AdaptadorCompatibleOpenAI:
             "Authorization": f"Bearer {self.clave}",
             "Content-Type": "application/json",
             "Accept": "application/json",
+            # Sin esto, `urllib` se anuncia como «Python-urllib/3.x» y el
+            # escudo de Cloudflare que tienen adelante varios proveedores
+            # devuelve 403 «browser_signature_banned» antes de que la petición
+            # llegue a la API. La clave es válida; lo que rechazan es el
+            # cliente. Identificarse con nombre propio lo resuelve.
+            "User-Agent": "QuantumCore/1.0 (+https://github.com/CEO-QUANTUMHIVE)",
             **self.cabeceras_extra,
         }
 

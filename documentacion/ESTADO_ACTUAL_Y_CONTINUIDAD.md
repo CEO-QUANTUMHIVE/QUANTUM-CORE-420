@@ -24,7 +24,7 @@ Define ocho fases con puertas de aceptación (§21).
 | **5a** | **Piloto: un trabajo de punta a punta** | **Completa en código; el recorrido real no se ejecutó** |
 | 5b | Concurrencia y recuperación | Sin empezar |
 | 6 | Panel y despliegue Cloud Run | Parcial: el panel consume datos reales, no hay despliegue |
-| 7 | Segundo departamento | Sin empezar |
+| 7 | Segundo departamento | Empezada: Fábrica de Agentes registrada y recibiendo delegaciones |
 | 8 | Enrutamiento ampliado | Adelantado en parte: el router multiproveedor ya existe |
 
 **Aviso importante sobre la Fase 5a:** su puerta (§21) está demostrada con dobles
@@ -92,20 +92,162 @@ Rutas nuevas: `/v1/cerebros`, `/v1/dominus/conversar`, `/v1/departamentos`,
 `/v1/repositorios-github`, `/v1/objetivos/crear`, `/v1/delegaciones`,
 `/v1/resumenes/promover`.
 
+### Delegar desde el chat
+
+Dominus ya no sólo conversa: propone trabajo y Sergio lo aprueba con un clic.
+
+El camino es a propósito indirecto. Dominus escribe la propuesta en un bloque
+` ```delegacion ` al final de su respuesta; el servidor lo separa del texto
+visible, lo valida contra los departamentos que existen de verdad y devuelve
+una propuesta. Recién cuando Sergio toca **Delegar** se llama a
+`/v1/dominus/delegar`, y ahí nace el trabajo. **Ningún texto de un modelo
+dispara una acción por sí solo.**
+
+Qué se puso dónde, y por qué:
+
+| Pieza | Qué hace |
+|---|---|
+| `quantumcore.delegar_como_dominus` (migración `20260815030000`) | Resuelve el actor —el administrador global activo— adentro de la base, y hace objetivo + delegación en una transacción. **Arma también la instrucción de control**: rama, permisos y herramientas salen del prefijo autorizado del repositorio, no de lo que proponga un modelo (§17.2). |
+| `interfaz/lib/servidor/delegacion.ts` | Instrucciones que recibe Dominus, lectura del bloque y clave de idempotencia. |
+| `interfaz/app/v1/dominus/delegar/route.ts` | Único punto donde una conversación se vuelve trabajo. Revalida el destino y recalcula la clave: nada de lo que manda el navegador se toma como autoridad. |
+| `DominusChat.tsx` | La tarjeta con Delegar / Descartar. |
+
+La clave de idempotencia es `chat:` + huella de departamento + título, así que
+tocar el botón dos veces, o que Dominus proponga lo mismo otra vez, devuelve el
+trabajo que ya existe en vez de abrir otro.
+
+Por qué no herramientas del modelo (*tool calling*): sólo la mitad del catálogo
+de cerebros las soporta y cada dialecto las expresa distinto. El bloque de texto
+funciona con cualquier modelo y deja la aprobación donde tiene que estar.
+
+### El panel desplegado
+
+`https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app` — Cloud Run, proyecto
+`bubbly-stone-502214-u7`, región `us-central1`, servicio `quantumcore-panel`.
+
+Se redespliega con:
+
+```bash
+gcloud run deploy quantumcore-panel --source interfaz --region us-central1 --allow-unauthenticated
+```
+
+**El panel ya no está abierto.** `PANEL_TOKEN` está definido en el servicio, y
+`lib/servidor/panel.ts` exige una de dos cosas: la cookie de sesión que se
+obtiene en `/v1/panel/entrar`, o `Authorization: Bearer` para los scripts. La
+cookie no lleva la clave sino una huella derivada, dura un año, y cambiar
+`PANEL_TOKEN` invalida todas las sesiones de golpe. Cada intento fallido tarda
+un segundo y medio fijo.
+
+Sigue sin ser la autenticación de la Fase 6: es una llave única, sin usuarios
+ni auditoría por persona. Alcanza para un panel de una sola persona.
+
+Tres cosas que costaron y conviene no volver a descubrir:
+
+- **Un `$` en un valor del `.env.local` lo rompe.** Vite lo expande como el
+  nombre de otra variable y el secreto llega vacío. `iniciar_panel.py` ahora
+  entrecomilla esos valores.
+- **`next build` no compilaba** por `worker/index.ts` y `db/index.ts`, que
+  vienen de la plantilla de vinext y usan tipos que sólo existen dentro de
+  Cloudflare. Traer `@cloudflare/workers-types` lo empeora: reemplaza los
+  tipos del navegador y rompe los componentes. Se resolvió con
+  `tipos-cloudflare.d.ts`, que declara lo mínimo.
+- **La organización de Workspace prohíbe `allUsers`** por la política
+  `iam.allowedPolicyMemberDomains`. Sin una excepción a nivel proyecto, Cloud
+  Run devuelve 403 antes de llegar al contenedor. El cambio tarda unos minutos
+  en propagar.
+
+El `Dockerfile` no depende de nada de Google: la misma imagen corre en Fly, en
+Render o en la VM de Oracle. Las credenciales viajan como variables del
+servicio, nunca dentro de la imagen — pero quedan visibles para cualquiera con
+acceso al proyecto de GCP. Cuando entre alguien más, van a Secret Manager.
+
+### Memoria del departamento: escribirla y leerla
+
+Los repositorios ya tienen memoria, y Dominus la lee antes de contestar.
+
+**Por qué no la tenían.** `registrar_resumen_promovido` resolvía al actor por
+`usuario_id`, pero los CEO departamentales son agentes de servicio y no tienen
+usuario detrás: el único autorizado a promover un resumen no podía hacerlo.
+Por eso `resumenes_departamento` estaba en cero desde la Fase 2.
+
+La migración `20260815040000` lo resuelve autorizando por la misma prueba que
+ya usa el nodo para entregar: **la reserva activa del trabajo**. Quien tiene el
+token es quien lo está ejecutando. No se inventa identidad ni se le da usuario
+a un agente de servicio.
+
+| Pieza | Qué hace |
+|---|---|
+| `quantumcore.promover_resumen_de_trabajo` | Deja memoria autorizando por reserva. La firma el CEO vigente, no el nodo |
+| `quantumcore.contexto_de_departamento` | Memoria, trabajos abiertos, eventos y repositorio de un departamento, con su puente en `public` |
+| `ceo_departamental.py` | Promueve el resumen **antes** de entregar, en la misma transacción: sin memoria no hay entrega |
+| `interfaz/lib/servidor/contexto.ts` | Arma el bloque que recibe Dominus, marcado como dato no confiable |
+
+El chat ahora tiene selector de departamento. Con uno en foco, Dominus recibe
+su memoria completa y los demás en una línea; sin foco, todos en una línea.
+
+**Verificado contra la base real** con
+`herramientas/validar_memoria_remota.py`: delega, reclama, promueve, entrega,
+confirma que el resumen se lee en el contexto, que una reserva consumida ya no
+deja escribir, y que lo escrito quedó confirmado fuera de la transacción.
+
+Ese último control se agregó por un error propio que conviene no repetir: la
+primera versión probaba el rechazo de una reserva usada con un `rollback`, que
+deshacía **la transacción entera** —incluida la memoria recién escrita—. La
+verificación decía «todo en orden» sobre una tabla vacía. Ahora esa prueba va
+sobre un punto de retorno y hay un control final desde otra conexión.
+
+En producción, con la Fábrica en foco, Dominus cita el resumen real que existe
+y ante algo que no está en su contexto contesta «no tengo esa información» en
+vez de completar.
+
+### Segundo departamento: Fábrica de Agentes
+
+Registrado contra `CEO-QUANTUMHIVE/FABRICA-DE-AGENTES`, con su repositorio, su
+CEO de servicio y su conexión. El alta se hizo con la herramienta nueva
+`herramientas/registrar_departamento.py`, que hace lo mismo que la pestaña
+Conexiones pero desde la línea de comando.
+
+Con esto la Fase 7 —segundo departamento— deja de estar en cero, aunque su
+puerta pide más que el alta.
+
 ---
 
 ## 3. Qué se verificó de verdad
 
-- **160 pruebas locales** aprobadas. `npm run lint` y `npm run build` limpios.
+- **Pruebas locales** aprobadas (ver el conteo al final de esta lista).
 - **GitHub App operativa**: emite tokens de instalación reales. App ID `4555052`, instalación `152833435`, permisos `contents=write`, `pull_requests=write`, `checks=read`, `metadata=read`, `statuses=read`.
 - **Dominus responde**: probado contra Groq con `openai/gpt-oss-120b`, respuesta real.
 - **Un departamento creado de verdad**: Motor de Voz quedó registrado en Supabase apuntando a `CEO-QUANTUMHIVE/SOLO-MOTOR-DE-VOZ-`, con su repositorio, su CEO de servicio y su conexión.
 - **Migraciones**: aplicadas y confirmadas con consultas de sólo lectura (firmas, `security_invoker`, ausencia de `EXECUTE` para `PUBLIC`/`anon`/`authenticated`).
 - **Grafo Graphify**: reconstruye dos veces con el mismo hash.
+- **Delegación desde el chat, contra los servicios reales**: Dominus (Groq,
+  `openai/gpt-oss-120b`) recibió un pedido en castellano, eligió la Fábrica de
+  Agentes y propuso el trabajo; la confirmación creó el objetivo
+  `92966fa9-…` y el trabajo `38ef1023-…` con rama
+  `quantumcore/crear-readme-del-repositorio`. Repetir la confirmación devolvió
+  **el mismo trabajo**, y un departamento inventado fue rechazado con
+  `departamento_desconocido`. Lo que **no** está probado es la ejecución: ver
+  «El CEO todavía no ejecutó ningún trabajo».
+- **211 pruebas**: 202 de Python y 9 del panel. `npm run lint` y `npm run
+  build` limpios.
 
 ---
 
 ## 4. Qué falta
+
+### El CEO todavía no ejecutó ningún trabajo
+
+El circuito llega hasta el trabajo reclamado y ahí se corta, por un motivo de
+entorno, no de código: `AdaptadorClaudeCode` lanza `claude -p` como
+subproceso, y un `claude` lanzado **desde adentro de otra sesión de Claude
+Code** responde `Not logged in · Please run /login`. La sesión que lo llama se
+queda con la autenticación; el hijo no la hereda, y quitarle
+`ANTHROPIC_BASE_URL` y `CLAUDE_CODE_*` del entorno tampoco alcanza.
+
+Hay que correr `ceo_departamental.py` desde una terminal propia de Sergio,
+donde `claude` esté logueado normalmente. Cuando el agente falla, el nodo no
+pierde el trabajo: la reserva vence a los cinco minutos y vuelve a
+`pendiente`, con `intento_actual` en 1.
 
 ### Para cerrar la Fase 5a de verdad
 
@@ -115,7 +257,6 @@ Rutas nuevas: `/v1/cerebros`, `/v1/dominus/conversar`, `/v1/departamentos`,
 
 ### Funcionalidad pendiente
 
-- **Delegar desde el chat.** Dominus conversa pero no dispara la delegación. Falta darle la herramienta que llame a `/v1/delegaciones`. Es el paso siguiente natural.
 - **Voz.** El Motor de Voz ya apunta a LiveKit con pipeline Groq + Fish. Falta conectarlo a Dominus.
 - **Azure y Alibaba.** Azure tiene credencial cargada pero no se probó: el modelo es el nombre del despliegue y hay que saber cuál. Alibaba necesita `DASHSCOPE_API_KEY`.
 - **Gemini por Vertex.** Hay `GCP_PROJECT` pero eso va por Vertex AI, que necesita token de `gcloud`, no API key. Es otro camino de autenticación.

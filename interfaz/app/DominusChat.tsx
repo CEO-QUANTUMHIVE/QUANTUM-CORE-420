@@ -2,7 +2,23 @@
 
 import { useEffect, useRef, useState } from "react";
 
-type Turno = { rol: "usuario" | "asistente"; contenido: string; cerebro?: string; modelo?: string };
+type Propuesta = {
+  departamento_codigo: string;
+  departamento_nombre: string;
+  titulo: string;
+  descripcion: string;
+  resultado_esperado: string;
+};
+type Delegado = { trabajo_id: string; rama: string; departamento_nombre: string };
+type Turno = {
+  rol: "usuario" | "asistente";
+  contenido: string;
+  cerebro?: string;
+  modelo?: string;
+  propuesta?: Propuesta | null;
+  delegado?: Delegado;
+  descartada?: boolean;
+};
 type Cerebro = {
   codigo: string;
   nombre: string;
@@ -12,13 +28,18 @@ type Cerebro = {
   variable_clave: string;
 };
 
+type Departamento = { codigo: string; nombre: string; estado: string };
+
 export function DominusChat() {
   const [cerebros, setCerebros] = useState<Cerebro[]>([]);
   const [cerebro, setCerebro] = useState("");
   const [modelo, setModelo] = useState("");
+  const [departamentos, setDepartamentos] = useState<Departamento[]>([]);
+  const [departamento, setDepartamento] = useState("");
   const [turnos, setTurnos] = useState<Turno[]>([]);
   const [entrada, setEntrada] = useState("");
   const [pensando, setPensando] = useState(false);
+  const [delegando, setDelegando] = useState(-1);
   const [error, setError] = useState("");
   const final = useRef<HTMLDivElement>(null);
 
@@ -35,6 +56,14 @@ export function DominusChat() {
         }
       })
       .catch(() => setError("No pude leer los cerebros disponibles."));
+
+    // Sin esto Dominus no sabe de qué proyecto le estás hablando y te lo
+    // pregunta cada vez.
+    fetch("/v1/departamentos")
+      .then((r) => r.json())
+      .then((d) => setDepartamentos((d.departamentos ?? []).filter(
+        (x: Departamento) => x.estado === "activo")))
+      .catch(() => undefined);
   }, []);
 
   useEffect(() => {
@@ -62,6 +91,7 @@ export function DominusChat() {
           mensajes: siguientes.map((t) => ({ rol: t.rol, contenido: t.contenido })),
           cerebro: cerebro || null,
           modelo: modelo || null,
+          departamento: departamento || null,
         }),
       });
       const datos = await respuesta.json();
@@ -69,10 +99,15 @@ export function DominusChat() {
 
       setTurnos([
         ...siguientes,
-        { rol: "asistente", contenido: datos.texto, cerebro: datos.proveedor, modelo: datos.modelo },
+        {
+          rol: "asistente", contenido: datos.texto, cerebro: datos.proveedor,
+          modelo: datos.modelo, propuesta: datos.propuesta ?? null,
+        },
       ]);
       if (datos.alternativas_usadas?.length) {
         setError(`El cerebro elegido falló y se usó una alternativa: ${datos.alternativas_usadas[0]}`);
+      } else if (datos.aviso_propuesta) {
+        setError(AVISOS[datos.aviso_propuesta] ?? `No pude leer la delegación: ${datos.aviso_propuesta}`);
       }
     } catch (fallo) {
       setError(fallo instanceof Error ? fallo.message : "Falló la conversación.");
@@ -80,6 +115,45 @@ export function DominusChat() {
     } finally {
       setPensando(false);
     }
+  }
+
+  /** Acá —y sólo acá— una conversación se vuelve trabajo real. */
+  async function delegar(indice: number) {
+    const propuesta = turnos[indice]?.propuesta;
+    if (!propuesta || delegando >= 0) return;
+
+    setDelegando(indice);
+    setError("");
+    try {
+      const respuesta = await fetch("/v1/dominus/delegar", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          departamento_codigo: propuesta.departamento_codigo,
+          titulo: propuesta.titulo,
+          descripcion: propuesta.descripcion,
+          resultado_esperado: propuesta.resultado_esperado,
+        }),
+      });
+      const datos = await respuesta.json();
+      if (!respuesta.ok) throw new Error(datos.error ?? "error");
+
+      setTurnos((previos) => previos.map((turno, i) => i === indice
+        ? { ...turno, delegado: {
+            trabajo_id: datos.trabajo_id, rama: datos.rama,
+            departamento_nombre: datos.departamento_nombre,
+          } }
+        : turno));
+    } catch (fallo) {
+      setError(fallo instanceof Error ? fallo.message : "No se pudo delegar.");
+    } finally {
+      setDelegando(-1);
+    }
+  }
+
+  function descartar(indice: number) {
+    setTurnos((previos) => previos.map((turno, i) =>
+      i === indice ? { ...turno, descartada: true } : turno));
   }
 
   return (
@@ -105,6 +179,23 @@ export function DominusChat() {
             <select value={modelo} onChange={(e) => setModelo(e.target.value)} style={selector}>
               {activo.modelos.map((m) => <option key={m} value={m}>{m}</option>)}
             </select>
+          )}
+
+          {departamentos.length > 0 && (
+            <>
+              <span style={{ color: "var(--suave)", fontSize: 13 }}>Hablamos de</span>
+              <select
+                value={departamento}
+                onChange={(e) => setDepartamento(e.target.value)}
+                style={selector}
+                title="Dominus lee la memoria y los trabajos de este departamento"
+              >
+                <option value="">todos</option>
+                {departamentos.map((d) => (
+                  <option key={d.codigo} value={d.codigo}>{d.nombre}</option>
+                ))}
+              </select>
+            </>
           )}
 
           {turnos.length > 0 && (
@@ -142,6 +233,48 @@ export function DominusChat() {
               {turno.cerebro && (
                 <div style={{ color: "var(--suave)", fontSize: 11, marginTop: 5 }}>
                   {turno.cerebro} · {turno.modelo}
+                </div>
+              )}
+
+              {turno.propuesta && !turno.descartada && (
+                <div style={tarjeta}>
+                  <div style={{ color: "var(--suave)", fontSize: 11, letterSpacing: ".08em" }}>
+                    DELEGACIÓN PROPUESTA · {turno.propuesta.departamento_nombre.toUpperCase()}
+                  </div>
+                  <div style={{ fontWeight: 600, marginTop: 8 }}>{turno.propuesta.titulo}</div>
+                  {turno.propuesta.descripcion && (
+                    <div style={{ color: "var(--suave)", fontSize: 13, marginTop: 6, whiteSpace: "pre-wrap" }}>
+                      {turno.propuesta.descripcion}
+                    </div>
+                  )}
+                  <div style={{ fontSize: 13, marginTop: 8 }}>
+                    <span style={{ color: "var(--suave)" }}>Se da por hecho cuando: </span>
+                    {turno.propuesta.resultado_esperado}
+                  </div>
+
+                  {turno.delegado ? (
+                    <div style={{ fontSize: 13, marginTop: 12, lineHeight: 1.6 }}>
+                      Delegado a {turno.delegado.departamento_nombre}. Lo toma su CEO
+                      cuando esté corriendo.
+                      <div style={{ color: "var(--suave)", fontSize: 12, marginTop: 4 }}>
+                        trabajo {turno.delegado.trabajo_id} · rama {turno.delegado.rama}
+                      </div>
+                    </div>
+                  ) : (
+                    <div style={{ display: "flex", gap: 8, marginTop: 12 }}>
+                      <button
+                        onClick={() => delegar(indice)}
+                        disabled={delegando >= 0}
+                        style={{ ...boton, background: "var(--violeta)", border: "none",
+                                 opacity: delegando >= 0 ? 0.45 : 1 }}
+                      >
+                        {delegando === indice ? "Delegando…" : "Delegar"}
+                      </button>
+                      <button onClick={() => descartar(indice)} disabled={delegando >= 0} style={boton}>
+                        Descartar
+                      </button>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
@@ -190,6 +323,20 @@ const selector: React.CSSProperties = {
 const boton: React.CSSProperties = {
   background: "var(--panel-claro)", border: "1px solid var(--borde)", borderRadius: 10,
   padding: "8px 14px", cursor: "pointer",
+};
+
+const tarjeta: React.CSSProperties = {
+  background: "var(--panel)", border: "1px solid var(--violeta)", borderRadius: 14,
+  padding: "14px 16px", marginTop: 10,
+};
+
+// Dominus escribe la propuesta a mano, así que a veces sale mal. Se dice qué
+// pasó en vez de tragárselo: el chat sigue, pero Sergio sabe que ese pedido
+// no quedó delegado.
+const AVISOS: Record<string, string> = {
+  propuesta_ilegible: "Dominus intentó delegar pero el bloque no se entiende. Pedíselo de nuevo.",
+  propuesta_incompleta: "Dominus propuso una delegación sin título o sin resultado esperado.",
+  departamento_desconocido: "Dominus quiso delegar a un departamento que no está conectado.",
 };
 
 const aviso: React.CSSProperties = {

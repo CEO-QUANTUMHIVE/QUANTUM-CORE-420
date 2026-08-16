@@ -5,8 +5,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/layout.tsx": {
-    "mtime": 1786295338.7443385,
-    "ast_hash": "59566eb06f7c6448092f3e864b9d3e36",
+    "mtime": 1786836254.7328138,
+    "ast_hash": "a1c0134331952225e75e9c171d1b4ec3",
     "semantic_hash": ""
   },
   "interfaz/app/page.tsx": {
@@ -20,13 +20,13 @@
     "semantic_hash": ""
   },
   "interfaz/next.config.ts": {
-    "mtime": 1785570815.4867532,
-    "ast_hash": "025f4fcb6024b3524d19492cf7ce54a2",
+    "mtime": 1786813295.8760087,
+    "ast_hash": "9419534fad173c17c641c08706414863",
     "semantic_hash": ""
   },
   "interfaz/package.json": {
-    "mtime": 1786294805.598274,
-    "ast_hash": "fdd25e637ddab8e6a5ae59b4fb366331",
+    "mtime": 1786804924.268055,
+    "ast_hash": "d72fc304c2e4825b9ae3ed473cc89bd7",
     "semantic_hash": ""
   },
   "interfaz/postcss.config.mjs": {
@@ -40,7 +40,7 @@
     "semantic_hash": ""
   },
   "interfaz/tsconfig.json": {
-    "mtime": 1785570815.4987495,
+    "mtime": 1786805061.5344956,
     "ast_hash": "ab575e944f15d39a5486cf9fca385c5e",
     "semantic_hash": ""
   },
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1786311794.0169606,
-    "ast_hash": "d6552a8e4e69bd15c047c4f2b96bbaca",
+    "mtime": 1786865144.1652493,
+    "ast_hash": "c3350f7655dc27aeba7980c2c0595abe",
     "semantic_hash": ""
   },
   "README.md": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786499664.4536946,
+    "mtime": 1786844278.7408462,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -420,8 +420,8 @@
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/nodo.py": {
-    "mtime": 1786340871.6365292,
-    "ast_hash": "35cfd779dd1a68b4760ebc6aaf517b0f",
+    "mtime": 1786862453.1328106,
+    "ast_hash": "210254192f136f6efa9b6eea8429c554",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/perfiles.py": {
@@ -705,8 +705,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_compatible_openai.py": {
-    "mtime": 1786472962.2124577,
-    "ast_hash": "0ffdf2167443b4b9b8173473bf733d01",
+    "mtime": 1786863409.9241877,
+    "ast_hash": "9ac8ce795c8cfe7674b4d7f65bce4439",
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_gemini.py": {
@@ -740,28 +740,28 @@
     "semantic_hash": ""
   },
   "herramientas/iniciar_panel.py": {
-    "mtime": 1786656473.113501,
-    "ast_hash": "1c349184ef6da632ffe98baaa737c642",
+    "mtime": 1786804601.5719397,
+    "ast_hash": "140c91ac202297321e0a171c7aa6e497",
     "semantic_hash": ""
   },
   "interfaz/app/v1/cerebros/route.ts": {
-    "mtime": 1786473278.5158806,
-    "ast_hash": "c741f412d71c4d9e84f769b204db4612",
+    "mtime": 1786804013.755743,
+    "ast_hash": "defc7b1a4942ac2224b41b5c8697aa45",
     "semantic_hash": ""
   },
   "interfaz/app/v1/departamentos/route.ts": {
-    "mtime": 1786474879.9213743,
-    "ast_hash": "3ca828422bb07c6ab076e66e2ea4bfb6",
+    "mtime": 1786804014.0301986,
+    "ast_hash": "6fbdd9972b6c926f4fcf138c1c0ec6dc",
     "semantic_hash": ""
   },
   "interfaz/app/v1/dominus/conversar/route.ts": {
-    "mtime": 1786473304.4102721,
-    "ast_hash": "02806c096931f080c4e5346653df5c6b",
+    "mtime": 1786843804.9085393,
+    "ast_hash": "558068820dfe6520d1195edd57b62299",
     "semantic_hash": ""
   },
   "interfaz/app/v1/repositorios-github/route.ts": {
-    "mtime": 1786473667.9966083,
-    "ast_hash": "fc13d318b426612bf99fed19b0ce8195",
+    "mtime": 1786804014.6925924,
+    "ast_hash": "d4d9bb93b30ef3416f2d02082fddd8bc",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/cerebros.ts": {
@@ -775,8 +775,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/panel.ts": {
-    "mtime": 1786473274.4303038,
-    "ast_hash": "61adc9f5477d5be56919ffe0ebd4ae13",
+    "mtime": 1786836021.4212108,
+    "ast_hash": "fe4157cc8ac6cd5c230329a182c25a26",
     "semantic_hash": ""
   },
   "supabase/migrations/20260811120000_fase_5a_alta_de_departamentos.sql": {
@@ -805,13 +805,13 @@
     "semantic_hash": ""
   },
   "interfaz/app/DominusChat.tsx": {
-    "mtime": 1786499530.706157,
-    "ast_hash": "823db70434d2310bf8cceb80a2fb69ed",
+    "mtime": 1786843841.5748563,
+    "ast_hash": "ef6e0e29254804bc62d0b7fd0a06c796",
     "semantic_hash": ""
   },
   "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {
-    "mtime": 1786500928.4017239,
-    "ast_hash": "80998eca4d02c149fd9ea133ab86cbe8",
+    "mtime": 1786844462.0699594,
+    "ast_hash": "66ec6bc94f28704a4d09f454c51ea8aa",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_agente_ssh.py": {
@@ -840,8 +840,8 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1786776321.5594983,
-    "ast_hash": "88cdd68cfbc226a32ea23a9dc7f248c5",
+    "mtime": 1786863243.918902,
+    "ast_hash": "4c839a3a34eff19c7621d1e239a9cbdb",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
@@ -872,6 +872,136 @@
   "supabase/retrocesos/20260815020000_delegar_asigna_repositorio_down.sql": {
     "mtime": 1786776408.029673,
     "ast_hash": "0d9f13501fb3ba57dab8fd34678daf60",
+    "semantic_hash": ""
+  },
+  "herramientas/aplicar_migracion.py": {
+    "mtime": 1786801909.862312,
+    "ast_hash": "c66e5cd4fac5f8cd7e5894dc1ac8fb28",
+    "semantic_hash": ""
+  },
+  "herramientas/crear_vm_oracle.ps1": {
+    "mtime": 1786780924.3222768,
+    "ast_hash": "dd226f2aa1fd581d8495de7c620f6fbe",
+    "semantic_hash": ""
+  },
+  "herramientas/registrar_departamento.py": {
+    "mtime": 1786802252.2448268,
+    "ast_hash": "d33b4595d1653aa6430c7e0f6f6df3b3",
+    "semantic_hash": ""
+  },
+  "herramientas/validar_memoria_remota.py": {
+    "mtime": 1786844123.523451,
+    "ast_hash": "cfd1a0062b88d94c05ed3e0a71ce91dc",
+    "semantic_hash": ""
+  },
+  "interfaz/app/PantallaDeIngreso.tsx": {
+    "mtime": 1786804070.5524206,
+    "ast_hash": "58eda47ab1b2458c31be5fdcc2b80250",
+    "semantic_hash": ""
+  },
+  "interfaz/app/PuertaDelPanel.tsx": {
+    "mtime": 1786836244.6708963,
+    "ast_hash": "01e51eba4c109fcf844cb85b8c0e1369",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/dominus/delegar/route.ts": {
+    "mtime": 1786804014.4901223,
+    "ast_hash": "3725d9e1615f95f211240433e29b47c9",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/panel/entrar/route.ts": {
+    "mtime": 1786804002.9484746,
+    "ast_hash": "14ba57399aeb5f1c735a5eacefb94c5b",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/contexto.ts": {
+    "mtime": 1786844245.1139746,
+    "ast_hash": "d3629514c941f7e6d1910f260c52230b",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/delegacion.ts": {
+    "mtime": 1786801969.178239,
+    "ast_hash": "808a389ff8a6a48f8b176ac4ae6b7cfe",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/departamentos.ts": {
+    "mtime": 1786801942.9277532,
+    "ast_hash": "49ec7da5d59f77792bd9c440a8276739",
+    "semantic_hash": ""
+  },
+  "interfaz/next-env.d.ts": {
+    "mtime": 1786804786.9407268,
+    "ast_hash": "b698cdd97fe8e3bd16dcd74899ad7cef",
+    "semantic_hash": ""
+  },
+  "interfaz/tests/alias-server-only.mjs": {
+    "mtime": 1786802374.6746285,
+    "ast_hash": "db16a2173b9b26be074d86c6a05bacbb",
+    "semantic_hash": ""
+  },
+  "interfaz/tests/contexto.test.mjs": {
+    "mtime": 1786844195.8424828,
+    "ast_hash": "d3e0e15238b64984c3108f206ec23165",
+    "semantic_hash": ""
+  },
+  "interfaz/tests/delegacion.test.mjs": {
+    "mtime": 1786802351.9309087,
+    "ast_hash": "89f2a28172cb0243aae979a71689e8dd",
+    "semantic_hash": ""
+  },
+  "interfaz/tests/registrar-alias.mjs": {
+    "mtime": 1786802331.5495608,
+    "ast_hash": "7a8c427f4f059193265eed51d1f95e5d",
+    "semantic_hash": ""
+  },
+  "interfaz/tipos-cloudflare.d.ts": {
+    "mtime": 1786805108.0861354,
+    "ast_hash": "2a011e90bec90503ac9b15abad7f82c4",
+    "semantic_hash": ""
+  },
+  "interfaz/vercel.json": {
+    "mtime": 1786813315.9157002,
+    "ast_hash": "417b6ada6063890646d12744dbb1ab5f",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_modelo_directo.py": {
+    "mtime": 1786863485.1055932,
+    "ast_hash": "dee6629568eb27e60cece15ea520bfa8",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260815030000_dominus_delega_desde_el_chat.sql": {
+    "mtime": 1786801883.1658714,
+    "ast_hash": "efdf2f676aae5f7acdfaeed907a6b68b",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260815040000_memoria_del_departamento.sql": {
+    "mtime": 1786843612.5627167,
+    "ast_hash": "dc4057d2df3858024bd3a4149fec07aa",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260815030000_dominus_delega_desde_el_chat_down.sql": {
+    "mtime": 1786801885.8628588,
+    "ast_hash": "6e4f7785605ea26050e3d48c7ef4991f",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260815040000_memoria_del_departamento_down.sql": {
+    "mtime": 1786843620.783546,
+    "ast_hash": "a2f575f2db575141b4a565694aa05122",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1786865162.1572988,
+    "ast_hash": "0bad3af100ae9091e7f0f81043a18daf",
+    "semantic_hash": ""
+  },
+  "documentacion/ERRORES_Y_TRAMPAS.md": {
+    "mtime": 1786865127.29062,
+    "ast_hash": "054424e9d78b7e8e5aa197c3ec133124",
+    "semantic_hash": ""
+  },
+  "documentacion/planes/PLAN_OPERATIVO.md": {
+    "mtime": 1786842020.980431,
+    "ast_hash": "bc5671bdf97a60b8e330c8741f665170",
     "semantic_hash": ""
   }
 }

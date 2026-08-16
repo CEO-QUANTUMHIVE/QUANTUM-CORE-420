@@ -37,6 +37,9 @@ from nucleo.nodo_quantum.ejecutor_de_agente import EjecutorDeAgente  # noqa: E40
 from nucleo.nodo_quantum.nodo import NodoQuantum  # noqa: E402
 from nucleo.nodo_quantum.perfiles import PerfilDeEjecucion, RegistroDePerfiles  # noqa: E402
 from nucleo.orquestacion.adaptador_claude_code import AdaptadorClaudeCode  # noqa: E402
+from nucleo.orquestacion.adaptador_modelo_directo import AdaptadorModeloDirecto  # noqa: E402
+from nucleo.proveedores.enrutador import EnrutadorDeProveedores  # noqa: E402
+from nucleo.proveedores.registro import RegistroDeProveedores  # noqa: E402
 
 ESPERA_ENTRE_CICLOS = 15  # §15: consulta de NodoQuantum cada 15 segundos
 
@@ -65,39 +68,133 @@ class ClienteDeControlPostgres:
         return None if fila is None else fila[0]
 
     def reclamar(self) -> dict[str, Any] | None:
+        """Reclama un trabajo y después pregunta cuál quedó reservado.
+
+        Son dos consultas en la misma transacción a propósito. `reclamar_trabajo`
+        devuelve el tipo `trabajos`, y leerlo con `row_to_json` sobre el alias de
+        la función daba una fila de nulos **aunque la reserva se hubiera creado
+        de verdad**: el trabajo quedaba tomado en la base y el nodo creía que no
+        había nada. Se agotaban los reintentos sin que nadie ejecutara nada.
+
+        Preguntar «qué reservé yo», identificándose con la huella del token
+        recién generado, no admite esa ambigüedad: o hay una reserva activa con
+        esa huella, o no reclamamos nada.
+        """
         token = secrets.token_hex(32)
-        trabajo = self._uno(
-            """
-            select row_to_json(t) from quantumcore.reclamar_trabajo(
-              %s,%s,%s,%s,%s,interval '5 minutes'
-            ) t
-            """,
-            (self._departamento_id, self._repositorio_id, self._agente_id,
-             None, sha256(token.encode()).hexdigest()),
-        )
-        # La función devuelve el tipo `trabajos`, así que cuando no hay nada
-        # que reclamar llega una fila de nulos, no un NULL. Sin este control
-        # el nodo trataría ese vacío como un trabajo con id nulo.
-        if not trabajo or trabajo.get("id") is None:
+        huella = sha256(token.encode()).hexdigest()
+
+        with psycopg.connect(**self._configuracion) as conexion:
+            with conexion.cursor() as cursor:
+                cursor.execute(
+                    """
+                    select quantumcore.reclamar_trabajo(
+                      %s,%s,%s,%s,%s,interval '5 minutes'
+                    )
+                    """,
+                    (self._departamento_id, self._repositorio_id,
+                     self._agente_id, None, huella),
+                )
+                cursor.execute(
+                    """
+                    select row_to_json(t)
+                    from quantumcore.trabajos t
+                    join quantumcore.reservas r on r.trabajo_id = t.id
+                    where r.huella_token = %s and r.estado = 'activa'
+                    """,
+                    (huella,),
+                )
+                fila = cursor.fetchone()
+            conexion.commit()
+
+        if fila is None or not fila[0]:
             return None
+        trabajo = fila[0]
         self._tokens[str(trabajo["id"])] = token
         return trabajo
 
     def publicar_rechazo(self, trabajo: dict[str, Any], motivo: str) -> None:
-        print(f"  RECHAZADO {trabajo.get('id')}: {motivo}")
+        """Deja el motivo escrito en la base, no sólo en esta pantalla.
 
-    def publicar_resultado(self, trabajo: dict[str, Any], resultado: dict[str, Any]) -> None:
-        import json
+        Un trabajo que falla sin dejar rastro obliga a mirar la terminal de
+        quien lo corrió, que casi nunca está a mano. Con el motivo guardado,
+        el estado del departamento se lee desde el panel.
+        """
         trabajo_id = str(trabajo["id"])
         token = self._tokens.pop(trabajo_id, "")
-        entrega = self._uno(
-            "select quantumcore.completar_trabajo(%s,%s,%s,%s::jsonb,%s::jsonb)",
-            (trabajo_id, sha256(token.encode()).hexdigest(),
-             resultado.get("resumen", "")[:20000],
-             json.dumps(resultado.get("evidencias", [])),
-             json.dumps(resultado.get("resultado", {}))),
-        )
+        print(f"  RECHAZADO {trabajo_id}: {motivo}")
+        try:
+            self._uno(
+                "select quantumcore.rechazar_trabajo(%s,%s,%s,%s,%s)",
+                (trabajo_id, sha256(token.encode()).hexdigest(), motivo[:500], None, None),
+            )
+        except Exception as error:  # el rechazo no puede tapar la falla original
+            print(f"  (no se pudo registrar el rechazo: {type(error).__name__}: {error})")
+
+    def publicar_resultado(self, trabajo: dict[str, Any], resultado: dict[str, Any]) -> None:
+        """Deja memoria y entrega, en una sola transacción.
+
+        El resumen va primero a propósito. La puerta de la Fase 5a pide que el
+        trabajo termine con «rama, evidencia y resumen promovido»: si la
+        memoria no se puede escribir, el trabajo no se cierra y vuelve a
+        intentarse. Las dos operaciones comparten transacción para que no
+        quede memoria de un trabajo que nunca se entregó, ni al revés.
+        """
+        import json
+
+        trabajo_id = str(trabajo["id"])
+        token = self._tokens.pop(trabajo_id, "")
+        huella = sha256(token.encode()).hexdigest()
+
+        titulo = str(trabajo.get("titulo") or "Trabajo sin título")[:300]
+        contenido = self._contenido_de_memoria(trabajo, resultado)
+        evidencias = resultado.get("evidencias", [])
+
+        with psycopg.connect(**self._configuracion) as conexion:
+            with conexion.cursor() as cursor:
+                cursor.execute(
+                    "select quantumcore.promover_resumen_de_trabajo(%s,%s,%s,%s,%s::jsonb)",
+                    (trabajo_id, huella, titulo, contenido, json.dumps(evidencias)),
+                )
+                resumen_id = cursor.fetchone()[0]
+
+                cursor.execute(
+                    "select quantumcore.completar_trabajo(%s,%s,%s,%s::jsonb,%s::jsonb)",
+                    (trabajo_id, huella, resultado.get("resumen", "")[:20000],
+                     json.dumps(evidencias), json.dumps(resultado.get("resultado", {}))),
+                )
+                entrega = cursor.fetchone()[0]
+            conexion.commit()
+
+        print(f"  MEMORIA {resumen_id}")
         print(f"  ENTREGA {entrega}")
+
+    @staticmethod
+    def _contenido_de_memoria(trabajo: dict[str, Any], resultado: dict[str, Any]) -> str:
+        """Lo que queda escrito en la memoria del departamento.
+
+        Es lo que va a leer el CEO general la próxima vez que le pregunten por
+        este departamento, así que lleva el pedido y no sólo la respuesta: sin
+        saber qué se pidió, el relato del agente no se entiende solo.
+
+        La columna exige entre 1 y 20000 caracteres, así que nunca puede
+        quedar vacía.
+        """
+        control = trabajo.get("instruccion_control") or {}
+        pedido = control.get("control") or {}
+        partes = []
+
+        if pedido.get("descripcion"):
+            partes.append(f"Se pidió: {pedido['descripcion']}")
+        if pedido.get("resultado_esperado"):
+            partes.append(f"Se esperaba: {pedido['resultado_esperado']}")
+        if control.get("rama"):
+            partes.append(f"Rama: {control['rama']}")
+
+        relato = (resultado.get("resumen") or "").strip()
+        partes.append(f"El agente reportó: {relato}" if relato
+                      else "El agente no dejó reporte.")
+
+        return "\n\n".join(partes)[:20000]
 
 
 def buscar_departamento(configuracion: dict[str, str], codigo: str) -> dict[str, str]:
@@ -131,7 +228,16 @@ def main() -> None:
     analizador = argparse.ArgumentParser(description="Corre el CEO de un departamento.")
     analizador.add_argument("codigo", help="código del departamento, p. ej. motor-de-voz")
     analizador.add_argument("directorio", help="ruta local del repositorio del departamento")
-    analizador.add_argument("--modelo", default="sonnet", help="modelo de Claude Code")
+    analizador.add_argument(
+        "--agente", choices=["modelo", "claude-code"], default="modelo",
+        help="quién hace el trabajo: «modelo» habla directo con la API que tengas "
+             "configurada y no necesita nada instalado; «claude-code» usa la CLI, "
+             "que tiene que estar instalada y con sesión abierta",
+    )
+    analizador.add_argument("--modelo", default=None,
+                            help="modelo a usar; por defecto el del proveedor elegido")
+    analizador.add_argument("--proveedor", default=None,
+                            help="proveedor de modelos (groq, openai, azure…)")
     analizador.add_argument(
         "--paga", choices=["suscripcion", "aws", "gcp"], default="suscripcion",
         help="quién paga el trabajo del agente: la suscripción (límite de 5 horas), "
@@ -161,12 +267,31 @@ def main() -> None:
     configuracion = cargar_configuracion()
     departamento = buscar_departamento(configuracion, argumentos.codigo)
 
-    adaptador = AdaptadorClaudeCode(
-        departamento_id=departamento["departamento_id"],
-        directorio=str(directorio),
-        prefijo_rama=departamento["prefijo_rama"],
-        modelo=argumentos.modelo,
-    )
+    if argumentos.agente == "claude-code":
+        adaptador = AdaptadorClaudeCode(
+            departamento_id=departamento["departamento_id"],
+            directorio=str(directorio),
+            prefijo_rama=departamento["prefijo_rama"],
+            modelo=argumentos.modelo or "sonnet",
+        )
+    else:
+        # El entorno del proceso no trae el .env.local: hay que cargarlo para
+        # que el registro encuentre las claves.
+        entorno = {**os.environ, **leer_variables_del_entorno()}
+        registro = RegistroDeProveedores(entorno)
+        if not registro.listar_disponibles():
+            raise SystemExit(
+                "Ningún proveedor tiene credencial en .env.local. Con una sola "
+                "—GROQ_API_KEY, por ejemplo— alcanza."
+            )
+        adaptador = AdaptadorModeloDirecto(
+            departamento_id=departamento["departamento_id"],
+            directorio=str(directorio),
+            prefijo_rama=departamento["prefijo_rama"],
+            enrutador=EnrutadorDeProveedores(registro),
+            proveedor=argumentos.proveedor,
+            modelo=argumentos.modelo,
+        )
 
     ejecutor = EjecutorDeAgente()
     ejecutor.registrar(departamento["departamento_id"], adaptador)
@@ -197,10 +322,17 @@ def main() -> None:
     )
 
     print(f"CEO de {departamento['nombre']} ({argumentos.codigo})")
-    paga = {"suscripcion": "tu suscripción (límite de 5 h)",
-            "aws": "créditos de AWS (Bedrock)",
-            "gcp": "créditos de GCP (Vertex)"}[argumentos.paga]
-    print(f"  agente      {departamento['agente_codigo']} con Claude Code / {argumentos.modelo}")
+    descripcion = adaptador.describir()
+    if argumentos.agente == "claude-code":
+        paga = {"suscripcion": "tu suscripción (límite de 5 h)",
+                "aws": "créditos de AWS (Bedrock)",
+                "gcp": "créditos de GCP (Vertex)"}[argumentos.paga]
+        print(f"  agente      {departamento['agente_codigo']} con Claude Code / "
+              f"{descripcion.get('modelo')}")
+    else:
+        paga = "la clave de API del proveedor"
+        print(f"  agente      {departamento['agente_codigo']} con "
+              f"{descripcion.get('proveedor')} / {descripcion.get('modelo')}")
     print(f"  paga        {paga}")
     print(f"  repositorio {directorio}")
     print(f"  ramas       {departamento['prefijo_rama']}*  (main está prohibido)")

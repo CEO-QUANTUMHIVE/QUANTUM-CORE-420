@@ -55,6 +55,16 @@ class NodoQuantum:
             self._cliente.publicar_rechazo(trabajo, motivo)
             return ResultadoDeCiclo("rechazado", trabajo_id, motivo)
 
-        resultado = self._ejecutor.ejecutar(trabajo)
+        # Si el agente falla, el motivo se publica en vez de dejar que la
+        # excepción suba. Antes de esto, un agente caído hacía que el trabajo
+        # se reclamara, fallara en silencio y volviera a la cola: se agotaban
+        # los intentos sin que quedara escrito en ningún lado por qué.
+        try:
+            resultado = self._ejecutor.ejecutar(trabajo)
+        except Exception as error:  # noqa: BLE001 — cualquier falla del agente se informa
+            motivo = f"{type(error).__name__}: {error}"[:500]
+            self._cliente.publicar_rechazo(trabajo, motivo)
+            return ResultadoDeCiclo("fallido", trabajo_id, motivo)
+
         self._cliente.publicar_resultado(trabajo, resultado)
         return ResultadoDeCiclo("completado", trabajo_id)

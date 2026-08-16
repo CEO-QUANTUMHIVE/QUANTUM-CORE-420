@@ -73,6 +73,11 @@ def escribir_env_de_interfaz(variables: dict[str, str]) -> Path:
         if "\n" in valor:
             # Un PEM multilínea entra escapado, que es como lo lee Vite.
             lineas.append(f'{nombre}="{valor}"'.replace("\n", "\\n"))
+        elif "$" in valor:
+            # Vite expande `$NOMBRE` dentro de los valores, así que un secreto
+            # con `$` —una clave, por ejemplo— llega vacío o mutilado si va
+            # suelto. Entre comillas simples se lee tal cual.
+            lineas.append(f"{nombre}='{valor}'")
         else:
             lineas.append(f"{nombre}={valor}")
     destino.write_text("\n".join(lineas) + "\n", encoding="utf-8")

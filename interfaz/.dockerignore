@@ -1,0 +1,22 @@
+# Lo que NO sube a la construcción de la imagen.
+#
+# `.env.local` está primero a propósito: es el archivo con las credenciales.
+# En Cloud Run las variables se pasan al desplegar, nunca dentro de la imagen,
+# porque una imagen con secretos adentro los reparte a cualquiera que la baje.
+.env
+.env.*
+
+node_modules
+.next
+dist
+.wrangler
+.vinext
+.openai/drizzle
+
+.git
+.gitignore
+Dockerfile
+.dockerignore
+README.md
+tests
+examples

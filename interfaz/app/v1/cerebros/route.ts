@@ -3,7 +3,7 @@ import { PanelNoAutorizado, verificarPanel } from "@/lib/servidor/panel";
 
 export async function GET(peticion: Request) {
   try {
-    verificarPanel(peticion);
+    await verificarPanel(peticion);
     return Response.json({ cerebros: catalogoConEstado() });
   } catch (error) {
     if (error instanceof PanelNoAutorizado) {

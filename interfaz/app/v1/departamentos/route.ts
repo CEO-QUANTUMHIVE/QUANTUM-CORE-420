@@ -1,28 +1,12 @@
+import { departamentosConectados } from "@/lib/servidor/departamentos";
 import { instalacionConfigurada } from "@/lib/servidor/github";
 import { PanelNoAutorizado, verificarPanel } from "@/lib/servidor/panel";
 import { ErrorDeEntrada, respuestaError, rpc, texto } from "@/lib/servidor/supabase";
 
-type DepartamentoConectado = {
-  departamento_id: string;
-  codigo: string;
-  nombre: string;
-  estado: string;
-  ceo_agente_id: string | null;
-  conexion_codigo: string | null;
-  conexion_transporte: string | null;
-  conexion_estado: string | null;
-};
-
-// PostgREST sólo expone `public`, así que la vista de `api_quantumcore` se
-// lee por su puente `public.departamentos_conectados()`.
-async function consultarVista(): Promise<DepartamentoConectado[]> {
-  return await rpc<DepartamentoConectado[]>("departamentos_conectados", {});
-}
-
 export async function GET(peticion: Request) {
   try {
-    verificarPanel(peticion);
-    return Response.json({ departamentos: await consultarVista() });
+    await verificarPanel(peticion);
+    return Response.json({ departamentos: await departamentosConectados() });
   } catch (error) {
     if (error instanceof PanelNoAutorizado) {
       return Response.json({ error: "no_autorizado" }, { status: 401 });
@@ -33,7 +17,7 @@ export async function GET(peticion: Request) {
 
 export async function POST(peticion: Request) {
   try {
-    verificarPanel(peticion);
+    await verificarPanel(peticion);
     const cuerpo = (await peticion.json()) as Record<string, unknown>;
 
     const codigo = texto(cuerpo.codigo, "codigo", 60);
