@@ -10737,6 +10737,134 @@
       "_origin": "ast"
     },
     {
+      "id": "documentacion_hilo_de_continuidad",
+      "label": "HILO_DE_CONTINUIDAD.md",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "label": "Hilo de continuidad",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_lo_primero_que_tenés_que_leer",
+      "label": "Lo primero que tenés que leer",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_qué_funciona_probado_contra_los_servicios_reales",
+      "label": "Qué funciona, probado contra los servicios reales",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_el_bloqueo_abierto_y_es_uno_solo",
+      "label": "El bloqueo abierto, y es uno solo",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "label": "Qué falta, en orden",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L64",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_0_cerrar_el_circuito",
+      "label": "0. Cerrar el circuito",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L66",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_1_sesiones_que_no_se_borran",
+      "label": "1. Sesiones que no se borran",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L69",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_2_el_selector_de_proyecto_del_panel",
+      "label": "2. El selector de proyecto del panel",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_3_el_router_de_agentes_e_inteligencias",
+      "label": "3. El router de agentes e inteligencias",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_4_memoria_global_y_control_de_gasto",
+      "label": "4. Memoria global y control de gasto",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_5_las_áreas_de_demostración_del_panel",
+      "label": "5. Las áreas de demostración del panel",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L88",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_6_publicar_las_ramas_del_agente",
+      "label": "6. Publicar las ramas del agente",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_7_mover_el_panel_fuera_de_gcp",
+      "label": "7. Mover el panel fuera de GCP",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L96",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_decisiones_pendientes_de_sergio",
+      "label": "Decisiones pendientes de Sergio",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_hilo_de_continuidad_comandos",
+      "label": "Comandos",
+      "file_type": "document",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "_origin": "ast"
+    },
+    {
       "id": "documentacion_instruccion_auditoria_opus",
       "label": "INSTRUCCION_AUDITORIA_OPUS.md",
       "file_type": "document",
@@ -12130,6 +12258,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_02f288e4bbda86e8759f",
+      "label": "1bf5efd",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_0330d22bdce0e578163a",
       "label": "Agentes atendiendo frontends de clientes",
       "file_type": "concepto",
@@ -12715,6 +12852,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_19d47d4bba24a2e76973",
+      "label": "AdaptadorModeloDirecto",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_19dc9cb1bd6cac34c4cc",
       "label": "Paso 2: Hacer pasar las pruebas",
       "file_type": "concepto",
@@ -12833,10 +12979,10 @@
     },
     {
       "id": "sem_concepto_1f4664708d6b1c39c232",
-      "label": "La política decide, el modelo propone",
+      "label": "la política decide, el modelo propone",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
-      "source_location": "L155",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12864,6 +13010,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L101",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_21d5a220d20861a4caad",
+      "label": "Panel publicado",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13003,6 +13158,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_28f1db169f835360e197",
+      "label": "El system prompt de Dominus lo inventó el asistente",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_29b44df199c81b5d5440",
       "label": "Cobertura de la puerta",
       "file_type": "concepto",
@@ -13116,6 +13280,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L555",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_2fe8f34e505c482d2d35",
+      "label": "motor-de-voz",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13332,6 +13505,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L395",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_388a95947ca216981a71",
+      "label": "Las credenciales están como variables de entorno en Cloud Run",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13786,6 +13968,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_44575cf5b28512d75644",
+      "label": "build",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_4481c86dedce107c35e0",
       "label": "approvals",
       "file_type": "concepto",
@@ -13845,6 +14036,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/GLOSARIO.md",
       "source_location": "L43",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_470893d9739a2dff154e",
+      "label": "probando123",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14056,6 +14256,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "label": "La GitHub App sigue en `repository_selection: all",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_4e5f067186e07df0cb60",
       "label": "Levantar un CEO de departamento",
       "file_type": "concepto",
@@ -14155,10 +14364,28 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_51cb0ea8002f60f7908c",
+      "label": "Dominus conversa",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_5308b611dc44bcf8a834",
       "label": "Proveedores, modelos, nubes y nodos",
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_5341c77dc22e685415a8",
+      "label": "Las fallas quedan escritas",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -14340,6 +14567,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L57",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_5939e617b7a40d481505",
+      "label": "falla con `Not logged in",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14842,8 +15078,8 @@
       "id": "sem_concepto_6abaaecfec5a4f73c276",
       "label": "limites_gasto",
       "file_type": "concepto",
-      "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
-      "source_location": "L507",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14889,6 +15125,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L82",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_6bfe1fd4573ec8d3aedc",
+      "label": "Candado del panel",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15024,6 +15269,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_718e3978516d387924d9",
+      "label": "Pruebas",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15285,6 +15539,15 @@
       "file_type": "concepto",
       "source_file": "CLAUDE.md",
       "source_location": "L5",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_7a8844803269017326d7",
+      "label": "ClienteDeControlPostgres.reclamar",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15622,6 +15885,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_85792911f81ffad385f2",
+      "label": "Dominus lee memoria",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_862417b9e7c3720bcb32",
       "label": "events",
       "file_type": "concepto",
@@ -15784,6 +16056,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_8aea2d36d5e64596ae95",
+      "label": "El CEO reclama el trabajo pero el proceso lo lee como vacío",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_8b26ff20694753ffa08f",
       "label": "estado in (...,'promovido'",
       "file_type": "concepto",
@@ -15886,8 +16167,8 @@
       "id": "sem_concepto_8f0ba0a0afb5ef0f1777",
       "label": "page.tsx",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
-      "source_location": "L90",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15960,6 +16241,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L101",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_9131a30e88a94eead992",
+      "label": "Se relajó la política `iam.allowedPolicyMemberDomains",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16059,6 +16349,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L164",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_94919d2d73789f494574",
+      "label": "regla dura: primero Graphify, después los archivos",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16261,6 +16560,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_9d06cdd2abed841db5dd",
+      "label": "Por dónde seguir",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_9e2bcb44758eba8bf1e3",
       "label": "grant select",
       "file_type": "concepto",
@@ -16396,6 +16704,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_a2b189196c1a07877899",
+      "label": "reclamar",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_a3543f71a0bd911ee928",
       "label": "RegistroDeNubes",
       "file_type": "concepto",
@@ -16428,6 +16745,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L272",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_a4b662c546e6b4e5534c",
+      "label": "Proveedores desde Python",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16563,6 +16889,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_a8fb41af7d3c57b3ec6e",
+      "label": "urllib",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16711,11 +17046,29 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_ae992e63f8acabf5c097",
+      "label": "--agente modelo",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_aee55e67bfca7376c0fe",
       "label": "casos_puerta_fase_3.json",
       "file_type": "concepto",
       "source_file": "contratos/trabajos/v1/README.md",
       "source_location": "L7",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_aefbb6c1e17b15b09367",
+      "label": "reservado",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16743,6 +17096,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L12",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_b0b7ec79f620ef480c00",
+      "label": "Delegar desde el chat",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17008,6 +17370,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_bb0ab09f505b0b42bf60",
+      "label": "Memoria del departamento",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_bb54068aea85faa7e487",
       "label": "init",
       "file_type": "concepto",
@@ -17197,6 +17568,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_c1299854f2b209632ab2",
+      "label": "dos",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_c157da689863d68c5007",
       "label": "graphify update",
       "file_type": "concepto",
@@ -17368,6 +17748,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_c6f7c3c673dcb546193e",
+      "label": "Dos departamentos",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_c742763a40215f17e392",
       "label": "HTTPError",
       "file_type": "concepto",
@@ -17409,6 +17798,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_c9852260fd091b4c3ed2",
+      "label": "La clave del panel es `probando123",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17881,6 +18279,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_da966368ea663ea591cb",
+      "label": "lint",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_daf996751460ba11db9a",
       "label": "Paso 4: Ejecutar y verificar que pasa",
       "file_type": "concepto",
@@ -17904,6 +18311,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/GLOSARIO.md",
       "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_dc808ced0cdbae2c4ad1",
+      "label": "--agente claude-code",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18358,6 +18774,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_edfccc977c550a2d7cc5",
+      "label": "fabrica-de-agentes",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_ee26b7deaf0b4acd51a8",
       "label": "api_quantumcore.github_webhook",
       "file_type": "concepto",
@@ -18514,8 +18939,8 @@
       "id": "sem_concepto_f18a2548c063c5a2b156",
       "label": "Not logged in",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
-      "source_location": "L49",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18606,6 +19031,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_f49bfc604dd40d9e7896",
+      "label": "select row_to_json(t) from quantumcore.reclamar_trabajo(...) t",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19087,6 +19521,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_documento_ab10a4c1073ee82d8333",
+      "label": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "file_type": "documento",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_documento_b4bccf24c8bf052371bf",
       "label": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "file_type": "documento",
@@ -19245,6 +19688,16 @@
       "file_type": "seccion",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L49",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_01fcefc4c1180d6db693",
+      "label": "0. Cerrar el circuito",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L66",
       "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -19495,6 +19948,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L10",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "label": "Qué funciona, probado contra los servicios reales",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -19920,6 +20383,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_2209ce1212cb90d10b11",
+      "label": "Decisiones pendientes de Sergio",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_22594a05e4264b159a60",
       "label": "Interfaz",
       "file_type": "seccion",
@@ -20016,6 +20489,16 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1143",
       "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_283ca99824e4921f863e",
+      "label": "Hilo de continuidad",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
+      "nivel": 1,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20296,6 +20779,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L36",
       "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_372b653ed65046284a85",
+      "label": "1. Sesiones que no se borran",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L69",
+      "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21120,6 +21613,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_620a421aa5d9b1fd20de",
+      "label": "Qué falta, en orden",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L64",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_625b5981955af483e52e",
       "label": "6. Devolver un trabajo a `pendiente` sin liberar su reserva",
       "file_type": "seccion",
@@ -21400,6 +21903,26 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_70c163380f191681c0f4",
+      "label": "5. Las áreas de demostración del panel",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L88",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_70d7e34d621dd04a5e04",
+      "label": "El bloqueo abierto, y es uno solo",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_712728555f32a1cfcdbd",
       "label": "17.3 Aprobaciones",
       "file_type": "seccion",
@@ -21666,6 +22189,16 @@
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L155",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_7e3aabc766de862801e1",
+      "label": "Comandos",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21960,6 +22493,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_8e35670de857af3455e3",
+      "label": "2. El selector de proyecto del panel",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_8e37baa863ede5b837f5",
       "label": "Documentación",
       "file_type": "seccion",
@@ -22066,6 +22609,16 @@
       "source_file": "README.md",
       "source_location": "L1",
       "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_9514c3fc08d8d8ae7baa",
+      "label": "7. Mover el panel fuera de GCP",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L96",
+      "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22356,6 +22909,16 @@
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L272",
       "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_a2fe95c4453ed193fddc",
+      "label": "4. Memoria global y control de gasto",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22696,6 +23259,16 @@
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L27",
       "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_b70c4bf4129762b2d6dc",
+      "label": "3. El router de agentes e inteligencias",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23096,6 +23669,16 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L63",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_cb58c82615725ab5499c",
+      "label": "Lo primero que tenés que leer",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23516,6 +24099,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L185",
       "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_e2c22e8e8426a931495b",
+      "label": "6. Publicar las ramas del agente",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
+      "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -47152,6 +47745,141 @@
       "weight": 1.0
     },
     {
+      "source": "documentacion_hilo_de_continuidad",
+      "target": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "target": "documentacion_hilo_de_continuidad_lo_primero_que_tenés_que_leer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "target": "documentacion_hilo_de_continuidad_qué_funciona_probado_contra_los_servicios_reales",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "target": "documentacion_hilo_de_continuidad_el_bloqueo_abierto_y_es_uno_solo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "target": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_0_cerrar_el_circuito",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_1_sesiones_que_no_se_borran",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_2_el_selector_de_proyecto_del_panel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_3_el_router_de_agentes_e_inteligencias",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_4_memoria_global_y_control_de_gasto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_5_las_áreas_de_demostración_del_panel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_6_publicar_las_ramas_del_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
+      "target": "documentacion_hilo_de_continuidad_7_mover_el_panel_fuera_de_gcp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "target": "documentacion_hilo_de_continuidad_decisiones_pendientes_de_sergio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
+      "target": "documentacion_hilo_de_continuidad_comandos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
       "source": "documentacion_instruccion_auditoria_opus",
       "target": "documentacion_instruccion_auditoria_opus_instrucción_de_auditoría_final_para_opus",
       "relation": "contains",
@@ -66437,6 +67165,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_19d47d4bba24a2e76973",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "coaparece_con",
+      "context": "6. Publicar las ramas del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_19dc9cb1bd6cac34c4cc",
       "target": "sem_concepto_1d9474425e8a578a29c5",
       "relation": "coaparece_con",
@@ -67021,6 +67760,50 @@
     },
     {
       "source": "sem_concepto_1f4664708d6b1c39c232",
+      "target": "sem_concepto_c1299854f2b209632ab2",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1f4664708d6b1c39c232",
+      "target": "sem_concepto_c1c403eabb9415672d75",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1f4664708d6b1c39c232",
+      "target": "sem_concepto_ec4adaff85d55a960998",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1f4664708d6b1c39c232",
+      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1f4664708d6b1c39c232",
       "target": "sem_concepto_fc703d255d6b6035b986",
       "relation": "coaparece_con",
       "context": "Quién decide",
@@ -67071,6 +67854,61 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L101",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_21d5a220d20861a4caad",
+      "target": "sem_concepto_2fe8f34e505c482d2d35",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_21d5a220d20861a4caad",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_21d5a220d20861a4caad",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_21d5a220d20861a4caad",
+      "target": "sem_concepto_44575cf5b28512d75644",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_21d5a220d20861a4caad",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -67698,6 +68536,61 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L231",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_28f1db169f835360e197",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_28f1db169f835360e197",
+      "target": "sem_concepto_388a95947ca216981a71",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_28f1db169f835360e197",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_28f1db169f835360e197",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_28f1db169f835360e197",
+      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -68571,6 +69464,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_2fe8f34e505c482d2d35",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2fe8f34e505c482d2d35",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2fe8f34e505c482d2d35",
+      "target": "sem_concepto_44575cf5b28512d75644",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2fe8f34e505c482d2d35",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_3056ff519c24399f83ae",
       "target": "sem_concepto_337edd01d184ea2b5d75",
       "relation": "coaparece_con",
@@ -69364,6 +70301,17 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_388a95947ca216981a71",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_3b423c731d73cddae88b",
       "relation": "coaparece_con",
       "context": "El CEO todavía no ejecutó ningún trabajo",
@@ -69553,6 +70501,17 @@
       "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Instrucción lista para copiar",
       "confidence": "INFERRED",
       "source_file": "documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
@@ -69716,6 +70675,17 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_44575cf5b28512d75644",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_44f3c8ab3bb645ae5c94",
       "relation": "coaparece_con",
       "context": "Instrucción lista para copiar",
@@ -69745,6 +70715,17 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L242",
       "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 0.5,
       "_origin": "semantico_local"
     },
     {
@@ -69876,6 +70857,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/GLOSARIO.md",
       "source_location": "L5",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70019,6 +71011,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70184,6 +71187,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L57",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_5939e617b7a40d481505",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70585,6 +71599,17 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_a5a02d2ee8ca2abc9692",
+      "relation": "coaparece_con",
+      "context": "1. Sesiones que no se borran",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L69",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_a6276e2224a6405e2a01",
       "relation": "coaparece_con",
       "context": "17.4 Acciones sensibles",
@@ -70602,6 +71627,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L207",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70679,6 +71726,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1143",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70998,6 +72056,39 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L165",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_388a95947ca216981a71",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_388a95947ca216981a71",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_388a95947ca216981a71",
+      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -71487,6 +72578,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_429c699d479709fe9f4c",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_430736280480c62a8e7d",
       "relation": "coaparece_con",
       "context": "Trampas conocidas",
@@ -71592,6 +72694,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L38",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_44575cf5b28512d75644",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -71713,6 +72826,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L308",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -72367,6 +73491,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_5939e617b7a40d481505",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_5a831ea67cf5cf8703b0",
       "relation": "coaparece_con",
       "context": "Auditoría de Opus sobre el plan maestro de QuantumCore",
@@ -72642,6 +73777,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_7a8844803269017326d7",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_7f43790d1ef81bbaba07",
       "relation": "coaparece_con",
       "context": "Fase 5b - Piloto Fábrica Web, concurrencia y recuperación",
@@ -72862,6 +74008,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_88d66ea62fe6bd3c66cf",
       "relation": "coaparece_con",
       "context": "Contrato de transporte v1",
@@ -72879,6 +74036,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L759",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_8aea2d36d5e64596ae95",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73033,6 +74201,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L959",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_9d06cdd2abed841db5dd",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73194,6 +74373,17 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_aaef3928cdb8052e107b",
       "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "coaparece_con",
       "context": "8. Grafos",
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
@@ -73209,6 +74399,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L20",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73374,6 +74575,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
       "source_location": "L104",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -74193,6 +75405,17 @@
     },
     {
       "source": "sem_concepto_429c699d479709fe9f4c",
+      "target": "sem_concepto_7a8844803269017326d7",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_429c699d479709fe9f4c",
       "target": "sem_concepto_7adfeb61a9711dc381bf",
       "relation": "coaparece_con",
       "context": "Paso 0 — Que un trabajo se ejecute de verdad",
@@ -74217,10 +75440,32 @@
       "source": "sem_concepto_429c699d479709fe9f4c",
       "target": "sem_concepto_840f9bf83e18664c6da3",
       "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_429c699d479709fe9f4c",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "coaparece_con",
       "context": "Paso 0 — Que un trabajo se ejecute de verdad",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_429c699d479709fe9f4c",
+      "target": "sem_concepto_8aea2d36d5e64596ae95",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -74232,6 +75477,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L172",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_429c699d479709fe9f4c",
+      "target": "sem_concepto_9d06cdd2abed841db5dd",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75057,6 +76313,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L38",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_44575cf5b28512d75644",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "coaparece_con",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -76007,6 +77274,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_470893d9739a2dff154e",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_470893d9739a2dff154e",
+      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_37bc38acd84bd5960b67",
       "relation": "se_relaciona_con",
@@ -76146,6 +77435,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "relation": "coaparece_con",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -80330,6 +81630,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_5939e617b7a40d481505",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_5939e617b7a40d481505",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_5939e617b7a40d481505",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_5a831ea67cf5cf8703b0",
       "target": "sem_concepto_785c2f1439a0dd199483",
       "relation": "coaparece_con",
@@ -80839,6 +82172,17 @@
       "source": "sem_concepto_6abaaecfec5a4f73c276",
       "target": "sem_concepto_73562dc0b209d25abdae",
       "relation": "coaparece_con",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_6abaaecfec5a4f73c276",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "coaparece_con",
       "context": "Paso 6 — Memoria global y costos",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
@@ -80850,10 +82194,32 @@
       "source": "sem_concepto_6abaaecfec5a4f73c276",
       "target": "sem_concepto_80e0b40269e42746f2c1",
       "relation": "coaparece_con",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_6abaaecfec5a4f73c276",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "coaparece_con",
       "context": "Paso 6 — Memoria global y costos",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L115",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_6abaaecfec5a4f73c276",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "coaparece_con",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -80982,10 +82348,32 @@
       "source": "sem_concepto_73562dc0b209d25abdae",
       "target": "sem_concepto_80e0b40269e42746f2c1",
       "relation": "coaparece_con",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_73562dc0b209d25abdae",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "coaparece_con",
       "context": "Paso 6 — Memoria global y costos",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L115",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_73562dc0b209d25abdae",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "coaparece_con",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -81573,6 +82961,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_7a8844803269017326d7",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7a8844803269017326d7",
+      "target": "sem_concepto_8aea2d36d5e64596ae95",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7a8844803269017326d7",
+      "target": "sem_concepto_9d06cdd2abed841db5dd",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_7adfeb61a9711dc381bf",
       "target": "sem_concepto_840f9bf83e18664c6da3",
       "relation": "coaparece_con",
@@ -81910,6 +83331,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L899",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_80e0b40269e42746f2c1",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "coaparece_con",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -82476,6 +83908,17 @@
     },
     {
       "source": "sem_concepto_840f9bf83e18664c6da3",
+      "target": "sem_concepto_8aea2d36d5e64596ae95",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_840f9bf83e18664c6da3",
       "target": "sem_concepto_9434e5e7c1b95b5e0a8d",
       "relation": "coaparece_con",
       "context": "Paso 1 — Memoria por repositorio",
@@ -82493,6 +83936,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L252",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_840f9bf83e18664c6da3",
+      "target": "sem_concepto_9d06cdd2abed841db5dd",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83025,6 +84479,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_8aea2d36d5e64596ae95",
+      "target": "sem_concepto_9d06cdd2abed841db5dd",
+      "relation": "coaparece_con",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_8cce676e2f83bf176770",
       "target": "sem_concepto_a3923bc243e061ec68b7",
       "relation": "coaparece_con",
@@ -83043,6 +84508,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L132",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_8f0ba0a0afb5ef0f1777",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "coaparece_con",
+      "context": "2. El selector de proyecto del panel",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83120,6 +84596,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L63",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_94919d2d73789f494574",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "coaparece_con",
+      "context": "Lo primero que tenés que leer",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_94919d2d73789f494574",
+      "target": "sem_concepto_b951327c37d8a1ed4d5e",
+      "relation": "coaparece_con",
+      "context": "Lo primero que tenés que leer",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84357,12 +85855,34 @@
     },
     {
       "source": "sem_concepto_aaef3928cdb8052e107b",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_aaef3928cdb8052e107b",
       "target": "sem_concepto_b951327c37d8a1ed4d5e",
       "relation": "coaparece_con",
       "context": "13. Leer el repositorio archivo por archivo",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L207",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_aaef3928cdb8052e107b",
+      "target": "sem_concepto_b951327c37d8a1ed4d5e",
+      "relation": "coaparece_con",
+      "context": "Lo primero que tenés que leer",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84462,6 +85982,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
       "source_location": "L104",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_aaef3928cdb8052e107b",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84572,6 +86103,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L303",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_ae992e63f8acabf5c097",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "coaparece_con",
+      "context": "Comandos",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84814,6 +86356,39 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_c1299854f2b209632ab2",
+      "target": "sem_concepto_c1c403eabb9415672d75",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_c1299854f2b209632ab2",
+      "target": "sem_concepto_ec4adaff85d55a960998",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_c1299854f2b209632ab2",
+      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -85090,6 +86665,28 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L146",
       "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_c1c403eabb9415672d75",
+      "target": "sem_concepto_ec4adaff85d55a960998",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_c1c403eabb9415672d75",
+      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -85518,6 +87115,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L739",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_ec4adaff85d55a960998",
+      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -88521,6 +90129,171 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_01fcefc4c1180d6db693",
+      "relation": "contiene",
+      "context": "0. Cerrar el circuito",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "relation": "contiene",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_2209ce1212cb90d10b11",
+      "relation": "contiene",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_283ca99824e4921f863e",
+      "relation": "contiene",
+      "context": "Hilo de continuidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_372b653ed65046284a85",
+      "relation": "contiene",
+      "context": "1. Sesiones que no se borran",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_620a421aa5d9b1fd20de",
+      "relation": "contiene",
+      "context": "Qué falta, en orden",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_70c163380f191681c0f4",
+      "relation": "contiene",
+      "context": "5. Las áreas de demostración del panel",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_70d7e34d621dd04a5e04",
+      "relation": "contiene",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_7e3aabc766de862801e1",
+      "relation": "contiene",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_8e35670de857af3455e3",
+      "relation": "contiene",
+      "context": "2. El selector de proyecto del panel",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_9514c3fc08d8d8ae7baa",
+      "relation": "contiene",
+      "context": "7. Mover el panel fuera de GCP",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_a2fe95c4453ed193fddc",
+      "relation": "contiene",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_b70c4bf4129762b2d6dc",
+      "relation": "contiene",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_cb58c82615725ab5499c",
+      "relation": "contiene",
+      "context": "Lo primero que tenés que leer",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_e2c22e8e8426a931495b",
+      "relation": "contiene",
+      "context": "6. Publicar las ramas del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -93244,6 +95017,281 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_21d5a220d20861a4caad",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_2fe8f34e505c482d2d35",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_44575cf5b28512d75644",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_49a433c0192b378bf836",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_51cb0ea8002f60f7908c",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_5341c77dc22e685415a8",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_6bfe1fd4573ec8d3aedc",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_718e3978516d387924d9",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_85792911f81ffad385f2",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_8b278778faa88e25c4e0",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_a4b662c546e6b4e5534c",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_a8fb41af7d3c57b3ec6e",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_b0b7ec79f620ef480c00",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_bb0ab09f505b0b42bf60",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_c6f7c3c673dcb546193e",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_da966368ea663ea591cb",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_de5f589f600b4787c8ab",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_edfccc977c550a2d7cc5",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_0fdd5552e8b8a8094b9d",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Qué funciona, probado contra los servicios reales",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_1047b18f8919815bb987",
       "target": "sem_concepto_80e0b40269e42746f2c1",
       "relation": "menciona",
@@ -95565,6 +97613,149 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_28f1db169f835360e197",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_388a95947ca216981a71",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_9131a30e88a94eead992",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_9cf52b118b381e838855",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_a8cfc9dc73286f0f7cb2",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_c9852260fd091b4c3ed2",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2209ce1212cb90d10b11",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_22594a05e4264b159a60",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "menciona",
@@ -95737,6 +97928,17 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1143",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_283ca99824e4921f863e",
+      "target": "sem_concepto_02f288e4bbda86e8759f",
+      "relation": "menciona",
+      "context": "Hilo de continuidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -98542,6 +100744,28 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_372b653ed65046284a85",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "1. Sesiones que no se borran",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_372b653ed65046284a85",
+      "target": "sem_concepto_a5a02d2ee8ca2abc9692",
+      "relation": "menciona",
+      "context": "1. Sesiones que no se borran",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L69",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -105443,6 +107667,116 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_429c699d479709fe9f4c",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_7a8844803269017326d7",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_840f9bf83e18664c6da3",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_8aea2d36d5e64596ae95",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_9d06cdd2abed841db5dd",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_a2b189196c1a07877899",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_aefbb6c1e17b15b09367",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_70d7e34d621dd04a5e04",
+      "target": "sem_concepto_f49bfc604dd40d9e7896",
+      "relation": "menciona",
+      "context": "El bloqueo abierto, y es uno solo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_712728555f32a1cfcdbd",
       "target": "sem_concepto_0fac49727df02a6ca3dc",
       "relation": "menciona",
@@ -107342,6 +109676,94 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L155",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_5939e617b7a40d481505",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_dc808ced0cdbae2c4ad1",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3aabc766de862801e1",
+      "target": "sem_concepto_f18a2548c063c5a2b156",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L120",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -109612,6 +112034,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_8e35670de857af3455e3",
+      "target": "sem_concepto_8f0ba0a0afb5ef0f1777",
+      "relation": "menciona",
+      "context": "2. El selector de proyecto del panel",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_8e35670de857af3455e3",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "2. El selector de proyecto del panel",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_8e37baa863ede5b837f5",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "menciona",
@@ -110070,6 +112514,17 @@
       "confidence": "EXTRACTED",
       "source_file": "README.md",
       "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9514c3fc08d8d8ae7baa",
+      "target": "sem_concepto_254db0fb64a77d55007f",
+      "relation": "menciona",
+      "context": "7. Mover el panel fuera de GCP",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L96",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -111423,6 +113878,50 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a2fe95c4453ed193fddc",
+      "target": "sem_concepto_6abaaecfec5a4f73c276",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a2fe95c4453ed193fddc",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a2fe95c4453ed193fddc",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a2fe95c4453ed193fddc",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L85",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -113315,6 +115814,61 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b70c4bf4129762b2d6dc",
+      "target": "sem_concepto_1f4664708d6b1c39c232",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b70c4bf4129762b2d6dc",
+      "target": "sem_concepto_c1299854f2b209632ab2",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b70c4bf4129762b2d6dc",
+      "target": "sem_concepto_c1c403eabb9415672d75",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b70c4bf4129762b2d6dc",
+      "target": "sem_concepto_ec4adaff85d55a960998",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b70c4bf4129762b2d6dc",
+      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L79",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -116340,6 +118894,39 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L63",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_cb58c82615725ab5499c",
+      "target": "sem_concepto_94919d2d73789f494574",
+      "relation": "menciona",
+      "context": "Lo primero que tenés que leer",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_cb58c82615725ab5499c",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "Lo primero que tenés que leer",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_cb58c82615725ab5499c",
+      "target": "sem_concepto_b951327c37d8a1ed4d5e",
+      "relation": "menciona",
+      "context": "Lo primero que tenés que leer",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L8",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -119585,6 +122172,28 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L185",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e2c22e8e8426a931495b",
+      "target": "sem_concepto_19d47d4bba24a2e76973",
+      "relation": "menciona",
+      "context": "6. Publicar las ramas del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e2c22e8e8426a931495b",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "6. Publicar las ramas del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L92",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -123024,7 +125633,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1272,
-    "relaciones": 6200
+    "nodos": 1322,
+    "relaciones": 6371
   }
 }

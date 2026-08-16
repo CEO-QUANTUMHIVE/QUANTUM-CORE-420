@@ -1003,5 +1003,10 @@
     "mtime": 1786842020.980431,
     "ast_hash": "bc5671bdf97a60b8e330c8741f665170",
     "semantic_hash": ""
+  },
+  "documentacion/HILO_DE_CONTINUIDAD.md": {
+    "mtime": 1786865381.2112918,
+    "ast_hash": "5664f29ce1d3bacb5853a0b3cc615694",
+    "semantic_hash": ""
   }
 }
