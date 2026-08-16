@@ -65,16 +65,50 @@ la decide Sergio (ver «Decisiones pendientes»).
 
 ## Qué falta, en orden
 
-### 0. Que un rechazo quede escrito
-El circuito ya cierra cuando el trabajo sale bien. Falta que cierre cuando sale
-mal: hoy `rechazar_trabajo` devuelve `false` en silencio y el motivo se pierde.
-Hasta que eso ande, cualquier falla nueva vuelve a diagnosticarse a ciegas.
+### 0. Que un rechazo quede escrito — HECHO
+Migración `20260816120000_el_rechazo_queda_escrito` aplicada a producción.
+`rechazar_trabajo` autoriza por la huella de la reserva, igual que
+`completar_trabajo`, en vez de comparar `nodo_id = nodo_id` con los dos lados
+en `NULL`. Verificado leyendo la función viva desde la base.
 
-También conviene, en el mismo movimiento, que `publicar_rechazo` y
+Sigue pendiente, en el mismo terreno: que `publicar_rechazo` y
 `publicar_resultado` **miren lo que devuelve la función** en vez de confiar.
 Y que el nodo renueve la reserva: el perfil permite 1.800 segundos de trabajo
 y la reserva dura 300, así que un agente lento pierde la entrega aunque haya
 hecho todo bien. `quantumcore.renovar_reserva` existe y no lo llama nadie.
+
+### 0.1. Inventario real de cuentas — arrancado
+La pestaña Conexiones mostraba seis proveedores inventados en `page.tsx`,
+todos «Por configurar», con un botón deshabilitado. Sergio lo dijo así: cuatro
+correos, dos Azure, dos GCP, AWS, Oracle, Alibaba, siete bases, y ningún lugar
+que diga qué hay. Eso es exactamente lo que QuantumCore existe para resolver.
+
+`quantumcore.proveedores` estaba diseñada desde la Fase 3 para esto y vacía.
+Migración `20260816130000_inventario_de_proveedores` le puso el mismo camino
+de alta que ya tiene un departamento: `registrar_proveedor` / vista
+`proveedores_registrados` / puente público, calcado de `registrar_departamento`.
+Nuevo en `interfaz`: `lib/servidor/proveedores.ts`, `app/v1/proveedores/route.ts`,
+`app/ProveedoresPanel.tsx`, montado en la pestaña Conexiones junto a
+`DepartamentosPanel`. Reemplaza el array `conexiones` inventado y la tarjeta
+«Conexiones activas: 0 · 6 integraciones planificadas» del Centro, que ahora
+cuenta filas reales.
+
+Verificado punta a punta con el panel corriendo de verdad: `POST
+/v1/proveedores` escribe, `GET /v1/proveedores` lo devuelve con todos sus
+campos, se confirmó en la base y se borró la fila de prueba. `npm test` (16/16)
+y `npm run lint` limpios.
+
+Se muestra además, en la misma pestaña, el catálogo de cerebros que ya
+funcionaba (`/v1/cerebros`): hoy Groq y OpenAI están vivos con clave real, el
+resto espera su variable de entorno. Ese catálogo no cambió — sólo se le puso
+al lado el inventario nuevo, para que se vea todo junto.
+
+**Lo que esto no es todavía: el router.** `politicas_enrutamiento`,
+`capacidades` y `nodos` siguen vacías. Este paso deja escrito **qué cuentas
+existen**; falta decidir, por cuenta y por departamento, **qué cerebro le
+toca a cada agente** y **qué worker corre cada repositorio** — la idea de
+Sergio de «distintos workers con distintas suscripciones por repo». Es el
+siguiente paso de esta misma lista, no una tarea nueva.
 
 ### 1. Sesiones que no se borran
 La tabla `sesiones` existe y está vacía; el chat guarda los turnos sólo en el

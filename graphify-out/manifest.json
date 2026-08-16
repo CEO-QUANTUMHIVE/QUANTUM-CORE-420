@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/page.tsx": {
-    "mtime": 1786499548.0122764,
-    "ast_hash": "c25eeaf26c4dcab565c5b6210105a823",
+    "mtime": 1786920200.7673557,
+    "ast_hash": "edc11c3edd79b2902c6157531f26abce",
     "semantic_hash": ""
   },
   "interfaz/eslint.config.mjs": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786844278.7408462,
+    "mtime": 1786920255.9126513,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -1005,13 +1005,48 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1786902616.5370288,
-    "ast_hash": "7acdea90a7e6b4e70f93d6733cf71043",
+    "mtime": 1786920625.793323,
+    "ast_hash": "784313af67e22803e77389ebead42269",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_modelo_directo.py": {
     "mtime": 1786902180.8594136,
     "ast_hash": "02d93efdf141746ee08f9f6be3346bfb",
+    "semantic_hash": ""
+  },
+  "interfaz/app/ProveedoresPanel.tsx": {
+    "mtime": 1786920121.0209887,
+    "ast_hash": "6703383cb36ded04b1a09b227a521d93",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/proveedores/route.ts": {
+    "mtime": 1786920069.7696,
+    "ast_hash": "0f0319fbfb11e06587ccfffeecf85a2c",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/proveedores.ts": {
+    "mtime": 1786920056.1529758,
+    "ast_hash": "f8021aeadf09651656a8d9b3fc1a2ae7",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260816120000_el_rechazo_queda_escrito.sql": {
+    "mtime": 1786919551.226766,
+    "ast_hash": "e938b2a24a202824526e211c7f7fa9c4",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260816130000_inventario_de_proveedores.sql": {
+    "mtime": 1786919924.0103066,
+    "ast_hash": "8c8d59ae3673d0c427299f6c8ac28fd5",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260816120000_el_rechazo_queda_escrito_down.sql": {
+    "mtime": 1786919567.3343103,
+    "ast_hash": "1697cbb4c37f8593b4f2840e4a8b8551",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260816130000_inventario_de_proveedores_down.sql": {
+    "mtime": 1786919931.7990246,
+    "ast_hash": "cf2d09204eb237a86a62525b32cd1aa1",
     "semantic_hash": ""
   }
 }

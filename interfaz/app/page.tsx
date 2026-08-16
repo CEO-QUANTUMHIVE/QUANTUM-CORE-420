@@ -1,9 +1,10 @@
 "use client";
 
-import { FormEvent, useMemo, useState } from "react";
+import { FormEvent, useEffect, useMemo, useState } from "react";
 
 import { DepartamentosPanel } from "./DepartamentosPanel";
 import { DominusChat } from "./DominusChat";
+import { ProveedoresPanel } from "./ProveedoresPanel";
 
 type Area =
   | "Centro"
@@ -55,15 +56,6 @@ const memorias = [
   },
 ];
 
-const conexiones = [
-  { nombre: "OpenAI", clase: "Proveedor de IA", estado: "Por configurar", sigla: "OA" },
-  { nombre: "Anthropic", clase: "Proveedor de IA", estado: "Por configurar", sigla: "AN" },
-  { nombre: "Google", clase: "Proveedor de IA", estado: "Por configurar", sigla: "GO" },
-  { nombre: "Supabase", clase: "Plano de control", estado: "Diseñado", sigla: "SB" },
-  { nombre: "Vercel", clase: "Nube", estado: "Por configurar", sigla: "VE" },
-  { nombre: "Render", clase: "Nube", estado: "Por configurar", sigla: "RE" },
-];
-
 const trabajosIniciales: Trabajo[] = [
   { id: 1, titulo: "Definir contrato del adaptador", proyecto: "Motor de Voz", estado: "En curso", hora: "12:42" },
   { id: 2, titulo: "Indexar decisiones de arquitectura", proyecto: "QuantumCore", estado: "Completado", hora: "11:18" },
@@ -80,6 +72,14 @@ export default function Inicio() {
   const [entrada, setEntrada] = useState("");
   const [trabajos, setTrabajos] = useState(trabajosIniciales);
   const [menuAbierto, setMenuAbierto] = useState(false);
+  const [conexionesActivas, setConexionesActivas] = useState<number | null>(null);
+
+  useEffect(() => {
+    fetch("/v1/proveedores")
+      .then((r) => r.json())
+      .then((d) => setConexionesActivas(Array.isArray(d.proveedores) ? d.proveedores.length : 0))
+      .catch(() => setConexionesActivas(0));
+  }, []);
 
   const proyecto = useMemo(
     () => proyectos.find((item) => item.nombre === proyectoActivo) ?? proyectos[0],
@@ -219,7 +219,11 @@ export default function Inicio() {
                 </article>
                 <article className="tarjeta-metrica">
                   <div className="metrica-icono ambar">⌁</div>
-                  <div><small>Conexiones activas</small><strong>0</strong><p>6 integraciones planificadas</p></div>
+                  <div>
+                    <small>Cuentas en el inventario</small>
+                    <strong>{conexionesActivas ?? "—"}</strong>
+                    <p>{conexionesActivas ? "cargadas de verdad" : "todavía ninguna cargada"}</p>
+                  </div>
                 </article>
               </div>
 
@@ -296,10 +300,13 @@ export default function Inicio() {
           {areaActiva === "Conexiones" && (
             <Seccion titulo="Departamentos y proveedores" bajada="Cada departamento tiene su repositorio, su CEO y su conexión. Dominus delega acá, nunca directamente a un subagente.">
               <DepartamentosPanel />
-              <div className="tarjetas-conexiones" style={{ marginTop: 32 }}>
-                {conexiones.map((conexion) => <article key={conexion.nombre}><span className="logo-conexion">{conexion.sigla}</span><div><h3>{conexion.nombre}</h3><p>{conexion.clase}</p></div><span className={conexion.estado === "Diseñado" ? "conexion-disenada" : "conexion-pendiente"}>{conexion.estado}</span><button type="button" disabled>Configurar</button></article>)}
-              </div>
-              <div className="aviso-seguridad"><span>⌾</span><div><b>Credenciales protegidas desde el inicio</b><p>La interfaz nunca mostrará claves completas. La conexión real se habilitará cuando exista el almacén de secretos y el registro de auditoría.</p></div></div>
+              <h2 style={{ fontSize: 15, margin: "36px 0 4px" }}>Cuentas, suscripciones y cerebros</h2>
+              <p style={{ fontSize: 13, color: "var(--suave)", margin: "0 0 20px" }}>
+                El inventario real de todo lo contratado. Dominus lo va a leer desde acá para saber qué cerebro le
+                toca a cada agente; hoy sólo lo guarda y lo muestra.
+              </p>
+              <ProveedoresPanel />
+              <div className="aviso-seguridad" style={{ marginTop: 32 }}><span>⌾</span><div><b>Credenciales protegidas desde el inicio</b><p>Acá se anota qué cuenta existe y para qué sirve, nunca la clave. La conexión real se habilita cuando exista el almacén de secretos y el registro de auditoría.</p></div></div>
             </Seccion>
           )}
         </div>
