@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786991851.127847,
+    "mtime": 1786999262.6374545,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -805,8 +805,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/DominusChat.tsx": {
-    "mtime": 1786991125.6288304,
-    "ast_hash": "9d7e35ce2b43c2ad76846f832cd7b26a",
+    "mtime": 1786999235.726218,
+    "ast_hash": "7729c50fbe9de436f591f5629d1cc777",
     "semantic_hash": ""
   },
   "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {
@@ -1005,8 +1005,8 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1786986596.836017,
-    "ast_hash": "718266f40248e68434fdf9fd68b1ee1e",
+    "mtime": 1786999549.16536,
+    "ast_hash": "e18bcdb96d30b0f22cc960c3e20d40c2",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_modelo_directo.py": {
@@ -1062,6 +1062,26 @@
   "pruebas/test_adaptador_codex.py": {
     "mtime": 1786986128.5234342,
     "ast_hash": "4500340711ebb2f1374a59cd74f82faf",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/conversaciones/route.ts": {
+    "mtime": 1786999085.6250691,
+    "ast_hash": "b04a78e48a00fb869d873a70134787e8",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/conversaciones.ts": {
+    "mtime": 1786999068.0372696,
+    "ast_hash": "dd430513cb938d11104776084b269a52",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260817090000_persistencia_de_conversaciones.sql": {
+    "mtime": 1786998938.0832179,
+    "ast_hash": "45b70abf3b85ce75d9dd1947aced3959",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260817090000_persistencia_de_conversaciones_down.sql": {
+    "mtime": 1786998949.8197253,
+    "ast_hash": "8378e2bd6c82cd8bc2f0d7e588d093d0",
     "semantic_hash": ""
   }
 }

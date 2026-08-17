@@ -28,7 +28,7 @@ type Cerebro = {
   variable_clave: string;
 };
 
-type Departamento = { codigo: string; nombre: string; estado: string };
+type Departamento = { departamento_id: string; codigo: string; nombre: string; estado: string };
 
 type Props = {
   /** Un solo lugar arriba (Inicio) lee /v1/departamentos; acá sólo se muestra. */
@@ -63,6 +63,19 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
       .catch(() => setError("No pude leer los cerebros disponibles."));
   }, []);
 
+  // El `departamento` que llega por props es un código; la conversación se
+  // guarda por `departamento_id` (uuid), o null para «todos».
+  const departamentoId = departamentos.find((d) => d.codigo === departamento)?.departamento_id ?? null;
+
+  useEffect(() => {
+    const parametros = departamentoId ? `?departamento_id=${departamentoId}` : "";
+    fetch(`/v1/conversaciones${parametros}`)
+      .then((r) => r.json())
+      .then((d) => setTurnos(d.turnos ?? []))
+      .catch(() => setError("No pude leer la conversación guardada."));
+    // Se dispara también al montar: recargar el panel ya no empieza en blanco.
+  }, [departamentoId]);
+
   useEffect(() => {
     final.current?.scrollIntoView({ behavior: "smooth" });
   }, [turnos, pensando]);
@@ -70,15 +83,25 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
   const activo = cerebros.find((c) => c.codigo === cerebro);
   const disponibles = cerebros.filter((c) => c.disponible);
 
+  function persistir(turno: Turno) {
+    fetch("/v1/conversaciones", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ departamento_id: departamentoId, ...turno }),
+    }).catch(() => setError("La conversación no se pudo guardar; si recargás, se pierde este mensaje."));
+  }
+
   async function enviar() {
     const texto = entrada.trim();
     if (!texto || pensando) return;
 
-    const siguientes: Turno[] = [...turnos, { rol: "usuario", contenido: texto }];
+    const turnoUsuario: Turno = { rol: "usuario", contenido: texto };
+    const siguientes: Turno[] = [...turnos, turnoUsuario];
     setTurnos(siguientes);
     setEntrada("");
     setPensando(true);
     setError("");
+    persistir(turnoUsuario);
 
     try {
       const respuesta = await fetch("/v1/dominus/conversar", {
@@ -94,13 +117,12 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
       const datos = await respuesta.json();
       if (!respuesta.ok) throw new Error(datos.error ?? "error");
 
-      setTurnos([
-        ...siguientes,
-        {
-          rol: "asistente", contenido: datos.texto, cerebro: datos.proveedor,
-          modelo: datos.modelo, propuesta: datos.propuesta ?? null,
-        },
-      ]);
+      const turnoAsistente: Turno = {
+        rol: "asistente", contenido: datos.texto, cerebro: datos.proveedor,
+        modelo: datos.modelo, propuesta: datos.propuesta ?? null,
+      };
+      setTurnos([...siguientes, turnoAsistente]);
+      persistir(turnoAsistente);
       if (datos.alternativas_usadas?.length) {
         setError(`El cerebro elegido falló y se usó una alternativa: ${datos.alternativas_usadas[0]}`);
       } else if (datos.aviso_propuesta) {
@@ -196,7 +218,15 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
           )}
 
           {turnos.length > 0 && (
-            <button onClick={() => { setTurnos([]); setError(""); }} style={{ ...boton, marginLeft: "auto" }}>
+            <button
+              onClick={() => {
+                setTurnos([]);
+                setError("");
+                const parametros = departamentoId ? `?departamento_id=${departamentoId}` : "";
+                fetch(`/v1/conversaciones${parametros}`, { method: "DELETE" }).catch(() => undefined);
+              }}
+              style={{ ...boton, marginLeft: "auto" }}
+            >
               Limpiar
             </button>
           )}

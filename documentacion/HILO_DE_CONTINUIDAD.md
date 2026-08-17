@@ -110,15 +110,40 @@ toca a cada agente** y **qué worker corre cada repositorio** — la idea de
 Sergio de «distintos workers con distintas suscripciones por repo». Es el
 siguiente paso de esta misma lista, no una tarea nueva.
 
-### 1. Sesiones que no se borran
-La tabla `sesiones` existe y está vacía; el chat guarda los turnos sólo en el
-navegador, así que recargar borra la conversación. Sergio lo reclamó dos veces.
-Es corto.
+### 1. Sesiones que no se borran — HECHO, con una tabla distinta a la que decía el plan
+El plan apuntaba a `sesiones`, pero esa tabla es de la Fase 2 y está hecha
+para una sesión de trabajo de un agente sobre un repositorio y una rama
+—exige `repositorio_id`, `agente_id`, `rama`, `version_repositorio`—, no para
+una charla de chat con Dominus. Forzarla ahí hubiera repetido el mismo error
+que se corrigió esta noche en Conexiones: dos conceptos compartiendo una
+tabla que no les queda.
 
-### 2. El selector de proyecto del panel
-«Proyecto activo» sigue siendo una lista fija de cuatro nombres inventados en
-`page.tsx`. El chat ya tiene su propio selector de departamento, que sí
-funciona; falta que el de arriba sea real o se saque.
+Se creó `quantumcore.conversaciones` (migración
+`20260817090000_persistencia_de_conversaciones`): una fila por alcance —un
+departamento, o `null` para «todos»—, con los turnos en un array jsonb.
+`agregar_turno`/`turnos_de_conversacion`/`limpiar_conversacion`, puentes
+públicos, mismo patrón de tres capas que el resto. Verificado escribiendo y
+leyendo turnos reales contra la base, confirmando que un departamento y la
+charla global quedan separados.
+
+`DominusChat.tsx` carga la conversación guardada al montar y cada vez que
+cambia el departamento activo, y persiste cada turno —usuario y respuesta—
+apenas se genera. El botón «Limpiar» borra en el servidor, no sólo en
+memoria. Build, lint y las 16 pruebas del panel, limpios.
+
+**Límite conocido, no arreglado hoy:** marcar un turno como delegado o
+descartado sigue siendo sólo local — la delegación en sí se guarda de verdad
+(la fila de `trabajos` es real), pero esa marca visual en la burbuja del chat
+se pierde si recargás justo después. Es un recorte de alcance, no un bug
+escondido.
+
+### 2. El selector de proyecto del panel — HECHO
+«Proyecto activo» era una lista fija de cuatro nombres inventados en
+`page.tsx`. Ahora es real: lee `/v1/departamentos` desde `Inicio()`, y ese
+mismo estado se pasa por props a `DominusChat`, que dejó de tener su propio
+fetch independiente. Un solo selector, dos lugares donde se ve. La pestaña
+Proyectos arma una tarjeta por departamento conectado en vez de mostrar las
+inventadas. Verificado con build, lint y las 16 pruebas del panel.
 
 ### 3. El router de agentes e inteligencias — avanzando
 `politicas_enrutamiento` y `capacidades` siguen vacías; `proveedores` ya tiene
