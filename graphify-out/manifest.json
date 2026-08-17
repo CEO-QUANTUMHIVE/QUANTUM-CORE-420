@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/page.tsx": {
-    "mtime": 1786920200.7673557,
-    "ast_hash": "edc11c3edd79b2902c6157531f26abce",
+    "mtime": 1786991095.9117124,
+    "ast_hash": "7b3c9d7906c416b707178570a5d2a7ef",
     "semantic_hash": ""
   },
   "interfaz/eslint.config.mjs": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786920255.9126513,
+    "mtime": 1786991851.127847,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -805,8 +805,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/DominusChat.tsx": {
-    "mtime": 1786843841.5748563,
-    "ast_hash": "ef6e0e29254804bc62d0b7fd0a06c796",
+    "mtime": 1786991125.6288304,
+    "ast_hash": "9d7e35ce2b43c2ad76846f832cd7b26a",
     "semantic_hash": ""
   },
   "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {

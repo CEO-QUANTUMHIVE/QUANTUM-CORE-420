@@ -22,6 +22,15 @@ type Trabajo = {
   hora: string;
 };
 
+type Departamento = {
+  departamento_id: string;
+  codigo: string;
+  nombre: string;
+  estado: string;
+  ceo_agente_id: string | null;
+  conexion_estado: string | null;
+};
+
 const areas: { nombre: Area; simbolo: string }[] = [
   { nombre: "Centro", simbolo: "⌂" },
   { nombre: "Proyectos", simbolo: "◇" },
@@ -31,12 +40,9 @@ const areas: { nombre: Area; simbolo: string }[] = [
   { nombre: "Conexiones", simbolo: "⌁" },
 ];
 
-const proyectos = [
-  { nombre: "QuantumCore", tipo: "Sistema central", estado: "En diseño", tono: "violeta" },
-  { nombre: "Motor de Voz", tipo: "Módulo externo", estado: "Disponible", tono: "cian" },
-  { nombre: "Fábrica Web", tipo: "Módulo externo", estado: "Disponible", tono: "verde" },
-  { nombre: "Catálogo de Videos", tipo: "Módulo externo", estado: "Sin conectar", tono: "ambar" },
-];
+function tonoDeDepartamento(d: Departamento | undefined): "verde" | "ambar" {
+  return d && d.estado === "activo" && d.conexion_estado === "saludable" ? "verde" : "ambar";
+}
 
 const memorias = [
   {
@@ -68,7 +74,8 @@ function Estado({ valor }: { valor: Trabajo["estado"] }) {
 
 export default function Inicio() {
   const [areaActiva, setAreaActiva] = useState<Area>("Centro");
-  const [proyectoActivo, setProyectoActivo] = useState("QuantumCore");
+  const [departamentos, setDepartamentos] = useState<Departamento[]>([]);
+  const [departamentoActivo, setDepartamentoActivo] = useState("");
   const [entrada, setEntrada] = useState("");
   const [trabajos, setTrabajos] = useState(trabajosIniciales);
   const [menuAbierto, setMenuAbierto] = useState(false);
@@ -79,11 +86,25 @@ export default function Inicio() {
       .then((r) => r.json())
       .then((d) => setConexionesActivas(Array.isArray(d.proveedores) ? d.proveedores.length : 0))
       .catch(() => setConexionesActivas(0));
+
+    // Un solo lugar donde el panel aprende qué departamentos existen: el
+    // selector de arriba y el de Dominus leen de acá, así nunca muestran
+    // cosas distintas.
+    fetch("/v1/departamentos")
+      .then((r) => r.json())
+      .then((d) => {
+        const lista: Departamento[] = (d.departamentos ?? []).filter(
+          (item: Departamento) => item.estado === "activo",
+        );
+        setDepartamentos(lista);
+        setDepartamentoActivo((actual) => actual || lista[0]?.codigo || "");
+      })
+      .catch(() => undefined);
   }, []);
 
   const proyecto = useMemo(
-    () => proyectos.find((item) => item.nombre === proyectoActivo) ?? proyectos[0],
-    [proyectoActivo],
+    () => departamentos.find((item) => item.codigo === departamentoActivo) ?? departamentos[0],
+    [departamentos, departamentoActivo],
   );
 
   function navegar(area: Area) {
@@ -100,7 +121,7 @@ export default function Inicio() {
       {
         id: Date.now(),
         titulo,
-        proyecto: proyectoActivo,
+        proyecto: proyecto?.nombre ?? "Sin departamento",
         estado: "En espera",
         hora: new Intl.DateTimeFormat("es-AR", {
           hour: "2-digit",
@@ -164,10 +185,16 @@ export default function Inicio() {
           </div>
           <div className="acciones-superiores">
             <label className="selector-proyecto">
-              <span className={`punto-proyecto punto-${proyecto.tono}`} />
-              <span><small>Proyecto activo</small><b>{proyecto.nombre}</b></span>
-              <select value={proyectoActivo} onChange={(evento) => setProyectoActivo(evento.target.value)} aria-label="Proyecto activo">
-                {proyectos.map((item) => <option key={item.nombre}>{item.nombre}</option>)}
+              <span className={`punto-proyecto punto-${tonoDeDepartamento(proyecto)}`} />
+              <span><small>Departamento activo</small><b>{proyecto?.nombre ?? "sin conectar"}</b></span>
+              <select
+                value={departamentoActivo}
+                onChange={(evento) => setDepartamentoActivo(evento.target.value)}
+                aria-label="Departamento activo"
+                disabled={departamentos.length === 0}
+              >
+                {departamentos.length === 0 && <option value="">sin departamentos conectados</option>}
+                {departamentos.map((item) => <option key={item.codigo} value={item.codigo}>{item.nombre}</option>)}
               </select>
             </label>
             <button className="boton-icono" type="button" aria-label="Notificaciones">○<span className="aviso" /></button>
@@ -196,7 +223,7 @@ export default function Inicio() {
                   <input
                     value={entrada}
                     onChange={(evento) => setEntrada(evento.target.value)}
-                    placeholder={`¿Qué querés hacer en ${proyectoActivo}?`}
+                    placeholder={`¿Qué querés hacer en ${proyecto?.nombre ?? "tu departamento"}?`}
                     aria-label="Nueva instrucción"
                   />
                 </label>
@@ -207,7 +234,14 @@ export default function Inicio() {
               <div className="resumen-grid">
                 <article className="tarjeta-metrica">
                   <div className="metrica-icono violeta">◇</div>
-                  <div><small>Proyectos registrados</small><strong>4</strong><p><span className="positivo">3</span> disponibles para consultar</p></div>
+                  <div>
+                    <small>Departamentos conectados</small>
+                    <strong>{departamentos.length}</strong>
+                    <p>
+                      <span className="positivo">{departamentos.filter((d) => d.ceo_agente_id).length}</span>
+                      {" "}con CEO asignado
+                    </p>
+                  </div>
                 </article>
                 <article className="tarjeta-metrica">
                   <div className="metrica-icono cian">✓</div>
@@ -255,23 +289,43 @@ export default function Inicio() {
 
           {areaActiva === "Proyectos" && (
             <Seccion titulo="Proyectos aislados, coordinación central" bajada="QuantumCore conoce cómo consultar cada proyecto sin absorber su código ni sus datos de dominio.">
-              <div className="tarjetas-proyectos">
-                {proyectos.map((item) => (
-                  <article className="tarjeta-proyecto" key={item.nombre}>
-                    <div className={`insignia-proyecto ${item.tono}`}>{item.nombre.slice(0, 2).toUpperCase()}</div>
-                    <span className={`estado-proyecto estado-${item.tono}`}>{item.estado}</span>
-                    <h3>{item.nombre}</h3><p>{item.tipo}</p>
-                    <dl><div><dt>Grafo</dt><dd>{item.nombre === "Catálogo de Videos" ? "Pendiente" : "Aislado"}</dd></div><div><dt>Acceso</dt><dd>Adaptador</dd></div></dl>
-                    <button type="button" onClick={() => { setProyectoActivo(item.nombre); navegar("Conversación"); }}>Consultar proyecto <span>→</span></button>
-                  </article>
-                ))}
-              </div>
+              {departamentos.length === 0 ? (
+                <p style={{ color: "var(--suave)" }}>
+                  Todavía no hay ningún departamento conectado. Andá a Conexiones para dar de alta el primero.
+                </p>
+              ) : (
+                <div className="tarjetas-proyectos">
+                  {departamentos.map((item) => {
+                    const tono = tonoDeDepartamento(item);
+                    return (
+                      <article className="tarjeta-proyecto" key={item.codigo}>
+                        <div className={`insignia-proyecto ${tono}`}>{item.nombre.slice(0, 2).toUpperCase()}</div>
+                        <span className={`estado-proyecto estado-${tono}`}>
+                          {item.conexion_estado ?? "sin conexión declarada"}
+                        </span>
+                        <h3>{item.nombre}</h3><p>{item.codigo}</p>
+                        <dl>
+                          <div><dt>CEO</dt><dd>{item.ceo_agente_id ? "Asignado" : "Sin asignar"}</dd></div>
+                          <div><dt>Acceso</dt><dd>Adaptador</dd></div>
+                        </dl>
+                        <button type="button" onClick={() => { setDepartamentoActivo(item.codigo); navegar("Conversación"); }}>
+                          Consultar departamento <span>→</span>
+                        </button>
+                      </article>
+                    );
+                  })}
+                </div>
+              )}
             </Seccion>
           )}
 
           {areaActiva === "Conversación" && (
             <Seccion titulo="Dominus" bajada="El CEO general. Elegí con qué cerebro razona; la conversación sale al proveedor de verdad.">
-              <DominusChat />
+              <DominusChat
+                departamentos={departamentos}
+                departamento={departamentoActivo}
+                onCambiarDepartamento={setDepartamentoActivo}
+              />
             </Seccion>
           )}
 

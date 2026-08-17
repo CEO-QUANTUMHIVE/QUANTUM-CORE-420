@@ -1761,11 +1761,19 @@
       "_origin": "ast"
     },
     {
+      "id": "app_dominuschat_props",
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
       "id": "app_dominuschat_dominuschat",
       "label": "DominusChat()",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L33",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -1773,7 +1781,7 @@
       "label": "selector",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L318",
+      "source_location": "L315",
       "_origin": "ast"
     },
     {
@@ -1781,7 +1789,7 @@
       "label": "boton",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L323",
+      "source_location": "L320",
       "_origin": "ast"
     },
     {
@@ -1789,7 +1797,7 @@
       "label": "tarjeta",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L328",
+      "source_location": "L325",
       "_origin": "ast"
     },
     {
@@ -1797,7 +1805,7 @@
       "label": "AVISOS",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L336",
+      "source_location": "L333",
       "_origin": "ast"
     },
     {
@@ -1805,7 +1813,7 @@
       "label": "aviso",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L342",
+      "source_location": "L339",
       "_origin": "ast"
     },
     {
@@ -2137,19 +2145,27 @@
       "_origin": "ast"
     },
     {
-      "id": "app_page_areas",
-      "label": "areas",
+      "id": "app_page_departamento",
+      "label": "Departamento",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
       "source_location": "L25",
       "_origin": "ast"
     },
     {
-      "id": "app_page_proyectos",
-      "label": "proyectos",
+      "id": "app_page_areas",
+      "label": "areas",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
       "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_page_tonodedepartamento",
+      "label": "tonoDeDepartamento()",
+      "file_type": "code",
+      "source_file": "interfaz/app/page.tsx",
+      "source_location": "L43",
       "_origin": "ast"
     },
     {
@@ -2157,7 +2173,7 @@
       "label": "memorias",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L41",
+      "source_location": "L47",
       "_origin": "ast"
     },
     {
@@ -2165,7 +2181,7 @@
       "label": "trabajosIniciales",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L59",
+      "source_location": "L65",
       "_origin": "ast"
     },
     {
@@ -2173,7 +2189,7 @@
       "label": "Estado()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L65",
+      "source_location": "L71",
       "_origin": "ast"
     },
     {
@@ -2181,7 +2197,7 @@
       "label": "Inicio()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L69",
+      "source_location": "L75",
       "_origin": "ast"
     },
     {
@@ -2189,7 +2205,7 @@
       "label": "CabeceraPanel()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L318",
+      "source_location": "L372",
       "_origin": "ast"
     },
     {
@@ -2197,7 +2213,7 @@
       "label": "Seccion()",
       "file_type": "code",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L322",
+      "source_location": "L376",
       "_origin": "ast"
     },
     {
@@ -29958,7 +29974,7 @@
     },
     {
       "source": "app_dominuschat",
-      "target": "app_dominuschat_dominuschat",
+      "target": "app_dominuschat_props",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
@@ -29967,11 +29983,20 @@
     },
     {
       "source": "app_dominuschat",
+      "target": "app_dominuschat_dominuschat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
       "target": "app_dominuschat_selector",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L318",
+      "source_location": "L315",
       "weight": 1.0
     },
     {
@@ -29980,7 +30005,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L323",
+      "source_location": "L320",
       "weight": 1.0
     },
     {
@@ -29989,7 +30014,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L328",
+      "source_location": "L325",
       "weight": 1.0
     },
     {
@@ -29998,7 +30023,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L336",
+      "source_location": "L333",
       "weight": 1.0
     },
     {
@@ -30007,7 +30032,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L342",
+      "source_location": "L339",
       "weight": 1.0
     },
     {
@@ -30598,7 +30623,7 @@
     },
     {
       "source": "app_page",
-      "target": "app_page_areas",
+      "target": "app_page_departamento",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
@@ -30607,7 +30632,7 @@
     },
     {
       "source": "app_page",
-      "target": "app_page_proyectos",
+      "target": "app_page_areas",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
@@ -30616,11 +30641,20 @@
     },
     {
       "source": "app_page",
+      "target": "app_page_tonodedepartamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/page.tsx",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "app_page",
       "target": "app_page_memorias",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L41",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -30629,7 +30663,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L59",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -30638,7 +30672,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L65",
+      "source_location": "L71",
       "weight": 1.0
     },
     {
@@ -30647,7 +30681,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L69",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -30656,7 +30690,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L318",
+      "source_location": "L372",
       "weight": 1.0
     },
     {
@@ -30665,7 +30699,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/page.tsx",
-      "source_location": "L322",
+      "source_location": "L376",
+      "weight": 1.0
+    },
+    {
+      "source": "app_page_inicio",
+      "target": "app_page_tonodedepartamento",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/page.tsx",
+      "source_location": "L188",
       "weight": 1.0
     },
     {

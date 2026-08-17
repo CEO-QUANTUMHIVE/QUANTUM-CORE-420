@@ -30,12 +30,17 @@ type Cerebro = {
 
 type Departamento = { codigo: string; nombre: string; estado: string };
 
-export function DominusChat() {
+type Props = {
+  /** Un solo lugar arriba (Inicio) lee /v1/departamentos; acá sólo se muestra. */
+  departamentos: Departamento[];
+  departamento: string;
+  onCambiarDepartamento: (codigo: string) => void;
+};
+
+export function DominusChat({ departamentos, departamento, onCambiarDepartamento }: Props) {
   const [cerebros, setCerebros] = useState<Cerebro[]>([]);
   const [cerebro, setCerebro] = useState("");
   const [modelo, setModelo] = useState("");
-  const [departamentos, setDepartamentos] = useState<Departamento[]>([]);
-  const [departamento, setDepartamento] = useState("");
   const [turnos, setTurnos] = useState<Turno[]>([]);
   const [entrada, setEntrada] = useState("");
   const [pensando, setPensando] = useState(false);
@@ -56,14 +61,6 @@ export function DominusChat() {
         }
       })
       .catch(() => setError("No pude leer los cerebros disponibles."));
-
-    // Sin esto Dominus no sabe de qué proyecto le estás hablando y te lo
-    // pregunta cada vez.
-    fetch("/v1/departamentos")
-      .then((r) => r.json())
-      .then((d) => setDepartamentos((d.departamentos ?? []).filter(
-        (x: Departamento) => x.estado === "activo")))
-      .catch(() => undefined);
   }, []);
 
   useEffect(() => {
@@ -186,7 +183,7 @@ export function DominusChat() {
               <span style={{ color: "var(--suave)", fontSize: 13 }}>Hablamos de</span>
               <select
                 value={departamento}
-                onChange={(e) => setDepartamento(e.target.value)}
+                onChange={(e) => onCambiarDepartamento(e.target.value)}
                 style={selector}
                 title="Dominus lee la memoria y los trabajos de este departamento"
               >
