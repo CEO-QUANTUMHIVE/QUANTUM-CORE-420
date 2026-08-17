@@ -840,8 +840,8 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1786863243.918902,
-    "ast_hash": "4c839a3a34eff19c7621d1e239a9cbdb",
+    "mtime": 1786986506.7450995,
+    "ast_hash": "a7f701974b0770e3d75019a7081b137b",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1786902556.1412048,
-    "ast_hash": "d808d3c70ed90d0dbb07fd7acc47fffd",
+    "mtime": 1786986647.1559682,
+    "ast_hash": "3078f2901a12a90bea97a8265dc7fdfd",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1005,8 +1005,8 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1786920625.793323,
-    "ast_hash": "784313af67e22803e77389ebead42269",
+    "mtime": 1786986596.836017,
+    "ast_hash": "718266f40248e68434fdf9fd68b1ee1e",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_modelo_directo.py": {
@@ -1052,6 +1052,16 @@
   "herramientas/interruptor_aws.ps1": {
     "mtime": 1786977397.5509782,
     "ast_hash": "03b68064cbcf26e6572da5ab2945a939",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_codex.py": {
+    "mtime": 1786986112.2225378,
+    "ast_hash": "3bb38830531be2e719a69c54a7a9898e",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_codex.py": {
+    "mtime": 1786986128.5234342,
+    "ast_hash": "4500340711ebb2f1374a59cd74f82faf",
     "semantic_hash": ""
   }
 }

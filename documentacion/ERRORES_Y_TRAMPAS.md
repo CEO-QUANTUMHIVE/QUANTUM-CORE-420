@@ -279,3 +279,38 @@ quemando contexto de Sergio en cada búsqueda, teniendo el grafo al lado.
 
 **Regla.** Está arriba de todo en `AGENTS.md` y es obligatoria: **primero
 Graphify**. Ver la sección «Cómo buscar en este repositorio».
+
+---
+
+## 15. Escribir un adaptador de CLI sin instalar la CLI
+
+**Qué pasé.** Iba a escribir `AdaptadorCodex` copiando la forma de
+`AdaptadorClaudeCode`, adivinando la sintaxis de `codex exec` de memoria. Antes
+de escribir una línea, se instaló el binario real (`npm install -g
+@openai/codex`) y se lo corrió. Dos cosas que la documentación no
+iban a delatar:
+
+1. En Windows, `npm install -g` deja un shim `.cmd`, no un `codex.exe` a
+   secas. `subprocess.run(["codex", ...])` sin shell no lo encuentra —
+   `CreateProcess` no prueba las extensiones de `PATHEXT` como sí hace una
+   shell—. Usar `shell=True` para esquivarlo estaba descartado: el texto no
+   confiable de la petición pasaría por un intérprete de comandos. Se
+   resuelve con `shutil.which()` antes de invocar, que sí respeta
+   `PATHEXT` sin necesitar shell.
+2. `--sandbox` y `--approve-for-me` son mutuamente excluyentes en el
+   binario real —`--approve-for-me` ya fija el sandbox de escritura por su
+   cuenta—. Pasar los dos juntos hace que el CLI corte con «cannot be used
+   with». Ninguna prueba con `subprocess.run` simulado lo iba a encontrar,
+   porque el simulador no tiene un parser de argumentos real adentro.
+
+De regalo: correr la prueba real contra la cuenta con la cuota agotada de
+Sergio no salió gratis en el sentido de tiempo, pero tampoco costó nada en
+dólares —el pedido nunca llegó a completarse, cortó en el propio límite— y
+dejó, además, la forma exacta del error de cuota agotada para que el
+adaptador la reconozca en vez de romperse con ella.
+
+**Regla.** Si la herramienta existe para instalarse, instalala y correla.
+Un simulador de `subprocess.run` prueba que tu código reacciona bien a una
+forma de respuesta que vos mismo inventaste; no prueba que esa forma sea
+real. Esto es la misma regla de la trampa 1, aplicada a una CLI en vez de a
+un modelo de lenguaje.

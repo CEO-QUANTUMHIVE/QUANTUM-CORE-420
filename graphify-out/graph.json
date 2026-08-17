@@ -813,7 +813,7 @@
       "label": "ClienteDeControlPostgres",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L47",
+      "source_location": "L48",
       "_origin": "ast"
     },
     {
@@ -821,7 +821,7 @@
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L54",
+      "source_location": "L55",
       "_origin": "ast"
     },
     {
@@ -829,7 +829,7 @@
       "label": "._uno()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L62",
+      "source_location": "L63",
       "_origin": "ast"
     },
     {
@@ -837,7 +837,7 @@
       "label": "Any",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L62",
+      "source_location": "L63",
       "_origin": "ast"
     },
     {
@@ -845,7 +845,7 @@
       "label": ".reclamar()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L70",
+      "source_location": "L71",
       "_origin": "ast"
     },
     {
@@ -853,7 +853,7 @@
       "label": ".publicar_rechazo()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L115",
+      "source_location": "L116",
       "_origin": "ast"
     },
     {
@@ -861,7 +861,7 @@
       "label": ".publicar_resultado()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L133",
+      "source_location": "L134",
       "_origin": "ast"
     },
     {
@@ -869,7 +869,7 @@
       "label": "._contenido_de_memoria()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L172",
+      "source_location": "L173",
       "_origin": "ast"
     },
     {
@@ -877,7 +877,7 @@
       "label": "buscar_departamento()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L200",
+      "source_location": "L201",
       "_origin": "ast"
     },
     {
@@ -885,7 +885,7 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L227",
+      "source_location": "L228",
       "_origin": "ast"
     },
     {
@@ -897,51 +897,51 @@
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_48",
+      "id": "herramientas_ceo_departamental_rationale_49",
       "label": "Reclama y cierra trabajos hablando directo con el plano durable.      Del toke",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L48",
+      "source_location": "L49",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_71",
+      "id": "herramientas_ceo_departamental_rationale_72",
       "label": "Reclama un trabajo y después pregunta cuál quedó reservado.          Son dos c",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_116",
+      "id": "herramientas_ceo_departamental_rationale_117",
       "label": "Deja el motivo escrito en la base, no sólo en esta pantalla.          Un traba",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_134",
+      "id": "herramientas_ceo_departamental_rationale_135",
       "label": "Deja memoria y entrega, en una sola transacción.          El resumen va primer",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L134",
+      "source_location": "L135",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_173",
+      "id": "herramientas_ceo_departamental_rationale_174",
       "label": "Lo que queda escrito en la memoria del departamento.          Es lo que va a l",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L173",
+      "source_location": "L174",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_201",
+      "id": "herramientas_ceo_departamental_rationale_202",
       "label": "Resuelve el departamento, su repositorio y su CEO a partir del código.",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L201",
+      "source_location": "L202",
       "_origin": "ast"
     },
     {
@@ -5113,6 +5113,134 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_adaptador_codex",
+      "label": "adaptador_codex.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_errordeagente",
+      "label": "ErrorDeAgente",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_adaptadorcodex",
+      "label": "AdaptadorCodex",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L49",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_adaptadorcodex_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L62",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_adaptador_codex_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L62",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_adaptadorcodex_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "label": ".accionar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L81",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "label": "._ejecutar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L88",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_adaptadorcodex_leer_eventos",
+      "label": "._leer_eventos()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L181",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_adaptadorcodex_leer_ultimo_mensaje",
+      "label": "._leer_ultimo_mensaje()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L199",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_rationale_1",
+      "label": "Adaptador de Codex (la CLI de OpenAI) como CEO o agente de un departamento.  Cod",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_rationale_45",
+      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L45",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_rationale_50",
+      "label": "Invoca Codex en modo no interactivo (`codex exec`) dentro de un repositorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_rationale_74",
+      "label": "Lee sin modificar. Corre en sandbox de sólo lectura.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_rationale_82",
+      "label": "Pide una acción al agente dentro de su repositorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L82",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_rationale_182",
+      "label": "Cada línea de stdout es un evento JSON. Ignora las que no lo son.          En la",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L182",
+      "_origin": "ast"
+    },
+    {
       "id": "orquestacion_adaptador_departamento",
       "label": "adaptador_departamento.py",
       "file_type": "code",
@@ -6974,6 +7102,270 @@
       "file_type": "rationale",
       "source_file": "pruebas/test_adaptador_claude_code.py",
       "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex",
+      "label": "test_adaptador_codex.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_resolucion_de_ejecutable_identidad",
+      "label": "resolucion_de_ejecutable_identidad()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_adaptador",
+      "label": "adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L37",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_escribir_archivo_de_salida",
+      "label": "_escribir_archivo_de_salida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "label": "simulador_exitoso()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L52",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_simulador_de_falla",
+      "label": "simulador_de_falla()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_cumple_el_protocolo_de_departamento",
+      "label": "test_cumple_el_protocolo_de_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L85",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_describir_declara_el_agente_y_su_alcance",
+      "label": "test_describir_declara_el_agente_y_su_alcance()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L89",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_describir_no_ejecuta_el_agente",
+      "label": "test_describir_no_ejecuta_el_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L98",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_accionar_invoca_codex_exec_con_json",
+      "label": "test_accionar_invoca_codex_exec_con_json()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L106",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_corre_dentro_del_repositorio_del_departamento",
+      "label": "test_corre_dentro_del_repositorio_del_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L116",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_devuelve_el_resultado_leyendo_el_archivo_de_salida",
+      "label": "test_devuelve_el_resultado_leyendo_el_archivo_de_salida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L124",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_no_deja_archivos_temporales_despues_de_correr",
+      "label": "test_no_deja_archivos_temporales_despues_de_correr()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L133",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_un_evento_de_error_se_informa_sin_inventar_exito",
+      "label": "test_un_evento_de_error_se_informa_sin_inventar_exito()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L151",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_un_turn_failed_solo_tambien_cuenta_como_fallida",
+      "label": "test_un_turn_failed_solo_tambien_cuenta_como_fallida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L158",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_si_no_hay_json_valido_lanza_error_de_agente",
+      "label": "test_si_no_hay_json_valido_lanza_error_de_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L165",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_si_el_ejecutable_no_existe_lanza_error_de_agente",
+      "label": "test_si_el_ejecutable_no_existe_lanza_error_de_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L175",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_si_which_no_resuelve_el_binario_lanza_error_sin_llamar_a_run",
+      "label": "test_si_which_no_resuelve_el_binario_lanza_error_sin_llamar_a_run()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L181",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_accionar_pide_aprobacion_automatica_sin_esperar_al_usuario",
+      "label": "test_accionar_pide_aprobacion_automatica_sin_esperar_al_usuario()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L197",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_consultar_usa_sandbox_de_solo_lectura_sin_aprobar_nada",
+      "label": "test_consultar_usa_sandbox_de_solo_lectura_sin_aprobar_nada()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L211",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_stdin_queda_cerrado_para_no_esperar_entrada_interactiva",
+      "label": "test_stdin_queda_cerrado_para_no_esperar_entrada_interactiva()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L221",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "label": "test_el_contenido_no_confiable_va_marcado_y_separado()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L237",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "label": "test_el_prefijo_de_rama_se_le_impone_al_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L251",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_accionar_respeta_el_tiempo_limite",
+      "label": "test_accionar_respeta_el_tiempo_limite()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L259",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_el_modelo_se_puede_elegir",
+      "label": "test_el_modelo_se_puede_elegir()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L267",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_sin_modelo_no_agrega_la_bandera",
+      "label": "test_sin_modelo_no_agrega_la_bandera()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L274",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_directorio_config_redirige_la_cuenta",
+      "label": "test_directorio_config_redirige_la_cuenta()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L282",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_test_sin_directorio_config_no_fija_codex_home",
+      "label": "test_sin_directorio_config_no_fija_codex_home()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L288",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_rationale_1",
+      "label": "Pruebas del AdaptadorCodex.  Codex corre con la suscripción de ChatGPT, no con l",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_rationale_26",
+      "label": "No depende de que esta máquina tenga `codex` instalado de verdad.      En Window",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_rationale_182",
+      "label": "Regresión: en Windows `npm install -g` deja un `.cmd`, no `codex.exe`.      `sub",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L182",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_rationale_198",
+      "label": "`--approve-for-me` y `-s` son mutuamente excluyentes en el binario real:      `-",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L198",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_codex_rationale_222",
+      "label": "Regresión: el binario real espera en stdin salvo que se cierre.      Verificado",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L222",
       "_origin": "ast"
     },
     {
@@ -10409,6 +10801,14 @@
       "_origin": "ast"
     },
     {
+      "id": "documentacion_errores_y_trampas_15_escribir_un_adaptador_de_cli_sin_instalar_la_cli",
+      "label": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "_origin": "ast"
+    },
+    {
       "id": "documentacion_estado_actual_y_continuidad",
       "label": "ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "file_type": "document",
@@ -11081,8 +11481,8 @@
       "_origin": "ast"
     },
     {
-      "id": "documentacion_hilo_de_continuidad_3_el_router_de_agentes_e_inteligencias",
-      "label": "3. El router de agentes e inteligencias",
+      "id": "documentacion_hilo_de_continuidad_3_el_router_de_agentes_e_inteligencias_avanzando",
+      "label": "3. El router de agentes e inteligencias — avanzando",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -11093,7 +11493,7 @@
       "label": "4. Memoria global y control de gasto",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "_origin": "ast"
     },
     {
@@ -11101,7 +11501,7 @@
       "label": "5. Las áreas de demostración del panel",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L132",
+      "source_location": "L166",
       "_origin": "ast"
     },
     {
@@ -11109,7 +11509,7 @@
       "label": "6. Publicar las ramas del agente",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
+      "source_location": "L170",
       "_origin": "ast"
     },
     {
@@ -11117,7 +11517,7 @@
       "label": "7. Mover el panel fuera de GCP",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L140",
+      "source_location": "L174",
       "_origin": "ast"
     },
     {
@@ -11125,7 +11525,7 @@
       "label": "Decisiones pendientes de Sergio",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "ast"
     },
     {
@@ -11133,7 +11533,7 @@
       "label": "Comandos",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "_origin": "ast"
     },
     {
@@ -12584,6 +12984,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_04dc5b2136328a0dcb18",
+      "label": "cmd",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_04e027e4990a203f4899",
       "label": "Bus",
       "file_type": "concepto",
@@ -12670,6 +13079,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L34",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_07c34f4b33c75590880b",
+      "label": "npm install -g",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -12854,6 +13272,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_0e44f4635d4779615e9c",
+      "label": "--sandbox` y `--approve-for-me` son mutuamente excluyentes",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_0ea77235aa75136085e2",
       "label": "§12 GitHub App",
       "file_type": "concepto",
@@ -12998,6 +13425,24 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_11f47dc564967fa02f61",
+      "label": "Antigravity no entra en este molde",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_123c11e5de5a14726ff8",
+      "label": "CODEX_HOME",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_123d17138157f9e71979",
       "label": "APROBADO CON CAMBIOS",
       "file_type": "concepto",
@@ -13066,6 +13511,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L57",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_1511ee4c579e92c592d6",
+      "label": "AdaptadorAntigravity",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13182,7 +13636,7 @@
       "label": "AdaptadorModeloDirecto",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
+      "source_location": "L123",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13296,10 +13750,19 @@
     },
     {
       "id": "sem_concepto_1f4664708d6b1c39c232",
-      "label": "la política decide, el modelo propone",
+      "label": "La política decide, el modelo propone",
       "file_type": "concepto",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
+      "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
+      "source_location": "L155",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_1f875a568215f3cf97a9",
+      "label": "codex.exe",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13488,7 +13951,7 @@
       "label": "El system prompt de Dominus lo inventó el asistente",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13570,6 +14033,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L555",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_2e079eb7d6f61598a78d",
+      "label": "CreateProcess",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13705,6 +14177,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L177",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_31d270f09c8a2af3329c",
+      "label": "subprocess.run",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13866,7 +14347,7 @@
       "label": "Las credenciales están como variables de entorno en Cloud Run",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13973,8 +14454,8 @@
       "id": "sem_concepto_3b423c731d73cddae88b",
       "label": "AdaptadorClaudeCode",
       "file_type": "concepto",
-      "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
-      "source_location": "L238",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14393,6 +14874,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_45b338a6396f596b9d0c",
+      "label": "shell=True",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_470893d9739a2dff154e",
       "label": "probando123",
       "file_type": "concepto",
@@ -14640,7 +15130,7 @@
       "label": "La GitHub App sigue en `repository_selection: all",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14713,6 +15203,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_5066b01a2daa304c38bc",
+      "label": "subprocess.run([\"codex\", ...])` no encuentra el binario en Windows",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14964,7 +15463,7 @@
       "label": "falla con `Not logged in",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15073,6 +15572,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_5cf4670233cbd503b06f",
+      "label": "subprocess.run([\"codex\", ",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15302,6 +15810,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_6455cbd48d1f3cce78e5",
+      "label": "CLAUDE_CONFIG_DIR",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_645ed84ae771fc477ac9",
       "label": "objetivo.creado",
       "file_type": "concepto",
@@ -15343,6 +15860,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L124",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_6572ca50f326f9050082",
+      "label": "shutil.which",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15513,7 +16039,7 @@
       "label": "limites_gasto",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15550,6 +16076,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L124",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_6bbe057ba9a64decd029",
+      "label": "--approve-for-me",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16071,7 +16606,7 @@
       "label": "Quién puede rechazar un trabajo",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16625,6 +17160,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_8e0c9f6a239e95cddcd0",
+      "label": "AdaptadorGemini",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_8e1941340511ea290acb",
       "label": "rpc",
       "file_type": "concepto",
@@ -16728,7 +17272,7 @@
       "label": "Se relajó la política `iam.allowedPolicyMemberDomains",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16846,6 +17390,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_95787e3895975b8795cc",
+      "label": "AdaptadorCodex",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17556,7 +18109,7 @@
       "label": "--agente modelo",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17566,6 +18119,15 @@
       "file_type": "concepto",
       "source_file": "contratos/trabajos/v1/README.md",
       "source_location": "L7",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_aefabdd1de71b058a54b",
+      "label": "--sandbox",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17727,7 +18289,7 @@
       "label": "is not distinct from",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18357,7 +18919,7 @@
       "label": "La clave del panel es `probando123",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18686,6 +19248,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_d3ac8daa9d6941f44ab1",
+      "label": "ceo_departamental.py --agente codex",
+      "file_type": "concepto",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_d3b6b631ccdf05eea298",
       "label": "SUPABASE_PUBLISHABLE_KEY",
       "file_type": "concepto",
@@ -18888,7 +19459,7 @@
       "label": "--agente claude-code",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18907,6 +19478,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L269",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_dd57c82858fbbf63b657",
+      "label": "codex exec",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18997,6 +19577,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L351",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_e1f5fec664a312002a0a",
+      "label": "PATHEXT",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19536,7 +20125,7 @@
       "label": "Not logged in",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20421,6 +21010,16 @@
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L283",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_065d97576f0617c923a5",
+      "label": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21455,6 +22054,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_3c7385d6cfc553778742",
+      "label": "4. Memoria global y control de gasto",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L163",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_3ec541d75108c3f17a5b",
       "label": "Segundo departamento: Fábrica de Agentes",
       "file_type": "seccion",
@@ -21491,6 +22100,16 @@
       "source_file": "contratos/memoria/v1/README.md",
       "source_location": "L1",
       "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_3fd874f70c7d4389e962",
+      "label": "6. Publicar las ramas del agente",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L170",
+      "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21811,16 +22430,6 @@
       "source_file": "documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
       "source_location": "L163",
       "nivel": 1,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "label": "Decisiones pendientes de Sergio",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22795,6 +23404,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_7d8b92213f0e57b96b8a",
+      "label": "7. Mover el panel fuera de GCP",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L174",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_7f0b8b28c40beb1140a9",
       "label": "Memoria",
       "file_type": "seccion",
@@ -23010,16 +23629,6 @@
       "file_type": "seccion",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L138",
-      "nivel": 3,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_883bb19ff6ab9e88d1fe",
-      "label": "5. Las áreas de demostración del panel",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L132",
       "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -23665,16 +24274,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_a92af7f3cef1d84868d5",
-      "label": "6. Publicar las ramas del agente",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
-      "nivel": 3,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_abbd8136d02dec96cfb9",
       "label": "Ramas y agentes",
       "file_type": "seccion",
@@ -24235,16 +24834,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_cab7916b20411346ef05",
-      "label": "4. Memoria global y control de gasto",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
-      "nivel": 3,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_cacccc9a21875a320acf",
       "label": "6. Resumen en una línea",
       "file_type": "seccion",
@@ -24341,16 +24930,6 @@
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L296",
       "nivel": 3,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "label": "Comandos",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24470,16 +25049,6 @@
       "file_type": "seccion",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L258",
-      "nivel": 3,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_d58d4b0d7111036ef712",
-      "label": "7. Mover el panel fuera de GCP",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L140",
       "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -24685,6 +25254,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_df611b1d20bf7ba7cc59",
+      "label": "5. Las áreas de demostración del panel",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L166",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_e0939ef40ad48c5efe47",
       "label": "Antes de publicar en internet",
       "file_type": "seccion",
@@ -24775,8 +25354,8 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_e56b23cfedb0686091e5",
-      "label": "3. El router de agentes e inteligencias",
+      "id": "sem_seccion_e4e853fb1f91edacabf5",
+      "label": "3. El router de agentes e inteligencias — avanzando",
       "file_type": "seccion",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -25045,6 +25624,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_f4f0c9e17da975c72bae",
+      "label": "Comandos",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_f4f3524489e4856d5569",
       "label": "7.5 Búsqueda",
       "file_type": "seccion",
@@ -25160,6 +25749,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L827",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_fc39b2859477f3e499bb",
+      "label": "Decisiones pendientes de Sergio",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -26926,7 +27525,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "nucleo_orquestacion_adaptador_modelo_directo",
+      "target": "nucleo_orquestacion_adaptador_codex",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -26936,7 +27535,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "nucleo_proveedores_enrutador",
+      "target": "nucleo_orquestacion_adaptador_modelo_directo",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -26946,7 +27545,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "nucleo_proveedores_registro",
+      "target": "nucleo_proveedores_enrutador",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -26956,11 +27555,21 @@
     },
     {
       "source": "herramientas_ceo_departamental",
+      "target": "nucleo_proveedores_registro",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L47",
+      "source_location": "L48",
       "weight": 1.0
     },
     {
@@ -26969,7 +27578,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L54",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -26978,7 +27587,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L62",
+      "source_location": "L63",
       "weight": 1.0
     },
     {
@@ -26988,7 +27597,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L62",
+      "source_location": "L63",
       "weight": 1.0
     },
     {
@@ -26997,7 +27606,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L70",
+      "source_location": "L71",
       "weight": 1.0
     },
     {
@@ -27007,7 +27616,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L70",
+      "source_location": "L71",
       "weight": 1.0
     },
     {
@@ -27016,7 +27625,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L115",
+      "source_location": "L116",
       "weight": 1.0
     },
     {
@@ -27026,7 +27635,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L115",
+      "source_location": "L116",
       "weight": 1.0
     },
     {
@@ -27035,7 +27644,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L133",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -27045,7 +27654,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L133",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -27054,7 +27663,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L172",
+      "source_location": "L173",
       "weight": 1.0
     },
     {
@@ -27064,7 +27673,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L172",
+      "source_location": "L173",
       "weight": 1.0
     },
     {
@@ -27073,7 +27682,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L200",
+      "source_location": "L201",
       "weight": 1.0
     },
     {
@@ -27082,7 +27691,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L227",
+      "source_location": "L228",
       "weight": 1.0
     },
     {
@@ -27092,7 +27701,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L126",
+      "source_location": "L127",
       "weight": 1.0
     },
     {
@@ -27102,7 +27711,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L149",
+      "source_location": "L150",
       "weight": 1.0
     },
     {
@@ -27112,7 +27721,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L268",
+      "source_location": "L283",
       "weight": 1.0
     },
     {
@@ -27122,7 +27731,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L316",
+      "source_location": "L341",
       "weight": 1.0
     },
     {
@@ -27135,57 +27744,57 @@
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_48",
+      "source": "herramientas_ceo_departamental_rationale_49",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_71",
+      "source": "herramientas_ceo_departamental_rationale_72",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_reclamar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_116",
+      "source": "herramientas_ceo_departamental_rationale_117",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_publicar_rechazo",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_134",
+      "source": "herramientas_ceo_departamental_rationale_135",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_publicar_resultado",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L134",
+      "source_location": "L135",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_173",
+      "source": "herramientas_ceo_departamental_rationale_174",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_contenido_de_memoria",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L173",
+      "source_location": "L174",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_201",
+      "source": "herramientas_ceo_departamental_rationale_202",
       "target": "herramientas_ceo_departamental_buscar_departamento",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L201",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -36849,6 +37458,341 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_adaptador_codex",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "shutil",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "tempfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "orquestacion_peticion_de_agente",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "orquestacion_adaptador_codex_errordeagente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_errordeagente",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_describir",
+      "target": "nucleo_orquestacion_adaptador_codex_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_consultar",
+      "target": "nucleo_orquestacion_adaptador_codex_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "target": "nucleo_orquestacion_adaptador_codex_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "target": "nucleo_orquestacion_adaptador_codex_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_leer_eventos",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L181",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_leer_eventos",
+      "target": "nucleo_orquestacion_adaptador_codex_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L181",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_leer_ultimo_mensaje",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_consultar",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "target": "orquestacion_adaptador_codex_errordeagente",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_leer_eventos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_ejecutar",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_leer_ultimo_mensaje",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_leer_ultimo_mensaje",
+      "target": "orquestacion_adaptador_codex_errordeagente",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_rationale_1",
+      "target": "orquestacion_adaptador_codex",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_rationale_45",
+      "target": "orquestacion_adaptador_codex_errordeagente",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_rationale_50",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_rationale_74",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_consultar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_rationale_82",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_rationale_182",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex_leer_eventos",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L182",
+      "weight": 1.0
+    },
+    {
       "source": "orquestacion_adaptador_departamento",
       "target": "typing",
       "relation": "imports_from",
@@ -41464,6 +42408,734 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_adaptador_claude_code.py",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "nucleo_orquestacion_adaptador_codex",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "nucleo_orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_resolucion_de_ejecutable_identidad",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_escribir_archivo_de_salida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_simulador_de_falla",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_cumple_el_protocolo_de_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_describir_declara_el_agente_y_su_alcance",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_describir_no_ejecuta_el_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_accionar_invoca_codex_exec_con_json",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_corre_dentro_del_repositorio_del_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_devuelve_el_resultado_leyendo_el_archivo_de_salida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_no_deja_archivos_temporales_despues_de_correr",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_un_evento_de_error_se_informa_sin_inventar_exito",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_un_turn_failed_solo_tambien_cuenta_como_fallida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L158",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_si_no_hay_json_valido_lanza_error_de_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_si_el_ejecutable_no_existe_lanza_error_de_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_si_which_no_resuelve_el_binario_lanza_error_sin_llamar_a_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L181",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_accionar_pide_aprobacion_automatica_sin_esperar_al_usuario",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L197",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_consultar_usa_sandbox_de_solo_lectura_sin_aprobar_nada",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L211",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_stdin_queda_cerrado_para_no_esperar_entrada_interactiva",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L221",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L237",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L251",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_accionar_respeta_el_tiempo_limite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_el_modelo_se_puede_elegir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L267",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_sin_modelo_no_agrega_la_bandera",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L274",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_directorio_config_redirige_la_cuenta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L282",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "pruebas_test_adaptador_codex_test_sin_directorio_config_no_fija_codex_home",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L288",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_cumple_el_protocolo_de_departamento",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_describir_declara_el_agente_y_su_alcance",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_describir_no_ejecuta_el_agente",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_accionar_invoca_codex_exec_con_json",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_accionar_invoca_codex_exec_con_json",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_corre_dentro_del_repositorio_del_departamento",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_corre_dentro_del_repositorio_del_departamento",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_devuelve_el_resultado_leyendo_el_archivo_de_salida",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_devuelve_el_resultado_leyendo_el_archivo_de_salida",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_no_deja_archivos_temporales_despues_de_correr",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L147",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_un_evento_de_error_se_informa_sin_inventar_exito",
+      "target": "pruebas_test_adaptador_codex_simulador_de_falla",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_un_evento_de_error_se_informa_sin_inventar_exito",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_un_turn_failed_solo_tambien_cuenta_como_fallida",
+      "target": "pruebas_test_adaptador_codex_simulador_de_falla",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_un_turn_failed_solo_tambien_cuenta_como_fallida",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_si_no_hay_json_valido_lanza_error_de_agente",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_si_el_ejecutable_no_existe_lanza_error_de_agente",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_si_which_no_resuelve_el_binario_lanza_error_sin_llamar_a_run",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_accionar_pide_aprobacion_automatica_sin_esperar_al_usuario",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L204",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_accionar_pide_aprobacion_automatica_sin_esperar_al_usuario",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_consultar_usa_sandbox_de_solo_lectura_sin_aprobar_nada",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_consultar_usa_sandbox_de_solo_lectura_sin_aprobar_nada",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_stdin_queda_cerrado_para_no_esperar_entrada_interactiva",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_stdin_queda_cerrado_para_no_esperar_entrada_interactiva",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L229",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L242",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_el_contenido_no_confiable_va_marcado_y_separado",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L243",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L252",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_el_prefijo_de_rama_se_le_impone_al_agente",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_accionar_respeta_el_tiempo_limite",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L260",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_accionar_respeta_el_tiempo_limite",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_el_modelo_se_puede_elegir",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L268",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_el_modelo_se_puede_elegir",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L269",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_sin_modelo_no_agrega_la_bandera",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L275",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_sin_modelo_no_agrega_la_bandera",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L276",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_directorio_config_redirige_la_cuenta",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L283",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_directorio_config_redirige_la_cuenta",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L284",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_sin_directorio_config_no_fija_codex_home",
+      "target": "pruebas_test_adaptador_codex_simulador_exitoso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L290",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_test_sin_directorio_config_no_fija_codex_home",
+      "target": "pruebas_test_adaptador_codex_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L291",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_rationale_1",
+      "target": "pruebas_test_adaptador_codex",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_rationale_26",
+      "target": "pruebas_test_adaptador_codex_resolucion_de_ejecutable_identidad",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_rationale_182",
+      "target": "pruebas_test_adaptador_codex_test_si_which_no_resuelve_el_binario_lanza_error_sin_llamar_a_run",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L182",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_rationale_198",
+      "target": "pruebas_test_adaptador_codex_test_accionar_pide_aprobacion_automatica_sin_esperar_al_usuario",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_rationale_222",
+      "target": "pruebas_test_adaptador_codex_test_stdin_queda_cerrado_para_no_esperar_entrada_interactiva",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L222",
       "weight": 1.0
     },
     {
@@ -48236,6 +49908,15 @@
       "weight": 1.0
     },
     {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_15_escribir_un_adaptador_de_cli_sin_instalar_la_cli",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0
+    },
+    {
       "source": "documentacion_estado_actual_y_continuidad",
       "target": "documentacion_estado_actual_y_continuidad_quantumcore_estado_actual_y_cómo_continuar",
       "relation": "contains",
@@ -48921,7 +50602,7 @@
     },
     {
       "source": "documentacion_hilo_de_continuidad_qué_falta_en_orden",
-      "target": "documentacion_hilo_de_continuidad_3_el_router_de_agentes_e_inteligencias",
+      "target": "documentacion_hilo_de_continuidad_3_el_router_de_agentes_e_inteligencias_avanzando",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
@@ -48934,7 +50615,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "weight": 1.0
     },
     {
@@ -48943,7 +50624,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L132",
+      "source_location": "L166",
       "weight": 1.0
     },
     {
@@ -48952,7 +50633,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -48961,7 +50642,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L140",
+      "source_location": "L174",
       "weight": 1.0
     },
     {
@@ -48970,7 +50651,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 1.0
     },
     {
@@ -48979,7 +50660,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -50630,7 +52311,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -50640,7 +52321,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -50650,12 +52331,22 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
       "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -51006,6 +52697,26 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
       "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -51366,6 +53077,36 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_adaptador_claude_code.py",
       "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "orquestacion_adaptador_codex_errordeagente",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -52085,7 +53826,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L258",
+      "source_location": "L273",
       "weight": 1.0
     },
     {
@@ -52095,7 +53836,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L267",
+      "source_location": "L282",
       "weight": 1.0
     },
     {
@@ -52105,7 +53846,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L271",
+      "source_location": "L286",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental_main",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L295",
       "weight": 1.0
     },
     {
@@ -52115,7 +53866,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L281",
+      "source_location": "L306",
       "weight": 1.0
     },
     {
@@ -52125,7 +53876,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L287",
+      "source_location": "L312",
       "weight": 1.0
     },
     {
@@ -52135,7 +53886,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L291",
+      "source_location": "L316",
       "weight": 1.0
     },
     {
@@ -52145,7 +53896,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L296",
+      "source_location": "L321",
       "weight": 1.0
     },
     {
@@ -52155,7 +53906,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L301",
+      "source_location": "L326",
       "weight": 1.0
     },
     {
@@ -52165,7 +53916,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L302",
+      "source_location": "L327",
       "weight": 1.0
     },
     {
@@ -52175,7 +53926,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L315",
+      "source_location": "L340",
       "weight": 1.0
     },
     {
@@ -52266,6 +54017,16 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_adaptador_claude_code.py",
       "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_codex_adaptador",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_codex.py",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -53300,7 +55061,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
-      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -53309,7 +55070,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
-      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -53318,7 +55079,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
-      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -53327,7 +55088,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
-      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -53336,7 +55097,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
-      "target": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -53345,11 +55106,29 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
-      "target": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
       "source_location": "L42",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L43",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_py_any",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L43",
       "weight": 0.8
     },
     {
@@ -55403,7 +57182,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L263",
+      "source_location": "L278",
       "weight": 1.0
     },
     {
@@ -56471,6 +58250,28 @@
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
       "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_consultar",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -59631,6 +61432,116 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_07c34f4b33c75590880b",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_07c34f4b33c75590880b",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_0e44f4635d4779615e9c",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_11f47dc564967fa02f61",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_123c11e5de5a14726ff8",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_1511ee4c579e92c592d6",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_1f875a568215f3cf97a9",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_2e079eb7d6f61598a78d",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04dc5b2136328a0dcb18",
+      "target": "sem_concepto_2e449d4290e4ed644a49",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_04e027e4990a203f4899",
       "target": "sem_concepto_74db0d5228f622dfaaa3",
       "relation": "se_relaciona_con",
@@ -61497,6 +63408,94 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L34",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_0e44f4635d4779615e9c",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_11f47dc564967fa02f61",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_123c11e5de5a14726ff8",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_1511ee4c579e92c592d6",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_1f875a568215f3cf97a9",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_2e079eb7d6f61598a78d",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_07c34f4b33c75590880b",
+      "target": "sem_concepto_2e449d4290e4ed644a49",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -64438,6 +66437,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_0e44f4635d4779615e9c",
+      "target": "sem_concepto_11f47dc564967fa02f61",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0e44f4635d4779615e9c",
+      "target": "sem_concepto_123c11e5de5a14726ff8",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0e44f4635d4779615e9c",
+      "target": "sem_concepto_1511ee4c579e92c592d6",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_0ea77235aa75136085e2",
       "target": "sem_concepto_1062ff3550db3df427b9",
       "relation": "coaparece_con",
@@ -65104,7 +67136,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -65126,7 +67158,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -65148,7 +67180,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -65215,6 +67247,39 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L177",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_11f47dc564967fa02f61",
+      "target": "sem_concepto_123c11e5de5a14726ff8",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_11f47dc564967fa02f61",
+      "target": "sem_concepto_1511ee4c579e92c592d6",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_123c11e5de5a14726ff8",
+      "target": "sem_concepto_1511ee4c579e92c592d6",
+      "relation": "coaparece_con",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -68800,7 +70865,7 @@
       "context": "6. Publicar las ramas del agente",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
+      "source_location": "L170",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -69345,56 +71410,45 @@
     },
     {
       "source": "sem_concepto_1f4664708d6b1c39c232",
-      "target": "sem_concepto_c1299854f2b209632ab2",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1f4664708d6b1c39c232",
-      "target": "sem_concepto_c1c403eabb9415672d75",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1f4664708d6b1c39c232",
-      "target": "sem_concepto_ec4adaff85d55a960998",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1f4664708d6b1c39c232",
-      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1f4664708d6b1c39c232",
       "target": "sem_concepto_fc703d255d6b6035b986",
       "relation": "coaparece_con",
       "context": "Quién decide",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L155",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1f875a568215f3cf97a9",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1f875a568215f3cf97a9",
+      "target": "sem_concepto_2e079eb7d6f61598a78d",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1f875a568215f3cf97a9",
+      "target": "sem_concepto_2e449d4290e4ed644a49",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -69818,13 +71872,24 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_2e079eb7d6f61598a78d",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_2e449d4290e4ed644a49",
       "relation": "coaparece_con",
       "context": "1. Buscar el cerco de código antes de intentar leer el JSON",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L10",
-      "weight": 3.5,
+      "weight": 3.75,
       "_origin": "semantico_local"
     },
     {
@@ -70219,7 +72284,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70230,7 +72295,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70241,7 +72306,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70252,7 +72317,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70759,6 +72824,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L555",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2e079eb7d6f61598a78d",
+      "target": "sem_concepto_2e449d4290e4ed644a49",
+      "relation": "coaparece_con",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -72111,7 +74187,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -72540,7 +74616,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73002,7 +75078,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73442,7 +75518,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73453,7 +75529,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73541,7 +75617,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73871,7 +75947,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73882,7 +75958,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75268,7 +77344,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -76126,7 +78202,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -76159,7 +78235,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -76335,7 +78411,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -77424,7 +79500,7 @@
       "context": "Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L181",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83386,7 +85462,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83397,7 +85473,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83408,7 +85484,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83947,7 +86023,7 @@
       "context": "4. Memoria global y control de gasto",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83969,7 +86045,7 @@
       "context": "4. Memoria global y control de gasto",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83991,7 +86067,7 @@
       "context": "4. Memoria global y control de gasto",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84134,7 +86210,7 @@
       "context": "4. Memoria global y control de gasto",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84156,7 +86232,7 @@
       "context": "4. Memoria global y control de gasto",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -85091,7 +87167,7 @@
       "context": "4. Memoria global y control de gasto",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
+      "source_location": "L163",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87577,7 +89653,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87709,7 +89785,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87830,7 +89906,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
+      "source_location": "L209",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -88073,39 +90149,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
       "source_location": "L49",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_c1299854f2b209632ab2",
-      "target": "sem_concepto_c1c403eabb9415672d75",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_c1299854f2b209632ab2",
-      "target": "sem_concepto_ec4adaff85d55a960998",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_c1299854f2b209632ab2",
-      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -88382,28 +90425,6 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L146",
       "weight": 0.5,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_c1c403eabb9415672d75",
-      "target": "sem_concepto_ec4adaff85d55a960998",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_c1c403eabb9415672d75",
-      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
-      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -88832,17 +90853,6 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L739",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_ec4adaff85d55a960998",
-      "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
-      "relation": "coaparece_con",
-      "context": "3. El router de agentes e inteligencias",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L123",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -91884,23 +93894,34 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_4c5c0e92ff398ba2dc45",
+      "target": "sem_seccion_3c7385d6cfc553778742",
       "relation": "contiene",
-      "context": "Decisiones pendientes de Sergio",
+      "context": "4. Memoria global y control de gasto",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
+      "source_location": "L163",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_883bb19ff6ab9e88d1fe",
+      "target": "sem_seccion_3fd874f70c7d4389e962",
       "relation": "contiene",
-      "context": "5. Las áreas de demostración del panel",
+      "context": "6. Publicar las ramas del agente",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L132",
+      "source_location": "L170",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_7d8b92213f0e57b96b8a",
+      "relation": "contiene",
+      "context": "7. Mover el panel fuera de GCP",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L174",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -91928,45 +93949,12 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_a92af7f3cef1d84868d5",
-      "relation": "contiene",
-      "context": "6. Publicar las ramas del agente",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_cab7916b20411346ef05",
-      "relation": "contiene",
-      "context": "4. Memoria global y control de gasto",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_ab10a4c1073ee82d8333",
       "target": "sem_seccion_cb58c82615725ab5499c",
       "relation": "contiene",
       "context": "Lo primero que tenés que leer",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "relation": "contiene",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -91983,12 +93971,12 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_d58d4b0d7111036ef712",
+      "target": "sem_seccion_df611b1d20bf7ba7cc59",
       "relation": "contiene",
-      "context": "7. Mover el panel fuera de GCP",
+      "context": "5. Las áreas de demostración del panel",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L140",
+      "source_location": "L166",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -92005,9 +93993,9 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_e56b23cfedb0686091e5",
+      "target": "sem_seccion_e4e853fb1f91edacabf5",
       "relation": "contiene",
-      "context": "3. El router de agentes e inteligencias",
+      "context": "3. El router de agentes e inteligencias — avanzando",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -92022,6 +94010,28 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_f4f0c9e17da975c72bae",
+      "relation": "contiene",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_fc39b2859477f3e499bb",
+      "relation": "contiene",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -93831,6 +95841,17 @@
     },
     {
       "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_065d97576f0617c923a5",
+      "relation": "contiene",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
       "target": "sem_seccion_0c5d4e2f5cdced815bf3",
       "relation": "contiene",
       "context": "14. Leer el repositorio archivo por archivo",
@@ -95520,6 +97541,193 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L283",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_04dc5b2136328a0dcb18",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_07c34f4b33c75590880b",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_1f875a568215f3cf97a9",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_2e079eb7d6f61598a78d",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_2e449d4290e4ed644a49",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_31d270f09c8a2af3329c",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_3b423c731d73cddae88b",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_45b338a6396f596b9d0c",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_5cf4670233cbd503b06f",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_6572ca50f326f9050082",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_6bbe057ba9a64decd029",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_95787e3895975b8795cc",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_aefabdd1de71b058a54b",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_dd57c82858fbbf63b657",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_065d97576f0617c923a5",
+      "target": "sem_concepto_e1f5fec664a312002a0a",
+      "relation": "menciona",
+      "context": "15. Escribir un adaptador de CLI sin instalar la CLI",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L285",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -102740,6 +104948,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_3c7385d6cfc553778742",
+      "target": "sem_concepto_6abaaecfec5a4f73c276",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L163",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_3c7385d6cfc553778742",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L163",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_3c7385d6cfc553778742",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L163",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_3c7385d6cfc553778742",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "menciona",
+      "context": "4. Memoria global y control de gasto",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L163",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_3ec541d75108c3f17a5b",
       "target": "sem_concepto_7914bc576c564cf76048",
       "relation": "menciona",
@@ -102934,6 +105186,28 @@
       "confidence": "EXTRACTED",
       "source_file": "contratos/memoria/v1/README.md",
       "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_3fd874f70c7d4389e962",
+      "target": "sem_concepto_19d47d4bba24a2e76973",
+      "relation": "menciona",
+      "context": "6. Publicar las ramas del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L170",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_3fd874f70c7d4389e962",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "6. Publicar las ramas del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L170",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -104562,259 +106836,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L386",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_1093eae17dd46d717332",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_28f1db169f835360e197",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_388a95947ca216981a71",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_4373a2c223004067a108",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_470893d9739a2dff154e",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_53d1f2f860eec2424056",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_690d5a38695bf4fd3c80",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_7ba2ee7eeb489a86148b",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_88d66ea62fe6bd3c66cf",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_9131a30e88a94eead992",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_978b5ea1e08425a6ea0d",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_9cf52b118b381e838855",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_a8cfc9dc73286f0f7cb2",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_b54d0f517c06b7563164",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_c1e9075ec2f631360c5f",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_c4bf106dec3e020dccfe",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_c9852260fd091b4c3ed2",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_d248ff761139047d6926",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_ec4adaff85d55a960998",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_4c5c0e92ff398ba2dc45",
-      "target": "sem_concepto_f0a931034311922cde47",
-      "relation": "menciona",
-      "context": "Decisiones pendientes de Sergio",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L147",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -111639,6 +113660,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_7d8b92213f0e57b96b8a",
+      "target": "sem_concepto_254db0fb64a77d55007f",
+      "relation": "menciona",
+      "context": "7. Mover el panel fuera de GCP",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L174",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_7f0b8b28c40beb1140a9",
       "target": "sem_concepto_44f3c8ab3bb645ae5c94",
       "relation": "menciona",
@@ -116699,28 +118731,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_a92af7f3cef1d84868d5",
-      "target": "sem_concepto_19d47d4bba24a2e76973",
-      "relation": "menciona",
-      "context": "6. Publicar las ramas del agente",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_a92af7f3cef1d84868d5",
-      "target": "sem_concepto_f0a931034311922cde47",
-      "relation": "menciona",
-      "context": "6. Publicar las ramas del agente",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L136",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_abbd8136d02dec96cfb9",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -120824,50 +122834,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_cab7916b20411346ef05",
-      "target": "sem_concepto_6abaaecfec5a4f73c276",
-      "relation": "menciona",
-      "context": "4. Memoria global y control de gasto",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cab7916b20411346ef05",
-      "target": "sem_concepto_73562dc0b209d25abdae",
-      "relation": "menciona",
-      "context": "4. Memoria global y control de gasto",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cab7916b20411346ef05",
-      "target": "sem_concepto_80e0b40269e42746f2c1",
-      "relation": "menciona",
-      "context": "4. Memoria global y control de gasto",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cab7916b20411346ef05",
-      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
-      "relation": "menciona",
-      "context": "4. Memoria global y control de gasto",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L129",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_cacccc9a21875a320acf",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "menciona",
@@ -121546,94 +123512,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L390",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_5939e617b7a40d481505",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_aaef3928cdb8052e107b",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_ae992e63f8acabf5c097",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_c1e9075ec2f631360c5f",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_dc808ced0cdbae2c4ad1",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_cf8c0b746f56f3f4e1e9",
-      "target": "sem_concepto_f18a2548c063c5a2b156",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L175",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -122668,17 +124546,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L258",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_d58d4b0d7111036ef712",
-      "target": "sem_concepto_254db0fb64a77d55007f",
-      "relation": "menciona",
-      "context": "7. Mover el panel fuera de GCP",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L140",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -124498,10 +126365,10 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_e56b23cfedb0686091e5",
-      "target": "sem_concepto_1f4664708d6b1c39c232",
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_04dc5b2136328a0dcb18",
       "relation": "menciona",
-      "context": "3. El router de agentes e inteligencias",
+      "context": "3. El router de agentes e inteligencias — avanzando",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -124509,10 +126376,219 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_e56b23cfedb0686091e5",
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_07c34f4b33c75590880b",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_0e44f4635d4779615e9c",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_11f47dc564967fa02f61",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_123c11e5de5a14726ff8",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_1511ee4c579e92c592d6",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_19d47d4bba24a2e76973",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_1f875a568215f3cf97a9",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_2e079eb7d6f61598a78d",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_3b423c731d73cddae88b",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_45b338a6396f596b9d0c",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_5066b01a2daa304c38bc",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_5cf4670233cbd503b06f",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_6455cbd48d1f3cce78e5",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_6572ca50f326f9050082",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_6bbe057ba9a64decd029",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_8e0c9f6a239e95cddcd0",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_95787e3895975b8795cc",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_aefabdd1de71b058a54b",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
       "target": "sem_concepto_c1299854f2b209632ab2",
       "relation": "menciona",
-      "context": "3. El router de agentes e inteligencias",
+      "context": "3. El router de agentes e inteligencias — avanzando",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -124520,10 +126596,10 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_e56b23cfedb0686091e5",
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
       "target": "sem_concepto_c1c403eabb9415672d75",
       "relation": "menciona",
-      "context": "3. El router de agentes e inteligencias",
+      "context": "3. El router de agentes e inteligencias — avanzando",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -124531,10 +126607,43 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_e56b23cfedb0686091e5",
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_ce6aeed68dbf6591a6d0",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_d3ac8daa9d6941f44ab1",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_e1f5fec664a312002a0a",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
       "target": "sem_concepto_ec4adaff85d55a960998",
       "relation": "menciona",
-      "context": "3. El router de agentes e inteligencias",
+      "context": "3. El router de agentes e inteligencias — avanzando",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -124542,10 +126651,21 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_e56b23cfedb0686091e5",
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
       "target": "sem_concepto_f9ad9ab5fe10b0cd1113",
       "relation": "menciona",
-      "context": "3. El router de agentes e inteligencias",
+      "context": "3. El router de agentes e inteligencias — avanzando",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4e853fb1f91edacabf5",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "3. El router de agentes e inteligencias — avanzando",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L123",
@@ -126720,6 +128840,94 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_5939e617b7a40d481505",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_dc808ced0cdbae2c4ad1",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f4f0c9e17da975c72bae",
+      "target": "sem_concepto_f18a2548c063c5a2b156",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_f4f3524489e4856d5569",
       "target": "sem_concepto_0199ecfde7d2570f5b0c",
       "relation": "menciona",
@@ -127468,6 +129676,259 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_1093eae17dd46d717332",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_28f1db169f835360e197",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_388a95947ca216981a71",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_4373a2c223004067a108",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_470893d9739a2dff154e",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_4df76f4a3ae3ff482ddb",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_690d5a38695bf4fd3c80",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_7ba2ee7eeb489a86148b",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_88d66ea62fe6bd3c66cf",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_9131a30e88a94eead992",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_978b5ea1e08425a6ea0d",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_9cf52b118b381e838855",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_a8cfc9dc73286f0f7cb2",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_b54d0f517c06b7563164",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_c4bf106dec3e020dccfe",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_c9852260fd091b4c3ed2",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_d248ff761139047d6926",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_ec4adaff85d55a960998",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_fc39b2859477f3e499bb",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "Decisiones pendientes de Sergio",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_fc6b2973616d7a0f4ffa",
       "target": "sem_concepto_033702bbf8acfd8e0c06",
       "relation": "menciona",
@@ -128153,7 +130614,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1364,
-    "relaciones": 6491
+    "nodos": 1386,
+    "relaciones": 6551
   }
 }

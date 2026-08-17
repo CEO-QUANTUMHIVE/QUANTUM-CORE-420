@@ -37,6 +37,7 @@ from nucleo.nodo_quantum.ejecutor_de_agente import EjecutorDeAgente  # noqa: E40
 from nucleo.nodo_quantum.nodo import NodoQuantum  # noqa: E402
 from nucleo.nodo_quantum.perfiles import PerfilDeEjecucion, RegistroDePerfiles  # noqa: E402
 from nucleo.orquestacion.adaptador_claude_code import AdaptadorClaudeCode  # noqa: E402
+from nucleo.orquestacion.adaptador_codex import AdaptadorCodex  # noqa: E402
 from nucleo.orquestacion.adaptador_modelo_directo import AdaptadorModeloDirecto  # noqa: E402
 from nucleo.proveedores.enrutador import EnrutadorDeProveedores  # noqa: E402
 from nucleo.proveedores.registro import RegistroDeProveedores  # noqa: E402
@@ -229,10 +230,10 @@ def main() -> None:
     analizador.add_argument("codigo", help="código del departamento, p. ej. motor-de-voz")
     analizador.add_argument("directorio", help="ruta local del repositorio del departamento")
     analizador.add_argument(
-        "--agente", choices=["modelo", "claude-code"], default="modelo",
+        "--agente", choices=["modelo", "claude-code", "codex"], default="modelo",
         help="quién hace el trabajo: «modelo» habla directo con la API que tengas "
-             "configurada y no necesita nada instalado; «claude-code» usa la CLI, "
-             "que tiene que estar instalada y con sesión abierta",
+             "configurada y no necesita nada instalado; «claude-code» y «codex» usan "
+             "su CLI, que tiene que estar instalada y con sesión abierta",
     )
     analizador.add_argument("--modelo", default=None,
                             help="modelo a usar; por defecto el del proveedor elegido")
@@ -241,10 +242,24 @@ def main() -> None:
     analizador.add_argument(
         "--paga", choices=["suscripcion", "aws", "gcp"], default="suscripcion",
         help="quién paga el trabajo del agente: la suscripción (límite de 5 horas), "
-             "los créditos de AWS por Bedrock, o los de GCP por Vertex",
+             "los créditos de AWS por Bedrock, o los de GCP por Vertex. Sólo aplica "
+             "con --agente claude-code: Codex no tiene ese camino, siempre es la "
+             "suscripción de ChatGPT",
+    )
+    analizador.add_argument(
+        "--directorio-cuenta", default=None,
+        help="con --agente claude-code o codex: carpeta con la sesión de OTRA cuenta "
+             "—CLAUDE_CONFIG_DIR o CODEX_HOME, según corresponda—, para departamentos "
+             "que usan un correo distinto al que ya está logueado en esta máquina",
     )
     analizador.add_argument("--un-ciclo", action="store_true", help="una pasada y termina")
     argumentos = analizador.parse_args()
+
+    if argumentos.agente == "codex" and argumentos.paga != "suscripcion":
+        raise SystemExit(
+            "Codex no tiene camino de Bedrock ni de Vertex: siempre corre con la "
+            "suscripción de ChatGPT. Sacá --paga o dejalo en «suscripcion»."
+        )
 
     # El backend de Claude Code se elige por entorno, no por cuenta: es el
     # mismo usuario en los tres casos, cambia quién factura los tokens.
@@ -273,6 +288,16 @@ def main() -> None:
             directorio=str(directorio),
             prefijo_rama=departamento["prefijo_rama"],
             modelo=argumentos.modelo or "sonnet",
+        )
+        if argumentos.directorio_cuenta:
+            os.environ["CLAUDE_CONFIG_DIR"] = argumentos.directorio_cuenta
+    elif argumentos.agente == "codex":
+        adaptador = AdaptadorCodex(
+            departamento_id=departamento["departamento_id"],
+            directorio=str(directorio),
+            prefijo_rama=departamento["prefijo_rama"],
+            modelo=argumentos.modelo,
+            directorio_config=argumentos.directorio_cuenta,
         )
     else:
         # El entorno del proceso no trae el .env.local: hay que cargarlo para
@@ -304,7 +329,7 @@ def main() -> None:
             repositorio_id=departamento["repositorio_id"],
             raiz_permitida=directorio.resolve(),
             acciones=frozenset({"leer", "escribir", "ejecutar_pruebas"}),
-            herramientas=frozenset({"git", "pruebas", "claude-code"}),
+            herramientas=frozenset({"git", "pruebas", "claude-code", "codex"}),
             destinos_red=frozenset(),
             referencias_secretos=frozenset(),
             segundos_maximos=1800,
@@ -329,10 +354,16 @@ def main() -> None:
                 "gcp": "créditos de GCP (Vertex)"}[argumentos.paga]
         print(f"  agente      {departamento['agente_codigo']} con Claude Code / "
               f"{descripcion.get('modelo')}")
+    elif argumentos.agente == "codex":
+        paga = "tu suscripción de ChatGPT"
+        print(f"  agente      {departamento['agente_codigo']} con Codex / "
+              f"{descripcion.get('modelo') or 'modelo por defecto'}")
     else:
         paga = "la clave de API del proveedor"
         print(f"  agente      {departamento['agente_codigo']} con "
               f"{descripcion.get('proveedor')} / {descripcion.get('modelo')}")
+    if argumentos.directorio_cuenta:
+        print(f"  cuenta      {argumentos.directorio_cuenta}")
     print(f"  paga        {paga}")
     print(f"  repositorio {directorio}")
     print(f"  ramas       {departamento['prefijo_rama']}*  (main está prohibido)")

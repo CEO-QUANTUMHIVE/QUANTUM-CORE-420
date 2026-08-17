@@ -120,11 +120,45 @@ Es corto.
 `page.tsx`. El chat ya tiene su propio selector de departamento, que sí
 funciona; falta que el de arriba sea real o se saque.
 
-### 3. El router de agentes e inteligencias
-`politicas_enrutamiento`, `proveedores` y `capacidades` están modeladas y
-vacías. Son **dos** routers: qué cerebro razona y qué manos ejecutan.
-La decisión de diseño ya tomada: **la política decide, el modelo propone.**
-Falta un adaptador para Antigravity.
+### 3. El router de agentes e inteligencias — avanzando
+`politicas_enrutamiento` y `capacidades` siguen vacías; `proveedores` ya tiene
+inventario real (ítem 0.1). Son **dos** routers: qué cerebro razona y qué
+manos ejecutan. La decisión de diseño ya tomada: **la política decide, el
+modelo propone.**
+
+**Manos que ya ejecutan, verificadas contra el binario real, no contra su
+documentación:** `AdaptadorClaudeCode`, `AdaptadorOpenCode` y, desde el 17 de
+agosto, `AdaptadorCodex` (`nucleo/orquestacion/adaptador_codex.py`), cableado
+en `ceo_departamental.py --agente codex`. Corriéndolo de verdad contra la
+cuenta real de ChatGPT de Sergio —con la cuota agotada, que resultó ser el
+mejor caso de prueba posible— salieron dos bugs que una prueba con mocks
+nunca hubiera visto:
+
+1. **`subprocess.run(["codex", ...])` no encuentra el binario en Windows.**
+   `npm install -g` deja un shim `.cmd`, no un `codex.exe` a secas, y sin
+   shell (`shell=True` queda descartado: el texto no confiable pasaría por un
+   intérprete de comandos) `CreateProcess` no prueba las extensiones de
+   `PATHEXT`. Se resuelve con `shutil.which()` antes de invocar.
+2. **`--sandbox` y `--approve-for-me` son mutuamente excluyentes.**
+   `--approve-for-me` ya fija el sandbox de escritura por su cuenta; pasar
+   los dos juntos hace que el CLI real corte con «cannot be used with».
+
+Multicuenta: confirmado que `CLAUDE_CONFIG_DIR` (Claude Code, por su
+documentación) y `CODEX_HOME` (Codex, probado en vivo contra un directorio
+vacío) redirigen la sesión logueada entera. `ceo_departamental.py
+--directorio-cuenta <ruta>` ya lo usa, así que dos departamentos pueden tener
+cada uno su propia cuenta —de las dos de Codex y las dos de Claude que tiene
+Sergio— sin pisarse.
+
+**Antigravity no entra en este molde.** Se probó de verdad: `Antigravity.exe
+--help` no imprime ayuda, abre la aplicación entera —Electron, un servidor de
+lenguaje en un puerto local, WebSocket de DevTools— y se cierra sola sin
+pantalla. Es un IDE gráfico, sin puerta de automatización no interactiva como
+sí tienen Claude Code, Codex y OpenCode. No hay honestamente un
+`AdaptadorAntigravity` que construir hoy con este patrón. El camino real para
+usar Gemini en tareas automatizadas —que es lo que Antigravity usa por
+adentro— ya existe: `AdaptadorModeloDirecto` + `AdaptadorGemini`, ya en el
+router de `nucleo/proveedores/`.
 
 ### 4. Memoria global y control de gasto
 `memorias_globales`, `costos` y `limites_gasto`, todas vacías.
