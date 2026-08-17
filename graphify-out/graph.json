@@ -1217,6 +1217,14 @@
       "_origin": "ast"
     },
     {
+      "id": "herramientas_interruptor_aws",
+      "label": "interruptor_aws.ps1",
+      "file_type": "code",
+      "source_file": "herramientas/interruptor_aws.ps1",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
       "id": "herramientas_probar_concurrencia_fase_3",
       "label": "probar_concurrencia_fase_3.py",
       "file_type": "code",

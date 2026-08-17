@@ -29,3 +29,7 @@ graphify-out/grafo-semantico-local.json
 graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
 supabase/.temp/
 .branches/
+.claude/settings.local.json
+bedrock-long-term-api-key.csv
+*-api-key.csv
+*-credentials.csv

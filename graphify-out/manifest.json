@@ -1048,5 +1048,10 @@
     "mtime": 1786919931.7990246,
     "ast_hash": "cf2d09204eb237a86a62525b32cd1aa1",
     "semantic_hash": ""
+  },
+  "herramientas/interruptor_aws.ps1": {
+    "mtime": 1786977397.5509782,
+    "ast_hash": "03b68064cbcf26e6572da5ab2945a939",
+    "semantic_hash": ""
   }
 }
