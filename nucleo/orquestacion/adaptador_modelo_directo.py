@@ -111,7 +111,7 @@ class AdaptadorModeloDirecto:
         peticion = f"{armar_consulta(recurso, parametros)}\n\n{self._mapa_del_repositorio()}"
         salida = self._preguntar(peticion, "Respondé en texto plano, sin JSON.")
         return {"estado": "completada", "resultado": salida.texto,
-                "sesion_id": None, "costo_usd": 0.0, "turnos": 1}
+                "sesion_id": None, "turnos": 1, **self._consumo(salida)}
 
     def accionar(self, accion: str, carga: dict[str, Any]) -> dict[str, Any]:
         """Hace el trabajo: escribe archivos y los confirma en una rama."""
@@ -132,7 +132,7 @@ class AdaptadorModeloDirecto:
             # tampoco es una entrega, así que se dice tal cual.
             return {"estado": "completada", "resultado":
                     relato or "El agente no propuso ningún cambio.",
-                    "sesion_id": None, "costo_usd": 0.0, "turnos": 1}
+                    "sesion_id": None, "turnos": 1, **self._consumo(salida)}
 
         rama = self._nombre_de_rama(accion, carga)
         commit = self._escribir_y_confirmar(rama, archivos, relato or accion)
@@ -142,13 +142,29 @@ class AdaptadorModeloDirecto:
             "estado": "completada",
             "resultado": f"{relato}\n\nRama {rama}, commit {commit}.\nArchivos:\n{detalle}",
             "sesion_id": None,
-            "costo_usd": 0.0,
             "turnos": 1,
             "rama": rama,
             "commit": commit,
+            **self._consumo(salida),
         }
 
     # ── Interno ───────────────────────────────────────────────────────────
+
+    @staticmethod
+    def _consumo(salida: Any) -> dict[str, Any]:
+        """Lo que se sabe del consumo real, para poder registrarlo en `costos`.
+
+        No hay tabla de precios, así que `costo_usd` sigue en 0: lo medible acá
+        son los tokens, el proveedor y el modelo. `registrar_costo` los acepta
+        tal cual y `excede_limite` frena por tokens cuando hay un tope.
+        """
+        return {
+            "costo_usd": 0.0,
+            "proveedor": getattr(salida, "proveedor", None),
+            "modelo": getattr(salida, "modelo", None),
+            "tokens_entrada": int(getattr(salida, "tokens_entrada", 0) or 0),
+            "tokens_salida": int(getattr(salida, "tokens_salida", 0) or 0),
+        }
 
     def _preguntar(self, peticion: str, sistema: str):
         mensajes = [

@@ -80,6 +80,12 @@ class EjecutorDeAgente:
                 "agente": adaptador.describir().get("agente") or type(adaptador).__name__,
                 "sesion_id": salida.get("sesion_id"),
                 "costo_usd": salida.get("costo_usd", 0.0),
+                # Consumo medible, para `registrar_costo`. Los adaptadores que
+                # no lo reportan quedan en 0/None.
+                "tokens_entrada": salida.get("tokens_entrada", 0),
+                "tokens_salida": salida.get("tokens_salida", 0),
+                "modelo": salida.get("modelo"),
+                "proveedor": salida.get("proveedor"),
             },
         }
 

@@ -82,3 +82,28 @@ def test_sin_json_falla_con_motivo():
 def test_un_json_que_no_es_objeto_falla():
     with pytest.raises(ErrorDeAgente, match="no es un objeto"):
         AdaptadorModeloDirecto._leer_json("[1, 2, 3]")
+
+
+# ── Consumo medible ───────────────────────────────────────────────────────
+
+def test_el_consumo_reporta_proveedor_modelo_y_tokens():
+    from nucleo.proveedores.adaptador_proveedor import Respuesta
+
+    salida = Respuesta(
+        texto="listo", modelo="llama-3.3-70b-versatile", proveedor="groq",
+        tokens_entrada=120, tokens_salida=45,
+    )
+    consumo = AdaptadorModeloDirecto._consumo(salida)
+    assert consumo["proveedor"] == "groq"
+    assert consumo["modelo"] == "llama-3.3-70b-versatile"
+    assert consumo["tokens_entrada"] == 120
+    assert consumo["tokens_salida"] == 45
+    assert consumo["costo_usd"] == 0.0  # sin tabla de precios
+
+
+def test_el_consumo_sin_una_respuesta_completa_no_rompe():
+    consumo = AdaptadorModeloDirecto._consumo(object())
+    assert consumo["tokens_entrada"] == 0
+    assert consumo["tokens_salida"] == 0
+    assert consumo["modelo"] is None
+    assert consumo["proveedor"] is None

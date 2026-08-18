@@ -314,3 +314,40 @@ Un simulador de `subprocess.run` prueba que tu código reacciona bien a una
 forma de respuesta que vos mismo inventaste; no prueba que esa forma sea
 real. Esto es la misma regla de la trampa 1, aplicada a una CLI en vez de a
 un modelo de lenguaje.
+
+---
+
+## 16. Un agente de servicio sin `usuario_id` nunca autoriza
+
+**Qué pasé.** Iba a llenar `nodos` y `capacidades` para que
+`agente_servicio_autorizado` dejara de usar el «rodeo» de la huella de
+reserva. Antes de escribir nada se leyó la función y el alta del agente:
+
+```sql
+-- agente_servicio_autorizado
+where a.usuario_id = p_usuario_id  and a.tipo = 'servicio' ...
+```
+
+```sql
+-- registrar_departamento, el alta del CEO de servicio
+insert into quantumcore.agentes (departamento_id, codigo, nombre, tipo, rol, estado)
+values (..., 'servicio', 'ceo_departamental', 'activo');  -- sin usuario_id
+```
+
+El CEO de servicio se crea **sin `usuario_id`**, y el proceso corre sin
+usuario de Supabase Auth. `a.usuario_id = p_usuario_id` queda como
+`NULL = NULL`, que en SQL no es verdadero, es nulo: la fila nunca matchea y
+la función devuelve `NULL` siempre. Llenar las tablas no servía de nada.
+
+**Lo caro no fue el bug: fue la tentación de construir sobre un camino
+muerto.** El plan daba por hecho que «sólo faltaba llenar las tablas», y no
+era cierto: faltaba decidir qué identidad hay detrás del nodo.
+
+**Regla.** Antes de construir para que una función «funcione», leé la función
+y el código que inserta los datos que la alimentan. Si la columna de
+autorización no puede matchear (`NULL = NULL`), no es un problema de datos
+faltantes: es un problema de identidad. Esto es la trampa 2 con otra columna.
+
+**Decisión tomada (18/08):** diferir. El rodeo por huella de reserva ya
+funciona y es correcto para un CEO sin usuario de Auth; `nodos`/`capacidades`
+son infraestructura de multi-nodo y se retoman con una identidad real detrás.

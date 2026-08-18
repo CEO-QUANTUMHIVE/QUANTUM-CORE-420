@@ -169,6 +169,41 @@ class ClienteDeControlPostgres:
         print(f"  MEMORIA {resumen_id}")
         print(f"  ENTREGA {entrega}")
 
+        # El consumo se registra después de la entrega y por separado: medir
+        # el gasto no puede arriesgar un trabajo ya entregado.
+        self._registrar_costo(trabajo_id, resultado)
+
+    def _registrar_costo(self, trabajo_id: str, resultado: dict[str, Any]) -> None:
+        """Registra el consumo en `costos`, en su propia conexión y sin tirar.
+
+        Va después de la entrega a propósito: si medir el gasto falla, el
+        trabajo ya quedó entregado y no se pierde por eso. La clave de
+        idempotencia es por trabajo, así que un reintento no suma dos veces.
+        Si el costo registrado pasa un tope, `registrar_costo` llama a
+        `excede_limite` y frena los próximos trabajos del departamento.
+        """
+        import json
+
+        detalle = resultado.get("resultado") or {}
+        importe = detalle.get("costo_usd") or 0.0
+        tokens_entrada = int(detalle.get("tokens_entrada") or 0)
+        tokens_salida = int(detalle.get("tokens_salida") or 0)
+        modelo = detalle.get("modelo")
+        clave = f"trabajo:{trabajo_id}:entrega"
+        detalle_json = json.dumps({
+            "proveedor": detalle.get("proveedor"),
+            "agente": detalle.get("agente"),
+        })
+        try:
+            self._uno(
+                "select quantumcore.registrar_costo(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s::jsonb)",
+                (self._departamento_id, trabajo_id, None, None, None,
+                 modelo, importe, tokens_entrada, tokens_salida, 0,
+                 clave, detalle_json),
+            )
+        except Exception as error:
+            print(f"  (no se pudo registrar el costo: {type(error).__name__}: {error})")
+
     @staticmethod
     def _contenido_de_memoria(trabajo: dict[str, Any], resultado: dict[str, Any]) -> str:
         """Lo que queda escrito en la memoria del departamento.

@@ -171,3 +171,34 @@ def test_varios_tipos_en_un_mismo_departamento():
     documentador.llamadas.clear()
     e.ejecutar(trabajo(tipo_trabajo="documentar"))
     assert documentador.llamadas and not programador.llamadas
+
+
+# ── Consumo medible en el resultado ───────────────────────────────────────
+
+class AdaptadorConConsumo(AdaptadorFalso):
+    def accionar(self, accion, control):
+        self.llamadas.append(("accionar", {"accion": accion, "control": control}))
+        return {
+            "estado": "aceptada", "resultado": "ok",
+            "costo_usd": 0.0, "tokens_entrada": 30, "tokens_salida": 10,
+            "modelo": "gpt-4o", "proveedor": "openai",
+        }
+
+
+def test_el_resultado_lleva_el_consumo_del_adaptador():
+    e = EjecutorDeAgente()
+    e.registrar(WEB, AdaptadorConConsumo(WEB))
+    salida = e.ejecutar(trabajo())
+    assert salida["resultado"]["tokens_entrada"] == 30
+    assert salida["resultado"]["tokens_salida"] == 10
+    assert salida["resultado"]["modelo"] == "gpt-4o"
+    assert salida["resultado"]["proveedor"] == "openai"
+
+
+def test_sin_consumo_del_adaptador_los_tokens_quedan_en_cero():
+    e = EjecutorDeAgente()
+    e.registrar(WEB, AdaptadorFalso(WEB))
+    salida = e.ejecutar(trabajo())
+    assert salida["resultado"]["tokens_entrada"] == 0
+    assert salida["resultado"]["tokens_salida"] == 0
+    assert salida["resultado"]["modelo"] is None

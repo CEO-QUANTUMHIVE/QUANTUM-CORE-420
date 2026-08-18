@@ -2,7 +2,7 @@
 
 Para arrancar una sesión nueva sin reconstruir nada. Fecha: 18 de agosto de 2026.
 Rama: `codex/fase-4-coordinacion-git`, pusheada, árbol limpio.
-Último commit: `e653316` — `feat: la charla con Dominus ya no se borra al recargar (Paso 4)`.
+Último commit: `b97f7f2` — `feat: router de agentes por tipo de trabajo y política de proveedores (Paso 5)`.
 
 Esta vez la sesión que sigue puede ser en **OpenCode**, no en Claude Code. Lo
 de abajo no asume ninguna herramienta en particular — asume el repositorio,
@@ -34,11 +34,10 @@ la base y el plan, que son los mismos para cualquiera.
 | **2 — Que Dominus lea antes de hablar** | ✅ Ya andaba de antes. |
 | **3 — El selector de proyecto, de verdad** | ✅ Hecho esta noche. |
 | **4 — Sesiones que no se borran** | ✅ Hecho esta noche, con una tabla distinta a la que decía el plan (ver abajo). |
-| **5 — El router de agentes e inteligencias** | 🟡 Avanzando. Las manos que ejecutan están casi completas; falta la política que decide sola. |
-| **6 — Memoria global y control de gasto** | ❌ Sin tocar. `memorias_globales`, `costos`, `limites_gasto`: cero filas. |
+| **5 — El router de agentes e inteligencias** | ✅ Los dos routers hechos (items 1 y 2 de abajo). El 3 quedó diferido por una decisión de identidad (ver «Ítem 3 diferido»). |
+| **6 — Memoria global y control de gasto** | 🟡 Avanzando. Las tablas y funciones de base existen; falta enchufarlas (ver sección de abajo). |
 
-**El próximo paso lógico es terminar el 5.** Ver la sección siguiente para
-saber exactamente qué falta.
+**El próximo paso lógico es terminar el 6.** Ver la sección siguiente.
 
 ---
 
@@ -95,24 +94,36 @@ el modelo propone.**
   usar la cuenta root con login de sesión corta (ver «Decisiones
   pendientes», ítem 6).
 
-### Falta de verdad
+### Hecho en `b97f7f2`
 
-1. **`politicas_enrutamiento` sigue vacía.** Hoy `EnrutadorDeProveedores`
-   (Python) y `cerebros.ts` (TypeScript) deciden por una **lista de
-   preferencia fija en el código**. Tiene que decidir por la tabla:
-   `tipo_trabajo`, `capacidad`, `modelo`, `prioridad`, `costo_maximo`. Eso
-   habilita reglas como «planificar → Opus; visión → Gemini» sin tocar
-   código, con techo de gasto por regla.
-2. **`EjecutorDeAgente` mapea departamento → un solo adaptador.** Tiene que
-   mapear departamento **+ tipo de trabajo** → adaptador. Hoy un CEO tiene un
-   único agente fijo; la idea de Sergio —«distintos workers con distintas
-   suscripciones por repo»— pide que dentro de un mismo departamento se
-   pueda elegir Claude Code para lo pesado, Codex para programar, OpenCode
-   para lo repetitivo, según la tarea.
-3. **`capacidades` y `nodos` siguen vacías.** Necesarias para que
-   `agente_servicio_autorizado` funcione sin el rodeo que usa hoy
-   `completar_trabajo`/`rechazar_trabajo` (autorizar por huella de reserva
-   en vez de por nodo real).
+1. **`politicas_enrutamiento` decide el cerebro.** `EnrutadorDeProveedores`
+   (Python) ahora acepta `conexion_db` y, cuando hay base y `departamento_id`,
+   consulta `quantumcore.seleccionar_proveedor()` antes de caer a la lista de
+   preferencia. Si la política elige un proveedor sin credencial local, cae a
+   la lista. `AdaptadorModeloDirecto` le pasa su `departamento_id`.
+   `ceo_departamental.py` le pasa `conexion_db=configuracion`.
+   Falta poblar la tabla con reglas reales — hoy sigue vacía —, pero el
+   mecanismo ya está conectado y cubierto por pruebas.
+2. **`EjecutorDeAgente` elige por departamento + tipo de trabajo.** La clave
+   del mapa pasó de `departamento_id` a `(departamento_id, tipo_trabajo)`.
+   `registrar()` acepta `tipo_trabajo` (por defecto `"*"`), y `ejecutar()`
+   busca el tipo específico primero y cae al comodín. Un mismo CEO puede
+   tener Claude Code para lo pesado, Codex para programar, OpenCode para lo
+   repetitivo.
+
+### Ítem 3 diferido: `capacidades` y `nodos`
+
+`agente_servicio_autorizado` exige `a.usuario_id = p_usuario_id`, pero el CEO
+de servicio se crea en `registrar_departamento` con `usuario_id = NULL` y el
+proceso corre sin usuario de Supabase Auth. Ese `NULL = NULL` nunca matchea:
+aunque se llenen `nodos` y `capacidades`, el camino «por nodo real» no
+autoriza. Es el mismo patrón de la trampa 2, acá en la columna `usuario_id`.
+
+**Decisión de Sergio (18/08): diferir.** El rodeo por huella de reserva ya
+funciona y está documentado como correcto para un CEO sin usuario de Auth.
+`nodos`/`capacidades` son infraestructura de la VM de Oracle y el multi-nodo;
+se retoman cuando haya una identidad real detrás del nodo (usuario IAM/agente
+con `usuario_id`). Ver trampa 16 en `ERRORES_Y_TRAMPAS.md`.
 
 ---
 
@@ -160,9 +171,26 @@ Por si algún documento viejo o algún resumen anterior todavía dice esto —
 ## Qué falta después del Paso 5, en el orden del plan
 
 ### 6. Memoria global y control de gasto
-`memorias_globales` para lo que cruza departamentos. `costos` y
-`limites_gasto` para que varios agentes en paralelo no quemen la
-suscripción en silencio. Todo en cero.
+
+La base ya tiene casi todo modelado; lo que falta es enchufarlo:
+
+- **`costos`**: ✅ enchufado esta sesión. `ceo_departamental.py`
+  ahora llama a `registrar_costo` al entregar, con clave de idempotencia por
+  trabajo (`trabajo:<id>:entrega`) y los tokens/modelo/proveedor que el
+  adaptador reporta. `AdaptadorModeloDirecto` ahora expone `proveedor`,
+  `modelo`, `tokens_entrada` y `tokens_salida` (antes los descartaba), y
+  `EjecutorDeAgente` los pasa en `resultado`. Sigue faltando que
+  `AdaptadorClaudeCode`/`AdaptadorCodex` reporten tokens —hoy sólo
+  `costo_usd`—, y una tabla de precios para que `costo_usd` deje de ser 0 en
+  los proveedores de API.
+- **`limites_gasto`**: ✅ migración `20260818120000_limite_de_gasto.sql` agrega
+  `registrar_limite_gasto` (ámbitos departamento/trabajo/proveedor; `sesion`
+  se rechaza porque `excede_limite` todavía no lo mira). La enforcement ya
+  estaba en `excede_limite`, que `registrar_costo` dispara.
+  **Falta aplicar la migración a la base real.**
+- **`memorias_globales` / `decisiones_globales`**: ❌ sigue faltando la
+  función que promueve un resumen departamental a memoria global, con su flujo
+  pendiente → aprobada. Es lo siguiente del Paso 6.
 
 ### Fuera del plan operativo, pendiente de antes
 - **Las áreas de demostración del panel** —Trabajos y Memoria siguen con

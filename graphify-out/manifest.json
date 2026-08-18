@@ -840,18 +840,18 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1787026231.180545,
-    "ast_hash": "ba19b9ab96c4a403acc0231cd60f99a9",
+    "mtime": 1787074121.0986092,
+    "ast_hash": "8a4d21e10bf7b76069cedaae4fb39028",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
-    "mtime": 1787025994.6534438,
-    "ast_hash": "941b45402468f725c54d77e762d289f6",
+    "mtime": 1787074029.8517673,
+    "ast_hash": "b1019098f57c910fc8f015e0b83491fb",
     "semantic_hash": ""
   },
   "pruebas/test_ejecutor_de_agente.py": {
-    "mtime": 1787026327.8127885,
-    "ast_hash": "112d5764dfd290f1356b082058150bda",
+    "mtime": 1787074313.4014883,
+    "ast_hash": "17a725b8c087498443db765f724c11f9",
     "semantic_hash": ""
   },
   "supabase/migrations/20260815010000_dominus_crea_objetivos_globales.sql": {
@@ -965,8 +965,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_modelo_directo.py": {
-    "mtime": 1787026270.7207954,
-    "ast_hash": "6e7cae546f1e8ae25d3bea2593968c59",
+    "mtime": 1787074004.139265,
+    "ast_hash": "9f55deaac345bcc3df756679c6e32b20",
     "semantic_hash": ""
   },
   "supabase/migrations/20260815030000_dominus_delega_desde_el_chat.sql": {
@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1786986647.1559682,
-    "ast_hash": "3078f2901a12a90bea97a8265dc7fdfd",
+    "mtime": 1787073757.1605263,
+    "ast_hash": "698b091c0cf05b1ef22a8292774389ea",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1005,13 +1005,13 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1787023936.5383387,
-    "ast_hash": "63e29e4aa1a4d2f154be6db0ff8495ed",
+    "mtime": 1787074419.3450084,
+    "ast_hash": "394a82d5a3d6d5bc9007ed33f7fac4d9",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_modelo_directo.py": {
-    "mtime": 1786902180.8594136,
-    "ast_hash": "02d93efdf141746ee08f9f6be3346bfb",
+    "mtime": 1787074299.3337877,
+    "ast_hash": "921133d20d144f18f94ba76505a89140",
     "semantic_hash": ""
   },
   "interfaz/app/ProveedoresPanel.tsx": {
@@ -1082,6 +1082,21 @@
   "supabase/retrocesos/20260817090000_persistencia_de_conversaciones_down.sql": {
     "mtime": 1786998949.8197253,
     "ast_hash": "8378e2bd6c82cd8bc2f0d7e588d093d0",
+    "semantic_hash": ""
+  },
+  "pruebas/test_registro_de_costo.py": {
+    "mtime": 1787074329.4066267,
+    "ast_hash": "e0d8c7344db7cea316d1e2cbfa085954",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260818120000_limite_de_gasto.sql": {
+    "mtime": 1787073941.0626366,
+    "ast_hash": "34fadb7f8ca503b86806f570e6879316",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260818120000_limite_de_gasto_down.sql": {
+    "mtime": 1787073958.9829235,
+    "ast_hash": "6877168710d62b49f760f01a37a36a11",
     "semantic_hash": ""
   }
 }
