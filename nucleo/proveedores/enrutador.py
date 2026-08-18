@@ -41,19 +41,40 @@ class EnrutadorDeProveedores:
         self,
         registro: RegistroDeProveedores,
         preferencia: tuple[str, ...] = PREFERENCIA_POR_DEFECTO,
+        conexion_db: dict[str, str] | None = None,
     ) -> None:
         self._registro = registro
         self._preferencia = preferencia
+        self._conexion_db = conexion_db
 
     # ── Selección ─────────────────────────────────────────────────────────
 
-    def elegir(self, proveedor: str | None = None, modelo: str | None = None) -> Eleccion:
-        """Resuelve qué cerebro se usa, con o sin elección explícita."""
+    def elegir(
+        self,
+        proveedor: str | None = None,
+        modelo: str | None = None,
+        departamento_id: str | None = None,
+        tipo_trabajo: str = "*",
+        costo_estimado: float = 0.0,
+    ) -> Eleccion:
+        """Resuelve qué cerebro se usa, con o sin elección explícita.
+
+        Si se pasa ``departamento_id`` y hay conexión a la base, intenta
+        resolver por ``politicas_enrutamiento`` primero. Si la política no
+        devuelve nada o no hay base, cae al orden de preferencia.
+        """
         if proveedor:
             if not self._registro.esta_disponible(proveedor):
                 raise ProveedorNoRegistrado(proveedor)
             return Eleccion(proveedor, modelo or self._modelo_por_defecto(proveedor))
 
+        # 1. Intentar por política de la base
+        if departamento_id and self._conexion_db:
+            politica = self._consultar_politica(departamento_id, tipo_trabajo, costo_estimado)
+            if politica:
+                return politica
+
+        # 2. Caer al orden de preferencia
         for codigo in self._preferencia:
             if self._registro.esta_disponible(codigo):
                 return Eleccion(codigo, modelo or self._modelo_por_defecto(codigo))
@@ -66,6 +87,44 @@ class EnrutadorDeProveedores:
         raise NingunProveedorDisponible(
             "ningún proveedor tiene credencial configurada en el entorno"
         )
+
+    def _consultar_politica(
+        self, departamento_id: str, tipo_trabajo: str, costo_estimado: float
+    ) -> Eleccion | None:
+        """Consulta ``seleccionar_proveedor`` en la base.
+
+        Devuelve ``None`` si no hay política aplicable o si la base no está
+        disponible, para que ``elegir`` caiga al orden de preferencia.
+        """
+        import psycopg
+
+        try:
+            with psycopg.connect(**self._conexion_db) as conexion:
+                with conexion.cursor() as cursor:
+                    cursor.execute(
+                        """
+                        select p.codigo, sp.modelo
+                        from quantumcore.seleccionar_proveedor(%s, %s, %s, %s) sp
+                        join quantumcore.proveedores p on p.id = sp.proveedor_id
+                        """,
+                        (departamento_id, tipo_trabajo, tipo_trabajo, costo_estimado),
+                    )
+                    fila = cursor.fetchone()
+        except Exception:
+            return None
+
+        if fila is None:
+            return None
+
+        codigo_db, modelo_db = fila
+        # La política eligió un proveedor; si está disponible en el registro
+        # local (tiene credencial), lo usamos con el modelo de la política.
+        if self._registro.esta_disponible(codigo_db):
+            return Eleccion(codigo_db, modelo_db or self._modelo_por_defecto(codigo_db))
+
+        # El proveedor de la política no tiene credencial local; devolvemos
+        # None para que ``elegir`` caiga al orden de preferencia.
+        return None
 
     def _modelo_por_defecto(self, codigo: str) -> str:
         for declarado in self._registro.listar_todos():
@@ -87,8 +146,13 @@ class EnrutadorDeProveedores:
         temperatura: float = 0.7,
         maximo_tokens: int = 2048,
         permitir_alternativa: bool = True,
+        departamento_id: str | None = None,
+        tipo_trabajo: str = "*",
+        costo_estimado: float = 0.0,
     ) -> ResultadoDeEnrutamiento:
-        eleccion = self.elegir(proveedor, modelo)
+        eleccion = self.elegir(
+            proveedor, modelo, departamento_id, tipo_trabajo, costo_estimado
+        )
         intentados: list[str] = []
         motivos: list[str] = []
 

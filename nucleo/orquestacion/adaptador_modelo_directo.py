@@ -161,6 +161,7 @@ class AdaptadorModeloDirecto:
             resultado = self.enrutador.conversar(
                 mensajes, self.proveedor, self.modelo,
                 temperatura=0.2, maximo_tokens=self.maximo_tokens,
+                departamento_id=self.departamento_id,
             )
         except Exception as error:
             raise ErrorDeAgente(f"ningún proveedor respondió: {error}") from error

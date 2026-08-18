@@ -720,8 +720,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/enrutador.py": {
-    "mtime": 1786656504.7279484,
-    "ast_hash": "bfb9f544aee6790e0a2f9834ffcb7f64",
+    "mtime": 1787026140.7072585,
+    "ast_hash": "eced92490be36a77003d79ff9f78ce24",
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
@@ -730,8 +730,8 @@
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
-    "mtime": 1786656542.7307332,
-    "ast_hash": "d0669c4efa5d227c9a5e9aa3d2ef91e9",
+    "mtime": 1787026449.718475,
+    "ast_hash": "14029bc62697f85fdbc45361476f74f8",
     "semantic_hash": ""
   },
   ".claude/launch.json": {
@@ -840,18 +840,18 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1786986506.7450995,
-    "ast_hash": "a7f701974b0770e3d75019a7081b137b",
+    "mtime": 1787026231.180545,
+    "ast_hash": "ba19b9ab96c4a403acc0231cd60f99a9",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
-    "mtime": 1786762768.4748638,
-    "ast_hash": "529bffb71e9a73c1d3c6b90130f95f5a",
+    "mtime": 1787025994.6534438,
+    "ast_hash": "941b45402468f725c54d77e762d289f6",
     "semantic_hash": ""
   },
   "pruebas/test_ejecutor_de_agente.py": {
-    "mtime": 1786762742.3308215,
-    "ast_hash": "b70d5aaa5785e47ffc112dada12a0271",
+    "mtime": 1787026327.8127885,
+    "ast_hash": "112d5764dfd290f1356b082058150bda",
     "semantic_hash": ""
   },
   "supabase/migrations/20260815010000_dominus_crea_objetivos_globales.sql": {
@@ -965,8 +965,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_modelo_directo.py": {
-    "mtime": 1786902224.8920078,
-    "ast_hash": "df26d3ecce8ef4b5ae45fb51eba12d12",
+    "mtime": 1787026270.7207954,
+    "ast_hash": "6e7cae546f1e8ae25d3bea2593968c59",
     "semantic_hash": ""
   },
   "supabase/migrations/20260815030000_dominus_delega_desde_el_chat.sql": {

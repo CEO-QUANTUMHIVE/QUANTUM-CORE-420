@@ -113,3 +113,61 @@ def test_la_rama_se_registra_como_no_verificada():
 def test_informa_que_agente_lo_hizo():
     salida = ejecutor().ejecutar(trabajo())
     assert salida["resultado"]["agente"] is not None
+
+
+# ── Enrutamiento por tipo de trabajo ──────────────────────────────────────
+
+def test_registrar_con_tipo_trabajo_especifico():
+    e = EjecutorDeAgente()
+    codex = AdaptadorFalso(WEB)
+    e.registrar(WEB, codex, tipo_trabajo="programar")
+    e.ejecutar(trabajo(tipo_trabajo="programar"))
+    assert codex.llamadas
+
+
+def test_tipo_especifico_toma_preferencia_sobre_comodin():
+    e = EjecutorDeAgente()
+    comodin = AdaptadorFalso(WEB)
+    especifico = AdaptadorFalso(WEB)
+    e.registrar(WEB, comodin)
+    e.registrar(WEB, especifico, tipo_trabajo="programar")
+    e.ejecutar(trabajo(tipo_trabajo="programar"))
+    assert especifico.llamadas and not comodin.llamadas
+
+
+def test_cae_al_comodin_cuando_no_hay_tipo_especifico():
+    e = EjecutorDeAgente()
+    comodin = AdaptadorFalso(WEB)
+    e.registrar(WEB, comodin)
+    e.ejecutar(trabajo(tipo_trabajo="documentar"))
+    assert comodin.llamadas
+
+
+def test_sin_tipo_y_sin_comodin_se_rechaza():
+    e = EjecutorDeAgente()
+    especifico = AdaptadorFalso(WEB)
+    e.registrar(WEB, especifico, tipo_trabajo="programar")
+    with pytest.raises(DepartamentoSinAdaptador, match="documentar"):
+        e.ejecutar(trabajo(tipo_trabajo="documentar"))
+
+
+def test_tipo_trabajo_en_instruccion_control():
+    e = EjecutorDeAgente()
+    especifico = AdaptadorFalso(WEB)
+    e.registrar(WEB, especifico, tipo_trabajo="vision")
+    e.ejecutar(trabajo(instruccion_control={"tipo_trabajo": "vision"}))
+    assert especifico.llamadas
+
+
+def test_varios_tipos_en_un_mismo_departamento():
+    e = EjecutorDeAgente()
+    programador = AdaptadorFalso(WEB)
+    documentador = AdaptadorFalso(WEB)
+    e.registrar(WEB, programador, tipo_trabajo="programar")
+    e.registrar(WEB, documentador, tipo_trabajo="documentar")
+    e.ejecutar(trabajo(tipo_trabajo="programar"))
+    assert programador.llamadas and not documentador.llamadas
+    programador.llamadas.clear()
+    documentador.llamadas.clear()
+    e.ejecutar(trabajo(tipo_trabajo="documentar"))
+    assert documentador.llamadas and not programador.llamadas

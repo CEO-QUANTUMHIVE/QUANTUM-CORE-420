@@ -278,3 +278,90 @@ def test_vertex_autentica_con_bearer_y_no_con_clave_de_api():
 def test_vertex_entra_en_la_preferencia_despues_de_groq():
     entorno = {"GCP_ACCESS_TOKEN": "t", "GCP_PROJECT": "p", "OPENAI_API_KEY": "c"}
     assert enrutador(entorno).elegir().proveedor == "vertex"
+
+
+# ── Enrutamiento por política de la base ──────────────────────────────────
+
+def _enrutador_con_db(entorno, fila_politica):
+    """Crea un enrutador con conexión a la base simulada."""
+    registro = RegistroDeProveedores(entorno)
+    conexion_db = {"host": "localhost", "dbname": "test"}
+
+    import psycopg
+    from unittest.mock import MagicMock, patch
+
+    mock_cursor = MagicMock()
+    mock_cursor.fetchone.return_value = fila_politica
+    mock_cursor.__enter__ = lambda self: self
+    mock_cursor.__exit__ = MagicMock(return_value=False)
+
+    mock_conexion = MagicMock()
+    mock_conexion.cursor.return_value = mock_cursor
+    mock_conexion.__enter__ = lambda self: self
+    mock_conexion.__exit__ = MagicMock(return_value=False)
+
+    with patch("psycopg.connect", return_value=mock_conexion):
+        enrutador_db = EnrutadorDeProveedores(
+            registro, conexion_db=conexion_db
+        )
+        # Forzar la consulta inmediatamente para capturar el mock
+        eleccion = enrutador_db.elegir(
+            departamento_id="dept-1", tipo_trabajo="programar"
+        )
+    return eleccion
+
+
+def test_politica_devuelve_el_proveedor_de_la_base():
+    eleccion = _enrutador_con_db(
+        {"GROQ_API_KEY": "c", "OPENAI_API_KEY": "c"},
+        ("openai", "gpt-4o"),
+    )
+    assert eleccion.proveedor == "openai"
+    assert eleccion.modelo == "gpt-4o"
+
+
+def test_politica_usa_el_modelo_de_la_base():
+    eleccion = _enrutador_con_db(
+        {"GROQ_API_KEY": "c"},
+        ("groq", "llama-3.3-70b-versatile"),
+    )
+    assert eleccion.modelo == "llama-3.3-70b-versatile"
+
+
+def test_politica_cae_a_preferencia_si_el_proveedor_no_tiene_credencial():
+    """Si la política elige un proveedor sin credencial local, cae al
+    orden de preferencia."""
+    eleccion = _enrutador_con_db(
+        {"GROQ_API_KEY": "c"},
+        ("openai", "gpt-4o"),  # openai no tiene credencial
+    )
+    # openai no tiene credencial, cae a groq (el primero de la preferencia)
+    assert eleccion.proveedor == "groq"
+
+
+def test_politica_cae_a_preferencia_si_la_base_falla():
+    """Si la base no está disponible, cae al orden de preferencia."""
+    import psycopg
+    from unittest.mock import patch
+
+    registro = RegistroDeProveedores({"GROQ_API_KEY": "c"})
+    enrutador_db = EnrutadorDeProveedores(
+        registro, conexion_db={"host": "localhost"}
+    )
+    with patch("psycopg.connect", side_effect=Exception("no hay base")):
+        eleccion = enrutador_db.elegir(departamento_id="dept-1")
+    assert eleccion.proveedor == "groq"
+
+
+def test_sin_departamento_id_no_consulta_la_base():
+    """Sin departamento_id, no se consulta la base."""
+    from unittest.mock import MagicMock, patch
+
+    registro = RegistroDeProveedores({"GROQ_API_KEY": "c"})
+    enrutador_db = EnrutadorDeProveedores(
+        registro, conexion_db={"host": "localhost"}
+    )
+    with patch("psycopg.connect") as mock_connect:
+        eleccion = enrutador_db.elegir()
+    mock_connect.assert_not_called()
+    assert eleccion.proveedor == "groq"

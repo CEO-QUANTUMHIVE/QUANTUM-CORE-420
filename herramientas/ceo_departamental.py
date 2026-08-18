@@ -313,7 +313,10 @@ def main() -> None:
             departamento_id=departamento["departamento_id"],
             directorio=str(directorio),
             prefijo_rama=departamento["prefijo_rama"],
-            enrutador=EnrutadorDeProveedores(registro),
+            enrutador=EnrutadorDeProveedores(
+                registro,
+                conexion_db=configuracion,
+            ),
             proveedor=argumentos.proveedor,
             modelo=argumentos.modelo,
         )
