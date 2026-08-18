@@ -1005,8 +1005,8 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1786999549.16536,
-    "ast_hash": "e18bcdb96d30b0f22cc960c3e20d40c2",
+    "mtime": 1787023936.5383387,
+    "ast_hash": "63e29e4aa1a4d2f154be6db0ff8495ed",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_modelo_directo.py": {
