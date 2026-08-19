@@ -1098,5 +1098,15 @@
     "mtime": 1787073958.9829235,
     "ast_hash": "6877168710d62b49f760f01a37a36a11",
     "semantic_hash": ""
+  },
+  "herramientas/aplicar_limite_de_gasto.py": {
+    "mtime": 1787077053.7281828,
+    "ast_hash": "2fe3f74e1c25f9e0527b9ac9be58da99",
+    "semantic_hash": ""
+  },
+  "documentacion/planes/2026-08-19-memoria-evolutiva.md": {
+    "mtime": 1787131425.544091,
+    "ast_hash": "3c6510a8dafc4965669365df7df72098",
+    "semantic_hash": ""
   }
 }
