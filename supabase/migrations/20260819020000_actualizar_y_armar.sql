@@ -253,7 +253,7 @@ begin
     'memoria_global', v_nueva::text, 'departamento', v_resumen.departamento_id,
     'memoria-promovida:' || v_nueva::text,
     jsonb_build_object('memoria_id', v_nueva, 'resumen_origen', p_resumen_id),
-    null
+    gen_random_uuid()
   );
 
   return v_nueva;

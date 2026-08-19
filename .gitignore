@@ -33,3 +33,5 @@ supabase/.temp/
 bedrock-long-term-api-key.csv
 *-api-key.csv
 *-credentials.csv
+
+.superpowers/

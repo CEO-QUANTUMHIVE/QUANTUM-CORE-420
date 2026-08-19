@@ -19,6 +19,7 @@ CARPETAS_EXCLUIDAS = {
     ".vinext",
     ".next",
     ".wrangler",
+    ".superpowers",
     "dist",
     "graphify-out",
     "node_modules",
