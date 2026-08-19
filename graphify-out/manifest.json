@@ -1108,5 +1108,10 @@
     "mtime": 1787172711.242264,
     "ast_hash": "7551ffc6939e0eaa8573bb6c66a78a7c",
     "semantic_hash": ""
+  },
+  "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md": {
+    "mtime": 1787173037.7350762,
+    "ast_hash": "7ffdb08c182d5cef77509c2ccb25190a",
+    "semantic_hash": ""
   }
 }

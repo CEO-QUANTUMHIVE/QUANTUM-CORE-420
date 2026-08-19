@@ -13065,6 +13065,78 @@
       "_origin": "ast"
     },
     {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan",
+      "label": "2026-08-19-memoria-evolutiva-plan.md",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_memoria_evolutiva_plan_de_implementación",
+      "label": "Memoria evolutiva — Plan de implementación",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_global_constraints",
+      "label": "Global Constraints",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_file_structure",
+      "label": "File Structure",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_task_1_quitar_los_triggers_de_inmutabilidad",
+      "label": "Task 1: Quitar los triggers de inmutabilidad",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_task_2_actualizar_resumen_departamento_armar_memoria_global",
+      "label": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global`",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_task_3_revertir_memoria_borrado_selectivo",
+      "label": "Task 3: `revertir_memoria` + borrado selectivo",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_task_4_verificador_y_aplicar_a_la_base_real",
+      "label": "Task 4: Verificador y aplicar a la base real",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "_origin": "ast"
+    },
+    {
+      "id": "planes_2026_08_19_memoria_evolutiva_plan_self_review",
+      "label": "Self-review",
+      "file_type": "document",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "_origin": "ast"
+    },
+    {
       "id": "planes_2026_08_19_memoria_evolutiva",
       "label": "2026-08-19-memoria-evolutiva.md",
       "file_type": "document",
@@ -13450,6 +13522,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_016b952812a272c74f0b",
+      "label": "actualizar_resumen_departamento(uuid,uuid,text,text",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_0189c26952414b5fa101",
       "label": "security_invoker",
       "file_type": "concepto",
@@ -13513,11 +13594,29 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_0274021b904cdec6e9c0",
+      "label": "Interfaces",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_028f60a0aa4aeb709a69",
       "label": "@runtime_checkable",
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L133",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_0304523efff53f243d76",
+      "label": "Goal",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13648,6 +13747,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_068b72e6890833b81772",
+      "label": "revertir_memoria(uuid,uuid",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_068dfd2be521e795ad05",
       "label": "PLAN_MAESTRO_IMPLEMENTACION.md",
       "file_type": "concepto",
@@ -13725,6 +13833,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L215",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_08a1e265bf17d2674386",
+      "label": "quantumcore.borrar_resumen_departamento(uuid, uuid) returns boolean",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14053,6 +14170,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_145f123b326311c1421c",
+      "label": "configuracion_instancia.usuario_autoridad_id",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_14cb36f96cfdc729cace",
       "label": "next build",
       "file_type": "concepto",
@@ -14076,6 +14202,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L57",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_14f2108d0f38f8c5f242",
+      "label": "Tech Stack",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14148,6 +14283,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L59",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_174b6b35518c513d929d",
+      "label": "es_resumen_actual",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14377,6 +14521,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "label": "quantumcore.borrar_memoria_global(uuid, uuid) returns boolean",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_20f65c28671b40937c5b",
       "label": "check",
       "file_type": "concepto",
@@ -14407,8 +14560,8 @@
       "id": "sem_concepto_22c4f06e392547985c3e",
       "label": "historial_inmutable",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L24",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14434,8 +14587,8 @@
       "id": "sem_concepto_2464732dadb7fd972ed3",
       "label": "revertir_memoria",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L75",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14481,6 +14634,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
       "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_25a4a80b54d248a0eee7",
+      "label": "no_autorizado",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14571,6 +14733,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L395",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_29d60bf25b775f1b143f",
+      "label": "Step 2: Correr el verificador",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14854,6 +15025,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_3492ad65d05a973fef8c",
+      "label": "grant",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_355f318d0f94a50903eb",
       "label": "Enrutamiento de modelos, proveedores y nubes",
       "file_type": "concepto",
@@ -14949,6 +15129,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_396dd61b0a90d455912f",
+      "label": "quantumcore.actualizar_resumen_departamento(uuid, uuid, text, text) returns uuid",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15138,6 +15327,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L230",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_3d7db37d08f9140fd09f",
+      "label": "Files",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15565,6 +15763,24 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_490dd044de85a768be88",
+      "label": "Cobertura del spec",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_4939a3aa9ce8047ecdac",
+      "label": "Step 2: Escribir el retroceso",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_49625aa0c583c0ef1b37",
       "label": "DASHSCOPE_API_KEY",
       "file_type": "concepto",
@@ -15714,6 +15930,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L11",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_4ca303a3bf7ddf7be865",
+      "label": "Architecture",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16474,6 +16699,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_620b55cdb9b5133e76d5",
+      "label": "public, anon, authenticated",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_6267086a75d3a48971ec",
       "label": "authenticated, service_role",
       "file_type": "concepto",
@@ -16506,6 +16740,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L238",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_639ce1b03dbbb2e674a6",
+      "label": "promover_resumen_de_trabajo",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16654,6 +16897,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_660be2cab11cf7fb21d0",
+      "label": "borrar_memoria_global(uuid,uuid",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_66e86ed2aaf938b08e4d",
       "label": "trabajo.creado",
       "file_type": "concepto",
@@ -16690,6 +16942,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_67d275d38f66b0410caf",
+      "label": "rol='administrador_global'",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_67f04c20792492ca3a94",
       "label": "Las pruebas son funciones sueltas de pytest",
       "file_type": "concepto",
@@ -16704,6 +16965,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L124",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_68b56615df5ad846fbe9",
+      "label": "Step 3: Correr la suite",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16996,6 +17266,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_710b3a51ba86c21983d2",
+      "label": "actualizar_resumen_departamento",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_71c545014b92c12f95d1",
       "label": "api_quantumcore.registrar_resumen_promovido",
       "file_type": "concepto",
@@ -17037,6 +17316,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L555",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_73b7d0fdbe7497eef87e",
+      "label": "YYYYMMDDHHMMSS_nombre.sql",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17239,6 +17527,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_78a8f3da44473a3b7aaa",
+      "label": "quantumcore.armar_memoria_global(uuid, uuid) returns uuid",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_7914bc576c564cf76048",
       "label": "QuantumHive",
       "file_type": "concepto",
@@ -17356,6 +17653,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_7d7ed578e310800a1249",
+      "label": "borrar_resumen_departamento",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_7d93aae5eb11714e2125",
       "label": "Objetivos, trabajos y aprobaciones",
       "file_type": "concepto",
@@ -17419,6 +17725,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_802376daa59dacf83aea",
+      "label": "Step 1: Escribir el verificador",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_8054ab487f148321c0cf",
       "label": "agente_id",
       "file_type": "concepto",
@@ -17442,6 +17757,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L269",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_80a78eeb62725eeb2a8a",
+      "label": "Step 4: Commit",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17806,6 +18130,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_8b47ff09bbe8fb385f35",
+      "label": "create trigger",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_8c383dc33da92f9312a7",
       "label": "Completa en código; el recorrido real no se ejecutó",
       "file_type": "concepto",
@@ -18052,8 +18385,8 @@
       "id": "sem_concepto_92d1be5b56d1da7c8d4a",
       "label": "armar_memoria_global",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L75",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18292,6 +18625,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_9ac19091439213fcfd34",
+      "label": "linaje_id",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_9ad6116f947e6bb1c9b5",
       "label": "modelos",
       "file_type": "concepto",
@@ -18387,6 +18729,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L9",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_9cfc71d4505833f6e363",
+      "label": "corrige_a_id",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18522,6 +18873,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L269",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_a22d5748471df9fc246d",
+      "label": "MEMORIA_EVOLUTIVA_OK actualizar + armar + revertir",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18684,6 +19044,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L320",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_a82b3a18d08b589d95e0",
+      "label": "armar_memoria_global(uuid,uuid",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19030,6 +19399,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_b205bce54ccd07e06a67",
+      "label": "Step 1: Escribir la migración",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_b23a6a8439c0dde55158",
       "label": "unknown",
       "file_type": "concepto",
@@ -19255,6 +19633,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_ba55f99ea67d1f517b59",
+      "label": "actor_codigo",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_ba70ddc5159db25539e9",
       "label": "dato",
       "file_type": "concepto",
@@ -19471,6 +19858,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_c097f7f6674c72ecdd8e",
+      "label": "borrar_resumen_departamento(uuid,uuid",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_c0e230164fdc442c804e",
       "label": "memoria departamental",
       "file_type": "concepto",
@@ -19498,6 +19894,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_c1118b82cf5f39ed77de",
+      "label": "es_validador_confianza",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_c157da689863d68c5007",
       "label": "graphify update",
       "file_type": "concepto",
@@ -19512,6 +19917,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L215",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_c1627e30803f6a46adc1",
+      "label": "Step 3: Commit",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20182,6 +20596,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_d4f02eaafd1a9e9de7d1",
+      "label": "Spec",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_d529507cac317dfd0786",
       "label": "Orquestación",
       "file_type": "concepto",
@@ -20299,6 +20722,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_da575d5466b6d7a3a40b",
+      "label": "solo_autoridad",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_daf996751460ba11db9a",
       "label": "Paso 4: Ejecutar y verificar que pasa",
       "file_type": "concepto",
@@ -20331,6 +20763,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L211",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "label": "borrar_memoria_global",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20635,8 +21076,8 @@
       "id": "sem_concepto_e774837205db9707299b",
       "label": "validar_memoria_global",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L24",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21235,6 +21676,24 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_f80e633770c815a0c5ab",
+      "label": "Placeholders",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_f82ff2d968e410fea295",
+      "label": "quantumcore.revertir_memoria(uuid, uuid) returns uuid",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_f8a665a97769f1d2df5c",
       "label": "organizations",
       "file_type": "concepto",
@@ -21357,6 +21816,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L275",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_faf340701af64c549b0f",
+      "label": "impedir_mutacion_memoria",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21563,6 +22031,15 @@
       "label": "contratos/trabajos/v1/README.md",
       "file_type": "documento",
       "source_file": "contratos/trabajos/v1/README.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_documento_2538eaba04a9308a46ea",
+      "label": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "file_type": "documento",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -22694,6 +23171,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L622",
       "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_2a9e4dc51311d44af010",
+      "label": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23848,6 +24335,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_616554049c0628ba25f6",
+      "label": "Global Constraints",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_61e7096db519b37d96f1",
       "label": "Contradicciones",
       "file_type": "seccion",
@@ -24408,6 +24905,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_7e3a77bce1593e973e6a",
+      "label": "Task 4: Verificador y aplicar a la base real",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_7f0b8b28c40beb1140a9",
       "label": "Memoria",
       "file_type": "seccion",
@@ -24663,6 +25170,16 @@
       "file_type": "seccion",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L130",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_898e7127bb4e4eb55baf",
+      "label": "Task 1: Quitar los triggers de inmutabilidad",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -25658,6 +26175,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_c1ead8fcd6300c5d1075",
+      "label": "Memoria evolutiva — Plan de implementación",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_c2afd2b83a9155a0e2bf",
       "label": "Fase 5b - Piloto Fábrica Web, concurrencia y recuperación",
       "file_type": "seccion",
@@ -26498,6 +27025,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_ee742c6e3cbab8ea2747",
+      "label": "Self-review",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_ee8b79ca16823877ebba",
       "label": "Globales",
       "file_type": "seccion",
@@ -26628,6 +27165,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_f3b351aa48f12b909060",
+      "label": "File Structure",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_f44509b02467b161b591",
       "label": "Decisiones separadas",
       "file_type": "seccion",
@@ -26723,6 +27270,16 @@
       "file_type": "seccion",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L880",
+      "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_f9307fd197fd717f8cc7",
+      "label": "Task 3: `revertir_memoria` + borrado selectivo",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
       "nivel": 3,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -54084,6 +54641,78 @@
       "weight": 1.0
     },
     {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_memoria_evolutiva_plan_de_implementación",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan_memoria_evolutiva_plan_de_implementación",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_global_constraints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan_memoria_evolutiva_plan_de_implementación",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_file_structure",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan_file_structure",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_task_1_quitar_los_triggers_de_inmutabilidad",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan_file_structure",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_task_2_actualizar_resumen_departamento_armar_memoria_global",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan_file_structure",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_task_3_revertir_memoria_borrado_selectivo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0
+    },
+    {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan_file_structure",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_task_4_verificador_y_aplicar_a_la_base_real",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0
+    },
+    {
+      "source": "planes_2026_08_19_memoria_evolutiva_plan_memoria_evolutiva_plan_de_implementación",
+      "target": "planes_2026_08_19_memoria_evolutiva_plan_self_review",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0
+    },
+    {
       "source": "planes_2026_08_19_memoria_evolutiva",
       "target": "planes_2026_08_19_memoria_evolutiva_memoria_evolutiva_de_quantumhive",
       "relation": "contains",
@@ -61459,6 +62088,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_016b952812a272c74f0b",
+      "target": "sem_concepto_068b72e6890833b81772",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_016b952812a272c74f0b",
+      "target": "sem_concepto_25a4a80b54d248a0eee7",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_016b952812a272c74f0b",
+      "target": "sem_concepto_490dd044de85a768be88",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_016b952812a272c74f0b",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_016b952812a272c74f0b",
+      "target": "sem_concepto_660be2cab11cf7fb21d0",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_0189c26952414b5fa101",
       "target": "sem_concepto_01d96dfc24b9ef70f169",
       "relation": "coaparece_con",
@@ -62856,6 +63540,182 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_08a1e265bf17d2674386",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_0f1422d98c5e1b48ca57",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_22c4f06e392547985c3e",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_29d60bf25b775f1b143f",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.75,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_028f60a0aa4aeb709a69",
       "target": "sem_concepto_0c7b7895fc6bd2891565",
       "relation": "coaparece_con",
@@ -62896,6 +63756,61 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L133",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0304523efff53f243d76",
+      "target": "sem_concepto_14f2108d0f38f8c5f242",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0304523efff53f243d76",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0304523efff53f243d76",
+      "target": "sem_concepto_4ca303a3bf7ddf7be865",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0304523efff53f243d76",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0304523efff53f243d76",
+      "target": "sem_concepto_5ca4f3850ccc331aaf8a",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -64144,6 +65059,17 @@
     },
     {
       "source": "sem_concepto_04a5ccc0400dd6be564f",
+      "target": "sem_concepto_145f123b326311c1421c",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04a5ccc0400dd6be564f",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
       "context": "Puerta de aceptación",
@@ -64155,12 +65081,56 @@
     },
     {
       "source": "sem_concepto_04a5ccc0400dd6be564f",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04a5ccc0400dd6be564f",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04a5ccc0400dd6be564f",
       "target": "sem_concepto_241fab31b09626bf8bcd",
       "relation": "coaparece_con",
       "context": "Puerta de aceptación",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04a5ccc0400dd6be564f",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_04a5ccc0400dd6be564f",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -64975,6 +65945,50 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_068b72e6890833b81772",
+      "target": "sem_concepto_25a4a80b54d248a0eee7",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_068b72e6890833b81772",
+      "target": "sem_concepto_490dd044de85a768be88",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_068b72e6890833b81772",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_068b72e6890833b81772",
+      "target": "sem_concepto_660be2cab11cf7fb21d0",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -66438,6 +67452,50 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L215",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -69358,12 +70416,56 @@
     },
     {
       "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
       "target": "sem_concepto_22c4f06e392547985c3e",
       "relation": "coaparece_con",
       "context": "2. El problema actual",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L24",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70501,6 +71603,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_145f123b326311c1421c",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_145f123b326311c1421c",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_145f123b326311c1421c",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_145f123b326311c1421c",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_14cb36f96cfdc729cace",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
@@ -70706,6 +71852,50 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L259",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14f2108d0f38f8c5f242",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14f2108d0f38f8c5f242",
+      "target": "sem_concepto_4ca303a3bf7ddf7be865",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14f2108d0f38f8c5f242",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14f2108d0f38f8c5f242",
+      "target": "sem_concepto_5ca4f3850ccc331aaf8a",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -71151,6 +72341,17 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_183c7e1ff23509d0dc25",
       "relation": "coaparece_con",
       "context": "9.5 Eventos iniciales",
@@ -71167,6 +72368,17 @@
       "context": "Implementado",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
@@ -71195,12 +72407,34 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_241fab31b09626bf8bcd",
       "relation": "coaparece_con",
       "context": "Puerta de aceptación",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -71360,6 +72594,17 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_36033babfb48ec64e197",
       "relation": "coaparece_con",
       "context": "Estado real",
@@ -71472,10 +72717,32 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_36033babfb48ec64e197",
       "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
       "context": "1. El diagnóstico, con números",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L10",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -71697,6 +72964,17 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1",
       "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -73229,6 +74507,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_174b6b35518c513d929d",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_174b6b35518c513d929d",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_17e963eb247d2ebf92b3",
       "target": "sem_concepto_19dc9cb1bd6cac34c4cc",
       "relation": "coaparece_con",
@@ -73774,6 +75074,28 @@
       "context": "Implementado",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
@@ -74417,6 +75739,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_20f65c28671b40937c5b",
       "target": "sem_concepto_22309a29eaf622062980",
       "relation": "coaparece_con",
@@ -74517,12 +75861,56 @@
     },
     {
       "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
       "target": "sem_concepto_409cb4550fe905321755",
       "relation": "coaparece_con",
       "context": "2. El problema actual",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L24",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -74572,6 +75960,17 @@
     },
     {
       "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
       "target": "sem_concepto_434068bf58a19cf73b99",
       "relation": "coaparece_con",
       "context": "6. Funciones nuevas",
@@ -74583,12 +75982,89 @@
     },
     {
       "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_4ca303a3bf7ddf7be865",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_5ca4f3850ccc331aaf8a",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_7d7ed578e310800a1249",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
       "target": "sem_concepto_92d1be5b56d1da7c8d4a",
       "relation": "coaparece_con",
       "context": "6. Funciones nuevas",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L75",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -74798,6 +76274,39 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
       "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_25a4a80b54d248a0eee7",
+      "target": "sem_concepto_490dd044de85a768be88",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_25a4a80b54d248a0eee7",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_25a4a80b54d248a0eee7",
+      "target": "sem_concepto_660be2cab11cf7fb21d0",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75491,6 +77000,50 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L395",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -77339,6 +78892,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L192",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3492ad65d05a973fef8c",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Global Constraints",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -79246,6 +80810,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_396dd61b0a90d455912f",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_3984d4cff2c9542190cb",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
@@ -79742,6 +81317,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_400b15599de3e311f719",
       "relation": "coaparece_con",
       "context": "Trampas conocidas",
@@ -79770,6 +81356,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L310",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -80193,6 +81790,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_4828d807b1adf771db13",
       "relation": "coaparece_con",
       "context": "9.1 Objetivo",
@@ -80221,6 +81829,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -80441,6 +82060,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -82249,6 +83879,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_3d9ac7a050e12bdf2d1c",
       "target": "sem_concepto_5de7d3b6f24c32c96b60",
       "relation": "coaparece_con",
@@ -82465,6 +84139,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L558",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_409cb4550fe905321755",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "coaparece_con",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84769,6 +86454,17 @@
     },
     {
       "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_4d959d236c9e9cea7972",
       "relation": "coaparece_con",
       "context": "Puerta de aceptación",
@@ -86352,6 +88048,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_490dd044de85a768be88",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_490dd044de85a768be88",
+      "target": "sem_concepto_660be2cab11cf7fb21d0",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_49625aa0c583c0ef1b37",
       "target": "sem_concepto_82f11c9c500fe287e5f6",
       "relation": "coaparece_con",
@@ -86458,6 +88176,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1158",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4ca303a3bf7ddf7be865",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4ca303a3bf7ddf7be865",
+      "target": "sem_concepto_5ca4f3850ccc331aaf8a",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87002,6 +88742,17 @@
     },
     {
       "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_5ca4f3850ccc331aaf8a",
+      "relation": "coaparece_con",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
       "target": "sem_concepto_660a8c5ae107006ad358",
       "relation": "coaparece_con",
       "context": "Reglas del proyecto",
@@ -87041,6 +88792,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L80",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87140,6 +88902,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_7d7ed578e310800a1249",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87250,6 +89023,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L613",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87800,6 +89584,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
       "source_location": "L39",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -88372,6 +90167,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_53d1f2f860eec2424056",
+      "target": "sem_concepto_660be2cab11cf7fb21d0",
+      "relation": "coaparece_con",
+      "context": "Self-review",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -90224,6 +92030,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_710b3a51ba86c21983d2",
+      "target": "sem_concepto_7d7ed578e310800a1249",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_710b3a51ba86c21983d2",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_710b3a51ba86c21983d2",
+      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_73562dc0b209d25abdae",
       "target": "sem_concepto_80e0b40269e42746f2c1",
       "relation": "coaparece_con",
@@ -90891,6 +92730,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7d7ed578e310800a1249",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7d7ed578e310800a1249",
+      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -92398,6 +94259,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L27",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "relation": "coaparece_con",
+      "context": "File Structure",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95841,6 +97713,94 @@
       "confidence": "EXTRACTED",
       "source_file": "contratos/trabajos/v1/README.md",
       "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_2a9e4dc51311d44af010",
+      "relation": "contiene",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_616554049c0628ba25f6",
+      "relation": "contiene",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_7e3a77bce1593e973e6a",
+      "relation": "contiene",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_898e7127bb4e4eb55baf",
+      "relation": "contiene",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_c1ead8fcd6300c5d1075",
+      "relation": "contiene",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_ee742c6e3cbab8ea2747",
+      "relation": "contiene",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_f3b351aa48f12b909060",
+      "relation": "contiene",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2538eaba04a9308a46ea",
+      "target": "sem_seccion_f9307fd197fd717f8cc7",
+      "relation": "contiene",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -106416,6 +108376,226 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_0f1422d98c5e1b48ca57",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_78a8f3da44473a3b7aaa",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_9cfc71d4505833f6e363",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_b205bce54ccd07e06a67",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_c1118b82cf5f39ed77de",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_c1627e30803f6a46adc1",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2a9e4dc51311d44af010",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_2ac08733109d45650fc7",
       "target": "sem_concepto_53d1f2f860eec2424056",
       "relation": "menciona",
@@ -115491,6 +117671,259 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_04a5ccc0400dd6be564f",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_145f123b326311c1421c",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_535a264a0eca72b89d65",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_6092ac5b3088e103d839",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_620b55cdb9b5133e76d5",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_639ce1b03dbbb2e674a6",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_67d275d38f66b0410caf",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_73b7d0fdbe7497eef87e",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_777ac4ea0a6e6f4d1301",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_a5a134f6191b0232c5a2",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_ba55f99ea67d1f517b59",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_616554049c0628ba25f6",
+      "target": "sem_concepto_efa1f375d76194fa51a3",
+      "relation": "menciona",
+      "context": "Global Constraints",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_61e7096db519b37d96f1",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -119044,6 +121477,149 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_29d60bf25b775f1b143f",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_67ba9a7a922f30378145",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_68b56615df5ad846fbe9",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_802376daa59dacf83aea",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_80a78eeb62725eeb2a8a",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_a22d5748471df9fc246d",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_da575d5466b6d7a3a40b",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7e3a77bce1593e973e6a",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Task 4: Verificador y aplicar a la base real",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L816",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_7f0b8b28c40beb1140a9",
       "target": "sem_concepto_44f3c8ab3bb645ae5c94",
       "relation": "menciona",
@@ -121240,6 +123816,182 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L130",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_22c4f06e392547985c3e",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_5fc06b508e5d7d8d21be",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_82a663f66b83b9621eb6",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_8b47ff09bbe8fb385f35",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_b205bce54ccd07e06a67",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_c1627e30803f6a46adc1",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_faf340701af64c549b0f",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_898e7127bb4e4eb55baf",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Task 1: Quitar los triggers de inmutabilidad",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L37",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -127426,6 +130178,171 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_0304523efff53f243d76",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_14f2108d0f38f8c5f242",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_4ca303a3bf7ddf7be865",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_5ca4f3850ccc331aaf8a",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_6c6835edbe5eca11ce6d",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_9ac19091439213fcfd34",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_9cfc71d4505833f6e363",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_d4f02eaafd1a9e9de7d1",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c1ead8fcd6300c5d1075",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Memoria evolutiva — Plan de implementación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_c2afd2b83a9155a0e2bf",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -133245,6 +136162,138 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_016b952812a272c74f0b",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_068b72e6890833b81772",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_25a4a80b54d248a0eee7",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_490dd044de85a768be88",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_660be2cab11cf7fb21d0",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_a82b3a18d08b589d95e0",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_c097f7f6674c72ecdd8e",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_c3e8cda8c2105d6a69b7",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_da575d5466b6d7a3a40b",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_f80e633770c815a0c5ab",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ee742c6e3cbab8ea2747",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Self-review",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L1004",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_ee8b79ca16823877ebba",
       "target": "sem_concepto_fc703d255d6b6035b986",
       "relation": "menciona",
@@ -134257,6 +137306,94 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_7d7ed578e310800a1249",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f3b351aa48f12b909060",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "File Structure",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_f44509b02467b161b591",
       "target": "sem_concepto_162abe922c79d6c1e7c7",
       "relation": "menciona",
@@ -134968,6 +138105,171 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L880",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_08a1e265bf17d2674386",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_b205bce54ccd07e06a67",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_c1627e30803f6a46adc1",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_f82ff2d968e410fea295",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f9307fd197fd717f8cc7",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Task 3: `revertir_memoria` + borrado selectivo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_location": "L532",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -135866,7 +139168,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1431,
-    "relaciones": 6784
+    "nodos": 1484,
+    "relaciones": 7027
   }
 }
