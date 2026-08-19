@@ -1125,8 +1125,8 @@
     "semantic_hash": ""
   },
   ".superpowers/sdd/progress.md": {
-    "mtime": 1787173307.7434876,
-    "ast_hash": "11f6fbf70327af99c347e9b1b71367a3",
+    "mtime": 1787173616.914424,
+    "ast_hash": "fb4dab59f38bd18b0a80c57cfc8f23d9",
     "semantic_hash": ""
   },
   ".superpowers/sdd/task-1-brief.md": {
@@ -1147,6 +1147,26 @@
   ".superpowers/sdd/task-4-brief.md": {
     "mtime": 1787173275.2181952,
     "ast_hash": "ae8f70fe0cf73b5984f267359396bd9f",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260819020000_actualizar_y_armar.sql": {
+    "mtime": 1787173704.0523808,
+    "ast_hash": "6f54e439615226d742b0660bdd1a7087",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260819020000_actualizar_y_armar_down.sql": {
+    "mtime": 1787173718.0582535,
+    "ast_hash": "194300dbd4a1bfc9c317c03904e44d78",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-1-report.md": {
+    "mtime": 1787173505.1939044,
+    "ast_hash": "908f83c9b36895414eaf3297d13a8d73",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-1-review-package.md": {
+    "mtime": 1787173549.7825298,
+    "ast_hash": "2a9422be9eb1ffdf098b9e871f8a2cd5",
     "semantic_hash": ""
   }
 }
