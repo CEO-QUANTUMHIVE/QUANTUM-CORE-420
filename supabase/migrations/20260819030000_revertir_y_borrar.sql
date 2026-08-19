@@ -111,6 +111,13 @@ begin
     return false;
   end if;
 
+  if exists (
+    select 1 from quantumcore.memorias_globales
+    where corrige_a_id = p_memoria_id
+  ) then
+    raise exception using errcode = '23503', message = 'tiene_correctores';
+  end if;
+
   delete from quantumcore.memorias_globales where id = p_memoria_id;
 
   insert into quantumcore.auditoria (
@@ -151,6 +158,16 @@ begin
 
   if v_departamento is null then
     return false;
+  end if;
+
+  if exists (
+    select 1 from quantumcore.resumenes_departamento
+    where corrige_a_id = p_resumen_id
+  ) or exists (
+    select 1 from quantumcore.memorias_globales
+    where resumen_origen_id = p_resumen_id
+  ) then
+    raise exception using errcode = '23503', message = 'tiene_dependencias';
   end if;
 
   delete from quantumcore.resumenes_departamento where id = p_resumen_id;

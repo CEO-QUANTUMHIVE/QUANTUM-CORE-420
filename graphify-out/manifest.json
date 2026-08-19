@@ -1170,8 +1170,8 @@
     "semantic_hash": ""
   },
   "supabase/migrations/20260819030000_revertir_y_borrar.sql": {
-    "mtime": 1787174200.4551709,
-    "ast_hash": "56c55e74f2fead54fd549791f5f397f9",
+    "mtime": 1787174675.4157405,
+    "ast_hash": "ee09cc65605ad6914c82bc3a20e132ec",
     "semantic_hash": ""
   },
   "supabase/retrocesos/20260819030000_revertir_y_borrar_down.sql": {
@@ -1187,6 +1187,16 @@
   ".superpowers/sdd/task-2-review-package.md": {
     "mtime": 1787173846.3853989,
     "ast_hash": "7b199dceb14ca7c88582678c899a8d6e",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-3-report.md": {
+    "mtime": 1787174256.8552868,
+    "ast_hash": "19cd52da74ff6148e13dd6ac486c6ebc",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-3-review-package.md": {
+    "mtime": 1787174289.0510583,
+    "ast_hash": "234aad3e0249a4779ca950f90a2f5d73",
     "semantic_hash": ""
   }
 }
