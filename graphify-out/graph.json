@@ -13129,8 +13129,8 @@
       "_origin": "ast"
     },
     {
-      "id": "planes_2026_08_19_memoria_evolutiva_7_fuera_de_alcance",
-      "label": "7. Fuera de alcance",
+      "id": "planes_2026_08_19_memoria_evolutiva_7_frontera_con_la_fábrica_de_agentes",
+      "label": "7. Frontera con la Fábrica de Agentes",
       "file_type": "document",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L86",
@@ -17077,15 +17077,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_74a980266c2a66d7fedf",
-      "label": "tenants de QuantumHive",
-      "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L86",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_74d0bcdaac34558820f4",
       "label": "2 — Que Dominus lea antes de hablar",
       "file_type": "concepto",
@@ -18706,6 +18697,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_a8463de46cf26ea8cccd",
+      "label": "interna",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_a86a0cf7b2f4dc3979f7",
       "label": "trabajos",
       "file_type": "concepto",
@@ -18891,6 +18891,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L28",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_ad2c57458c9ebd0f8f5d",
+      "label": "no son parte de QuantumCore",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19917,6 +19926,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L320",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_cf3db874ef28b6cdc7cf",
+      "label": "Fábrica de Agentes",
+      "file_type": "concepto",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22760,6 +22778,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_2d1e571c77839d841e59",
+      "label": "7. Frontera con la Fábrica de Agentes",
+      "file_type": "seccion",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_2d87dab9c5183efe863d",
       "label": "Auditoría de Opus sobre el plan maestro de QuantumCore",
       "file_type": "seccion",
@@ -24786,16 +24814,6 @@
       "source_file": "README.md",
       "source_location": "L1",
       "nivel": 1,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_95099b2409f77290e2a8",
-      "label": "7. Fuera de alcance",
-      "file_type": "seccion",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L86",
-      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -54130,7 +54148,7 @@
     },
     {
       "source": "planes_2026_08_19_memoria_evolutiva_memoria_evolutiva_de_quantumhive",
-      "target": "planes_2026_08_19_memoria_evolutiva_7_fuera_de_alcance",
+      "target": "planes_2026_08_19_memoria_evolutiva_7_frontera_con_la_fábrica_de_agentes",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
@@ -77568,6 +77586,17 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_3f99c0eaaec579a699ad",
       "relation": "coaparece_con",
       "context": "4. Leer una variable de entorno donde no existe todavía",
@@ -78426,6 +78455,17 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_805a6831b44268f58357",
       "relation": "coaparece_con",
       "context": "Delegar desde el chat",
@@ -78690,6 +78730,17 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_a8463de46cf26ea8cccd",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_aaef3928cdb8052e107b",
       "relation": "coaparece_con",
       "context": "14. Leer el repositorio archivo por archivo",
@@ -78718,6 +78769,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L237",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_ad2c57458c9ebd0f8f5d",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -78817,6 +78879,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L145",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_cf3db874ef28b6cdc7cf",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -80923,6 +80996,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_7f43790d1ef81bbaba07",
       "relation": "coaparece_con",
       "context": "Fase 5b - Piloto Fábrica Web, concurrencia y recuperación",
@@ -81319,6 +81403,17 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_a8463de46cf26ea8cccd",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_a942b37ccfaf5a813b14",
       "relation": "coaparece_con",
       "context": "Nombres propios que no se traducen",
@@ -81512,6 +81607,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L237",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_ad2c57458c9ebd0f8f5d",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -81809,6 +81915,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_cf3db874ef28b6cdc7cf",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -90140,17 +90257,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_74a980266c2a66d7fedf",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "coaparece_con",
-      "context": "7. Fuera de alcance",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L86",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_74d0bcdaac34558820f4",
       "target": "sem_concepto_80e0b40269e42746f2c1",
       "relation": "coaparece_con",
@@ -90504,6 +90610,17 @@
     },
     {
       "source": "sem_concepto_7914bc576c564cf76048",
+      "target": "sem_concepto_a8463de46cf26ea8cccd",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7914bc576c564cf76048",
       "target": "sem_concepto_a942b37ccfaf5a813b14",
       "relation": "coaparece_con",
       "context": "Nombres propios que no se traducen",
@@ -90614,12 +90731,34 @@
     },
     {
       "source": "sem_concepto_7914bc576c564cf76048",
+      "target": "sem_concepto_ad2c57458c9ebd0f8f5d",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7914bc576c564cf76048",
       "target": "sem_concepto_c2c2016ae1b396ad5a96",
       "relation": "coaparece_con",
       "context": "Postergado sin tabla",
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L573",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_7914bc576c564cf76048",
+      "target": "sem_concepto_cf3db874ef28b6cdc7cf",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -93286,6 +93425,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_a8463de46cf26ea8cccd",
+      "target": "sem_concepto_ad2c57458c9ebd0f8f5d",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_a8463de46cf26ea8cccd",
+      "target": "sem_concepto_cf3db874ef28b6cdc7cf",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_a942b37ccfaf5a813b14",
       "target": "sem_concepto_aaef3928cdb8052e107b",
       "relation": "coaparece_con",
@@ -93920,6 +94081,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L237",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_ad2c57458c9ebd0f8f5d",
+      "target": "sem_concepto_cf3db874ef28b6cdc7cf",
+      "relation": "coaparece_con",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95674,6 +95846,17 @@
     },
     {
       "source": "sem_documento_2fc5dd4bebd0ec33e69c",
+      "target": "sem_seccion_2d1e571c77839d841e59",
+      "relation": "contiene",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_2fc5dd4bebd0ec33e69c",
       "target": "sem_seccion_578af8ed3eb421123a48",
       "relation": "contiene",
       "context": "5. Cambios de esquema",
@@ -95702,17 +95885,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_2fc5dd4bebd0ec33e69c",
-      "target": "sem_seccion_95099b2409f77290e2a8",
-      "relation": "contiene",
-      "context": "7. Fuera de alcance",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L86",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -107109,6 +107281,83 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2d1e571c77839d841e59",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2d1e571c77839d841e59",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2d1e571c77839d841e59",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "menciona",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2d1e571c77839d841e59",
+      "target": "sem_concepto_a8463de46cf26ea8cccd",
+      "relation": "menciona",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2d1e571c77839d841e59",
+      "target": "sem_concepto_ad2c57458c9ebd0f8f5d",
+      "relation": "menciona",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2d1e571c77839d841e59",
+      "target": "sem_concepto_cf3db874ef28b6cdc7cf",
+      "relation": "menciona",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_2d1e571c77839d841e59",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "7. Frontera con la Fábrica de Agentes",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
+      "source_location": "L86",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -121589,28 +121838,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_95099b2409f77290e2a8",
-      "target": "sem_concepto_74a980266c2a66d7fedf",
-      "relation": "menciona",
-      "context": "7. Fuera de alcance",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L86",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_95099b2409f77290e2a8",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "7. Fuera de alcance",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
-      "source_location": "L86",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_957fd743e46791ac0b8d",
       "target": "sem_concepto_04654ccd2dc499e6f379",
       "relation": "menciona",
@@ -135639,7 +135866,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1429,
-    "relaciones": 6765
+    "nodos": 1431,
+    "relaciones": 6784
   }
 }

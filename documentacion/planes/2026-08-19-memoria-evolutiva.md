@@ -83,9 +83,11 @@ La base modela la memoria al revés de esta visión:
 
 ---
 
-## 7. Fuera de alcance
+## 7. Frontera con la Fábrica de Agentes
 
-- Los agentes que atienden al público saldrán de la Fábrica de Agentes y serán
-  **tenants de QuantumHive**; nosotros seremos el primer cliente. Es otro
-  producto, con otro perfil de riesgo. Se retoma después de que el circuito
-  interno funcione.
+- La memoria de QuantumCore —departamentos y general— es **interna**: es el
+  cerebro de QuantumHive para uso propio. Este repositorio sólo hace eso.
+- Los agentes que atienden al público **no son parte de QuantumCore**: salen
+  de la **Fábrica de Agentes**, que es otro producto. El primer cliente de esa
+  fábrica somos nosotros: nuestra landing, nuestro agente y Sergio usando el
+  sistema.
