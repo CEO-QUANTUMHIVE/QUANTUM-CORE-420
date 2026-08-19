@@ -10617,6 +10617,62 @@
       "_origin": "ast"
     },
     {
+      "id": "sdd_progress",
+      "label": "progress.md",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_progress_progreso_memoria_evolutiva",
+      "label": "Progreso — memoria evolutiva",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_progress_tareas",
+      "label": "Tareas",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_1_brief",
+      "label": "task-1-brief.md",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_brief",
+      "label": "task-2-brief.md",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_3_brief",
+      "label": "task-3-brief.md",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_4_brief",
+      "label": "task-4-brief.md",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
       "id": "agents",
       "label": "AGENTS.md",
       "file_type": "document",
@@ -13597,8 +13653,8 @@
       "id": "sem_concepto_0274021b904cdec6e9c0",
       "label": "Interfaces",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L37",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -13840,8 +13896,8 @@
       "id": "sem_concepto_08a1e265bf17d2674386",
       "label": "quantumcore.borrar_resumen_departamento(uuid, uuid) returns boolean",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L532",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14020,8 +14076,8 @@
       "id": "sem_concepto_0f1422d98c5e1b48ca57",
       "label": "validada_global",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L68",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14290,8 +14346,8 @@
       "id": "sem_concepto_174b6b35518c513d929d",
       "label": "es_resumen_actual",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L99",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14524,8 +14580,8 @@
       "id": "sem_concepto_20cb8dfa379b2ee4b1cd",
       "label": "quantumcore.borrar_memoria_global(uuid, uuid) returns boolean",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L532",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14560,8 +14616,8 @@
       "id": "sem_concepto_22c4f06e392547985c3e",
       "label": "historial_inmutable",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L37",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -14587,7 +14643,7 @@
       "id": "sem_concepto_2464732dadb7fd972ed3",
       "label": "revertir_memoria",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -14740,8 +14796,8 @@
       "id": "sem_concepto_29d60bf25b775f1b143f",
       "label": "Step 2: Correr el verificador",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L816",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15136,8 +15192,8 @@
       "id": "sem_concepto_396dd61b0a90d455912f",
       "label": "quantumcore.actualizar_resumen_departamento(uuid, uuid, text, text) returns uuid",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L99",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15334,8 +15390,8 @@
       "id": "sem_concepto_3d7db37d08f9140fd09f",
       "label": "Files",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L37",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15417,6 +15473,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L310",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_403b21ae6fb495ba2102",
+      "label": "Step 1: Escribir la migraciÃ³n",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15775,8 +15840,8 @@
       "id": "sem_concepto_4939a3aa9ce8047ecdac",
       "label": "Step 2: Escribir el retroceso",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L37",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16936,8 +17001,8 @@
       "id": "sem_concepto_67ba9a7a922f30378145",
       "label": "savepoint",
       "file_type": "concepto",
-      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
-      "source_location": "L85",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16972,8 +17037,8 @@
       "id": "sem_concepto_68b56615df5ad846fbe9",
       "label": "Step 3: Correr la suite",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L816",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17269,7 +17334,7 @@
       "id": "sem_concepto_710b3a51ba86c21983d2",
       "label": "actualizar_resumen_departamento",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -17334,6 +17399,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_73fd7bc92a9597e03a54",
+      "label": "4bba0ed",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17530,8 +17604,8 @@
       "id": "sem_concepto_78a8f3da44473a3b7aaa",
       "label": "quantumcore.armar_memoria_global(uuid, uuid) returns uuid",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L99",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17728,8 +17802,8 @@
       "id": "sem_concepto_802376daa59dacf83aea",
       "label": "Step 1: Escribir el verificador",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L816",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17764,8 +17838,8 @@
       "id": "sem_concepto_80a78eeb62725eeb2a8a",
       "label": "Step 4: Commit",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L816",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18133,8 +18207,8 @@
       "id": "sem_concepto_8b47ff09bbe8fb385f35",
       "label": "create trigger",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L37",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18385,7 +18459,7 @@
       "id": "sem_concepto_92d1be5b56d1da7c8d4a",
       "label": "armar_memoria_global",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -18736,7 +18810,7 @@
       "id": "sem_concepto_9cfc71d4505833f6e363",
       "label": "corrige_a_id",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -18880,8 +18954,8 @@
       "id": "sem_concepto_a22d5748471df9fc246d",
       "label": "MEMORIA_EVOLUTIVA_OK actualizar + armar + revertir",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L816",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19897,8 +19971,8 @@
       "id": "sem_concepto_c1118b82cf5f39ed77de",
       "label": "es_validador_confianza",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L99",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19924,8 +19998,8 @@
       "id": "sem_concepto_c1627e30803f6a46adc1",
       "label": "Step 3: Commit",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L37",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20725,8 +20799,8 @@
       "id": "sem_concepto_da575d5466b6d7a3a40b",
       "label": "solo_autoridad",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L816",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21076,8 +21150,8 @@
       "id": "sem_concepto_e774837205db9707299b",
       "label": "validar_memoria_global",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L25",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21688,8 +21762,8 @@
       "id": "sem_concepto_f82ff2d968e410fea295",
       "label": "quantumcore.revertir_memoria(uuid, uuid) returns uuid",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L532",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21823,8 +21897,8 @@
       "id": "sem_concepto_faf340701af64c549b0f",
       "label": "impedir_mutacion_memoria",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L37",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22054,6 +22128,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_documento_35eb2c5ba70c149885ea",
+      "label": ".superpowers/sdd/task-4-brief.md",
+      "file_type": "documento",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_documento_441a3538ce38de056983",
       "label": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "file_type": "documento",
@@ -22117,6 +22200,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_documento_722109df2bb80a5a2ce7",
+      "label": ".superpowers/sdd/task-1-brief.md",
+      "file_type": "documento",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_documento_72f34d6165373402aabf",
       "label": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "file_type": "documento",
@@ -22135,10 +22227,28 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_documento_90aec4ae770b66a0f8f1",
+      "label": ".superpowers/sdd/progress.md",
+      "file_type": "documento",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_documento_91f411d6870572df4bc2",
       "label": "documentacion/planes/PLAN_OPERATIVO.md",
       "file_type": "documento",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_documento_a10542122ac72a3bce0e",
+      "label": ".superpowers/sdd/task-3-brief.md",
+      "file_type": "documento",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -22184,6 +22294,15 @@
       "label": "documentacion/FASE_5A_ESTADO.md",
       "file_type": "documento",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_documento_ba39534c8a56ce1e3224",
+      "label": ".superpowers/sdd/task-2-brief.md",
+      "file_type": "documento",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -23485,6 +23604,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_382733ef743a65ad82ef",
+      "label": "Progreso — memoria evolutiva",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
+      "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_3912b31668bbbdbda4c3",
       "label": "12. Desplegar sin mirar la cuota de la región",
       "file_type": "seccion",
@@ -24345,6 +24474,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_617533e3c079f2a0566b",
+      "label": "Documento",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "nivel": 0,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_61e7096db519b37d96f1",
       "label": "Contradicciones",
       "file_type": "seccion",
@@ -24391,6 +24530,16 @@
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L49",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_6530abfd5d26a49aef15",
+      "label": "Tareas",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L7",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24811,6 +24960,16 @@
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L5",
       "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_7810a7375fa9e6d39175",
+      "label": "Documento",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "nivel": 0,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25955,6 +26114,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_b4b355466338adb70ee8",
+      "label": "Documento",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "nivel": 0,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_b5fd82b79d633de77c7d",
       "label": "Contexto",
       "file_type": "seccion",
@@ -26001,6 +26170,16 @@
       "source_file": "AGENTS.md",
       "source_location": "L1",
       "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "label": "Documento",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "nivel": 0,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -52085,6 +52264,24 @@
       "weight": 1.0
     },
     {
+      "source": "sdd_progress",
+      "target": "sdd_progress_progreso_memoria_evolutiva",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_progress_progreso_memoria_evolutiva",
+      "target": "sdd_progress_tareas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
       "source": "agents",
       "target": "agents_agents_md",
       "relation": "contains",
@@ -63543,10 +63740,32 @@
       "source": "sem_concepto_0274021b904cdec6e9c0",
       "target": "sem_concepto_08a1e265bf17d2674386",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_08a1e265bf17d2674386",
+      "relation": "coaparece_con",
       "context": "Task 3: `revertir_memoria` + borrado selectivo",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_0f1422d98c5e1b48ca57",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -63565,6 +63784,28 @@
       "source": "sem_concepto_0274021b904cdec6e9c0",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -63576,10 +63817,32 @@
       "source": "sem_concepto_0274021b904cdec6e9c0",
       "target": "sem_concepto_174b6b35518c513d929d",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -63598,10 +63861,32 @@
       "source": "sem_concepto_0274021b904cdec6e9c0",
       "target": "sem_concepto_22c4f06e392547985c3e",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_22c4f06e392547985c3e",
+      "relation": "coaparece_con",
       "context": "Task 1: Quitar los triggers de inmutabilidad",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -63620,10 +63905,32 @@
       "source": "sem_concepto_0274021b904cdec6e9c0",
       "target": "sem_concepto_29d60bf25b775f1b143f",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_29d60bf25b775f1b143f",
+      "relation": "coaparece_con",
       "context": "Task 4: Verificador y aplicar a la base real",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -63642,10 +63949,54 @@
       "source": "sem_concepto_0274021b904cdec6e9c0",
       "target": "sem_concepto_396dd61b0a90d455912f",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -63664,11 +64015,55 @@
       "source": "sem_concepto_0274021b904cdec6e9c0",
       "target": "sem_concepto_3d7db37d08f9140fd09f",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
       "context": "Task 1: Quitar los triggers de inmutabilidad",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
       "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_403b21ae6fb495ba2102",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -63679,6 +64074,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -63701,6 +64107,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0274021b904cdec6e9c0",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -67459,10 +67876,32 @@
       "source": "sem_concepto_08a1e265bf17d2674386",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
       "context": "Task 3: `revertir_memoria` + borrado selectivo",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -67481,10 +67920,32 @@
       "source": "sem_concepto_08a1e265bf17d2674386",
       "target": "sem_concepto_2464732dadb7fd972ed3",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
       "context": "Task 3: `revertir_memoria` + borrado selectivo",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_08a1e265bf17d2674386",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70418,10 +70879,32 @@
       "source": "sem_concepto_0f1422d98c5e1b48ca57",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -70451,10 +70934,32 @@
       "source": "sem_concepto_0f1422d98c5e1b48ca57",
       "target": "sem_concepto_396dd61b0a90d455912f",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -72343,6 +72848,17 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_174b6b35518c513d929d",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -72409,6 +72925,17 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "coaparece_con",
       "context": "Task 3: `revertir_memoria` + borrado selectivo",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -72424,6 +72951,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -72673,6 +73211,17 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_36033babfb48ec64e197",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
       "context": "Flujo básico",
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
@@ -72732,6 +73281,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L10",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -72863,6 +73423,17 @@
       "context": "QuantumCore - Plan sencillo",
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
       "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
@@ -74510,10 +75081,32 @@
       "source": "sem_concepto_174b6b35518c513d929d",
       "target": "sem_concepto_396dd61b0a90d455912f",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_174b6b35518c513d929d",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_174b6b35518c513d929d",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75742,10 +76335,32 @@
       "source": "sem_concepto_20cb8dfa379b2ee4b1cd",
       "target": "sem_concepto_2464732dadb7fd972ed3",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "coaparece_con",
       "context": "Task 3: `revertir_memoria` + borrado selectivo",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L532",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75863,6 +76478,17 @@
       "source": "sem_concepto_22c4f06e392547985c3e",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Task 1: Quitar los triggers de inmutabilidad",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -75874,10 +76500,43 @@
       "source": "sem_concepto_22c4f06e392547985c3e",
       "target": "sem_concepto_3d7db37d08f9140fd09f",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
       "context": "Task 1: Quitar los triggers de inmutabilidad",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_403b21ae6fb495ba2102",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_22c4f06e392547985c3e",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75955,6 +76614,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2464732dadb7fd972ed3",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -77007,10 +77677,32 @@
       "source": "sem_concepto_29d60bf25b775f1b143f",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Task 4: Verificador y aplicar a la base real",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -77029,10 +77721,32 @@
       "source": "sem_concepto_29d60bf25b775f1b143f",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
       "context": "Task 4: Verificador y aplicar a la base real",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29d60bf25b775f1b143f",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -80813,6 +81527,17 @@
       "source": "sem_concepto_396dd61b0a90d455912f",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_396dd61b0a90d455912f",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -81319,6 +82044,28 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_3d7db37d08f9140fd09f",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "coaparece_con",
       "context": "Task 1: Quitar los triggers de inmutabilidad",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -81356,6 +82103,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L310",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_403b21ae6fb495ba2102",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -81715,6 +82484,17 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
       "context": "QuantumCore",
       "confidence": "INFERRED",
       "source_file": "README.md",
@@ -81950,6 +82730,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L49",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83880,12 +84671,45 @@
     },
     {
       "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_403b21ae6fb495ba2102",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
       "target": "sem_concepto_409cb4550fe905321755",
       "relation": "coaparece_con",
       "context": "Task 1: Quitar los triggers de inmutabilidad",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83908,6 +84732,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3d7db37d08f9140fd09f",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84117,6 +84952,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L310",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_403b21ae6fb495ba2102",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -86417,6 +87263,17 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L824",
       "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Documento",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -97893,6 +98750,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_documento_35eb2c5ba70c149885ea",
+      "target": "sem_seccion_b4b355466338adb70ee8",
+      "relation": "contiene",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_documento_441a3538ce38de056983",
       "target": "sem_seccion_1cb5ecf1e5c4019ce898",
       "relation": "contiene",
@@ -98982,6 +99850,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_documento_722109df2bb80a5a2ce7",
+      "target": "sem_seccion_7810a7375fa9e6d39175",
+      "relation": "contiene",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_documento_72f34d6165373402aabf",
       "target": "sem_seccion_056023a360035085d8d7",
       "relation": "contiene",
@@ -99928,6 +100807,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_documento_90aec4ae770b66a0f8f1",
+      "target": "sem_seccion_382733ef743a65ad82ef",
+      "relation": "contiene",
+      "context": "Progreso — memoria evolutiva",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_90aec4ae770b66a0f8f1",
+      "target": "sem_seccion_6530abfd5d26a49aef15",
+      "relation": "contiene",
+      "context": "Tareas",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_documento_91f411d6870572df4bc2",
       "target": "sem_seccion_0f4da16ed7f402f288f8",
       "relation": "contiene",
@@ -100111,6 +101012,17 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L90",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_a10542122ac72a3bce0e",
+      "target": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "relation": "contiene",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -100837,6 +101749,17 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ba39534c8a56ce1e3224",
+      "target": "sem_seccion_617533e3c079f2a0566b",
+      "relation": "contiene",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -111522,6 +112445,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_382733ef743a65ad82ef",
+      "target": "sem_concepto_73fd7bc92a9597e03a54",
+      "relation": "menciona",
+      "context": "Progreso — memoria evolutiva",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_3912b31668bbbdbda4c3",
       "target": "sem_concepto_26ce006516b6c1a14c13",
       "relation": "menciona",
@@ -117924,6 +118858,226 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_0f1422d98c5e1b48ca57",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_396dd61b0a90d455912f",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_403b21ae6fb495ba2102",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_78a8f3da44473a3b7aaa",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_9cfc71d4505833f6e363",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_c1118b82cf5f39ed77de",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_c1627e30803f6a46adc1",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_617533e3c079f2a0566b",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_61e7096db519b37d96f1",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -118272,6 +119426,17 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L49",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_6530abfd5d26a49aef15",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Tareas",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -120978,6 +122143,182 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_22c4f06e392547985c3e",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_403b21ae6fb495ba2102",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_409cb4550fe905321755",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_5fc06b508e5d7d8d21be",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_82a663f66b83b9621eb6",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_8b47ff09bbe8fb385f35",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_c1627e30803f6a46adc1",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_faf340701af64c549b0f",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7810a7375fa9e6d39175",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-1-brief.md",
+      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -127582,6 +128923,149 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_29d60bf25b775f1b143f",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_67ba9a7a922f30378145",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_68b56615df5ad846fbe9",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_802376daa59dacf83aea",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_80a78eeb62725eeb2a8a",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_a22d5748471df9fc246d",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_da575d5466b6d7a3a40b",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4b355466338adb70ee8",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-4-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_b5fd82b79d633de77c7d",
       "target": "sem_concepto_01b28191fa85e46745d1",
       "relation": "menciona",
@@ -128238,6 +129722,171 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_0274021b904cdec6e9c0",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_08a1e265bf17d2674386",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_20cb8dfa379b2ee4b1cd",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_3d7db37d08f9140fd09f",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_403b21ae6fb495ba2102",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_4939a3aa9ce8047ecdac",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_c1627e30803f6a46adc1",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_f82ff2d968e410fea295",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b8fdaed6ac9e7eacf16f",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-3-brief.md",
+      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -139168,7 +140817,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1484,
-    "relaciones": 7027
+    "nodos": 1497,
+    "relaciones": 7159
   }
 }

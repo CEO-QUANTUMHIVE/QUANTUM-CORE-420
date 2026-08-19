@@ -1113,5 +1113,40 @@
     "mtime": 1787173037.7350762,
     "ast_hash": "7ffdb08c182d5cef77509c2ccb25190a",
     "semantic_hash": ""
+  },
+  "supabase/migrations/20260819010000_memoria_mutable.sql": {
+    "mtime": 1787173411.4134338,
+    "ast_hash": "502cb578aefe125425fecf72bb4f05f8",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260819010000_memoria_mutable_down.sql": {
+    "mtime": 1787173412.7791479,
+    "ast_hash": "9b43502d4e4eb6c894088ba47a25fc8e",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/progress.md": {
+    "mtime": 1787173307.7434876,
+    "ast_hash": "11f6fbf70327af99c347e9b1b71367a3",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-1-brief.md": {
+    "mtime": 1787173275.1232247,
+    "ast_hash": "6012f1effaaa0b7a6505dea889327c97",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-2-brief.md": {
+    "mtime": 1787173275.1972013,
+    "ast_hash": "48bbcdc11702d760ee1e91abaff598ea",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-3-brief.md": {
+    "mtime": 1787173275.2051988,
+    "ast_hash": "fc63527031c306b0f3997ca0b3a85d59",
+    "semantic_hash": ""
+  },
+  ".superpowers/sdd/task-4-brief.md": {
+    "mtime": 1787173275.2181952,
+    "ast_hash": "ae8f70fe0cf73b5984f267359396bd9f",
+    "semantic_hash": ""
   }
 }
