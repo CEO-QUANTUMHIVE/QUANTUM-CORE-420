@@ -10641,6 +10641,14 @@
       "_origin": "ast"
     },
     {
+      "id": "sdd_progress_findings_menores_triar_en_revisión_final",
+      "label": "Findings menores (triar en revisión final)",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
       "id": "sdd_task_1_brief",
       "label": "task-1-brief.md",
       "file_type": "document",
@@ -10750,6 +10758,110 @@
       "file_type": "document",
       "source_file": ".superpowers/sdd/task-2-brief.md",
       "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report",
+      "label": "task-2-report.md",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_task_2_reporte",
+      "label": "Task 2 — Reporte",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_estado",
+      "label": "Estado",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_commit",
+      "label": "Commit",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_archivos",
+      "label": "Archivos",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L9",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_qué_se_hizo",
+      "label": "Qué se hizo",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_retroceso",
+      "label": "Retroceso",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_verificación",
+      "label": "Verificación",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_report_concern",
+      "label": "Concern",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_review_package",
+      "label": "task-2-review-package.md",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_review_package_commits",
+      "label": "Commits",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_review_package_diff_stat",
+      "label": "Diff stat",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "sdd_task_2_review_package_diff",
+      "label": "Diff",
+      "file_type": "document",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "_origin": "ast"
     },
     {
@@ -14457,6 +14569,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_170c4838a5a0e8f96b94",
+      "label": "20260810043602_fase_2_memoria_contexto.sql",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_174b6b35518c513d929d",
       "label": "es_resumen_actual",
       "file_type": "concepto",
@@ -14570,6 +14691,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L173",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_1c455ef2a5d0d155c652",
+      "label": "rango_confianza",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -15267,6 +15397,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_3705b59b1c3e162dabae",
+      "label": "drop function if exists",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_379bc1254ce0412de438",
       "label": "git add",
       "file_type": "concepto",
@@ -15924,6 +16063,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_47aacc76eb36d63e3173",
+      "label": "revoke all ... from public, anon, authenticated",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_480d56a29c6037897d4b",
       "label": "accionar(self, accion: str, control: dict[str, Any]) -> dict[str, Any",
       "file_type": "concepto",
@@ -16377,8 +16525,8 @@
       "id": "sem_concepto_535a264a0eca72b89d65",
       "label": "api_quantumcore",
       "file_type": "concepto",
-      "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
-      "source_location": "L23",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -16971,8 +17119,8 @@
       "id": "sem_concepto_639ce1b03dbbb2e674a6",
       "label": "promover_resumen_de_trabajo",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L13",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17108,6 +17256,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L351",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_65f5040f9c81b672c61c",
+      "label": "quantumcore.validar_memoria_global",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17511,8 +17668,8 @@
       "id": "sem_concepto_710b3a51ba86c21983d2",
       "label": "actualizar_resumen_departamento",
       "file_type": "concepto",
-      "source_file": ".superpowers/sdd/task-2-brief.md",
-      "source_location": "L1",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17693,6 +17850,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L332",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_75fc0fa355075329acb3",
+      "label": "e1477c5",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18156,6 +18322,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_83d6280dc4babd626420",
+      "label": "uuid,uuid",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_83ec9417b78778f29c0f",
       "label": "maximo_tokens",
       "file_type": "concepto",
@@ -18588,6 +18763,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_90a43c6726988f5e0040",
+      "label": "memorias_globales.origen_tipo",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_90d0a6a209f4bc35f3c0",
       "label": "update trabajos set estado='pendiente'",
       "file_type": "concepto",
@@ -18654,8 +18838,8 @@
       "id": "sem_concepto_92d1be5b56d1da7c8d4a",
       "label": "armar_memoria_global",
       "file_type": "concepto",
-      "source_file": ".superpowers/sdd/task-2-brief.md",
-      "source_location": "L1",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18978,8 +19162,8 @@
       "id": "sem_concepto_9c4f28d8b1f3e77de795",
       "label": "grant execute ... to service_role",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L68",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19443,6 +19627,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_aa940d2516e409e61b37",
+      "label": "unique (linaje_id, version",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_aa948e8e18ef2b7bd151",
       "label": "Arma también la instrucción de control",
       "file_type": "concepto",
@@ -19718,6 +19911,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L37",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_b226f2417de67416c14d",
+      "label": "quantumcore.actualizar_resumen_departamento(uuid,uuid,text,text) returns uuid",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20379,6 +20581,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_c4a861b5d2b16de24bb0",
+      "label": "returns uuid",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_c4bf106dec3e020dccfe",
       "label": "completar_trabajo",
       "file_type": "concepto",
@@ -20393,6 +20604,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L124",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_c5baa9d277d6989d86a3",
+      "label": "graphify watch",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20573,6 +20793,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L124",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_cb8ddeff296bfab645fa",
+      "label": "uuid,uuid,text,text",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21522,6 +21751,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_ea16740e53125987e437",
+      "label": "quantumcore.armar_memoria_global(uuid,uuid) returns uuid",
+      "file_type": "concepto",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_ea6579288bbac7783906",
       "label": "actualizar_memoria_departamento",
       "file_type": "concepto",
@@ -21615,8 +21853,8 @@
       "id": "sem_concepto_ec3d7a913cabc0626ac9",
       "label": "origen_tipo",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L68",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21741,8 +21979,8 @@
       "id": "sem_concepto_efa1f375d76194fa51a3",
       "label": "public",
       "file_type": "concepto",
-      "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
-      "source_location": "L7",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22386,6 +22624,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_documento_1b9df7af8f7296021c9f",
+      "label": ".superpowers/sdd/task-2-review-package.md",
+      "file_type": "documento",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_documento_24e840cb319004900b10",
       "label": "contratos/trabajos/v1/README.md",
       "file_type": "documento",
@@ -22678,6 +22925,15 @@
       "label": "documentacion/ERRORES_Y_TRAMPAS.md",
       "file_type": "documento",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_documento_edbf41a77f189d10fca9",
+      "label": ".superpowers/sdd/task-2-report.md",
+      "file_type": "documento",
+      "source_file": ".superpowers/sdd/task-2-report.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -23042,6 +23298,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L10",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_102437886778369d66b3",
+      "label": "Estado",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L3",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -24677,6 +24943,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_5c7d322e27328206cbe6",
+      "label": "Diff stat",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L7",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_5cbff6e10dd40db6b2f8",
       "label": "Límite real",
       "file_type": "seccion",
@@ -25417,6 +25693,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_7b2bbd6ae40db24b14eb",
+      "label": "Retroceso",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_7bab5305f98e9524dd10",
       "label": "Anexo: estado de las correcciones",
       "file_type": "seccion",
@@ -25557,6 +25843,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_82d8e72b1bdb470d2fd1",
+      "label": "Documento",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L1",
+      "nivel": 0,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_831f80b8d58e7bc94cd9",
       "label": "14.4 Retención",
       "file_type": "seccion",
@@ -25687,6 +25983,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_87f65eeedf87db06fa68",
+      "label": "Commit",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_88152b6c10822d5c3f20",
       "label": "Decisiones pendientes de Sergio",
       "file_type": "seccion",
@@ -25703,6 +26009,16 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L138",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_883255f7941a6f008bfb",
+      "label": "Findings menores (triar en revisión final",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25822,6 +26138,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/GLOSARIO.md",
       "source_location": "L109",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_8ffa72c0505a5d5e7897",
+      "label": "Verificación",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -25983,6 +26309,16 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L128",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_9ac6750dd0100be25940",
+      "label": "Diff",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26417,6 +26753,26 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_ae79bc2a6ae38c5a36d9",
+      "label": "Concern",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "label": "Qué se hizo",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_af0b39fe038e35c2483e",
       "label": "Registros",
       "file_type": "seccion",
@@ -26813,6 +27169,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L466",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_c3bf525363306f1b15c3",
+      "label": "Archivos",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L9",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -27637,6 +28003,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_ef2ae621f3e60439c695",
+      "label": "Task 2 — Reporte",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L1",
+      "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_ef7106f86fc2a7a7906d",
       "label": "17.5 Topes de gasto",
       "file_type": "seccion",
@@ -27742,6 +28118,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L40",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_f3890c8f3b13235095f5",
+      "label": "Commits",
+      "file_type": "seccion",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L3",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -52695,6 +53081,15 @@
       "weight": 1.0
     },
     {
+      "source": "sdd_progress_progreso_memoria_evolutiva",
+      "target": "sdd_progress_findings_menores_triar_en_revisión_final",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
       "source": "sdd_task_1_report",
       "target": "sdd_task_1_report_task_1_quitar_los_triggers_de_inmutabilidad",
       "relation": "contains",
@@ -52782,6 +53177,105 @@
       "confidence": "EXTRACTED",
       "source_file": ".superpowers/sdd/task-1-review-package.md",
       "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report",
+      "target": "sdd_task_2_report_task_2_reporte",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report_task_2_reporte",
+      "target": "sdd_task_2_report_estado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report_task_2_reporte",
+      "target": "sdd_task_2_report_commit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report_task_2_reporte",
+      "target": "sdd_task_2_report_archivos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report_task_2_reporte",
+      "target": "sdd_task_2_report_qué_se_hizo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report_task_2_reporte",
+      "target": "sdd_task_2_report_retroceso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report_task_2_reporte",
+      "target": "sdd_task_2_report_verificación",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_report_task_2_reporte",
+      "target": "sdd_task_2_report_concern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_review_package",
+      "target": "sdd_task_2_review_package_commits",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_review_package",
+      "target": "sdd_task_2_review_package_diff_stat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "sdd_task_2_review_package",
+      "target": "sdd_task_2_review_package_diff",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -71448,6 +71942,17 @@
       "source": "sem_concepto_0f1422d98c5e1b48ca57",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -71463,6 +71968,17 @@
       "confidence": "INFERRED",
       "source_file": ".superpowers/sdd/task-2-brief.md",
       "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -71525,6 +72041,17 @@
       "source": "sem_concepto_0f1422d98c5e1b48ca57",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -71540,6 +72067,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L24",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0f1422d98c5e1b48ca57",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -73472,6 +74021,17 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_174b6b35518c513d929d",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
@@ -74055,6 +74615,17 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Fronteras",
       "confidence": "INFERRED",
       "source_file": "AGENTS.md",
@@ -74451,6 +75022,17 @@
       "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
       "context": "Flujo básico",
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
@@ -74598,6 +75180,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L824",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75691,6 +76284,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_170c4838a5a0e8f96b94",
+      "target": "sem_concepto_1c455ef2a5d0d155c652",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_170c4838a5a0e8f96b94",
+      "target": "sem_concepto_3705b59b1c3e162dabae",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_170c4838a5a0e8f96b94",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_170c4838a5a0e8f96b94",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_174b6b35518c513d929d",
       "target": "sem_concepto_396dd61b0a90d455912f",
       "relation": "coaparece_con",
@@ -75727,10 +76364,43 @@
       "source": "sem_concepto_174b6b35518c513d929d",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_174b6b35518c513d929d",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
       "context": "Task 2: `actualizar_resumen_departamento` + `armar_memoria_global",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L99",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_174b6b35518c513d929d",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_174b6b35518c513d929d",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -76512,6 +77182,94 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L173",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_3705b59b1c3e162dabae",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_47aacc76eb36d63e3173",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_535a264a0eca72b89d65",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_65f5040f9c81b672c61c",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_83d6280dc4babd626420",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_c4a861b5d2b16de24bb0",
+      "relation": "coaparece_con",
+      "context": "Verificación",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1c455ef2a5d0d155c652",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -82258,6 +83016,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_3705b59b1c3e162dabae",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3705b59b1c3e162dabae",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_379bc1254ce0412de438",
       "target": "sem_concepto_4ec7c53222c8a758c722",
       "relation": "coaparece_con",
@@ -83306,6 +84086,17 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
       "context": "Documento",
       "confidence": "INFERRED",
       "source_file": ".superpowers/sdd/task-4-brief.md",
@@ -83398,6 +84189,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_47aacc76eb36d63e3173",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83563,6 +84365,17 @@
       "confidence": "INFERRED",
       "source_file": ".superpowers/sdd/task-1-review-package.md",
       "source_location": "L17",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -83772,6 +84585,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L58",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_535a264a0eca72b89d65",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84124,6 +84948,17 @@
       "confidence": "INFERRED",
       "source_file": ".superpowers/sdd/task-1-report.md",
       "source_location": "L21",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_65f5040f9c81b672c61c",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84520,6 +85355,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_1_ESTADO.md",
       "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_83d6280dc4babd626420",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -85301,6 +86147,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L211",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "coaparece_con",
+      "context": "Retroceso",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -88234,6 +89091,17 @@
       "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_4d7594e57f7d03f35ede",
       "relation": "coaparece_con",
+      "context": "Diff",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
       "context": "Documento",
       "confidence": "INFERRED",
       "source_file": ".superpowers/sdd/task-4-brief.md",
@@ -89482,6 +90350,39 @@
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L74",
       "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_47aacc76eb36d63e3173",
+      "target": "sem_concepto_535a264a0eca72b89d65",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_47aacc76eb36d63e3173",
+      "target": "sem_concepto_65f5040f9c81b672c61c",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_47aacc76eb36d63e3173",
+      "target": "sem_concepto_83d6280dc4babd626420",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -91961,6 +92862,17 @@
     },
     {
       "source": "sem_concepto_535a264a0eca72b89d65",
+      "target": "sem_concepto_65f5040f9c81b672c61c",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_535a264a0eca72b89d65",
       "target": "sem_concepto_82a663f66b83b9621eb6",
       "relation": "coaparece_con",
       "context": "Decisión arquitectónica",
@@ -91978,6 +92890,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_1_ESTADO.md",
       "source_location": "L41",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_535a264a0eca72b89d65",
+      "target": "sem_concepto_83d6280dc4babd626420",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -93512,6 +94435,28 @@
     },
     {
       "source": "sem_concepto_5fc06b508e5d7d8d21be",
+      "target": "sem_concepto_639ce1b03dbbb2e674a6",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_5fc06b508e5d7d8d21be",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_5fc06b508e5d7d8d21be",
       "target": "sem_concepto_7914bc576c564cf76048",
       "relation": "coaparece_con",
       "context": "Diff",
@@ -93540,6 +94485,28 @@
       "confidence": "INFERRED",
       "source_file": ".superpowers/sdd/task-1-report.md",
       "source_location": "L6",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_5fc06b508e5d7d8d21be",
+      "target": "sem_concepto_90a43c6726988f5e0040",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_5fc06b508e5d7d8d21be",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -93584,6 +94551,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L24",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_5fc06b508e5d7d8d21be",
+      "target": "sem_concepto_aa940d2516e409e61b37",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -93654,6 +94632,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_639ce1b03dbbb2e674a6",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_639ce1b03dbbb2e674a6",
+      "target": "sem_concepto_90a43c6726988f5e0040",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_639ce1b03dbbb2e674a6",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_639ce1b03dbbb2e674a6",
+      "target": "sem_concepto_aa940d2516e409e61b37",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_63ac20f50c4abe2a5a4a",
       "target": "sem_concepto_6496b0b690eecc2f9720",
       "relation": "coaparece_con",
@@ -93683,6 +94705,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L8",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_65f5040f9c81b672c61c",
+      "target": "sem_concepto_83d6280dc4babd626420",
+      "relation": "coaparece_con",
+      "context": "Qué se hizo",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -94018,12 +95051,45 @@
     },
     {
       "source": "sem_concepto_710b3a51ba86c21983d2",
+      "target": "sem_concepto_90a43c6726988f5e0040",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_710b3a51ba86c21983d2",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_710b3a51ba86c21983d2",
       "target": "sem_concepto_92d1be5b56d1da7c8d4a",
       "relation": "coaparece_con",
       "context": "File Structure",
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L25",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_710b3a51ba86c21983d2",
+      "target": "sem_concepto_aa940d2516e409e61b37",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -94222,6 +95288,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L322",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_75fc0fa355075329acb3",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "coaparece_con",
+      "context": "Commit",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96261,6 +97338,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_90a43c6726988f5e0040",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_90a43c6726988f5e0040",
+      "target": "sem_concepto_aa940d2516e409e61b37",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "target": "sem_concepto_aa940d2516e409e61b37",
+      "relation": "coaparece_con",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_92d1be5b56d1da7c8d4a",
       "target": "sem_concepto_dc8fb3b088ae6f0b085b",
       "relation": "coaparece_con",
@@ -97819,6 +98929,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L211",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_aaef3928cdb8052e107b",
+      "target": "sem_concepto_c5baa9d277d6989d86a3",
+      "relation": "coaparece_con",
+      "context": "Concern",
+      "confidence": "INFERRED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -99722,6 +100843,50 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_1b9df7af8f7296021c9f",
+      "target": "sem_seccion_5c7d322e27328206cbe6",
+      "relation": "contiene",
+      "context": "Diff stat",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_1b9df7af8f7296021c9f",
+      "target": "sem_seccion_82d8e72b1bdb470d2fd1",
+      "relation": "contiene",
+      "context": "Documento",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_1b9df7af8f7296021c9f",
+      "target": "sem_seccion_9ac6750dd0100be25940",
+      "relation": "contiene",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_1b9df7af8f7296021c9f",
+      "target": "sem_seccion_f3890c8f3b13235095f5",
+      "relation": "contiene",
+      "context": "Commits",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L3",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -102076,6 +103241,17 @@
       "confidence": "EXTRACTED",
       "source_file": ".superpowers/sdd/progress.md",
       "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_90aec4ae770b66a0f8f1",
+      "target": "sem_seccion_883255f7941a6f008bfb",
+      "relation": "contiene",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -104606,6 +105782,94 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L137",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_102437886778369d66b3",
+      "relation": "contiene",
+      "context": "Estado",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_7b2bbd6ae40db24b14eb",
+      "relation": "contiene",
+      "context": "Retroceso",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_87f65eeedf87db06fa68",
+      "relation": "contiene",
+      "context": "Commit",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_8ffa72c0505a5d5e7897",
+      "relation": "contiene",
+      "context": "Verificación",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_ae79bc2a6ae38c5a36d9",
+      "relation": "contiene",
+      "context": "Concern",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "relation": "contiene",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_c3bf525363306f1b15c3",
+      "relation": "contiene",
+      "context": "Archivos",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_edbf41a77f189d10fca9",
+      "target": "sem_seccion_ef2ae621f3e60439c695",
+      "relation": "contiene",
+      "context": "Task 2 — Reporte",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -124069,6 +125333,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_7b2bbd6ae40db24b14eb",
+      "target": "sem_concepto_170c4838a5a0e8f96b94",
+      "relation": "menciona",
+      "context": "Retroceso",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7b2bbd6ae40db24b14eb",
+      "target": "sem_concepto_1c455ef2a5d0d155c652",
+      "relation": "menciona",
+      "context": "Retroceso",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7b2bbd6ae40db24b14eb",
+      "target": "sem_concepto_3705b59b1c3e162dabae",
+      "relation": "menciona",
+      "context": "Retroceso",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7b2bbd6ae40db24b14eb",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Retroceso",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7b2bbd6ae40db24b14eb",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "menciona",
+      "context": "Retroceso",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_7bab5305f98e9524dd10",
       "target": "sem_concepto_04654ccd2dc499e6f379",
       "relation": "menciona",
@@ -126555,6 +127874,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_87f65eeedf87db06fa68",
+      "target": "sem_concepto_75fc0fa355075329acb3",
+      "relation": "menciona",
+      "context": "Commit",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_87f65eeedf87db06fa68",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Commit",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_88152b6c10822d5c3f20",
       "target": "sem_concepto_28f1db169f835360e197",
       "relation": "menciona",
@@ -126727,6 +128068,94 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L138",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_5fc06b508e5d7d8d21be",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_639ce1b03dbbb2e674a6",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_90a43c6726988f5e0040",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_aa940d2516e409e61b37",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_ec3d7a913cabc0626ac9",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_883255f7941a6f008bfb",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Findings menores (triar en revisión final",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/progress.md",
+      "source_location": "L14",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -127222,6 +128651,28 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_8ffa72c0505a5d5e7897",
+      "target": "sem_concepto_1c455ef2a5d0d155c652",
+      "relation": "menciona",
+      "context": "Verificación",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_8ffa72c0505a5d5e7897",
+      "target": "sem_concepto_c4a861b5d2b16de24bb0",
+      "relation": "menciona",
+      "context": "Verificación",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L33",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -127959,6 +129410,149 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L128",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_0f1422d98c5e1b48ca57",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_174b6b35518c513d929d",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_9cfc71d4505833f6e363",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_c1118b82cf5f39ed77de",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9ac6750dd0100be25940",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Diff",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -130280,6 +131874,160 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
       "source_location": "L183",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae79bc2a6ae38c5a36d9",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "Concern",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae79bc2a6ae38c5a36d9",
+      "target": "sem_concepto_c5baa9d277d6989d86a3",
+      "relation": "menciona",
+      "context": "Concern",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_1c455ef2a5d0d155c652",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_47aacc76eb36d63e3173",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_535a264a0eca72b89d65",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_65f5040f9c81b672c61c",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_83d6280dc4babd626420",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_9c4f28d8b1f3e77de795",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_b226f2417de67416c14d",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_cb8ddeff296bfab645fa",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_ea16740e53125987e437",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_efa1f375d76194fa51a3",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_ae94b0b3f521fadc1a6f",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Qué se hizo",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -133866,6 +135614,17 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L466",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c3bf525363306f1b15c3",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Archivos",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-report.md",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -140591,6 +142350,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_f3890c8f3b13235095f5",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Commits",
+      "confidence": "EXTRACTED",
+      "source_file": ".superpowers/sdd/task-2-review-package.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_f39cffd1a7b99ed290b7",
       "target": "sem_concepto_337edd01d184ea2b5d75",
       "relation": "menciona",
@@ -142629,7 +144399,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1531,
-    "relaciones": 7278
+    "nodos": 1560,
+    "relaciones": 7394
   }
 }
