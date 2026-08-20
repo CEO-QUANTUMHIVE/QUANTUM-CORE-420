@@ -1,8 +1,12 @@
 # Hilo de continuidad
 
-Para arrancar una sesión nueva sin reconstruir nada. Fecha: 18 de agosto de 2026.
-Rama: `codex/fase-4-coordinacion-git`, pusheada, árbol limpio.
-Último commit: `b97f7f2` — `feat: router de agentes por tipo de trabajo y política de proveedores (Paso 5)`.
+Para arrancar una sesión nueva sin reconstruir nada. Fecha: 19 de agosto de 2026.
+Rama: `codex/fase-4-coordinacion-git`, pusheada a origin, árbol limpio.
+Último commit: `d844769` — `fix: el CEO mira lo que devuelve la base y extiende la reserva`.
+
+Esta vez la sesión que sigue puede ser en **OpenCode**, no en Claude Code. Lo
+de abajo no asume ninguna herramienta en particular — asume el repositorio,
+la base y el plan, que son los mismos para cualquiera.
 
 Esta vez la sesión que sigue puede ser en **OpenCode**, no en Claude Code. Lo
 de abajo no asume ninguna herramienta en particular — asume el repositorio,
@@ -16,10 +20,11 @@ la base y el plan, que son los mismos para cualquiera.
    Antes de abrir un archivo para buscar algo: `graphify query "..."`. Sólo se
    salta si ya sabés la ruta exacta, o si el grafo no cubre lo que buscás —y
    en ese caso, `graphify update`, no buscar a mano—.
-2. `documentacion/ERRORES_Y_TRAMPAS.md` — quince errores ya cometidos acá y la
-   regla que salió de cada uno. Leerlo entero ahorra horas. Las últimas dos
-   —14 y 15— son de esta noche: no confiar en que una CLI se comporta como su
-   documentación dice, verificar contra el binario real.
+2. `documentacion/ERRORES_Y_TRAMPAS.md` — dieciséis errores ya cometidos acá y
+   la regla que salió de cada uno. Leerlo entero ahorra horas. Las últimas dos
+   —15 y 16— son de esta fase: no confiar en que una CLI se comporta como su
+   documentación dice, verificar contra el binario real, y el rodeo por
+   `usuario_id` para el CEO de servicio (identidad).
 3. `documentacion/planes/PLAN_OPERATIVO.md` — el plan maestro. Seis pasos,
    en orden, con el porqué de cada uno. Este hilo dice cuáles ya están.
 
@@ -35,7 +40,7 @@ la base y el plan, que son los mismos para cualquiera.
 | **3 — El selector de proyecto, de verdad** | ✅ Hecho esta noche. |
 | **4 — Sesiones que no se borran** | ✅ Hecho esta noche, con una tabla distinta a la que decía el plan (ver abajo). |
 | **5 — El router de agentes e inteligencias** | ✅ Los dos routers hechos (items 1 y 2 de abajo). El 3 quedó diferido por una decisión de identidad (ver «Ítem 3 diferido»). |
-| **6 — Memoria global y control de gasto** | 🟡 Avanzando. Las tablas y funciones de base existen; falta enchufarlas (ver sección de abajo). |
+| **6 — Memoria global y control de gasto** | 🟡 Avanzando. Memoria evolutiva completa y aplicada; control de gasto enchufado (`registrar_costo`, `registrar_limite_gasto` aplicada). Falta: que los adaptadores Claude Code/Codex reporten tokens y una tabla de precios. |
 
 **El próximo paso lógico es terminar el 6.** Ver la sección siguiente.
 
@@ -187,10 +192,11 @@ La base ya tiene casi todo modelado; lo que falta es enchufarlo:
   `registrar_limite_gasto` (ámbitos departamento/trabajo/proveedor; `sesion`
   se rechaza porque `excede_limite` todavía no lo mira). La enforcement ya
   estaba en `excede_limite`, que `registrar_costo` dispara.
-  **Falta aplicar la migración a la base real.**
-- **`memorias_globales` / `decisiones_globales`**: ❌ sigue faltando la
-  función que promueve un resumen departamental a memoria global, con su flujo
-  pendiente → aprobada. Es lo siguiente del Paso 6.
+  **Aplicada a la base real con `herramientas/aplicar_migraciones.py`.**
+- **`memorias_globales` / `decisiones_globales`**: ✅ memoria evolutiva
+  completa esta sesión. Especificación en
+  `documentacion/planes/2026-08-19-memoria-evolutiva.md`, plan en
+  `...-memoria-evolutiva-plan.md`. Ver sección «Memoria evolutiva» abajo.
 
 ### Fuera del plan operativo, pendiente de antes
 - **Las áreas de demostración del panel** —Trabajos y Memoria siguen con
@@ -200,11 +206,74 @@ La base ya tiene casi todo modelado; lo que falta es enchufarlo:
   pero no hace push. Falta el token de instalación de la GitHub App.
 - **Mover el panel fuera de GCP** antes de que se acaben los créditos. El
   `Dockerfile` no depende de nada de Google. La VM de Oracle está a medio
-  crear.
-- **`publicar_rechazo`/`publicar_resultado` no miran lo que devuelven las
-  funciones de la base** — confían en que salió bien. Y `renovar_reserva`
-  existe y nadie la llama: un agente que tarda más de 5 minutos en una tarea
-  de hasta 1.800 segundos permitidos pierde la reserva antes de entregar.
+  crear. **Decisión de Sergio (19/08): por ahora queda en GCP.**
+
+---
+
+## Memoria evolutiva (19/08)
+
+Lo que se construyó y aplicó esta sesión. Todo aplicado a la base real vía
+`herramientas/aplicar_migraciones.py` (commit explícito + verificación desde
+una segunda conexión) y verificado con `herramientas/validar_memoria_evolutiva.py`
+(salida `MEMORIA_EVOLUTIVA_OK ...`).
+
+Migraciones aplicadas en producción:
+
+1. `20260818120000_limite_de_gasto.sql` — `registrar_limite_gasto`.
+2. `20260819010000_memoria_mutable.sql` — quita los triggers
+   `*_historial_inmutable` (la memoria deja de ser append-only).
+3. `20260819020000_actualizar_y_armar.sql` — `actualizar_resumen_departamento`
+   (versiona en historial en vez de reescribir) y `armar_memoria_global`
+   (consolida un resumen promovido en la memoria global, resuelve Dominus,
+   registra evento con `correlacion_id` autogenerado). Se relajó
+   `validar_memoria_global` para que deje pasar resúmenes nuevos de
+   departamentos nuevos.
+4. `20260819030000_revertir_y_borrar.sql` — `revertir_memoria`,
+   `borrar_memoria_global` y `borrar_resumen_departamento`, con chequeo de
+   dependencias antes de borrar (no se borra una memoria referenciada por un
+   evento).
+5. `20260819040000_origen_tipo_global.sql` — alinea el CHECK
+   `memorias_globales_origen_tipo_check` a los 6 valores de
+   `resumenes_departamento` (antes `memorias_globales` sólo aceptaba 3 y
+   rechazaba resúmenes de varios departamentos).
+6. `20260819050000_reflejo_automatico.sql` — trigger
+   `resumenes_reflejar_en_global` que auto-consolida a la memoria global todo
+   resumen promovido (flag `vigente`, decisión `aprobada`), resolviendo al
+   administrador global; si no hay admin global, no hace nada (lo verifica
+   quien corresponda). Además `actualizar_resumen_departamento` rechaza
+   resúmenes no vigentes y `armar_memoria_global` bloquea el resumen con
+   `FOR UPDATE` y exige `vigente`.
+
+Reglas de diseño (de la sesión de diseño previa, forma 1):
+
+- La memoria es **mutable**: cada cambio versiona en el historial, nada se
+  borra solo (no hay Alzheimer automático).
+- El borrado (global o de resumen) es **sólo de `usuario_autoridad_id`**
+  (Sergio), con motivo obligatorio.
+- El reflejo a la memoria global es automático vía trigger; Dominus = CEO
+  general de QuantumCore (lee memoria global + bus).
+- Hermes de Nous (decidido con Sergio): no entra a este repo todavía. Dominus
+  orquesta; Hermes sería músculo de workers de departamentos, más adelante.
+
+Bugs reales encontrados por el verificador y corregidos en el camino:
+`armar_memoria_global` pasaba `null` como `correlacion_id` a
+`registrar_evento_interno` (`eventos.correlacion_id` es NOT NULL) — se
+autogenera con `gen_random_uuid()`; y el CHECK de `origen_tipo` incompatía
+entre tablas (ítem 5).
+
+---
+
+## Robustez del bucle del CEO (19/08, `d844769`)
+
+- `publicar_rechazo` ahora mira lo que devuelve `rechazar_trabajo` y avisa si
+  el rechazo no quedó escrito (era la trampa 2: fallar en silencio).
+- `publicar_resultado` levanta si `completar_trabajo` devuelve `null` (reserva
+  vencida): no queda memoria promovida de un trabajo que no se entregó.
+- `renovar_reserva` existe en `ClienteDeControlPostgres` y ahora se usa:
+  `NodoQuantum.ejecutar_un_ciclo` la llama tras validar el perfil, extendiendo
+  la reserva a `segundos_maximos` del perfil (TTL de reserva = 5 min; un
+  trabajo de hasta 1.800 s permitidos la perdía a mitad de camino).
+- Cubierto por `pruebas/test_renovacion_y_publicacion.py` (8 pruebas).
 
 ---
 
@@ -217,12 +286,15 @@ python herramientas/ceo_departamental.py <codigo> "<ruta>" --agente claude-code 
 python herramientas/ceo_departamental.py <codigo> "<ruta>" --agente codex --un-ciclo
 python herramientas/ceo_departamental.py <codigo> "<ruta>" --agente claude-code --paga aws --un-ciclo
 python herramientas/validar_memoria_remota.py <codigo>
-python -m pytest pruebas/ --ignore=pruebas/test_nodo_quantum.py -q   # 231 pruebas
+python herramientas/aplicar_migraciones.py                        # aplica migraciones pendientes a la base real
+python herramientas/validar_memoria_evolutiva.py                  # verificador de memoria evolutiva (aplica y revierte)
+python -m pytest pruebas/ --ignore=pruebas/test_nodo_quantum.py -q   # 257 pruebas
 cd interfaz && npm test                                        # build + 16 pruebas
 cd interfaz && npm run lint
 powershell -File herramientas/interruptor_aws.ps1               # prende/apaga AWS Bedrock para el repo actual
 aws login                                                        # cuando Bedrock falle con "session has expired"
 gcloud run deploy quantumcore-panel --source interfaz --region us-central1 --project bubbly-stone-502214-u7
+# panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app
 graphify query "lo que busques"                                  # ANTES de abrir archivos, siempre
 ```
 
