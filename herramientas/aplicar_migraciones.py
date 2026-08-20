@@ -26,6 +26,7 @@ MIGRACIONES = [
     "20260819020000_actualizar_y_armar.sql",
     "20260819030000_revertir_y_borrar.sql",
     "20260819040000_origen_tipo_global.sql",
+    "20260819050000_reflejo_automatico.sql",
 ]
 
 FIRMAS = [
