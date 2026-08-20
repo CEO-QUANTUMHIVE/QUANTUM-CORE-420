@@ -2,7 +2,7 @@
 
 Para arrancar una sesión nueva sin reconstruir nada. Fecha: 20 de agosto de 2026.
 Rama: `codex/fase-4-coordinacion-git`, pusheada a origin, árbol limpio.
-Último commit: `d844769` — `fix: el CEO mira lo que devuelve la base y extiende la reserva` (sigue HILO abajo con el área Trabajos 20/08).
+Último commit: `5e0d7f1` — `feat: el área Trabajos del panel lee de la base real`.
 
 Esta vez la sesión que sigue puede ser en **OpenCode**, no en Claude Code. Lo
 de abajo no asume ninguna herramienta en particular — asume el repositorio,
@@ -199,15 +199,14 @@ La base ya tiene casi todo modelado; lo que falta es enchufarlo:
   `...-memoria-evolutiva-plan.md`. Ver sección «Memoria evolutiva» abajo.
 
 ### Fuera del plan operativo, pendiente de antes
-- **Área Trabajos del panel**: ✅ conectada (20/08). El panel mostró datos fijos
-  desde el arranque; ahora lee `public.trabajos_del_panel()` (migración
-  `20260820010000_trabajos_del_panel.sql`, puente público con el patrón de
-  `departamentos_conectados`) vía `GET /v1/trabajos`, mapea los estados de la
-  base a los del panel (incluye Fallido/Cancelado) y la orden rápida ya
-  delega a un departamento real por `/v1/dominus/delegar`. El área Memoria
-  sigue con datos fijos a propósito (el plan dice no tocarla todavía).
-- **Publicar las ramas del agente.** `AdaptadorModeloDirecto` confirma local
-  pero no hace push. Falta el token de instalación de la GitHub App.
+- **Área Trabajos del panel**: ✅ conectada (20/08). Ver sección «Área Trabajos
+  del panel, conectada» más abajo. El área Memoria sigue con datos fijos a
+  propósito (el plan dice no tocarla todavía; la memoria evolutiva de la base
+  ya está lista para enchufarla cuando toque).
+- **Publicar las ramas del agente.** La GitHub App está verificada (16 repos
+  listados); `AdaptadorModeloDirecto` confirma local pero no hace push. Falta
+  usar el token de instalación como credential de `git`, o la sesión de las
+  CLIs.
 - **Mover el panel fuera de GCP** antes de que se acaben los créditos. El
   `Dockerfile` no depende de nada de Google. La VM de Oracle está a medio
   crear. **Decisión de Sergio (19/08): por ahora queda en GCP.**
@@ -309,6 +308,24 @@ la base de verdad:
 - Verificado contra la base real: la función devuelve los 11 trabajos
   existentes con su departamento. Interfaz: 16 pruebas + lint OK. Python:
   257 pruebas OK.
+
+---
+
+## Cierre de sesión (20/08)
+
+- **Panel redesplegado** en Cloud Run. La URL cambió con la revisión:
+  `https://quantumcore-panel-854335368640.us-central1.run.app` (la anterior,
+  `quantumcore-panel-3eb2wgn6xa-uc.a.run.app`, queda obsoleta).
+- **GitHub App verificada en funcionamiento**: `GET /v1/repositorios-github`
+  con el panel desplegado lista los **16 repos** reales de
+  `CEO-QUANTUMHIVE`. El token de instalación se genera al vuelo (App ID +
+  private key + installation ID ya están en env vars de Cloud Run), dura 1
+  hora y se descarta — **no hay token fijo que guardar ni copiar**. Para que
+  el CEO local pushee ramas falta usar ese token como credential de `git` en
+  `AdaptadorModeloDirecto` (o la sesión GitHub de las CLIs). Sigue siendo el
+  único pendiente del ítem 3.
+- **Documento para seguir con ChatGPT**: el resumen y el esquema de lo hecho
+  quedaron en `documentacion/RESUMEN_PARA_CHATGPT.md`.
 
 ---
 

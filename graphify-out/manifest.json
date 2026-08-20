@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "herramientas/generar_grafo_semantico_local.py": {
-    "mtime": 1786345225.4551332,
-    "ast_hash": "843d7a40c2b10a6412aec7fa8caa6118",
+    "mtime": 1787175339.797041,
+    "ast_hash": "6afcbdc5f2e81d1f11c917ce9193daf3",
     "semantic_hash": ""
   },
   "herramientas/instalar_ganchos_grafo.ps1": {
@@ -1125,8 +1125,8 @@
     "semantic_hash": ""
   },
   ".superpowers/sdd/progress.md": {
-    "mtime": 1787174138.8932972,
-    "ast_hash": "02c035f3aef16190999e88fe654f3093",
+    "mtime": 1787174865.780735,
+    "ast_hash": "1d8f67f072ebcdb2ce235532139af8f3",
     "semantic_hash": ""
   },
   ".superpowers/sdd/task-1-brief.md": {
@@ -1150,8 +1150,8 @@
     "semantic_hash": ""
   },
   "supabase/migrations/20260819020000_actualizar_y_armar.sql": {
-    "mtime": 1787173704.0523808,
-    "ast_hash": "6f54e439615226d742b0660bdd1a7087",
+    "mtime": 1787174980.760735,
+    "ast_hash": "b5bc0199dd7ccc3cce159bd2eb3234ca",
     "semantic_hash": ""
   },
   "supabase/retrocesos/20260819020000_actualizar_y_armar_down.sql": {
@@ -1190,13 +1190,18 @@
     "semantic_hash": ""
   },
   ".superpowers/sdd/task-3-report.md": {
-    "mtime": 1787174256.8552868,
-    "ast_hash": "19cd52da74ff6148e13dd6ac486c6ebc",
+    "mtime": 1787174758.756237,
+    "ast_hash": "5c729a50d4f7e3ee8e50913beb8877cb",
     "semantic_hash": ""
   },
   ".superpowers/sdd/task-3-review-package.md": {
     "mtime": 1787174289.0510583,
     "ast_hash": "234aad3e0249a4779ca950f90a2f5d73",
+    "semantic_hash": ""
+  },
+  "herramientas/validar_memoria_evolutiva.py": {
+    "mtime": 1787174891.0714097,
+    "ast_hash": "acee2294dca47be71d964527475776ed",
     "semantic_hash": ""
   }
 }
