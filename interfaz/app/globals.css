@@ -111,7 +111,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .datos-trabajo b { overflow: hidden; font-size: 10px; font-weight: 560; white-space: nowrap; text-overflow: ellipsis; }
 .datos-trabajo small { margin-top: 5px; color: #5c626e; font: 8px var(--fuente-mono); }
 .estado { width: max-content; padding: 4px 7px; border-radius: 5px; font: 8px var(--fuente-mono); }
-.estado-en-curso { color: #6cd9e7; background: rgba(53,201,220,.09); }.estado-en-espera { color: #d3a95f; background: rgba(232,185,103,.09); }.estado-completado { color: #62ce96; background: rgba(94,212,154,.09); }
+.estado-en-curso { color: #6cd9e7; background: rgba(53,201,220,.09); }.estado-en-espera { color: #d3a95f; background: rgba(232,185,103,.09); }.estado-completado { color: #62ce96; background: rgba(94,212,154,.09); }.estado-fallido { color: #ff7a7a; background: rgba(255,97,97,.1); }.estado-cancelado { color: #9aa0aa; background: rgba(154,160,170,.1); }
 .memoria-breve { display: grid; grid-template-columns: 27px 1fr; gap: 9px; padding: 17px 19px; border-bottom: 1px solid rgba(255,255,255,.055); }
 .memoria-breve:last-child { border-bottom: 0; }
 .memoria-breve > span { width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid rgba(139,124,255,.16); border-radius: 7px; color: #8e82ef; font-size: 12px; }

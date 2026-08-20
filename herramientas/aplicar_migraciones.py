@@ -27,6 +27,7 @@ MIGRACIONES = [
     "20260819030000_revertir_y_borrar.sql",
     "20260819040000_origen_tipo_global.sql",
     "20260819050000_reflejo_automatico.sql",
+    "20260820010000_trabajos_del_panel.sql",
 ]
 
 FIRMAS = [
@@ -36,6 +37,7 @@ FIRMAS = [
     "quantumcore.revertir_memoria(uuid,uuid)",
     "quantumcore.borrar_memoria_global(uuid,uuid)",
     "quantumcore.borrar_resumen_departamento(uuid,uuid)",
+    "public.trabajos_del_panel()",
 ]
 
 

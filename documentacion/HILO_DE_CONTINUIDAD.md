@@ -1,8 +1,8 @@
 # Hilo de continuidad
 
-Para arrancar una sesión nueva sin reconstruir nada. Fecha: 19 de agosto de 2026.
+Para arrancar una sesión nueva sin reconstruir nada. Fecha: 20 de agosto de 2026.
 Rama: `codex/fase-4-coordinacion-git`, pusheada a origin, árbol limpio.
-Último commit: `d844769` — `fix: el CEO mira lo que devuelve la base y extiende la reserva`.
+Último commit: `d844769` — `fix: el CEO mira lo que devuelve la base y extiende la reserva` (sigue HILO abajo con el área Trabajos 20/08).
 
 Esta vez la sesión que sigue puede ser en **OpenCode**, no en Claude Code. Lo
 de abajo no asume ninguna herramienta en particular — asume el repositorio,
@@ -199,9 +199,13 @@ La base ya tiene casi todo modelado; lo que falta es enchufarlo:
   `...-memoria-evolutiva-plan.md`. Ver sección «Memoria evolutiva» abajo.
 
 ### Fuera del plan operativo, pendiente de antes
-- **Las áreas de demostración del panel** —Trabajos y Memoria siguen con
-  datos fijos. El plan dice explícitamente no tocar Memoria todavía; Trabajos
-  conviene conectarla temprano.
+- **Área Trabajos del panel**: ✅ conectada (20/08). El panel mostró datos fijos
+  desde el arranque; ahora lee `public.trabajos_del_panel()` (migración
+  `20260820010000_trabajos_del_panel.sql`, puente público con el patrón de
+  `departamentos_conectados`) vía `GET /v1/trabajos`, mapea los estados de la
+  base a los del panel (incluye Fallido/Cancelado) y la orden rápida ya
+  delega a un departamento real por `/v1/dominus/delegar`. El área Memoria
+  sigue con datos fijos a propósito (el plan dice no tocarla todavía).
 - **Publicar las ramas del agente.** `AdaptadorModeloDirecto` confirma local
   pero no hace push. Falta el token de instalación de la GitHub App.
 - **Mover el panel fuera de GCP** antes de que se acaben los créditos. El
@@ -274,6 +278,37 @@ entre tablas (ítem 5).
   la reserva a `segundos_maximos` del perfil (TTL de reserva = 5 min; un
   trabajo de hasta 1.800 s permitidos la perdía a mitad de camino).
 - Cubierto por `pruebas/test_renovacion_y_publicacion.py` (8 pruebas).
+
+---
+
+## Área Trabajos del panel, conectada (20/08)
+
+El panel mostró trabajos fijos desde el arranque; el área Trabajos ahora lee de
+la base de verdad:
+
+- **Migración `20260820010000_trabajos_del_panel.sql`**: puente público
+  `public.trabajos_del_panel()` que devuelve `jsonb` con los trabajos
+  ordenados por `actualizado_en`, uniendo `api_quantumcore.trabajos` con
+  `api_quantumcore.departamentos` (codigo y nombre). Sigue el patrón de
+  `departamentos_conectados` (vista + puente, `security invoker`, grant sólo a
+  `service_role`).
+- **Ruta `GET /v1/trabajos`** (`interfaz/app/v1/trabajos/route.ts`),
+  protegida con `verificarPanel` como el resto de las rutas del panel.
+  Coexiste con los sub-recursos `/v1/trabajos/{rechazar,completar,avance,...}`
+  que ya existían.
+- **`page.tsx`**: el estado `trabajos` arranca vacío y se llena desde
+  `/v1/trabajos` en uno de los `useEffect` de arranque (junto a departamentos
+  y proveedores). Los estados de la base se traducen a los del panel:
+  pendiente→En espera, reservado/en_ejecucion/en_revision→En curso,
+  esperando_aprobacion→En espera, completado→Completado, fallido/vencido→Fallido,
+  cancelado→Cancelado (se agregaron las clases CSS de los dos nuevos). La
+  métrica «Trabajos abiertos» de la portada y la lista «Actividad reciente»
+  usan los mismos datos. La orden rápida del centro ahora delega a un
+  departamento real por `/v1/dominus/delegar` y recarga la lista (antes
+  creaba un trabajo falso en el estado local).
+- Verificado contra la base real: la función devuelve los 11 trabajos
+  existentes con su departamento. Interfaz: 16 pruebas + lint OK. Python:
+  257 pruebas OK.
 
 ---
 

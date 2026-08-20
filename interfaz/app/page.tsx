@@ -5,6 +5,7 @@ import { FormEvent, useEffect, useMemo, useState } from "react";
 import { DepartamentosPanel } from "./DepartamentosPanel";
 import { DominusChat } from "./DominusChat";
 import { ProveedoresPanel } from "./ProveedoresPanel";
+import type { TrabajoDelPanel } from "./v1/trabajos/route";
 
 type Area =
   | "Centro"
@@ -14,13 +15,39 @@ type Area =
   | "Memoria"
   | "Conexiones";
 
+type EstadoDeTrabajo = "En curso" | "En espera" | "Completado" | "Fallido" | "Cancelado";
+
 type Trabajo = {
-  id: number;
+  id: string;
   titulo: string;
   proyecto: string;
-  estado: "En curso" | "En espera" | "Completado";
+  estado: EstadoDeTrabajo;
   hora: string;
 };
+
+const estadosDeBase: Record<TrabajoDelPanel["estado"], EstadoDeTrabajo> = {
+  pendiente: "En espera",
+  reservado: "En curso",
+  en_ejecucion: "En curso",
+  en_revision: "En curso",
+  esperando_aprobacion: "En espera",
+  completado: "Completado",
+  fallido: "Fallido",
+  cancelado: "Cancelado",
+  vencido: "Fallido",
+};
+
+function desdeLaBase(trabajo: TrabajoDelPanel): Trabajo {
+  return {
+    id: trabajo.id,
+    titulo: trabajo.titulo,
+    proyecto: trabajo.departamento_nombre,
+    estado: estadosDeBase[trabajo.estado],
+    hora: new Intl.DateTimeFormat("es-AR", { hour: "2-digit", minute: "2-digit", hour12: false }).format(
+      new Date(trabajo.actualizado_en),
+    ),
+  };
+}
 
 type Departamento = {
   departamento_id: string;
@@ -62,13 +89,9 @@ const memorias = [
   },
 ];
 
-const trabajosIniciales: Trabajo[] = [
-  { id: 1, titulo: "Definir contrato del adaptador", proyecto: "Motor de Voz", estado: "En curso", hora: "12:42" },
-  { id: 2, titulo: "Indexar decisiones de arquitectura", proyecto: "QuantumCore", estado: "Completado", hora: "11:18" },
-  { id: 3, titulo: "Revisar grafo del proyecto", proyecto: "Fábrica Web", estado: "En espera", hora: "10:05" },
-];
+const trabajosIniciales: Trabajo[] = [];
 
-function Estado({ valor }: { valor: Trabajo["estado"] }) {
+function Estado({ valor }: { valor: EstadoDeTrabajo }) {
   return <span className={`estado estado-${valor.toLowerCase().replace(" ", "-")}`}>{valor}</span>;
 }
 
@@ -100,7 +123,18 @@ export default function Inicio() {
         setDepartamentoActivo((actual) => actual || lista[0]?.codigo || "");
       })
       .catch(() => undefined);
+
+    // Los trabajos son los de verdad, no una muestra fija: el área Trabajos
+    // y la métrica de la portada leen de la base.
+    cargarTrabajos();
   }, []);
+
+  function cargarTrabajos() {
+    fetch("/v1/trabajos")
+      .then((r) => r.json())
+      .then((d) => setTrabajos(Array.isArray(d.trabajos) ? d.trabajos.map(desdeLaBase) : []))
+      .catch(() => undefined);
+  }
 
   const proyecto = useMemo(
     () => departamentos.find((item) => item.codigo === departamentoActivo) ?? departamentos[0],
@@ -115,24 +149,24 @@ export default function Inicio() {
   function crearTrabajo(evento: FormEvent<HTMLFormElement>) {
     evento.preventDefault();
     const titulo = entrada.trim();
-    if (!titulo) return;
+    if (!titulo || !proyecto) return;
 
-    setTrabajos((actuales) => [
-      {
-        id: Date.now(),
+    // La orden rápida delega a un departamento real, como el botón de
+    // aprobación que sale en el chat: el título dice qué dejar hecho.
+    fetch("/v1/dominus/delegar", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        departamento_codigo: proyecto.codigo,
         titulo,
-        proyecto: proyecto?.nombre ?? "Sin departamento",
-        estado: "En espera",
-        hora: new Intl.DateTimeFormat("es-AR", {
-          hour: "2-digit",
-          minute: "2-digit",
-          hour12: false,
-        }).format(new Date()),
-      },
-      ...actuales,
-    ]);
-    setEntrada("");
-    setAreaActiva("Trabajos");
+        resultado_esperado: titulo,
+        descripcion: "",
+      }),
+    })
+      .then((r) => (r.ok ? cargarTrabajos() : Promise.reject()))
+      .then(() => setEntrada(""))
+      .then(() => setAreaActiva("Trabajos"))
+      .catch(() => undefined);
   }
 
   return (
@@ -245,7 +279,11 @@ export default function Inicio() {
                 </article>
                 <article className="tarjeta-metrica">
                   <div className="metrica-icono cian">✓</div>
-                  <div><small>Trabajos abiertos</small><strong>{trabajos.filter((item) => item.estado !== "Completado").length}</strong><p>1 en curso · {trabajos.filter((item) => item.estado === "En espera").length} en espera</p></div>
+                  <div>
+                    <small>Trabajos abiertos</small>
+                    <strong>{trabajos.filter((item) => item.estado !== "Completado").length}</strong>
+                    <p>{trabajos.filter((item) => item.estado === "En curso").length} en curso · {trabajos.filter((item) => item.estado === "En espera").length} en espera</p>
+                  </div>
                 </article>
                 <article className="tarjeta-metrica">
                   <div className="metrica-icono verde">◎</div>
@@ -265,6 +303,11 @@ export default function Inicio() {
                 <section className="panel panel-trabajos">
                   <CabeceraPanel titulo="Actividad reciente" enlace="Ver trabajos" alPulsar={() => navegar("Trabajos")} />
                   <div className="tabla-trabajos">
+                    {trabajos.length === 0 && (
+                      <p style={{ color: "var(--suave)", fontSize: 12, padding: 14 }}>
+                        Todavía no hay trabajos. Pedí algo desde el centro.
+                      </p>
+                    )}
                     {trabajos.slice(0, 3).map((trabajo) => (
                       <div className="fila-trabajo" key={trabajo.id}>
                         <span className="indicador-trabajo" />
@@ -333,6 +376,11 @@ export default function Inicio() {
             <Seccion titulo="Trabajos orquestados" bajada="Cada pedido se convierte en un trabajo trazable. Desde acá se ve qué proyecto actúa, qué estado tiene y cuándo cambió.">
               <div className="lista-completa">
                 <div className="cabecera-lista"><span>Trabajo</span><span>Proyecto</span><span>Estado</span><span>Hora</span></div>
+                {trabajos.length === 0 && (
+                  <p style={{ color: "var(--suave)", fontSize: 13, padding: 18 }}>
+                    Todavía no hay trabajos. Pedí algo desde el centro o en la conversación con Dominus.
+                  </p>
+                )}
                 {trabajos.map((trabajo) => (
                   <article key={trabajo.id}><span className="trabajo-titulo"><i />{trabajo.titulo}</span><span>{trabajo.proyecto}</span><Estado valor={trabajo.estado} /><time>{trabajo.hora}</time></article>
                 ))}

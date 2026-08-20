@@ -209,6 +209,7 @@ begin
 end;
 $$;
 
+drop trigger if exists resumenes_reflejar_en_global on quantumcore.resumenes_departamento;
 create trigger resumenes_reflejar_en_global
 after insert on quantumcore.resumenes_departamento
 for each row
