@@ -19,6 +19,8 @@ class ClienteDeControl(Protocol):
 
     def publicar_resultado(self, trabajo: dict[str, Any], resultado: dict[str, Any]) -> None: ...
 
+    def renovar_reserva(self, trabajo_id: str, segundos: int) -> bool: ...
+
 
 class EjecutorContenido(Protocol):
     def ejecutar(self, trabajo: dict[str, Any]) -> dict[str, Any]: ...
@@ -54,6 +56,13 @@ class NodoQuantum:
             motivo = str(error)
             self._cliente.publicar_rechazo(trabajo, motivo)
             return ResultadoDeCiclo("rechazado", trabajo_id, motivo)
+
+        # La reserva se crea por 5 minutos, pero el perfil permite hasta
+        # `segundos_maximos`. Se extiende antes de ejecutar para que un
+        # trabajo largo no pierda la reserva a mitad de camino (y se
+        # reintente en paralelo). Es best-effort: si no se puede extender, se
+        # ejecuta igual y la entrega fallará con la reserva vencida.
+        self._cliente.renovar_reserva(trabajo_id, perfil.segundos_maximos)
 
         # Si el agente falla, el motivo se publica en vez de dejar que la
         # excepción suba. Antes de esto, un agente caído hacía que el trabajo

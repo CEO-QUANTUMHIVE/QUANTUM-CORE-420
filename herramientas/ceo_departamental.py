@@ -113,6 +113,26 @@ class ClienteDeControlPostgres:
         self._tokens[str(trabajo["id"])] = token
         return trabajo
 
+    def renovar_reserva(self, trabajo_id: str, segundos: int) -> bool:
+        """Extiende la reserva del trabajo, best-effort.
+
+        `reclamar_trabajo` reserva por 5 minutos, pero el perfil permite hasta
+        `segundos_maximos`. Sin esta extensión, un trabajo largo pierde la
+        reserva a mitad de camino y se reintenta en paralelo. Si ya venció, no
+        se puede revivir: devuelve ``False`` y no levanta.
+        """
+        token = self._tokens.get(trabajo_id, "")
+        if not token:
+            return False
+        huella = sha256(token.encode()).hexdigest()
+        try:
+            return self._uno(
+                "select quantumcore.renovar_reserva(%s,%s,make_interval(secs => %s))",
+                (trabajo_id, huella, segundos),
+            ) is True
+        except Exception:
+            return False
+
     def publicar_rechazo(self, trabajo: dict[str, Any], motivo: str) -> None:
         """Deja el motivo escrito en la base, no sólo en esta pantalla.
 
@@ -124,10 +144,12 @@ class ClienteDeControlPostgres:
         token = self._tokens.pop(trabajo_id, "")
         print(f"  RECHAZADO {trabajo_id}: {motivo}")
         try:
-            self._uno(
+            rechazado = self._uno(
                 "select quantumcore.rechazar_trabajo(%s,%s,%s,%s,%s)",
                 (trabajo_id, sha256(token.encode()).hexdigest(), motivo[:500], None, None),
             )
+            if rechazado is not True:
+                print(f"  (el rechazo NO quedó escrito en la base: {trabajo_id})")
         except Exception as error:  # el rechazo no puede tapar la falla original
             print(f"  (no se pudo registrar el rechazo: {type(error).__name__}: {error})")
 
@@ -164,6 +186,16 @@ class ClienteDeControlPostgres:
                      json.dumps(evidencias), json.dumps(resultado.get("resultado", {}))),
                 )
                 entrega = cursor.fetchone()[0]
+
+                if entrega is None:
+                    # completar_trabajo devolvió null: la reserva ya no está
+                    # activa. Levantar hace que el `with conexion` haga
+                    # rollback, así no queda memoria promovida de un trabajo
+                    # que no se entregó.
+                    raise RuntimeError(
+                        f"completar_trabajo no entregó el trabajo {trabajo_id}: "
+                        "la reserva ya no está activa"
+                    )
             conexion.commit()
 
         print(f"  MEMORIA {resumen_id}")

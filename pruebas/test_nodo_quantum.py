@@ -9,6 +9,7 @@ class ClienteFalso:
         self.trabajo = trabajo
         self.rechazos = []
         self.resultados = []
+        self.renovaciones = []
 
     def reclamar(self):
         trabajo, self.trabajo = self.trabajo, None
@@ -19,6 +20,10 @@ class ClienteFalso:
 
     def publicar_resultado(self, trabajo, resultado):
         self.resultados.append((trabajo["id"], resultado))
+
+    def renovar_reserva(self, trabajo_id, segundos):
+        self.renovaciones.append((trabajo_id, segundos))
+        return True
 
 
 class EjecutorFalso:
