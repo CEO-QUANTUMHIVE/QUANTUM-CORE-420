@@ -34,6 +34,7 @@ FIRMAS = [
     "quantumcore.armar_memoria_global(uuid,uuid)",
     "quantumcore.revertir_memoria(uuid,uuid)",
     "quantumcore.borrar_memoria_global(uuid,uuid)",
+    "quantumcore.borrar_resumen_departamento(uuid,uuid)",
 ]
 
 
