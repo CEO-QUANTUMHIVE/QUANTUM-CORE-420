@@ -12,11 +12,15 @@
  *   X-Hub-Signature-256: sha256=<hex>
  *   X-GitHub-Event: push | pull_request | check_run | …
  *   X-GitHub-Delivery: <uuid>
- *   X-Quantum-Repositorio: <uuid del repositorio en QuantumCore>
+ *
+ * El repositorio se resuelve desde `repository.full_name` del cuerpo firmado.
+ * GitHub no envía sesión Supabase ni encabezados privados de QuantumCore: la
+ * firma HMAC es la identidad de la App para esta única ruta.
  */
 
 import "server-only";
-import { autenticar, respuestaError, rpc, uuid } from "@/lib/servidor/supabase";
+import { identificarRepositorioGitHub } from "@/lib/servidor/evento-github";
+import { respuestaError, rpc } from "@/lib/servidor/supabase";
 
 const GITHUB_APP_WEBHOOK_SECRET = process.env.GITHUB_APP_WEBHOOK_SECRET ?? "";
 
@@ -91,21 +95,17 @@ export async function POST(peticion: Request) {
       return Response.json({ error: "cuerpo_invalido" }, { status: 400 });
     }
 
-    // 5. Repositorio en QuantumCore (encabezado propio que agrega el router)
-    const repositorioId = uuid(
-      peticion.headers.get("x-quantum-repositorio"),
-      "repositorio",
-    );
-
-    // 6. Autenticar actor (agente de servicio de la App)
-    const actor = await autenticar(peticion);
+    // 5. Resolver el repositorio desde el mismo cuerpo que cubre la firma.
+    const repositorio = identificarRepositorioGitHub(carga);
+    if (!repositorio) {
+      return Response.json({ error: "repositorio_github_invalido" }, { status: 400 });
+    }
 
     const accion = typeof carga.action === "string" ? carga.action : null;
 
-    // 7. Registrar en la base (idempotente por delivery_id)
-    const resultado = await rpc<Record<string, unknown>>("github_webhook", {
-      p_actor_usuario_id: actor,
-      p_repositorio_id: repositorioId,
+    // 6. Registrar evento y reflejar pushes/PR en Memoria.
+    const resultado = await rpc<Record<string, unknown>>("github_webhook_de_app", {
+      p_repositorio_identificador: repositorio,
       p_delivery_id: deliveryId,
       p_tipo_evento: tipoEvento,
       p_accion: accion,
