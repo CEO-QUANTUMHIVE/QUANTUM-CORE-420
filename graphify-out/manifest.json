@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/page.tsx": {
-    "mtime": 1786991095.9117124,
-    "ast_hash": "7b3c9d7906c416b707178570a5d2a7ef",
+    "mtime": 1787272238.1004014,
+    "ast_hash": "54b9f16d4184a37a3a933bc63515fc2b",
     "semantic_hash": ""
   },
   "interfaz/eslint.config.mjs": {
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1786999262.6374545,
+    "mtime": 1787283843.7122319,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -420,8 +420,8 @@
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/nodo.py": {
-    "mtime": 1786862453.1328106,
-    "ast_hash": "210254192f136f6efa9b6eea8429c554",
+    "mtime": 1787204925.7299004,
+    "ast_hash": "8e4b4be59a5d017cf76358514e0fb911",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/perfiles.py": {
@@ -430,8 +430,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/__init__.py": {
-    "mtime": 1786758159.1608849,
-    "ast_hash": "fa3b11fce5be307f3f946942a5d720b7",
+    "mtime": 1787278370.3936138,
+    "ast_hash": "47d7dfbf8f07b13679ce97bee76f15da",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/procesador_de_fondo.py": {
@@ -465,8 +465,8 @@
     "semantic_hash": ""
   },
   "pruebas/test_nodo_quantum.py": {
-    "mtime": 1786340992.10604,
-    "ast_hash": "7545b38cc553d1620f9355266ce84fc8",
+    "mtime": 1787205091.4183552,
+    "ast_hash": "5fab5de0068ba1d2e50556f8f202f735",
     "semantic_hash": ""
   },
   "pruebas/test_procesador_de_fondo.py": {
@@ -550,8 +550,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/v1/github/webhook/route.ts": {
-    "mtime": 1786372975.8899145,
-    "ast_hash": "0bdc6b224a65e6be7718a89b6003db6a",
+    "mtime": 1787283600.8665507,
+    "ast_hash": "57e75d82848c7b06ee0703c3322f6586",
     "semantic_hash": ""
   },
   "nucleo/github_app/__init__.py": {
@@ -700,8 +700,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/__init__.py": {
-    "mtime": 1786472933.949833,
-    "ast_hash": "50dee4e4f289188b03c4c54f53d870f0",
+    "mtime": 1787272741.9714398,
+    "ast_hash": "590d09a34bcf8801c641ada08499f3c7",
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_compatible_openai.py": {
@@ -720,13 +720,13 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/enrutador.py": {
-    "mtime": 1787026140.7072585,
-    "ast_hash": "eced92490be36a77003d79ff9f78ce24",
+    "mtime": 1787272049.4088364,
+    "ast_hash": "7e47e3def6ebe0c127a69a643c4d57a9",
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1786656504.7249453,
-    "ast_hash": "abc3f57c00191fd544bfd86b28c1f647",
+    "mtime": 1787272045.575997,
+    "ast_hash": "0b364f798b0d321a9fcf74ad87ea60a0",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
@@ -765,8 +765,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/cerebros.ts": {
-    "mtime": 1786656431.2549777,
-    "ast_hash": "eae79e77c34594e6288313fd467361ef",
+    "mtime": 1787272744.6546354,
+    "ast_hash": "1fd18b7dc4440ccbfc9342800f8419af",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/github.ts": {
@@ -805,13 +805,13 @@
     "semantic_hash": ""
   },
   "interfaz/app/DominusChat.tsx": {
-    "mtime": 1786999235.726218,
-    "ast_hash": "7729c50fbe9de436f591f5629d1cc777",
+    "mtime": 1787272499.9046624,
+    "ast_hash": "ca556be77ba05cdfe5129b97f53b6826",
     "semantic_hash": ""
   },
   "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {
-    "mtime": 1786844462.0699594,
-    "ast_hash": "66ec6bc94f28704a4d09f454c51ea8aa",
+    "mtime": 1787279873.173284,
+    "ast_hash": "f48d5ff84843f12a1dfe7bd1b52b75b4",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_agente_ssh.py": {
@@ -840,8 +840,8 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1787074121.0986092,
-    "ast_hash": "8a4d21e10bf7b76069cedaae4fb39028",
+    "mtime": 1787204988.5561056,
+    "ast_hash": "50b1b56392376e32df156e6996f72f81",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1787073757.1605263,
-    "ast_hash": "698b091c0cf05b1ef22a8292774389ea",
+    "mtime": 1787272600.9589038,
+    "ast_hash": "4b5fdeeb095125053a2e881c9fd8e515",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1005,8 +1005,8 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1787074419.3450084,
-    "ast_hash": "394a82d5a3d6d5bc9007ed33f7fac4d9",
+    "mtime": 1787251523.6106472,
+    "ast_hash": "f91ab03089d01270cdd18f2a99478244",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_modelo_directo.py": {
@@ -1200,8 +1200,118 @@
     "semantic_hash": ""
   },
   "herramientas/validar_memoria_evolutiva.py": {
-    "mtime": 1787174891.0714097,
-    "ast_hash": "acee2294dca47be71d964527475776ed",
+    "mtime": 1787198995.7363477,
+    "ast_hash": "20f32122a093808498a01ebf70c3b87e",
+    "semantic_hash": ""
+  },
+  "herramientas/aplicar_migraciones.py": {
+    "mtime": 1787208779.673453,
+    "ast_hash": "0e870aedf5b6e841889e31728fb6d0ef",
+    "semantic_hash": ""
+  },
+  "interfaz/app/v1/trabajos/route.ts": {
+    "mtime": 1787208602.8508098,
+    "ast_hash": "9a7c7fdf398053a0b2a15ad3522844f3",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/cliente/conversaciones.ts": {
+    "mtime": 1787272438.6811767,
+    "ast_hash": "aa6c0eea8288c53af6aa7f47c0ee83f0",
+    "semantic_hash": ""
+  },
+  "interfaz/tests/conversaciones.test.mjs": {
+    "mtime": 1787272264.7621326,
+    "ast_hash": "47af03ed2f4099b4ede42bc1dd348288",
+    "semantic_hash": ""
+  },
+  "nucleo/proveedores/adaptador_aws_cli.py": {
+    "mtime": 1787272041.574108,
+    "ast_hash": "984dfd32ce8a601db8f0c6b208bcb54e",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_aws_cli.py": {
+    "mtime": 1787272313.131946,
+    "ast_hash": "4bcdaa3f06da0c60d7d836c8588e6eab",
+    "semantic_hash": ""
+  },
+  "pruebas/test_renovacion_y_publicacion.py": {
+    "mtime": 1787205120.803356,
+    "ast_hash": "fd39df81633c019ece5f0f5d650ced98",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260819040000_origen_tipo_global.sql": {
+    "mtime": 1787195004.4086769,
+    "ast_hash": "517abc4c4720370a0a05b910164fcb58",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260819050000_reflejo_automatico.sql": {
+    "mtime": 1787209026.2689717,
+    "ast_hash": "d3fc7a376d4738bc8c67044117083dfa",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260820010000_trabajos_del_panel.sql": {
+    "mtime": 1787208590.3998919,
+    "ast_hash": "9c91a453521dd2a114e16a8ee118c57a",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260819040000_origen_tipo_global_down.sql": {
+    "mtime": 1787195015.7725768,
+    "ast_hash": "08fbd3db69709243184745dbcab396a8",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260819050000_reflejo_automatico_down.sql": {
+    "mtime": 1787198941.4962728,
+    "ast_hash": "d31618778ac8b3d34b5baf5b67bb1e66",
+    "semantic_hash": ""
+  },
+  "documentacion/RESUMEN_PARA_CHATGPT.md": {
+    "mtime": 1787272784.2800858,
+    "ast_hash": "a79aa7955fa6f69bcab8eec2711a400f",
+    "semantic_hash": ""
+  },
+  "interfaz/tests/cerebros.test.mjs": {
+    "mtime": 1787272747.560841,
+    "ast_hash": "5c02b2b05bea4b153c439e0e03e3737b",
+    "semantic_hash": ""
+  },
+  "herramientas/verificar_ceo_fabrica_local.py": {
+    "mtime": 1787278625.9455352,
+    "ast_hash": "6a6ff719c8575015946ed49a3de5f79d",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_fabrica_de_agentes.py": {
+    "mtime": 1787278365.9448318,
+    "ast_hash": "93471ccdde1b943362b55cf37de1ffc4",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_fabrica_de_agentes.py": {
+    "mtime": 1787278375.0856605,
+    "ast_hash": "f52eafc2c38999b38a7592b1e248f85e",
+    "semantic_hash": ""
+  },
+  "interfaz/lib/servidor/evento-github.ts": {
+    "mtime": 1787283596.4800384,
+    "ast_hash": "652255fede400d9f9795c15fc91d6c20",
+    "semantic_hash": ""
+  },
+  "interfaz/tests/evento-github.test.mjs": {
+    "mtime": 1787283604.4109492,
+    "ast_hash": "e5b012d7b0743424e000ee5b9fbcd9ee",
+    "semantic_hash": ""
+  },
+  "pruebas/test_github_a_memoria.py": {
+    "mtime": 1787284558.616907,
+    "ast_hash": "16df49cb657572502678b837e5021736",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260821010000_github_a_memoria.sql": {
+    "mtime": 1787284555.5536742,
+    "ast_hash": "b2211348402ba2579512ce8d021b74ca",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260821010000_github_a_memoria_down.sql": {
+    "mtime": 1787283645.6354094,
+    "ast_hash": "cddf1d3fe277f692457932fae5982884",
     "semantic_hash": ""
   }
 }

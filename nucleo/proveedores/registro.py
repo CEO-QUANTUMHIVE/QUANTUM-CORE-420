@@ -4,10 +4,8 @@ Un proveedor queda disponible con sólo poner su clave en el entorno: el
 catálogo ya conoce la URL base y los modelos habituales de cada uno. No hace
 falta configurar nada más.
 
-Los proveedores que no hablan el dialecto de OpenAI ni el de Gemini —AWS
-Bedrock con SigV4, Oracle OCI con su propia firma— no están acá. Se alcanzan
-a través de OpenRouter o de un proxy compatible, y se declaran como un
-proveedor personalizado.
+AWS Bedrock usa la sesión local de AWS CLI. QuantumCore nunca recibe sus
+claves: ejecuta ``aws bedrock-runtime converse`` sin pasar por un shell.
 """
 
 from __future__ import annotations
@@ -15,6 +13,7 @@ from __future__ import annotations
 import os
 from dataclasses import dataclass, field
 
+from .adaptador_aws_cli import AdaptadorAWSCLI, region_aws, ruta_aws_cli
 from .adaptador_compatible_openai import AdaptadorCompatibleOpenAI
 from .adaptador_gemini import AdaptadorGemini
 from .adaptador_proveedor import AdaptadorDeProveedor
@@ -28,7 +27,7 @@ class ProveedorNoRegistrado(KeyError):
 class ProveedorDeclarado:
     codigo: str
     nombre: str
-    dialecto: str          # 'compatible_openai' o 'gemini'
+    dialecto: str          # 'compatible_openai', 'gemini', 'vertex' o 'aws_cli'
     url_base: str
     variable_clave: str
     modelos: tuple[str, ...]
@@ -36,6 +35,20 @@ class ProveedorDeclarado:
 
 
 CATALOGO: tuple[ProveedorDeclarado, ...] = (
+    ProveedorDeclarado(
+        codigo="aws-bedrock",
+        nombre="Amazon Bedrock vía AWS CLI",
+        dialecto="aws_cli",
+        url_base="",
+        variable_clave="AWS_BEDROCK_REGION",
+        modelos=(
+            "amazon.nova-2-lite-v1:0",
+            "global.anthropic.claude-sonnet-4-6",
+            "global.anthropic.claude-haiku-4-5",
+            "amazon.nova-pro-v1:0",
+        ),
+        notas="Usa la sesión de AWS CLI local; no guarda claves en QuantumCore.",
+    ),
     ProveedorDeclarado(
         codigo="groq",
         nombre="Groq",
@@ -131,7 +144,7 @@ class RegistroDeProveedores:
 
     def declarar_personalizado(self, proveedor: ProveedorDeclarado) -> None:
         """Agrega un proveedor que no está en el catálogo."""
-        if proveedor.dialecto not in {"compatible_openai", "gemini", "vertex"}:
+        if proveedor.dialecto not in {"compatible_openai", "gemini", "vertex", "aws_cli"}:
             raise ValueError(f"dialecto desconocido: {proveedor.dialecto}")
         self._personalizados[proveedor.codigo] = proveedor
 
@@ -144,6 +157,8 @@ class RegistroDeProveedores:
         declarado = self._todos().get(codigo)
         if declarado is None:
             return False
+        if declarado.dialecto == "aws_cli":
+            return bool(ruta_aws_cli() and region_aws(self._entorno))
         if not (self._entorno.get(declarado.variable_clave) or "").strip():
             return False
         if codigo == "azure":
@@ -170,6 +185,14 @@ class RegistroDeProveedores:
                 f"{codigo} no tiene credencial: falta {declarado.variable_clave}"
                 + (" o AZURE_OPENAI_ENDPOINT" if codigo == "azure" else "")
                 + (" o GCP_PROJECT" if codigo == "vertex" else "")
+            )
+
+        if declarado.dialecto == "aws_cli":
+            return AdaptadorAWSCLI(
+                nombre=declarado.codigo,
+                region=region_aws(self._entorno),
+                perfil=(self._entorno.get("AWS_PROFILE") or "").strip(),
+                ejecutable=ruta_aws_cli() or "aws",
             )
 
         clave = self._entorno[declarado.variable_clave].strip()
