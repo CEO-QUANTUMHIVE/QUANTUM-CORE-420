@@ -840,8 +840,8 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1787204988.5561056,
-    "ast_hash": "50b1b56392376e32df156e6996f72f81",
+    "mtime": 1787641268.056123,
+    "ast_hash": "0f5e02d293a0e8e048d2c08aa45dd89e",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1787272600.9589038,
-    "ast_hash": "4b5fdeeb095125053a2e881c9fd8e515",
+    "mtime": 1787641367.3699608,
+    "ast_hash": "1bc701a2b71a2fbb9b2878abadfbc76f",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1085,8 +1085,8 @@
     "semantic_hash": ""
   },
   "pruebas/test_registro_de_costo.py": {
-    "mtime": 1787074329.4066267,
-    "ast_hash": "e0d8c7344db7cea316d1e2cbfa085954",
+    "mtime": 1787641248.2196064,
+    "ast_hash": "309bf83eeaf2f6038bc93f5c7ea660df",
     "semantic_hash": ""
   },
   "supabase/migrations/20260818120000_limite_de_gasto.sql": {
@@ -1312,6 +1312,11 @@
   "supabase/retrocesos/20260821010000_github_a_memoria_down.sql": {
     "mtime": 1787283645.6354094,
     "ast_hash": "cddf1d3fe277f692457932fae5982884",
+    "semantic_hash": ""
+  },
+  "pruebas/test_agentes_del_ceo.py": {
+    "mtime": 1787640845.2211537,
+    "ast_hash": "2e92e9d5a84887867be339e31bf4e317",
     "semantic_hash": ""
   }
 }

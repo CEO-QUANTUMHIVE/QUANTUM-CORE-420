@@ -228,7 +228,13 @@ class ClienteDeControlPostgres:
         })
         try:
             self._uno(
-                "select quantumcore.registrar_costo(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s::jsonb)",
+                # Los tipos van explícitos: la firma pide uuid/numeric/bigint y
+                # psycopg manda unknown/double precision/smallint, con lo que la
+                # resolución de sobrecarga falla y el gasto no se registra.
+                "select quantumcore.registrar_costo("
+                "%s::uuid,%s::uuid,%s::uuid,%s::uuid,%s::uuid,"
+                "%s::text,%s::numeric,%s::bigint,%s::bigint,%s::integer,"
+                "%s::text,%s::jsonb)",
                 (self._departamento_id, trabajo_id, None, None, None,
                  modelo, importe, tokens_entrada, tokens_salida, 0,
                  clave, detalle_json),
@@ -292,15 +298,78 @@ def buscar_departamento(configuracion: dict[str, str], codigo: str) -> dict[str,
     }
 
 
+CLASES_DE_AGENTE = ("modelo", "claude-code", "codex")
+
+
+class EspecificacionDeAgenteInvalida(ValueError):
+    """Un `--agente` desconocido, mal escrito, o que le pisa el tipo a otro."""
+
+
+def analizar_agentes(especificaciones: list[str] | None) -> list[tuple[str, str]]:
+    """Traduce los `--agente` a pares `(clase, tipo_trabajo)`.
+
+    Un departamento no tiene por qué atenderse con un solo worker: Claude Code
+    sirve para lo pesado —correr pruebas, refactorizar— y el modelo directo
+    para lo liviano, que es la mayoría y no justifica gastar créditos.
+    `EjecutorDeAgente` ya sabe repartir por `(departamento, tipo_trabajo)`;
+    esto es lo que le da de comer.
+
+    `"modelo"` atiende todo el departamento —comodín `*`—; `"codex:pruebas"`
+    atiende sólo los trabajos de ese tipo. Sin declarar nada queda el modelo
+    directo de comodín: es el piso que no depende de ninguna CLI instalada.
+
+    Dos agentes para el mismo tipo se rechazan. Si los dos dicen atender
+    «refactor», quién ejecuta lo decidiría el orden del diccionario, que no es
+    una regla que nadie haya tomado.
+    """
+    if not especificaciones:
+        return [("modelo", "*")]
+
+    pares: list[tuple[str, str]] = []
+    tomados: dict[str, str] = {}
+    for cruda in especificaciones:
+        clase, separador, tipo = str(cruda).partition(":")
+        clase = clase.strip()
+        tipo = tipo.strip() if separador else "*"
+
+        if not clase:
+            raise EspecificacionDeAgenteInvalida(
+                f"«{cruda}» no dice qué agente usar antes de los dos puntos"
+            )
+        if clase not in CLASES_DE_AGENTE:
+            raise EspecificacionDeAgenteInvalida(
+                f"agente desconocido «{clase}»; los válidos son "
+                + ", ".join(CLASES_DE_AGENTE)
+            )
+        if separador and not tipo:
+            raise EspecificacionDeAgenteInvalida(
+                f"«{cruda}» abre los dos puntos y no dice para qué tipo de trabajo"
+            )
+        if tipo in tomados:
+            donde = "de comodín" if tipo == "*" else f"para «{tipo}»"
+            raise EspecificacionDeAgenteInvalida(
+                f"«{clase}» y «{tomados[tipo]}» quedan los dos {donde}: "
+                "no habría forma de elegir cuál ejecuta"
+            )
+
+        tomados[tipo] = clase
+        pares.append((clase, tipo))
+
+    return pares
+
+
 def main() -> None:
     analizador = argparse.ArgumentParser(description="Corre el CEO de un departamento.")
     analizador.add_argument("codigo", help="código del departamento, p. ej. motor-de-voz")
     analizador.add_argument("directorio", help="ruta local del repositorio del departamento")
     analizador.add_argument(
-        "--agente", choices=["modelo", "claude-code", "codex"], default="modelo",
+        "--agente", action="append", default=None, metavar="CLASE[:TIPO]",
         help="quién hace el trabajo: «modelo» habla directo con la API que tengas "
              "configurada y no necesita nada instalado; «claude-code» y «codex» usan "
-             "su CLI, que tiene que estar instalada y con sesión abierta",
+             "su CLI, que tiene que estar instalada y con sesión abierta. Se puede "
+             "repetir para repartir el departamento por tipo de trabajo: "
+             "«--agente modelo --agente claude-code:refactor» deja al modelo directo "
+             "de comodín y manda los refactors a Claude Code. Sin nada, «modelo»",
     )
     analizador.add_argument("--modelo", default=None,
                             help="modelo a usar; por defecto el del proveedor elegido")
@@ -322,7 +391,14 @@ def main() -> None:
     analizador.add_argument("--un-ciclo", action="store_true", help="una pasada y termina")
     argumentos = analizador.parse_args()
 
-    if argumentos.agente == "codex" and argumentos.paga != "suscripcion":
+    try:
+        agentes = analizar_agentes(argumentos.agente)
+    except EspecificacionDeAgenteInvalida as error:
+        raise SystemExit(str(error)) from error
+
+    clases = {clase for clase, _ in agentes}
+
+    if "codex" in clases and argumentos.paga != "suscripcion":
         raise SystemExit(
             "Codex no tiene camino de Bedrock ni de Vertex: siempre corre con la "
             "suscripción de ChatGPT. Sacá --paga o dejalo en «suscripcion»."
@@ -349,24 +425,25 @@ def main() -> None:
     configuracion = cargar_configuracion()
     departamento = buscar_departamento(configuracion, argumentos.codigo)
 
-    if argumentos.agente == "claude-code":
-        adaptador = AdaptadorClaudeCode(
-            departamento_id=departamento["departamento_id"],
-            directorio=str(directorio),
-            prefijo_rama=departamento["prefijo_rama"],
-            modelo=argumentos.modelo or "sonnet",
-        )
-        if argumentos.directorio_cuenta:
-            os.environ["CLAUDE_CONFIG_DIR"] = argumentos.directorio_cuenta
-    elif argumentos.agente == "codex":
-        adaptador = AdaptadorCodex(
-            departamento_id=departamento["departamento_id"],
-            directorio=str(directorio),
-            prefijo_rama=departamento["prefijo_rama"],
-            modelo=argumentos.modelo,
-            directorio_config=argumentos.directorio_cuenta,
-        )
-    else:
+    def construir(clase: str):
+        """Arma el adaptador de una clase. Los flags de modelo valen para todos."""
+        if clase == "claude-code":
+            if argumentos.directorio_cuenta:
+                os.environ["CLAUDE_CONFIG_DIR"] = argumentos.directorio_cuenta
+            return AdaptadorClaudeCode(
+                departamento_id=departamento["departamento_id"],
+                directorio=str(directorio),
+                prefijo_rama=departamento["prefijo_rama"],
+                modelo=argumentos.modelo or "sonnet",
+            )
+        if clase == "codex":
+            return AdaptadorCodex(
+                departamento_id=departamento["departamento_id"],
+                directorio=str(directorio),
+                prefijo_rama=departamento["prefijo_rama"],
+                modelo=argumentos.modelo,
+                directorio_config=argumentos.directorio_cuenta,
+            )
         # El entorno del proceso no trae el .env.local: hay que cargarlo para
         # que el registro encuentre las claves.
         entorno = {**os.environ, **leer_variables_del_entorno()}
@@ -376,7 +453,7 @@ def main() -> None:
                 "Ningún proveedor tiene credencial en .env.local. Con una sola "
                 "—GROQ_API_KEY, por ejemplo— alcanza."
             )
-        adaptador = AdaptadorModeloDirecto(
+        return AdaptadorModeloDirecto(
             departamento_id=departamento["departamento_id"],
             directorio=str(directorio),
             prefijo_rama=departamento["prefijo_rama"],
@@ -388,8 +465,14 @@ def main() -> None:
             modelo=argumentos.modelo,
         )
 
+    # Un adaptador por clase declarada, aunque atienda varios tipos: levantar
+    # dos veces la misma CLI no aporta nada y duplica el costo de arranque.
+    construidos: dict[str, Any] = {}
     ejecutor = EjecutorDeAgente()
-    ejecutor.registrar(departamento["departamento_id"], adaptador)
+    for clase, tipo in agentes:
+        if clase not in construidos:
+            construidos[clase] = construir(clase)
+        ejecutor.registrar(departamento["departamento_id"], construidos[clase], tipo)
 
     # Perfil fijo y versionado: el trabajo no puede pedir nada fuera de acá.
     # Denegación por defecto — sin red y sin secretos.
@@ -417,24 +500,24 @@ def main() -> None:
     )
 
     print(f"CEO de {departamento['nombre']} ({argumentos.codigo})")
-    descripcion = adaptador.describir()
-    if argumentos.agente == "claude-code":
-        paga = {"suscripcion": "tu suscripción (límite de 5 h)",
-                "aws": "créditos de AWS (Bedrock)",
-                "gcp": "créditos de GCP (Vertex)"}[argumentos.paga]
-        print(f"  agente      {departamento['agente_codigo']} con Claude Code / "
-              f"{descripcion.get('modelo')}")
-    elif argumentos.agente == "codex":
-        paga = "tu suscripción de ChatGPT"
-        print(f"  agente      {departamento['agente_codigo']} con Codex / "
-              f"{descripcion.get('modelo') or 'modelo por defecto'}")
-    else:
-        paga = "la clave de API del proveedor"
-        print(f"  agente      {departamento['agente_codigo']} con "
-              f"{descripcion.get('proveedor')} / {descripcion.get('modelo')}")
+    print(f"  identidad   {departamento['agente_codigo']}")
+    for clase, tipo in agentes:
+        descripcion = construidos[clase].describir()
+        if clase == "claude-code":
+            quien = f"Claude Code / {descripcion.get('modelo')}"
+            paga = {"suscripcion": "suscripción (límite de 5 h)",
+                    "aws": "créditos de AWS (Bedrock)",
+                    "gcp": "créditos de GCP (Vertex)"}[argumentos.paga]
+        elif clase == "codex":
+            quien = f"Codex / {descripcion.get('modelo') or 'modelo por defecto'}"
+            paga = "suscripción de ChatGPT"
+        else:
+            quien = f"{descripcion.get('proveedor')} / {descripcion.get('modelo')}"
+            paga = "clave de API del proveedor"
+        atiende = "todo el departamento" if tipo == "*" else f"tipo «{tipo}»"
+        print(f"  agente      {quien} — {atiende}, paga {paga}")
     if argumentos.directorio_cuenta:
         print(f"  cuenta      {argumentos.directorio_cuenta}")
-    print(f"  paga        {paga}")
     print(f"  repositorio {directorio}")
     print(f"  ramas       {departamento['prefijo_rama']}*  (main está prohibido)")
     print()

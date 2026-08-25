@@ -369,3 +369,26 @@ error. Comprobar `response.ok`, conservar el estado visible ante fallos y
 esperar confirmación del servidor antes de afirmar que se guardó o eliminó.
 Los componentes con trabajo en curso no deben desmontarse por una navegación
 visual si al volver dependen de una recarga remota.
+
+---
+
+## 18. Un `except` ancho sobre una métrica esconde que la métrica no existe
+
+**Qué pasó.** `registrar_costo` nunca escribió una fila. La firma de la base
+declara `uuid`, `numeric` y `bigint`; psycopg mandaba `unknown` para los
+textos, `double precision` para el importe y `smallint` para los enteros
+chicos, así que Postgres no resolvía la sobrecarga y devolvía
+`UndefinedFunction`. Como el llamado está envuelto en un `except Exception`
+—correcto: un trabajo ya entregado no se arriesga por una métrica— el fallo
+salía por pantalla y nadie lo leía. La tabla `costos` quedó vacía durante toda
+la Fase 6 mientras el plan la daba por hecha.
+
+La prueba que lo cubría mockeaba la conexión, así que verificaba la forma de
+la consulta pero nunca los tipos. Es la trampa 15 otra vez: un simulacro no
+prueba que la base acepte lo que le mandás.
+
+**Regla.** Cuando un llamado se traga sus errores a propósito, la prueba tiene
+que fijar el contrato que el simulacro no puede ver —acá, que la consulta
+lleve los casts explícitos—. Y toda función nueva de la base se ejercita una
+vez contra la base real antes de darla por conectada: si la tabla que debería
+llenarse está en cero, no está conectada.

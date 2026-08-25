@@ -91,6 +91,25 @@ def test_los_tokens_faltantes_se_registran_en_cero():
     assert parametros[8] == 0
 
 
+def test_la_consulta_castea_los_tipos_que_exige_la_firma():
+    """Sin castear, Postgres no encuentra la función y el gasto no se mide.
+
+    `registrar_costo` declara `uuid`, `numeric`, `bigint` e `integer`. psycopg
+    manda `unknown` para los textos, `double precision` para el float y
+    `smallint` para los enteros chicos, y la resolución de sobrecarga falla con
+    `UndefinedFunction`. Como el registro no levanta —y no debe, un trabajo
+    entregado no se arriesga por una métrica— el fallo era mudo: la tabla
+    `costos` quedaba vacía sin que nadie se enterara.
+    """
+    cliente, conexion = cliente_con_conexion()
+    with patch("psycopg.connect", return_value=conexion):
+        cliente._registrar_costo("t-1", resultado_con_consumo())
+
+    consulta, _ = conexion.cursor_obj.consultas[-1]
+    for tipo in ("::uuid", "::numeric", "::bigint", "::integer", "::text", "::jsonb"):
+        assert tipo in consulta, f"la consulta no castea a {tipo}"
+
+
 def test_una_falla_de_registro_no_levanta():
     """Medir el gasto no puede arriesgar un trabajo ya entregado."""
     cliente, conexion = cliente_con_conexion()

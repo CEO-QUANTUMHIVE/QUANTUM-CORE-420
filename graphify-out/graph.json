@@ -873,7 +873,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "id": "herramientas_ceo_departamental",
       "label": "ceo_departamental.py",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
@@ -957,7 +957,7 @@
       "label": "._contenido_de_memoria()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L240",
+      "source_location": "L246",
       "_origin": "ast"
     },
     {
@@ -965,7 +965,31 @@
       "label": "buscar_departamento()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L268",
+      "source_location": "L274",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "label": "EspecificacionDeAgenteInvalida",
+      "file_type": "code",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L304",
+      "_origin": "ast"
+    },
+    {
+      "id": "valueerror",
+      "label": "ValueError",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_ceo_departamental_analizar_agentes",
+      "label": "analizar_agentes()",
+      "file_type": "code",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L308",
       "_origin": "ast"
     },
     {
@@ -973,7 +997,7 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L295",
+      "source_location": "L361",
       "_origin": "ast"
     },
     {
@@ -1033,19 +1057,35 @@
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_241",
+      "id": "herramientas_ceo_departamental_rationale_247",
       "label": "Lo que queda escrito en la memoria del departamento.          Es lo que va a l",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L241",
+      "source_location": "L247",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_269",
+      "id": "herramientas_ceo_departamental_rationale_275",
       "label": "Resuelve el departamento, su repositorio y su CEO a partir del código.",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L269",
+      "source_location": "L275",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_ceo_departamental_rationale_305",
+      "label": "Un `--agente` desconocido, mal escrito, o que le pisa el tipo a otro.",
+      "file_type": "rationale",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L305",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_ceo_departamental_rationale_309",
+      "label": "Traduce los `--agente` a pares `(clase, tipo_trabajo)`.      Un departamento n",
+      "file_type": "rationale",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L309",
       "_origin": "ast"
     },
     {
@@ -4486,14 +4526,6 @@
       "file_type": "code",
       "source_file": "nucleo/github_app/cliente.py",
       "source_location": "L25",
-      "_origin": "ast"
-    },
-    {
-      "id": "valueerror",
-      "label": "ValueError",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
       "_origin": "ast"
     },
     {
@@ -8649,6 +8681,150 @@
       "_origin": "ast"
     },
     {
+      "id": "pruebas_test_agentes_del_ceo",
+      "label": "test_agentes_del_ceo.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_sin_agentes_declarados_queda_el_modelo_directo_de_comodin",
+      "label": "test_sin_agentes_declarados_queda_el_modelo_directo_de_comodin()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_lista_vacia_equivale_a_no_declarar_nada",
+      "label": "test_lista_vacia_equivale_a_no_declarar_nada()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_una_clase_sola_atiende_todo_el_departamento",
+      "label": "test_una_clase_sola_atiende_todo_el_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_la_clase_con_dos_puntos_declara_el_tipo_que_atiende",
+      "label": "test_la_clase_con_dos_puntos_declara_el_tipo_que_atiende()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L37",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_varios_agentes_reparten_el_departamento_por_tipo",
+      "label": "test_varios_agentes_reparten_el_departamento_por_tipo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_el_orden_declarado_se_conserva",
+      "label": "test_el_orden_declarado_se_conserva()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_una_misma_clase_puede_atender_dos_tipos",
+      "label": "test_una_misma_clase_puede_atender_dos_tipos()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L58",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_una_clase_desconocida_se_rechaza_nombrando_las_validas",
+      "label": "test_una_clase_desconocida_se_rechaza_nombrando_las_validas()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L67",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza",
+      "label": "test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_dos_comodines_tambien_son_ambiguos",
+      "label": "test_dos_comodines_tambien_son_ambiguos()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L80",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_el_tipo_vacio_despues_de_los_dos_puntos_se_rechaza",
+      "label": "test_el_tipo_vacio_despues_de_los_dos_puntos_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L85",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_la_clase_vacia_antes_de_los_dos_puntos_se_rechaza",
+      "label": "test_la_clase_vacia_antes_de_los_dos_puntos_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L90",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_se_limpian_los_espacios_alrededor",
+      "label": "test_se_limpian_los_espacios_alrededor()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L95",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_rationale_1",
+      "label": "Pruebas del reparto de trabajo entre varios workers de un mismo CEO.  `EjecutorD",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_rationale_23",
+      "label": "El CEO sin flags sigue arrancando: es el piso que nunca falta.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_rationale_51",
+      "label": "El registro es por clave, pero el orden importa para lo que se imprime.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L51",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_rationale_74",
+      "label": "Si dos workers dicen atender «refactor», no hay forma de elegir.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_api_nodo_fase_3_py",
       "label": "test_api_nodo_fase_3.py",
       "file_type": "code",
@@ -10897,7 +11073,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "id": "pruebas_test_registro_de_costo",
       "label": "test_registro_de_costo.py",
       "file_type": "code",
       "source_file": "pruebas/test_registro_de_costo.py",
@@ -11033,11 +11209,19 @@
       "_origin": "ast"
     },
     {
+      "id": "pruebas_test_registro_de_costo_test_la_consulta_castea_los_tipos_que_exige_la_firma",
+      "label": "test_la_consulta_castea_los_tipos_que_exige_la_firma()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_de_costo.py",
+      "source_location": "L94",
+      "_origin": "ast"
+    },
+    {
       "id": "pruebas_test_registro_de_costo_test_una_falla_de_registro_no_levanta",
       "label": "test_una_falla_de_registro_no_levanta()",
       "file_type": "code",
       "source_file": "pruebas/test_registro_de_costo.py",
-      "source_location": "L94",
+      "source_location": "L113",
       "_origin": "ast"
     },
     {
@@ -11050,10 +11234,18 @@
     },
     {
       "id": "pruebas_test_registro_de_costo_rationale_95",
-      "label": "Medir el gasto no puede arriesgar un trabajo ya entregado.",
+      "label": "Sin castear, Postgres no encuentra la función y el gasto no se mide.      `regis",
       "file_type": "rationale",
       "source_file": "pruebas/test_registro_de_costo.py",
       "source_location": "L95",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_de_costo_rationale_114",
+      "label": "Medir el gasto no puede arriesgar un trabajo ya entregado.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_registro_de_costo.py",
+      "source_location": "L114",
       "_origin": "ast"
     },
     {
@@ -12241,7 +12433,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_documentacion_errores_y_trampas_md",
+      "id": "documentacion_errores_y_trampas",
       "label": "ERRORES_Y_TRAMPAS.md",
       "file_type": "document",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
@@ -12390,6 +12582,14 @@
       "file_type": "document",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_errores_y_trampas_18_un_except_ancho_sobre_una_métrica_esconde_que_la_métrica_no_existe",
+      "label": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "_origin": "ast"
     },
     {
@@ -15448,6 +15648,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_15f450a59134f37ab2bf",
+      "label": "numeric",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_162515651f8ddbdb9aaf",
       "label": "no es cierto, no lo repitas",
       "file_type": "concepto",
@@ -15822,6 +16031,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L124",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_2408de61f159b1e423b2",
+      "label": "except Exception",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18763,8 +18981,8 @@
       "id": "sem_concepto_727dd2187810906b616f",
       "label": "registrar_costo",
       "file_type": "concepto",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L33",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18889,8 +19107,8 @@
       "id": "sem_concepto_75666699b77db631f576",
       "label": "uuid",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
-      "source_location": "L269",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18909,6 +19127,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
       "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_75d012fe28656e0a51e7",
+      "label": "bigint",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21037,6 +21264,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_b11279547bc49510a81a",
+      "label": "except",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_b19d40bd63d58a4b0713",
       "label": "security_invoker = true",
       "file_type": "concepto",
@@ -21195,6 +21431,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L24",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_b5f78a4292ce68db080b",
+      "label": "UndefinedFunction",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22630,6 +22875,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_df5e89e01c7d2dc0a80f",
+      "label": "double precision",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_dfe62c1beb52d3b39454",
       "label": "Objetivo",
       "file_type": "concepto",
@@ -23148,6 +23402,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L11",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_ee35b415a0fe043c67ba",
+      "label": "smallint",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25565,6 +25828,16 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L55",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_459db406d330a4226374",
+      "label": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -31133,7 +31406,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "argparse",
       "relation": "imports",
       "context": "import",
@@ -31143,7 +31416,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "os",
       "relation": "imports",
       "context": "import",
@@ -31153,7 +31426,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "secrets",
       "relation": "imports",
       "context": "import",
@@ -31163,7 +31436,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "sys",
       "relation": "imports",
       "context": "import",
@@ -31173,7 +31446,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "time",
       "relation": "imports",
       "context": "import",
@@ -31183,7 +31456,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "hashlib",
       "relation": "imports_from",
       "context": "import",
@@ -31193,7 +31466,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "pathlib",
       "relation": "imports_from",
       "context": "import",
@@ -31203,7 +31476,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "typing",
       "relation": "imports_from",
       "context": "import",
@@ -31213,7 +31486,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "psycopg",
       "relation": "imports",
       "context": "import",
@@ -31223,7 +31496,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "herramientas_iniciar_panel",
       "relation": "imports_from",
       "context": "import",
@@ -31233,7 +31506,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "herramientas_validar_fase_2_remota",
       "relation": "imports_from",
       "context": "import",
@@ -31243,7 +31516,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_nodo_quantum_ejecutor_de_agente",
       "relation": "imports_from",
       "context": "import",
@@ -31253,7 +31526,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_nodo_quantum_nodo",
       "relation": "imports_from",
       "context": "import",
@@ -31263,7 +31536,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_nodo_quantum_perfiles",
       "relation": "imports_from",
       "context": "import",
@@ -31273,7 +31546,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_orquestacion_adaptador_claude_code",
       "relation": "imports_from",
       "context": "import",
@@ -31283,7 +31556,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_orquestacion_adaptador_codex",
       "relation": "imports_from",
       "context": "import",
@@ -31293,7 +31566,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_orquestacion_adaptador_modelo_directo",
       "relation": "imports_from",
       "context": "import",
@@ -31303,7 +31576,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_proveedores_enrutador",
       "relation": "imports_from",
       "context": "import",
@@ -31313,7 +31586,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "nucleo_proveedores_registro",
       "relation": "imports_from",
       "context": "import",
@@ -31323,7 +31596,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -31450,7 +31723,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L240",
+      "source_location": "L246",
       "weight": 1.0
     },
     {
@@ -31460,25 +31733,52 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L240",
+      "source_location": "L246",
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
       "target": "herramientas_ceo_departamental_buscar_departamento",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L268",
+      "source_location": "L274",
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "source": "herramientas_ceo_departamental",
+      "target": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L304",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "target": "valueerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L304",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L308",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental",
       "target": "herramientas_ceo_departamental_main",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L295",
+      "source_location": "L361",
       "weight": 1.0
     },
     {
@@ -31532,13 +31832,33 @@
       "weight": 1.0
     },
     {
+      "source": "herramientas_ceo_departamental_analizar_agentes",
+      "target": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L336",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental_main",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L395",
+      "weight": 1.0
+    },
+    {
       "source": "herramientas_ceo_departamental_main",
       "target": "herramientas_ceo_departamental_buscar_departamento",
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L350",
+      "source_location": "L426",
       "weight": 1.0
     },
     {
@@ -31548,12 +31868,12 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L411",
+      "source_location": "L494",
       "weight": 1.0
     },
     {
       "source": "herramientas_ceo_departamental_rationale_1",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_herramientas_ceo_departamental_py",
+      "target": "herramientas_ceo_departamental",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -31615,21 +31935,39 @@
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_241",
+      "source": "herramientas_ceo_departamental_rationale_247",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_contenido_de_memoria",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L241",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_269",
+      "source": "herramientas_ceo_departamental_rationale_275",
       "target": "herramientas_ceo_departamental_buscar_departamento",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L269",
+      "source_location": "L275",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental_rationale_305",
+      "target": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L305",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental_rationale_309",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L309",
       "weight": 1.0
     },
     {
@@ -50159,6 +50497,179 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "herramientas_ceo_departamental",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_sin_agentes_declarados_queda_el_modelo_directo_de_comodin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_lista_vacia_equivale_a_no_declarar_nada",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_una_clase_sola_atiende_todo_el_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_la_clase_con_dos_puntos_declara_el_tipo_que_atiende",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_varios_agentes_reparten_el_departamento_por_tipo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_el_orden_declarado_se_conserva",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_una_misma_clase_puede_atender_dos_tipos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_una_clase_desconocida_se_rechaza_nombrando_las_validas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_dos_comodines_tambien_son_ambiguos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_el_tipo_vacio_despues_de_los_dos_puntos_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_la_clase_vacia_antes_de_los_dos_puntos_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_se_limpian_los_espacios_alrededor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_rationale_1",
+      "target": "pruebas_test_agentes_del_ceo",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_rationale_23",
+      "target": "pruebas_test_agentes_del_ceo_test_sin_agentes_declarados_queda_el_modelo_directo_de_comodin",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_rationale_51",
+      "target": "pruebas_test_agentes_del_ceo_test_el_orden_declarado_se_conserva",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_rationale_74",
+      "target": "pruebas_test_agentes_del_ceo_test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_api_nodo_fase_3_py",
       "target": "pathlib",
       "relation": "imports_from",
@@ -55159,7 +55670,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "unittest_mock",
       "relation": "imports_from",
       "context": "import",
@@ -55169,7 +55680,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "herramientas_ceo_departamental",
       "relation": "imports_from",
       "context": "import",
@@ -55179,7 +55690,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "pruebas_test_registro_de_costo_cursor",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -55233,7 +55744,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "pruebas_test_registro_de_costo_conexion",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -55287,7 +55798,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "pruebas_test_registro_de_costo_cliente_con_conexion",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -55296,7 +55807,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "pruebas_test_registro_de_costo_resultado_con_consumo",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -55305,7 +55816,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "pruebas_test_registro_de_costo_test_registra_el_costo_con_idempotencia_por_trabajo",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -55314,7 +55825,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "source": "pruebas_test_registro_de_costo",
       "target": "pruebas_test_registro_de_costo_test_los_tokens_faltantes_se_registran_en_cero",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -55323,12 +55834,21 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
-      "target": "pruebas_test_registro_de_costo_test_una_falla_de_registro_no_levanta",
+      "source": "pruebas_test_registro_de_costo",
+      "target": "pruebas_test_registro_de_costo_test_la_consulta_castea_los_tipos_que_exige_la_firma",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_registro_de_costo.py",
       "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_de_costo",
+      "target": "pruebas_test_registro_de_costo_test_una_falla_de_registro_no_levanta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_de_costo.py",
+      "source_location": "L113",
       "weight": 1.0
     },
     {
@@ -55382,13 +55902,33 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_registro_de_costo_test_la_consulta_castea_los_tipos_que_exige_la_firma",
+      "target": "pruebas_test_registro_de_costo_cliente_con_conexion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_de_costo.py",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_de_costo_test_la_consulta_castea_los_tipos_que_exige_la_firma",
+      "target": "pruebas_test_registro_de_costo_resultado_con_consumo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_de_costo.py",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_registro_de_costo_test_una_falla_de_registro_no_levanta",
       "target": "pruebas_test_registro_de_costo_cliente_con_conexion",
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_registro_de_costo.py",
-      "source_location": "L96",
+      "source_location": "L115",
       "weight": 1.0
     },
     {
@@ -55398,12 +55938,12 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_registro_de_costo.py",
-      "source_location": "L99",
+      "source_location": "L118",
       "weight": 1.0
     },
     {
       "source": "pruebas_test_registro_de_costo_rationale_1",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_registro_de_costo_py",
+      "target": "pruebas_test_registro_de_costo",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_registro_de_costo.py",
@@ -55412,11 +55952,20 @@
     },
     {
       "source": "pruebas_test_registro_de_costo_rationale_95",
-      "target": "pruebas_test_registro_de_costo_test_una_falla_de_registro_no_levanta",
+      "target": "pruebas_test_registro_de_costo_test_la_consulta_castea_los_tipos_que_exige_la_firma",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_registro_de_costo.py",
       "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_de_costo_rationale_114",
+      "target": "pruebas_test_registro_de_costo_test_una_falla_de_registro_no_levanta",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_de_costo.py",
+      "source_location": "L114",
       "weight": 1.0
     },
     {
@@ -57376,7 +57925,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_documentacion_errores_y_trampas_md",
+      "source": "documentacion_errores_y_trampas",
       "target": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -57535,6 +58084,15 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_18_un_except_ancho_sobre_una_métrica_esconde_que_la_métrica_no_existe",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "weight": 1.0
     },
     {
@@ -61305,6 +61863,26 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_constructor_de_contexto",
       "target": "memoria_constructor_de_contexto_autoridadcontexto",
       "relation": "imports",
@@ -62051,7 +62629,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L340",
+      "source_location": "L416",
       "weight": 1.0
     },
     {
@@ -62061,7 +62639,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L349",
+      "source_location": "L425",
       "weight": 1.0
     },
     {
@@ -62071,7 +62649,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L353",
+      "source_location": "L433",
       "weight": 1.0
     },
     {
@@ -62081,7 +62659,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L362",
+      "source_location": "L440",
       "weight": 1.0
     },
     {
@@ -62091,7 +62669,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L373",
+      "source_location": "L450",
       "weight": 1.0
     },
     {
@@ -62101,7 +62679,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L379",
+      "source_location": "L456",
       "weight": 1.0
     },
     {
@@ -62111,7 +62689,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L383",
+      "source_location": "L460",
       "weight": 1.0
     },
     {
@@ -62121,7 +62699,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L391",
+      "source_location": "L471",
       "weight": 1.0
     },
     {
@@ -62131,7 +62709,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L396",
+      "source_location": "L479",
       "weight": 1.0
     },
     {
@@ -62141,7 +62719,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L397",
+      "source_location": "L480",
       "weight": 1.0
     },
     {
@@ -62151,7 +62729,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L410",
+      "source_location": "L493",
       "weight": 1.0
     },
     {
@@ -62382,6 +62960,136 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_adaptador_opencode.py",
       "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_sin_agentes_declarados_queda_el_modelo_directo_de_comodin",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_lista_vacia_equivale_a_no_declarar_nada",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_una_clase_sola_atiende_todo_el_departamento",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_la_clase_con_dos_puntos_declara_el_tipo_que_atiende",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_varios_agentes_reparten_el_departamento_por_tipo",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_el_orden_declarado_se_conserva",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_una_misma_clase_puede_atender_dos_tipos",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_una_clase_desconocida_se_rechaza_nombrando_las_validas",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_dos_comodines_tambien_son_ambiguos",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_el_tipo_vacio_despues_de_los_dos_puntos_se_rechaza",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_la_clase_vacia_antes_de_los_dos_puntos_se_rechaza",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_se_limpian_los_espacios_alrededor",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L96",
       "weight": 1.0
     },
     {
@@ -63453,6 +64161,15 @@
       "weight": 0.8
     },
     {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "target": "nodo_quantum_ejecutor_de_agente_ejecutordeagente",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L36",
+      "weight": 0.8
+    },
+    {
       "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
       "target": "nodo_quantum_nodo_nodoquantum",
       "relation": "uses",
@@ -63463,6 +64180,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "nodo_quantum_nodo_nodoquantum",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L37",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "nodo_quantum_nodo_nodoquantum",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -63481,6 +64207,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "nodo_quantum_perfiles_perfildeejecucion",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L38",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "nodo_quantum_perfiles_perfildeejecucion",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -63499,6 +64234,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "nodo_quantum_perfiles_registrodeperfiles",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L38",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "nodo_quantum_perfiles_registrodeperfiles",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -63517,6 +64261,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L39",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -63535,6 +64288,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L40",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "orquestacion_adaptador_codex_adaptadorcodex",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -63553,6 +64315,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L41",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -63571,6 +64342,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L42",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -63589,6 +64369,15 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L43",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "target": "proveedores_registro_registrodeproveedores",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -66061,6 +66850,17 @@
       "source_file": "pruebas/test_servicio_orquestador.py",
       "source_location": "L5",
       "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_main",
+      "target": "herramientas_iniciar_panel_py_path",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L421",
+      "weight": 1.0
     },
     {
       "source": "cerebros_route_get",
@@ -78361,6 +79161,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_15f450a59134f37ab2bf",
+      "target": "sem_concepto_2408de61f159b1e423b2",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_15f450a59134f37ab2bf",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_15f450a59134f37ab2bf",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_15f450a59134f37ab2bf",
+      "target": "sem_concepto_727dd2187810906b616f",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_15f450a59134f37ab2bf",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_162515651f8ddbdb9aaf",
       "target": "sem_concepto_482c533287327796bbd5",
       "relation": "coaparece_con",
@@ -82651,6 +83506,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_2408de61f159b1e423b2",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2408de61f159b1e423b2",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2408de61f159b1e423b2",
+      "target": "sem_concepto_727dd2187810906b616f",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2408de61f159b1e423b2",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_241fab31b09626bf8bcd",
       "target": "sem_concepto_3b4eddd0b2ed30f0bf6b",
       "relation": "coaparece_con",
@@ -83274,7 +84173,7 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
-      "weight": 0.25,
+      "weight": 0.5,
       "_origin": "semantico_local"
     },
     {
@@ -83527,6 +84426,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L10",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_727dd2187810906b616f",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84297,6 +85218,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_727dd2187810906b616f",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -99888,6 +100831,17 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_727dd2187810906b616f",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "coaparece_con",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_73562dc0b209d25abdae",
       "target": "sem_concepto_80e0b40269e42746f2c1",
       "relation": "coaparece_con",
@@ -110279,6 +111233,17 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L320",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_459db406d330a4226374",
+      "relation": "contiene",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -121928,6 +122893,171 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_15f450a59134f37ab2bf",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_2408de61f159b1e423b2",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_727dd2187810906b616f",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_73562dc0b209d25abdae",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_75666699b77db631f576",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_75d012fe28656e0a51e7",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_b11279547bc49510a81a",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_b23a6a8439c0dde55158",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_b5f78a4292ce68db080b",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_df5e89e01c7d2dc0a80f",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_ecbdd4fab713aa377297",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_459db406d330a4226374",
+      "target": "sem_concepto_ee35b415a0fe043c67ba",
+      "relation": "menciona",
+      "context": "18. Un `except` ancho sobre una métrica esconde que la métrica no existe",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L375",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -149633,7 +150763,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1576,
-    "relaciones": 7456
+    "nodos": 1584,
+    "relaciones": 7486
   }
 }
