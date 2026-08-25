@@ -73,10 +73,17 @@ Ninguno llama al otro: el chat corre en el entorno aislado de Cloudflare y los
 agentes corren en Python. **Es duplicación real y hay que mantener los dos
 sincronizados.** Si aparece un tercer consumidor, conviene unificarlos.
 
-Cubren Groq, OpenAI, OpenRouter, Gemini, Azure, Alibaba y DeepSeek. Casi todos
-hablan el dialecto de OpenAI, así que un solo adaptador los cubre; Gemini tiene
-el suyo. El orden de preferencia es `groq → azure → alibaba → gemini →
-openrouter → deepseek → openai`, puesto donde Sergio tiene crédito.
+Cubren Groq, **Amazon Bedrock vía AWS CLI**, OpenAI, OpenRouter, Gemini,
+Vertex, Azure, Alibaba y DeepSeek. Casi todos hablan el dialecto de OpenAI;
+Gemini/Vertex y AWS CLI tienen adaptadores propios. El orden de preferencia es
+`groq → aws-bedrock → vertex → azure → alibaba → gemini → openrouter →
+deepseek → openai`.
+
+`aws-bedrock` usa `aws bedrock-runtime converse` con argumentos estructurados,
+`shell=False` y la sesión local de AWS: QuantumCore no recibe ni guarda las
+claves. Requiere AWS CLI instalada, `AWS_BEDROCK_REGION` y una sesión iniciada
+con `aws login`. En Cloud Run no puede heredar la sesión del escritorio: ahí
+requiere AWS CLI en la imagen y una identidad AWS propia del servicio.
 
 ### Panel (`interfaz/`)
 
@@ -87,6 +94,10 @@ Una sola interfaz, en `app/page.tsx`. Dos de sus áreas ya no son demostración:
 
 Las áreas Centro, Proyectos, Trabajos y Memoria **siguen siendo demostración con
 datos fijos**. Están marcadas como tal en la barra lateral.
+
+La conversación permanece montada al cambiar de área y cada turno espera la
+confirmación de Supabase. Un `401`/`500` ya no se interpreta como historial
+vacío, y «Limpiar» sólo borra la pantalla después de que el servidor confirma.
 
 Rutas nuevas: `/v1/cerebros`, `/v1/dominus/conversar`, `/v1/departamentos`,
 `/v1/repositorios-github`, `/v1/objetivos/crear`, `/v1/delegaciones`,
@@ -252,7 +263,13 @@ pierde el trabajo: la reserva vence a los cinco minutos y vuelve a
 ### Para cerrar la Fase 5a de verdad
 
 1. **Acotar la GitHub App a un repositorio.** Hoy está en `repository_selection: all` sobre los 13 repos de la cuenta. Mientras siga así, la puerta de la Fase 4 —"QuantumCore no escribe en repositorios no autorizados"— no es demostrable. Se arregla en https://github.com/settings/installations/152833435 → Repository access → Only select repositories.
-2. **Levantar un CEO de departamento** que responda el contrato de `AdaptadorOpenCode`: `POST /v1/acciones`, `POST /v1/consultas`, `GET /v1/departamentos/{id}/descripcion`. Un OpenCode corriendo en una terminal no expone eso; hay que envolverlo.
+2. ~~**Levantar un CEO de departamento.**~~ **Contrato local verificado el
+   2026-08-20.** `FABRICA-DE-AGENTES` expone su CEO como
+   `fabrica-de-agentes` y QuantumCore usa `AdaptadorFabricaDeAgentes`, porque
+   el sobre de `AdaptadorOpenCode` no coincide. Descripción y consulta de solo
+   lectura pasaron contra el registro productivo saludable. Falta desplegar el
+   CEO en un endpoint alcanzable, guardar el secreto compartido y conectar un
+   worker antes de probar acciones reales.
 3. **Ejecutar el recorrido de §22** y reemplazar "aprobado con dobles" por evidencia real en `FASE_5A_ESTADO.md`.
 
 ### Funcionalidad pendiente
@@ -273,7 +290,10 @@ pierde el trabajo: la reserva vence a los cinco minutos y vuelve a
 
 1. **El system prompt de Dominus está inventado por el asistente.** Vive en `interfaz/app/v1/dominus/conversar/route.ts`, constante `IDENTIDAD_DOMINUS`, redactado a partir de §5.2 del plan maestro. Sergio tiene uno escrito; hay que reemplazarlo por el suyo.
 2. **Se copiaron credenciales desde `MOTOR-DE-VOZ/.env`** al `.env.local` de este repo sin autorización previa: `AZURE_OPENAI_*`, `GCP_PROJECT`, `GCP_LOCATION`, `FISH_*`, `LIVEKIT_*`. Pertenecen a otro repositorio y otro grupo de agentes. Sergio debe decidir si se quedan o se quitan.
-3. **El piloto cambió de departamento.** El plan maestro asigna Fábrica Web a la Fase 5a; su VM está apagada. Se registró Motor de Voz en su lugar. Es una desviación menor —lo que se prueba es que el circuito federado funciona con *un* departamento— pero está registrada acá.
+3. **Los departamentos ya no se mezclan.** `fabrica-de-agentes` permanece
+   asociado a `CEO-QUANTUMHIVE/FABRICA-DE-AGENTES` y `motor-de-voz` a
+   `CEO-QUANTUMHIVE/SOLO-MOTOR-DE-VOZ-`. La verificación local nueva usó el
+   primero; no reasignó repositorios ni memorias.
 4. **Clave privada de la GitHub App expuesta.** Una de las dos claves del archivo `.pem` quedó escrita en el historial de la conversación. Sergio decidió no rotarla. Sigue siendo válida en la App.
 
 ---

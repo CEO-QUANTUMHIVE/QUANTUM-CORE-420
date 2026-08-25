@@ -116,7 +116,7 @@ Fuera del plan:
   borrado sólo por autoridad.
 - Bucle del CEO robustecido: mira lo que devuelve la base, renueva reservas.
 
-Baterías de pruebas: **257 Python** + **16 interfaz** (build + lint OK).
+Baterías de pruebas: **264 Python** + **21 interfaz** (build + lint OK).
 
 ---
 
@@ -177,8 +177,10 @@ Decisiones de Sergio anotadas:
   --agente {modelo,claude-code,codex,opencode} --un-ciclo`
 - **Test Python**: `python -m pytest pruebas/ --ignore=pruebas/test_nodo_quantum.py -q`
 - **Test interfaz**: `cd interfaz && npm test` · **lint**: `npm run lint`
-- **AWS**: `powershell -File herramientas/interruptor_aws.ps1`; si Bedrock
-  falla con "session has expired", correr `aws login`.
+- **AWS para Claude Code**: `powershell -File herramientas/interruptor_aws.ps1`.
+- **AWS para el router de cerebros**: definir `AWS_BEDROCK_REGION` y correr
+  `aws login`; aparece como `aws-bedrock` y usa `bedrock-runtime converse`.
+  La sesión del escritorio sirve al router local, no se transfiere a Cloud Run.
 - **REGLAS QUE NO SE ROMPEN** (AGENTS.md):
   - Nombres y documentos en español.
   - Antes de abrir archivos para buscar: `graphify query "..."` (grafo en

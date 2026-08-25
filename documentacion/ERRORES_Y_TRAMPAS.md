@@ -351,3 +351,21 @@ faltantes: es un problema de identidad. Esto es la trampa 2 con otra columna.
 **Decisión tomada (18/08):** diferir. El rodeo por huella de reserva ya
 funciona y es correcto para un CEO sin usuario de Auth; `nodos`/`capacidades`
 son infraestructura de multi-nodo y se retoman con una identidad real detrás.
+
+---
+
+## 17. Convertir un error del servidor en «lista vacía» borra la verdad
+
+**Qué pasó.** El chat cargaba `/v1/conversaciones`, leía el JSON sin comprobar
+el estado HTTP y hacía `setTurnos(d.turnos ?? [])`. Ante una sesión vencida, el
+servidor respondía `401 {"error":"no_autorizado"}`; como no había `turnos`, la
+interfaz mostraba una conversación vacía. Los guardados y «Limpiar» también se
+lanzaban sin esperar ni comprobar la respuesta. Cambiar de área desmontaba el
+chat y disparaba nuevamente ese camino, por eso parecía que la charla se había
+borrado.
+
+**Regla.** Una colección vacía es un dato válido, no el valor por defecto de un
+error. Comprobar `response.ok`, conservar el estado visible ante fallos y
+esperar confirmación del servidor antes de afirmar que se guardó o eliminó.
+Los componentes con trabajo en curso no deben desmontarse por una navegación
+visual si al volver dependen de una recarga remota.
