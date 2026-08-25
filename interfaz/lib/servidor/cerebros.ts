@@ -1,12 +1,14 @@
 import "server-only";
 
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+
 /**
  * Router de cerebros de Dominus.
  *
- * Un cerebro queda disponible con sólo poner su clave en el entorno: el
- * catálogo ya sabe la URL y los modelos de cada proveedor. Casi todos hablan
- * el dialecto de OpenAI, así que un solo camino los cubre; Gemini tiene el
- * suyo.
+ * Un cerebro queda disponible con su configuración en el entorno: el catálogo
+ * ya sabe la URL y los modelos de cada proveedor. Casi todos hablan el dialecto
+ * de OpenAI; Gemini/Vertex y AWS CLI tienen caminos propios.
  *
  * Espeja `nucleo/proveedores/` de Python. Están los dos porque el chat corre
  * en Node y los agentes corren en Python; ninguno llama al otro.
@@ -18,7 +20,7 @@ export type Mensaje = { rol: Rol; contenido: string };
 export type Cerebro = {
   codigo: string;
   nombre: string;
-  dialecto: "compatible_openai" | "gemini" | "vertex";
+  dialecto: "compatible_openai" | "gemini" | "vertex" | "aws_cli";
   urlBase: string;
   variableClave: string;
   modelos: string[];
@@ -26,6 +28,20 @@ export type Cerebro = {
 };
 
 export const CATALOGO: Cerebro[] = [
+  {
+    codigo: "aws-bedrock",
+    nombre: "Amazon Bedrock vía AWS CLI",
+    dialecto: "aws_cli",
+    urlBase: "",
+    variableClave: "AWS_BEDROCK_REGION",
+    modelos: [
+      "amazon.nova-2-lite-v1:0",
+      "global.anthropic.claude-sonnet-4-6",
+      "global.anthropic.claude-haiku-4-5",
+      "amazon.nova-pro-v1:0",
+    ],
+    notas: "Usa la sesión de AWS CLI del servidor; no guarda claves en QuantumCore.",
+  },
   {
     codigo: "groq",
     nombre: "Groq",
@@ -107,7 +123,7 @@ export const CATALOGO: Cerebro[] = [
   },
 ];
 
-export const PREFERENCIA = ["groq", "vertex", "azure", "alibaba", "gemini", "openrouter", "deepseek", "openai"];
+export const PREFERENCIA = ["groq", "aws-bedrock", "vertex", "azure", "alibaba", "gemini", "openrouter", "deepseek", "openai"];
 
 export class ErrorDeCerebro extends Error {}
 
@@ -115,7 +131,17 @@ function clave(cerebro: Cerebro): string {
   return (process.env[cerebro.variableClave] ?? "").trim();
 }
 
+function regionAws(): string {
+  return (
+    process.env.AWS_BEDROCK_REGION
+    ?? process.env.AWS_REGION
+    ?? process.env.AWS_DEFAULT_REGION
+    ?? ""
+  ).trim();
+}
+
 export function estaDisponible(cerebro: Cerebro): boolean {
+  if (cerebro.dialecto === "aws_cli") return regionAws().length > 0;
   if (clave(cerebro).length === 0) return false;
   // Azure y Vertex necesitan además saber contra qué recurso hablan.
   if (cerebro.codigo === "azure") return (process.env.AZURE_OPENAI_ENDPOINT ?? "").trim().length > 0;
@@ -144,7 +170,10 @@ export function elegir(codigo?: string | null, modelo?: string | null) {
     cerebro = CATALOGO.find((c) => c.codigo === codigo);
     if (!cerebro) throw new ErrorDeCerebro(`cerebro desconocido: ${codigo}`);
     if (!estaDisponible(cerebro)) {
-      throw new ErrorDeCerebro(`${codigo} no tiene credencial: falta ${cerebro.variableClave}`);
+      const falta = cerebro.dialecto === "aws_cli"
+        ? "falta AWS_BEDROCK_REGION y una sesión iniciada con `aws login`"
+        : `falta ${cerebro.variableClave}`;
+      throw new ErrorDeCerebro(`${codigo} no está disponible: ${falta}`);
     }
   } else {
     for (const preferido of PREFERENCIA) {
@@ -166,6 +195,78 @@ const ROLES_API: Record<Rol, string> = {
   usuario: "user",
   asistente: "assistant",
 };
+
+const ejecutarArchivo = promisify(execFile);
+
+async function conversarAwsCli(
+  cerebro: Cerebro,
+  mensajes: Mensaje[],
+  modelo: string,
+  temperatura: number,
+) {
+  const sistema = mensajes
+    .filter((mensaje) => mensaje.rol === "sistema")
+    .map((mensaje) => ({ text: mensaje.contenido }));
+  const turnos = mensajes
+    .filter((mensaje) => mensaje.rol !== "sistema")
+    .map((mensaje) => ({
+      role: mensaje.rol === "asistente" ? "assistant" : "user",
+      content: [{ text: mensaje.contenido }],
+    }));
+  if (turnos.length === 0) throw new ErrorDeCerebro("aws-bedrock: conversación vacía");
+
+  const cuerpo: Record<string, unknown> = {
+    modelId: modelo,
+    messages: turnos,
+    inferenceConfig: { temperature: Math.max(0, Math.min(temperatura, 1)), maxTokens: 2048 },
+  };
+  if (sistema.length > 0) cuerpo.system = sistema;
+
+  const argumentos = [
+    "bedrock-runtime", "converse",
+    "--cli-input-json", JSON.stringify(cuerpo),
+    "--region", regionAws(),
+    "--output", "json",
+    "--no-cli-pager",
+  ];
+  const perfil = (process.env.AWS_PROFILE ?? "").trim();
+  if (perfil) argumentos.push("--profile", perfil);
+
+  let salida: string;
+  try {
+    const resultado = await ejecutarArchivo("aws", argumentos, {
+      encoding: "utf8",
+      timeout: 120_000,
+      maxBuffer: 4 * 1024 * 1024,
+      windowsHide: true,
+    });
+    salida = resultado.stdout;
+  } catch (fallo) {
+    const error = fallo as Error & { stderr?: string };
+    const detalle = (error.stderr || error.message || "error sin detalle").trim().slice(0, 800);
+    throw new ErrorDeCerebro(
+      `aws-bedrock: ${detalle}. Verificá AWS_BEDROCK_REGION y ejecutá \`aws login\`.`,
+    );
+  }
+
+  let datos: {
+    output?: { message?: { content?: { text?: string }[] } };
+    usage?: { inputTokens?: number; outputTokens?: number };
+  };
+  try {
+    datos = JSON.parse(salida) as typeof datos;
+  } catch {
+    throw new ErrorDeCerebro("aws-bedrock: la AWS CLI devolvió JSON inválido");
+  }
+  const texto = datos.output?.message?.content?.map((parte) => parte.text ?? "").join("") ?? "";
+  if (!texto) throw new ErrorDeCerebro("aws-bedrock: respuesta sin texto");
+  return {
+    texto,
+    modelo,
+    tokens_entrada: datos.usage?.inputTokens ?? 0,
+    tokens_salida: datos.usage?.outputTokens ?? 0,
+  };
+}
 
 async function conversarCompatible(
   cerebro: Cerebro,
@@ -302,7 +403,9 @@ export async function conversar(
   for (const candidato of candidatos) {
     try {
       const salida =
-        candidato.cerebro.dialecto === "gemini" || candidato.cerebro.dialecto === "vertex"
+        candidato.cerebro.dialecto === "aws_cli"
+          ? await conversarAwsCli(candidato.cerebro, mensajes, candidato.modelo, temperatura)
+          : candidato.cerebro.dialecto === "gemini" || candidato.cerebro.dialecto === "vertex"
           ? await conversarGemini(candidato.cerebro, mensajes, candidato.modelo, temperatura)
           : await conversarCompatible(candidato.cerebro, mensajes, candidato.modelo, temperatura);
       return {

@@ -2,6 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 
+import {
+  borrarConversacion,
+  cargarConversacion,
+  guardarTurno,
+  type TurnoPersistido,
+} from "@/lib/cliente/conversaciones";
+
 type Propuesta = {
   departamento_codigo: string;
   departamento_nombre: string;
@@ -10,7 +17,7 @@ type Propuesta = {
   resultado_esperado: string;
 };
 type Delegado = { trabajo_id: string; rama: string; departamento_nombre: string };
-type Turno = {
+type Turno = TurnoPersistido & {
   rol: "usuario" | "asistente";
   contenido: string;
   cerebro?: string;
@@ -44,6 +51,8 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
   const [turnos, setTurnos] = useState<Turno[]>([]);
   const [entrada, setEntrada] = useState("");
   const [pensando, setPensando] = useState(false);
+  const [alcanceCargado, setAlcanceCargado] = useState<string | null>();
+  const [limpiando, setLimpiando] = useState(false);
   const [delegando, setDelegando] = useState(-1);
   const [error, setError] = useState("");
   const final = useRef<HTMLDivElement>(null);
@@ -68,12 +77,21 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
   const departamentoId = departamentos.find((d) => d.codigo === departamento)?.departamento_id ?? null;
 
   useEffect(() => {
-    const parametros = departamentoId ? `?departamento_id=${departamentoId}` : "";
-    fetch(`/v1/conversaciones${parametros}`)
-      .then((r) => r.json())
-      .then((d) => setTurnos(d.turnos ?? []))
-      .catch(() => setError("No pude leer la conversación guardada."));
-    // Se dispara también al montar: recargar el panel ya no empieza en blanco.
+    const controlador = new AbortController();
+    cargarConversacion(departamentoId, controlador.signal)
+      .then((guardados) => {
+        setTurnos(guardados as Turno[]);
+        setError("");
+      })
+      .catch((fallo) => {
+        if (fallo instanceof DOMException && fallo.name === "AbortError") return;
+        // Nunca reemplazar el historial visible por [] ante un 401/500.
+        setError(fallo instanceof Error ? fallo.message : "No pude leer la conversación guardada.");
+      })
+      .finally(() => {
+        if (!controlador.signal.aborted) setAlcanceCargado(departamentoId);
+      });
+    return () => controlador.abort();
   }, [departamentoId]);
 
   useEffect(() => {
@@ -82,14 +100,7 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
 
   const activo = cerebros.find((c) => c.codigo === cerebro);
   const disponibles = cerebros.filter((c) => c.disponible);
-
-  function persistir(turno: Turno) {
-    fetch("/v1/conversaciones", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ departamento_id: departamentoId, ...turno }),
-    }).catch(() => setError("La conversación no se pudo guardar; si recargás, se pierde este mensaje."));
-  }
+  const cargando = alcanceCargado !== departamentoId;
 
   async function enviar() {
     const texto = entrada.trim();
@@ -101,14 +112,18 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
     setEntrada("");
     setPensando(true);
     setError("");
-    persistir(turnoUsuario);
 
     try {
+      // El turno del usuario se confirma en Supabase antes de gastar tokens.
+      const usuarioConfirmado = await guardarTurno(departamentoId, turnoUsuario);
+      const conversacionConfirmada = usuarioConfirmado as Turno[];
+      setTurnos(conversacionConfirmada);
+
       const respuesta = await fetch("/v1/dominus/conversar", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
-          mensajes: siguientes.map((t) => ({ rol: t.rol, contenido: t.contenido })),
+          mensajes: conversacionConfirmada.map((t) => ({ rol: t.rol, contenido: t.contenido })),
           cerebro: cerebro || null,
           modelo: modelo || null,
           departamento: departamento || null,
@@ -121,8 +136,19 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
         rol: "asistente", contenido: datos.texto, cerebro: datos.proveedor,
         modelo: datos.modelo, propuesta: datos.propuesta ?? null,
       };
-      setTurnos([...siguientes, turnoAsistente]);
-      persistir(turnoAsistente);
+      const respuestaVisible = [...conversacionConfirmada, turnoAsistente];
+      setTurnos(respuestaVisible);
+      try {
+        const todoConfirmado = await guardarTurno(departamentoId, turnoAsistente);
+        setTurnos(todoConfirmado as Turno[]);
+      } catch (falloGuardado) {
+        setError(
+          falloGuardado instanceof Error
+            ? `${falloGuardado.message} La respuesta de Dominus sigue visible, pero aún no quedó guardada.`
+            : "La respuesta de Dominus sigue visible, pero aún no quedó guardada.",
+        );
+        return;
+      }
       if (datos.alternativas_usadas?.length) {
         setError(`El cerebro elegido falló y se usó una alternativa: ${datos.alternativas_usadas[0]}`);
       } else if (datos.aviso_propuesta) {
@@ -130,7 +156,6 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
       }
     } catch (fallo) {
       setError(fallo instanceof Error ? fallo.message : "Falló la conversación.");
-      setTurnos(siguientes);
     } finally {
       setPensando(false);
     }
@@ -219,15 +244,23 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
 
           {turnos.length > 0 && (
             <button
-              onClick={() => {
-                setTurnos([]);
+              onClick={async () => {
+                if (limpiando) return;
+                setLimpiando(true);
                 setError("");
-                const parametros = departamentoId ? `?departamento_id=${departamentoId}` : "";
-                fetch(`/v1/conversaciones${parametros}`, { method: "DELETE" }).catch(() => undefined);
+                try {
+                  await borrarConversacion(departamentoId);
+                  setTurnos([]);
+                } catch (fallo) {
+                  setError(fallo instanceof Error ? fallo.message : "No se pudo limpiar la conversación.");
+                } finally {
+                  setLimpiando(false);
+                }
               }}
+              disabled={limpiando}
               style={{ ...boton, marginLeft: "auto" }}
             >
-              Limpiar
+              {limpiando ? "Limpiando…" : "Limpiar"}
             </button>
           )}
         </div>
@@ -240,7 +273,12 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
         )}
 
         <div style={{ flex: 1, overflowY: "auto", display: "flex", flexDirection: "column", gap: 14, padding: "8px 0" }}>
-          {turnos.length === 0 && (
+          {cargando && turnos.length === 0 && (
+            <div style={{ color: "var(--suave)", textAlign: "center", marginTop: 80 }}>
+              Recuperando conversación…
+            </div>
+          )}
+          {!cargando && turnos.length === 0 && (
             <div style={{ color: "var(--suave)", textAlign: "center", marginTop: 80, lineHeight: 1.7 }}>
               <div style={{ fontSize: 40, marginBottom: 12 }}>◆</div>
               Soy Dominus, el CEO general.<br />

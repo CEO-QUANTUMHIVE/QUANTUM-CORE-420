@@ -362,7 +362,7 @@ export default function Inicio() {
             </Seccion>
           )}
 
-          {areaActiva === "Conversación" && (
+          <div hidden={areaActiva !== "Conversación"}>
             <Seccion titulo="Dominus" bajada="El CEO general. Elegí con qué cerebro razona; la conversación sale al proveedor de verdad.">
               <DominusChat
                 departamentos={departamentos}
@@ -370,7 +370,7 @@ export default function Inicio() {
                 onCambiarDepartamento={setDepartamentoActivo}
               />
             </Seccion>
-          )}
+          </div>
 
           {areaActiva === "Trabajos" && (
             <Seccion titulo="Trabajos orquestados" bajada="Cada pedido se convierte en un trabajo trazable. Desde acá se ve qué proyecto actúa, qué estado tiene y cuándo cambió.">
