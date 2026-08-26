@@ -38,6 +38,7 @@ from typing import Any
 from nucleo.proveedores.adaptador_proveedor import Mensaje
 from nucleo.proveedores.enrutador import EnrutadorDeProveedores
 
+from .espacio_de_trabajo import espacio_para_rama
 from .peticion_de_agente import armar_consulta, armar_peticion
 
 RAMAS_PROHIBIDAS = frozenset({"main", "master"})
@@ -289,9 +290,9 @@ class AdaptadorModeloDirecto:
             raise ErrorDeAgente(f"rama prohibida: {rama}")
         return rama
 
-    def _git(self, *argumentos: str) -> str:
+    def _git(self, *argumentos: str, directorio: Path | None = None) -> str:
         proceso = subprocess.run(
-            ["git", "-C", str(self._raiz), *argumentos],
+            ["git", "-C", str(directorio or self._raiz), *argumentos],
             capture_output=True, text=True, timeout=120,
         )
         if proceso.returncode != 0:
@@ -301,20 +302,26 @@ class AdaptadorModeloDirecto:
 
     def _escribir_y_confirmar(self, rama: str, archivos: list[tuple[str, str]],
                               mensaje: str) -> str:
-        ramas = self._git("branch", "--list", rama)
-        self._git("checkout", rama) if ramas.strip() else self._git("checkout", "-b", rama)
+        """Escribe y confirma en un espacio propio, no en el árbol compartido.
 
-        for ruta, contenido in archivos:
-            destino = self._raiz / ruta
-            destino.parent.mkdir(parents=True, exist_ok=True)
-            destino.write_text(contenido, encoding="utf-8")
+        Antes esto hacía `checkout` sobre el directorio del departamento. Con
+        un trabajo por vez andaba; con un plan de varios pasos corriendo a la
+        vez, cada `checkout` le cambia el árbol a los demás y terminan
+        pisándose. El espacio aislado es un worktree: directorio propio, misma
+        base de objetos, así que el commit queda en el repositorio de siempre.
+        """
+        with espacio_para_rama(self._raiz, rama) as espacio:
+            for ruta, contenido in archivos:
+                destino = espacio / ruta
+                destino.parent.mkdir(parents=True, exist_ok=True)
+                destino.write_text(contenido, encoding="utf-8")
 
-        self._git("add", "--", *[ruta for ruta, _ in archivos])
+            self._git("add", "--", *[ruta for ruta, _ in archivos], directorio=espacio)
 
-        if not self._git("status", "--porcelain"):
-            raise ErrorDeAgente("el agente escribió lo mismo que ya estaba")
+            if not self._git("status", "--porcelain", directorio=espacio):
+                raise ErrorDeAgente("el agente escribió lo mismo que ya estaba")
 
-        nombre, correo = self.autor
-        self._git("-c", f"user.name={nombre}", "-c", f"user.email={correo}",
-                  "commit", "-m", mensaje.splitlines()[0][:72])
-        return self._git("rev-parse", "--short", "HEAD")
+            nombre, correo = self.autor
+            self._git("-c", f"user.name={nombre}", "-c", f"user.email={correo}",
+                      "commit", "-m", mensaje.splitlines()[0][:72], directorio=espacio)
+            return self._git("rev-parse", "--short", "HEAD", directorio=espacio)

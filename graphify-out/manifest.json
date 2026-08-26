@@ -965,8 +965,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_modelo_directo.py": {
-    "mtime": 1787780499.7049477,
-    "ast_hash": "51b0a79cd6786952d344fc3a2df9eed9",
+    "mtime": 1787783187.6736631,
+    "ast_hash": "289bd259a1d87c32f9a8f6b1c4fd4fd1",
     "semantic_hash": ""
   },
   "supabase/migrations/20260815030000_dominus_delega_desde_el_chat.sql": {
@@ -1372,6 +1372,21 @@
   "supabase/retrocesos/20260826020000_plan_multitarea_down.sql": {
     "mtime": 1787780905.128013,
     "ast_hash": "b8bfdaaf978497ce99f13e04aa873134",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/espacio_de_trabajo.py": {
+    "mtime": 1787783032.9469907,
+    "ast_hash": "6711aea813c0f878e5f4c5226200aca0",
+    "semantic_hash": ""
+  },
+  "pruebas/test_espacio_de_trabajo.py": {
+    "mtime": 1787783137.5782464,
+    "ast_hash": "4ef93e8020c3d643aa18af9c34232a9f",
+    "semantic_hash": ""
+  },
+  "pruebas/test_modelo_directo_aislado.py": {
+    "mtime": 1787783253.756049,
+    "ast_hash": "dee67718c605865d405928b9a17b8871",
     "semantic_hash": ""
   }
 }
