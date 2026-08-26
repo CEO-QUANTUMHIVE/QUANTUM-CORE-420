@@ -885,7 +885,7 @@
       "label": "ClienteDeControlPostgres",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L48",
+      "source_location": "L49",
       "_origin": "ast"
     },
     {
@@ -893,7 +893,7 @@
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L55",
+      "source_location": "L56",
       "_origin": "ast"
     },
     {
@@ -901,7 +901,7 @@
       "label": "._uno()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L63",
+      "source_location": "L64",
       "_origin": "ast"
     },
     {
@@ -909,7 +909,7 @@
       "label": "Any",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L63",
+      "source_location": "L64",
       "_origin": "ast"
     },
     {
@@ -917,7 +917,7 @@
       "label": ".reclamar()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "_origin": "ast"
     },
     {
@@ -925,7 +925,7 @@
       "label": ".renovar_reserva()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "_origin": "ast"
     },
     {
@@ -933,7 +933,7 @@
       "label": ".publicar_rechazo()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L136",
+      "source_location": "L137",
       "_origin": "ast"
     },
     {
@@ -941,7 +941,7 @@
       "label": ".publicar_resultado()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L156",
+      "source_location": "L157",
       "_origin": "ast"
     },
     {
@@ -949,7 +949,7 @@
       "label": "._registrar_costo()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L208",
+      "source_location": "L209",
       "_origin": "ast"
     },
     {
@@ -957,7 +957,7 @@
       "label": "._contenido_de_memoria()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L246",
+      "source_location": "L247",
       "_origin": "ast"
     },
     {
@@ -965,7 +965,7 @@
       "label": "buscar_departamento()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L274",
+      "source_location": "L275",
       "_origin": "ast"
     },
     {
@@ -973,7 +973,7 @@
       "label": "EspecificacionDeAgenteInvalida",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L304",
+      "source_location": "L305",
       "_origin": "ast"
     },
     {
@@ -989,7 +989,7 @@
       "label": "analizar_agentes()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L308",
+      "source_location": "L309",
       "_origin": "ast"
     },
     {
@@ -997,7 +997,7 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L361",
+      "source_location": "L362",
       "_origin": "ast"
     },
     {
@@ -1009,83 +1009,83 @@
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_49",
+      "id": "herramientas_ceo_departamental_rationale_50",
       "label": "Reclama y cierra trabajos hablando directo con el plano durable.      Del toke",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L49",
+      "source_location": "L50",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_72",
+      "id": "herramientas_ceo_departamental_rationale_73",
       "label": "Reclama un trabajo y después pregunta cuál quedó reservado.          Son dos c",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L72",
+      "source_location": "L73",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_117",
+      "id": "herramientas_ceo_departamental_rationale_118",
       "label": "Extiende la reserva del trabajo, best-effort.          `reclamar_trabajo` rese",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L117",
+      "source_location": "L118",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_137",
+      "id": "herramientas_ceo_departamental_rationale_138",
       "label": "Deja el motivo escrito en la base, no sólo en esta pantalla.          Un traba",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L137",
+      "source_location": "L138",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_157",
+      "id": "herramientas_ceo_departamental_rationale_158",
       "label": "Deja memoria y entrega, en una sola transacción.          El resumen va primer",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L157",
+      "source_location": "L158",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_209",
+      "id": "herramientas_ceo_departamental_rationale_210",
       "label": "Registra el consumo en `costos`, en su propia conexión y sin tirar.          V",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L209",
+      "source_location": "L210",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_247",
+      "id": "herramientas_ceo_departamental_rationale_248",
       "label": "Lo que queda escrito en la memoria del departamento.          Es lo que va a l",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L247",
+      "source_location": "L248",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_275",
+      "id": "herramientas_ceo_departamental_rationale_276",
       "label": "Resuelve el departamento, su repositorio y su CEO a partir del código.",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L275",
+      "source_location": "L276",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_305",
+      "id": "herramientas_ceo_departamental_rationale_306",
       "label": "Un `--agente` desconocido, mal escrito, o que le pisa el tipo a otro.",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L305",
+      "source_location": "L306",
       "_origin": "ast"
     },
     {
-      "id": "herramientas_ceo_departamental_rationale_309",
+      "id": "herramientas_ceo_departamental_rationale_310",
       "label": "Traduce los `--agente` a pares `(clase, tipo_trabajo)`.      Un departamento n",
       "file_type": "rationale",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L309",
+      "source_location": "L310",
       "_origin": "ast"
     },
     {
@@ -5449,7 +5449,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
+      "id": "orquestacion_init",
       "label": "__init__.py",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/__init__.py",
@@ -5990,6 +5990,134 @@
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_fabrica_de_agentes.py",
       "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness",
+      "label": "adaptador_harness.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_errordeagente",
+      "label": "ErrorDeAgente",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_lecturanogarantizada",
+      "label": "LecturaNoGarantizada",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_adaptadorharness",
+      "label": "AdaptadorHarness",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L49",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_adaptadorharness_describir",
+      "label": ".describir()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L64",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_adaptador_harness_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L64",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_adaptadorharness_consultar",
+      "label": ".consultar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L77",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "label": ".accionar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L93",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_adaptadorharness_ejecutar",
+      "label": "._ejecutar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L101",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_1",
+      "label": "Adaptador de DeepSeek Harness (`dsh`) como agente de un departamento.  Cierra un",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_41",
+      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_45",
+      "label": "Se pidió una consulta y no hay un perfil que impida escribir.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L45",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_50",
+      "label": "Invoca `dsh` en modo headless dentro del repositorio del departamento.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_65",
+      "label": "Declara el agente y su alcance. No lo ejecuta.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L65",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_78",
+      "label": "Lee sin modificar, si y sólo si hay un perfil que lo garantice.          El cont",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L78",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_94",
+      "label": "Pide una acción al agente dentro de su repositorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L94",
       "_origin": "ast"
     },
     {
@@ -8489,6 +8617,174 @@
       "_origin": "ast"
     },
     {
+      "id": "pruebas_test_adaptador_harness",
+      "label": "test_adaptador_harness.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_adaptador",
+      "label": "adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_salida",
+      "label": "salida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_control",
+      "label": "control()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_cumple_el_contrato_de_departamento",
+      "label": "test_cumple_el_contrato_de_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L54",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_describir_declara_el_agente_sin_ejecutarlo",
+      "label": "test_describir_declara_el_agente_sin_ejecutarlo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L58",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_describir_no_lanza_ningun_proceso",
+      "label": "test_describir_no_lanza_ningun_proceso()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L65",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_accionar_invoca_dsh_en_modo_headless_dentro_del_repositorio",
+      "label": "test_accionar_invoca_dsh_en_modo_headless_dentro_del_repositorio()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_accionar_pasa_la_peticion_como_ultimo_argumento",
+      "label": "test_accionar_pasa_la_peticion_como_ultimo_argumento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_accionar_devuelve_lo_que_imprimio_el_agente",
+      "label": "test_accionar_devuelve_lo_que_imprimio_el_agente()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L93",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_no_inventa_consumo_que_el_modo_headless_no_reporta",
+      "label": "test_no_inventa_consumo_que_el_modo_headless_no_reporta()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L101",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_el_perfil_se_puede_cambiar",
+      "label": "test_el_perfil_se_puede_cambiar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L112",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_una_salida_distinta_de_cero_es_un_fallo_con_detalle",
+      "label": "test_una_salida_distinta_de_cero_es_un_fallo_con_detalle()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L122",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_si_no_esta_instalado_lo_dice_con_el_nombre",
+      "label": "test_si_no_esta_instalado_lo_dice_con_el_nombre()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L129",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_el_tiempo_limite_corta_y_lo_informa",
+      "label": "test_el_tiempo_limite_corta_y_lo_informa()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L136",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_consultar_se_niega_si_no_hay_un_perfil_de_solo_lectura",
+      "label": "test_consultar_se_niega_si_no_hay_un_perfil_de_solo_lectura()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L145",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_test_consultar_usa_el_perfil_de_lectura_cuando_se_declara",
+      "label": "test_consultar_usa_el_perfil_de_lectura_cuando_se_declara()",
+      "file_type": "code",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L158",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_rationale_1",
+      "label": "Pruebas del AdaptadorHarness (DeepSeek Harness, `dsh`).  `dsh` cierra un casille",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_rationale_85",
+      "label": "dsh toma el trabajo como argumento posicional, no por bandera.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L85",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_rationale_102",
+      "label": "El headless imprime la respuesta final y nada más. Cero es honesto.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L102",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_adaptador_harness_rationale_146",
+      "label": "`dsh` no documenta un perfil que impida escribir.      El contrato de `Adaptador",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L146",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_adaptador_modelo_directo_py",
       "label": "test_adaptador_modelo_directo.py",
       "file_type": "code",
@@ -8769,11 +9065,27 @@
       "_origin": "ast"
     },
     {
+      "id": "pruebas_test_agentes_del_ceo_test_el_harness_es_una_clase_valida",
+      "label": "test_el_harness_es_una_clase_valida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L58",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_test_el_reparto_por_peso_que_ahorra_creditos",
+      "label": "test_el_reparto_por_peso_que_ahorra_creditos()",
+      "file_type": "code",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L63",
+      "_origin": "ast"
+    },
+    {
       "id": "pruebas_test_agentes_del_ceo_test_una_misma_clase_puede_atender_dos_tipos",
       "label": "test_una_misma_clase_puede_atender_dos_tipos()",
       "file_type": "code",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L58",
+      "source_location": "L72",
       "_origin": "ast"
     },
     {
@@ -8781,7 +9093,7 @@
       "label": "test_una_clase_desconocida_se_rechaza_nombrando_las_validas()",
       "file_type": "code",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L67",
+      "source_location": "L81",
       "_origin": "ast"
     },
     {
@@ -8789,7 +9101,7 @@
       "label": "test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza()",
       "file_type": "code",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L73",
+      "source_location": "L87",
       "_origin": "ast"
     },
     {
@@ -8797,7 +9109,7 @@
       "label": "test_dos_comodines_tambien_son_ambiguos()",
       "file_type": "code",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L80",
+      "source_location": "L94",
       "_origin": "ast"
     },
     {
@@ -8805,7 +9117,7 @@
       "label": "test_el_tipo_vacio_despues_de_los_dos_puntos_se_rechaza()",
       "file_type": "code",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L85",
+      "source_location": "L99",
       "_origin": "ast"
     },
     {
@@ -8813,7 +9125,7 @@
       "label": "test_la_clase_vacia_antes_de_los_dos_puntos_se_rechaza()",
       "file_type": "code",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L90",
+      "source_location": "L104",
       "_origin": "ast"
     },
     {
@@ -8821,7 +9133,7 @@
       "label": "test_se_limpian_los_espacios_alrededor()",
       "file_type": "code",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L95",
+      "source_location": "L109",
       "_origin": "ast"
     },
     {
@@ -8849,11 +9161,27 @@
       "_origin": "ast"
     },
     {
-      "id": "pruebas_test_agentes_del_ceo_rationale_74",
+      "id": "pruebas_test_agentes_del_ceo_rationale_59",
+      "label": "DeepSeek Harness ejecuta comandos pero paga con clave de API.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_rationale_64",
+      "label": "Lo liviano al modelo directo, lo que ejecuta comandos al harness.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L64",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_agentes_del_ceo_rationale_88",
       "label": "Si dos workers dicen atender «refactor», no hay forma de elegir.",
       "file_type": "rationale",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L74",
+      "source_location": "L88",
       "_origin": "ast"
     },
     {
@@ -12625,6 +12953,14 @@
       "_origin": "ast"
     },
     {
+      "id": "documentacion_errores_y_trampas_19_el_archivo_de_la_migración_no_es_la_verdad_producción_lo_es",
+      "label": "19. El archivo de la migración no es la verdad: producción lo es",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_documentacion_estado_actual_y_continuidad_md",
       "label": "ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "file_type": "document",
@@ -14963,8 +15299,8 @@
       "id": "sem_concepto_0223a590d30445233dda",
       "label": "prefijo_rama_autorizado",
       "file_type": "concepto",
-      "source_file": "documentacion/FASE_4_ESTADO.md",
-      "source_location": "L11",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18461,6 +18797,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_644a1fe7add70c69d7b1",
+      "label": "r.prefijo_rama",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_6455cbd48d1f3cce78e5",
       "label": "CLAUDE_CONFIG_DIR",
       "file_type": "concepto",
@@ -21575,6 +21920,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_b9bd3acbaa1c424aeab0",
+      "label": "pg_get_functiondef",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_b9d960fd9f4729080d3d",
       "label": "Esquema central frente al resto del plan",
       "file_type": "concepto",
@@ -23072,8 +23426,8 @@
       "id": "sem_concepto_e5802f60f22417085bc2",
       "label": "delegar_como_dominus",
       "file_type": "concepto",
-      "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
-      "source_location": "L82",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -28374,6 +28728,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_bc09a74879fae52c2b52",
+      "label": "19. El archivo de la migración no es la verdad: producción lo es",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_bd6d060e0d013e5761b3",
       "label": "Contradicciones y decisiones faltantes",
       "file_type": "seccion",
@@ -31599,7 +31963,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "nucleo_orquestacion_adaptador_modelo_directo",
+      "target": "nucleo_orquestacion_adaptador_harness",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -31609,7 +31973,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "nucleo_proveedores_enrutador",
+      "target": "nucleo_orquestacion_adaptador_modelo_directo",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -31619,7 +31983,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "nucleo_proveedores_registro",
+      "target": "nucleo_proveedores_enrutador",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -31629,11 +31993,21 @@
     },
     {
       "source": "herramientas_ceo_departamental",
+      "target": "nucleo_proveedores_registro",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -31642,7 +32016,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L55",
+      "source_location": "L56",
       "weight": 1.0
     },
     {
@@ -31651,7 +32025,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L63",
+      "source_location": "L64",
       "weight": 1.0
     },
     {
@@ -31661,7 +32035,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L63",
+      "source_location": "L64",
       "weight": 1.0
     },
     {
@@ -31670,7 +32044,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -31680,7 +32054,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -31689,7 +32063,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "weight": 1.0
     },
     {
@@ -31698,7 +32072,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L136",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -31708,7 +32082,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L136",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -31717,7 +32091,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L156",
+      "source_location": "L157",
       "weight": 1.0
     },
     {
@@ -31727,7 +32101,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L156",
+      "source_location": "L157",
       "weight": 1.0
     },
     {
@@ -31736,7 +32110,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L208",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -31746,7 +32120,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L208",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -31755,7 +32129,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L246",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -31765,7 +32139,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L246",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -31774,7 +32148,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L274",
+      "source_location": "L275",
       "weight": 1.0
     },
     {
@@ -31783,7 +32157,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L304",
+      "source_location": "L305",
       "weight": 1.0
     },
     {
@@ -31792,7 +32166,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L304",
+      "source_location": "L305",
       "weight": 1.0
     },
     {
@@ -31801,7 +32175,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L308",
+      "source_location": "L309",
       "weight": 1.0
     },
     {
@@ -31810,7 +32184,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L361",
+      "source_location": "L362",
       "weight": 1.0
     },
     {
@@ -31820,7 +32194,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L129",
+      "source_location": "L130",
       "weight": 1.0
     },
     {
@@ -31830,7 +32204,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L147",
+      "source_location": "L148",
       "weight": 1.0
     },
     {
@@ -31840,7 +32214,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L172",
+      "source_location": "L173",
       "weight": 1.0
     },
     {
@@ -31850,7 +32224,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L206",
+      "source_location": "L207",
       "weight": 1.0
     },
     {
@@ -31860,7 +32234,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L230",
+      "source_location": "L231",
       "weight": 1.0
     },
     {
@@ -31870,7 +32244,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L336",
+      "source_location": "L337",
       "weight": 1.0
     },
     {
@@ -31880,7 +32254,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L395",
+      "source_location": "L396",
       "weight": 1.0
     },
     {
@@ -31890,7 +32264,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L426",
+      "source_location": "L427",
       "weight": 1.0
     },
     {
@@ -31900,7 +32274,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L494",
+      "source_location": "L503",
       "weight": 1.0
     },
     {
@@ -31913,93 +32287,93 @@
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_49",
+      "source": "herramientas_ceo_departamental_rationale_50",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L49",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_72",
+      "source": "herramientas_ceo_departamental_rationale_73",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_reclamar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L72",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_117",
+      "source": "herramientas_ceo_departamental_rationale_118",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_renovar_reserva",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L117",
+      "source_location": "L118",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_137",
+      "source": "herramientas_ceo_departamental_rationale_138",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_publicar_rechazo",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L137",
+      "source_location": "L138",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_157",
+      "source": "herramientas_ceo_departamental_rationale_158",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_publicar_resultado",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L157",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_209",
+      "source": "herramientas_ceo_departamental_rationale_210",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_registrar_costo",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L209",
+      "source_location": "L210",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_247",
+      "source": "herramientas_ceo_departamental_rationale_248",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres_contenido_de_memoria",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L247",
+      "source_location": "L248",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_275",
+      "source": "herramientas_ceo_departamental_rationale_276",
       "target": "herramientas_ceo_departamental_buscar_departamento",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L275",
+      "source_location": "L276",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_305",
+      "source": "herramientas_ceo_departamental_rationale_306",
       "target": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L305",
+      "source_location": "L306",
       "weight": 1.0
     },
     {
-      "source": "herramientas_ceo_departamental_rationale_309",
+      "source": "herramientas_ceo_departamental_rationale_310",
       "target": "herramientas_ceo_departamental_analizar_agentes",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L309",
+      "source_location": "L310",
       "weight": 1.0
     },
     {
@@ -42387,8 +42761,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_adaptador_agente_ssh_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_adaptador_agente_ssh",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42397,8 +42771,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_adaptador_claude_code_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_adaptador_claude_code",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42407,8 +42781,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_adaptador_departamento_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_adaptador_departamento",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42417,8 +42791,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_adaptador_fabrica_de_agentes_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_adaptador_fabrica_de_agentes",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42427,8 +42801,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_adaptador_opencode_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_adaptador_harness",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42437,8 +42811,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_procesador_de_fondo_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_adaptador_opencode",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42447,8 +42821,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_registro_departamentos_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_procesador_de_fondo",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42457,8 +42831,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_servicio_orquestador_py",
+      "source": "orquestacion_init",
+      "target": "orquestacion_registro_departamentos",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -42467,8 +42841,18 @@
       "weight": 1.0
     },
     {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
       "source": "orquestacion_init_rationale_1",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_orquestacion_init_py",
+      "target": "orquestacion_init",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
@@ -43711,6 +44095,270 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_fabrica_de_agentes.py",
       "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_peticion_de_agente",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_adaptador_harness_errordeagente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_errordeagente",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_adaptador_harness_lecturanogarantizada",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_lecturanogarantizada",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_describir",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_describir",
+      "target": "nucleo_orquestacion_adaptador_harness_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_consultar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_consultar",
+      "target": "nucleo_orquestacion_adaptador_harness_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "target": "nucleo_orquestacion_adaptador_harness_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_ejecutar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_ejecutar",
+      "target": "nucleo_orquestacion_adaptador_harness_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_consultar",
+      "target": "orquestacion_adaptador_harness_lecturanogarantizada",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_consultar",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_ejecutar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_ejecutar",
+      "target": "orquestacion_adaptador_harness_errordeagente",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_1",
+      "target": "orquestacion_adaptador_harness",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_41",
+      "target": "orquestacion_adaptador_harness_errordeagente",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_45",
+      "target": "orquestacion_adaptador_harness_lecturanogarantizada",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_50",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_65",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_describir",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_78",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_consultar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_94",
+      "target": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L94",
       "weight": 1.0
     },
     {
@@ -50101,6 +50749,516 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "nucleo_orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "nucleo_orquestacion_adaptador_harness",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_cumple_el_contrato_de_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_describir_declara_el_agente_sin_ejecutarlo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_describir_no_lanza_ningun_proceso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_accionar_invoca_dsh_en_modo_headless_dentro_del_repositorio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_accionar_pasa_la_peticion_como_ultimo_argumento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_accionar_devuelve_lo_que_imprimio_el_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_no_inventa_consumo_que_el_modo_headless_no_reporta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_el_perfil_se_puede_cambiar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_una_salida_distinta_de_cero_es_un_fallo_con_detalle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_si_no_esta_instalado_lo_dice_con_el_nombre",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_el_tiempo_limite_corta_y_lo_informa",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_consultar_se_niega_si_no_hay_un_perfil_de_solo_lectura",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "pruebas_test_adaptador_harness_test_consultar_usa_el_perfil_de_lectura_cuando_se_declara",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L158",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_cumple_el_contrato_de_departamento",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_describir_declara_el_agente_sin_ejecutarlo",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_describir_no_lanza_ningun_proceso",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_invoca_dsh_en_modo_headless_dentro_del_repositorio",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_invoca_dsh_en_modo_headless_dentro_del_repositorio",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_invoca_dsh_en_modo_headless_dentro_del_repositorio",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_pasa_la_peticion_como_ultimo_argumento",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_pasa_la_peticion_como_ultimo_argumento",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_pasa_la_peticion_como_ultimo_argumento",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_devuelve_lo_que_imprimio_el_agente",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_devuelve_lo_que_imprimio_el_agente",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_accionar_devuelve_lo_que_imprimio_el_agente",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_no_inventa_consumo_que_el_modo_headless_no_reporta",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_no_inventa_consumo_que_el_modo_headless_no_reporta",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_no_inventa_consumo_que_el_modo_headless_no_reporta",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_el_perfil_se_puede_cambiar",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_el_perfil_se_puede_cambiar",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_el_perfil_se_puede_cambiar",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_una_salida_distinta_de_cero_es_un_fallo_con_detalle",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_una_salida_distinta_de_cero_es_un_fallo_con_detalle",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_una_salida_distinta_de_cero_es_un_fallo_con_detalle",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_si_no_esta_instalado_lo_dice_con_el_nombre",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_si_no_esta_instalado_lo_dice_con_el_nombre",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_el_tiempo_limite_corta_y_lo_informa",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_el_tiempo_limite_corta_y_lo_informa",
+      "target": "pruebas_test_adaptador_harness_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_consultar_se_niega_si_no_hay_un_perfil_de_solo_lectura",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_consultar_usa_el_perfil_de_lectura_cuando_se_declara",
+      "target": "pruebas_test_adaptador_harness_salida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_test_consultar_usa_el_perfil_de_lectura_cuando_se_declara",
+      "target": "pruebas_test_adaptador_harness_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_rationale_1",
+      "target": "pruebas_test_adaptador_harness",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_rationale_85",
+      "target": "pruebas_test_adaptador_harness_test_accionar_pasa_la_peticion_como_ultimo_argumento",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_rationale_102",
+      "target": "pruebas_test_adaptador_harness_test_no_inventa_consumo_que_el_modo_headless_no_reporta",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness_rationale_146",
+      "target": "pruebas_test_adaptador_harness_test_consultar_se_niega_si_no_hay_un_perfil_de_solo_lectura",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_adaptador_modelo_directo_py",
       "target": "json",
       "relation": "imports",
@@ -50660,7 +51818,7 @@
     },
     {
       "source": "pruebas_test_agentes_del_ceo",
-      "target": "pruebas_test_agentes_del_ceo_test_una_misma_clase_puede_atender_dos_tipos",
+      "target": "pruebas_test_agentes_del_ceo_test_el_harness_es_una_clase_valida",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
@@ -50669,11 +51827,29 @@
     },
     {
       "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_el_reparto_por_peso_que_ahorra_creditos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
+      "target": "pruebas_test_agentes_del_ceo_test_una_misma_clase_puede_atender_dos_tipos",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo",
       "target": "pruebas_test_agentes_del_ceo_test_una_clase_desconocida_se_rechaza_nombrando_las_validas",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L67",
+      "source_location": "L81",
       "weight": 1.0
     },
     {
@@ -50682,7 +51858,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L73",
+      "source_location": "L87",
       "weight": 1.0
     },
     {
@@ -50691,7 +51867,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L80",
+      "source_location": "L94",
       "weight": 1.0
     },
     {
@@ -50700,7 +51876,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L85",
+      "source_location": "L99",
       "weight": 1.0
     },
     {
@@ -50709,7 +51885,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L90",
+      "source_location": "L104",
       "weight": 1.0
     },
     {
@@ -50718,7 +51894,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L95",
+      "source_location": "L109",
       "weight": 1.0
     },
     {
@@ -50749,12 +51925,30 @@
       "weight": 1.0
     },
     {
-      "source": "pruebas_test_agentes_del_ceo_rationale_74",
+      "source": "pruebas_test_agentes_del_ceo_rationale_59",
+      "target": "pruebas_test_agentes_del_ceo_test_el_harness_es_una_clase_valida",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_rationale_64",
+      "target": "pruebas_test_agentes_del_ceo_test_el_reparto_por_peso_que_ahorra_creditos",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_rationale_88",
       "target": "pruebas_test_agentes_del_ceo_test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L74",
+      "source_location": "L88",
       "weight": 1.0
     },
     {
@@ -58184,6 +59378,15 @@
       "weight": 1.0
     },
     {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_19_el_archivo_de_la_migración_no_es_la_verdad_producción_lo_es",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_documentacion_estado_actual_y_continuidad_md",
       "target": "documentacion_estado_actual_y_continuidad_quantumcore_estado_actual_y_cómo_continuar",
       "relation": "contains",
@@ -60632,7 +61835,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_opencode",
+      "target": "orquestacion_adaptador_harness",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -60642,7 +61845,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo",
+      "target": "orquestacion_adaptador_opencode",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -60652,7 +61855,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_registro_departamentos",
+      "target": "orquestacion_procesador_de_fondo",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -60662,12 +61865,22 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_registro_departamentos",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -60862,7 +62075,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -60872,7 +62085,7 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -60882,12 +62095,22 @@
     },
     {
       "source": "herramientas_ceo_departamental",
-      "target": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
       "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -61202,7 +62425,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -61212,7 +62435,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_procesador_de_fondo_procesadordefondo",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -61222,7 +62445,7 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
+      "target": "orquestacion_procesador_de_fondo_procesadordefondo",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -61232,12 +62455,22 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_registro_departamentos_registrodedepartamentos",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -61247,7 +62480,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -61257,7 +62490,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -61267,7 +62500,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -61328,6 +62561,26 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
       "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -61888,6 +63141,46 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_adaptador_fabrica_de_agentes.py",
       "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "orquestacion_adaptador_harness_errordeagente",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_adaptador_harness",
+      "target": "orquestacion_adaptador_harness_lecturanogarantizada",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -62717,7 +64010,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L416",
+      "source_location": "L417",
       "weight": 1.0
     },
     {
@@ -62727,7 +64020,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L425",
+      "source_location": "L426",
       "weight": 1.0
     },
     {
@@ -62737,7 +64030,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L433",
+      "source_location": "L434",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_ceo_departamental_main",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L443",
       "weight": 1.0
     },
     {
@@ -62747,7 +64050,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L440",
+      "source_location": "L449",
       "weight": 1.0
     },
     {
@@ -62757,7 +64060,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L450",
+      "source_location": "L459",
       "weight": 1.0
     },
     {
@@ -62767,7 +64070,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L456",
+      "source_location": "L465",
       "weight": 1.0
     },
     {
@@ -62777,7 +64080,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L460",
+      "source_location": "L469",
       "weight": 1.0
     },
     {
@@ -62787,7 +64090,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L471",
+      "source_location": "L480",
       "weight": 1.0
     },
     {
@@ -62797,7 +64100,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L479",
+      "source_location": "L488",
       "weight": 1.0
     },
     {
@@ -62807,7 +64110,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L480",
+      "source_location": "L489",
       "weight": 1.0
     },
     {
@@ -62817,7 +64120,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L493",
+      "source_location": "L502",
       "weight": 1.0
     },
     {
@@ -63031,6 +64334,16 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_adaptador_harness_adaptador",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_adaptador_harness.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_adaptador_modelo_directo_test_el_consumo_reporta_proveedor_modelo_y_tokens",
       "target": "proveedores_adaptador_proveedor_respuesta",
       "relation": "calls",
@@ -63111,13 +64424,33 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_agentes_del_ceo_test_el_harness_es_una_clase_valida",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_agentes_del_ceo_test_el_reparto_por_peso_que_ahorra_creditos",
+      "target": "herramientas_ceo_departamental_analizar_agentes",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_agentes_del_ceo.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_agentes_del_ceo_test_una_misma_clase_puede_atender_dos_tipos",
       "target": "herramientas_ceo_departamental_analizar_agentes",
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L59",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -63127,7 +64460,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L69",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -63137,7 +64470,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L76",
+      "source_location": "L90",
       "weight": 1.0
     },
     {
@@ -63147,7 +64480,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L82",
+      "source_location": "L96",
       "weight": 1.0
     },
     {
@@ -63157,7 +64490,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L87",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -63167,7 +64500,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L92",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -63177,7 +64510,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
-      "source_location": "L96",
+      "source_location": "L110",
       "weight": 1.0
     },
     {
@@ -64394,7 +65727,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
-      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64403,7 +65736,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
-      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64412,7 +65745,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
-      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64421,7 +65754,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
-      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64430,7 +65763,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
-      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64439,7 +65772,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
-      "target": "proveedores_enrutador_enrutadordeproveedores",
+      "target": "orquestacion_adaptador_modelo_directo_adaptadormodelodirecto",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64448,7 +65781,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
-      "target": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64457,7 +65790,7 @@
     },
     {
       "source": "herramientas_ceo_departamental_py_any",
-      "target": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
@@ -64466,11 +65799,38 @@
     },
     {
       "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
-      "target": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "herramientas/ceo_departamental.py",
       "source_location": "L43",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_clientedecontrolpostgres",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L44",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_py_any",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L44",
+      "weight": 0.8
+    },
+    {
+      "source": "herramientas_ceo_departamental_especificaciondeagenteinvalida",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "herramientas/ceo_departamental.py",
+      "source_location": "L44",
       "weight": 0.8
     },
     {
@@ -66947,7 +68307,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "herramientas/ceo_departamental.py",
-      "source_location": "L421",
+      "source_location": "L422",
       "weight": 1.0
     },
     {
@@ -68169,6 +69529,28 @@
       "confidence_score": 1.0,
       "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\orquestacion\\adaptador_codex.py",
       "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_consultar",
+      "target": "orquestacion_peticion_de_agente_armar_consulta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "target": "orquestacion_peticion_de_agente_armar_peticion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L96",
       "weight": 1.0
     },
     {
@@ -69735,6 +71117,28 @@
     },
     {
       "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
       "target": "sem_concepto_3092365e264567aee54e",
       "relation": "coaparece_con",
       "context": "Implementado",
@@ -69757,12 +71161,45 @@
     },
     {
       "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_644a1fe7add70c69d7b1",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
       "target": "sem_concepto_9cf52b118b381e838855",
       "relation": "coaparece_con",
       "context": "Pasos pendientes para el recorrido real",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L68",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0223a590d30445233dda",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84272,7 +85709,7 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
-      "weight": 0.5,
+      "weight": 0.75,
       "_origin": "semantico_local"
     },
     {
@@ -84420,6 +85857,17 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_49a433c0192b378bf836",
       "relation": "coaparece_con",
       "context": "12. Desplegar sin mirar la cuota de la región",
@@ -84481,6 +85929,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L10",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_644a1fe7add70c69d7b1",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84624,6 +86083,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L219",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -85311,6 +86781,28 @@
     },
     {
       "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_644a1fe7add70c69d7b1",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
       "target": "sem_concepto_64c8044688c6ecdae49a",
       "relation": "coaparece_con",
       "context": "17. Convertir un error del servidor en «lista vacía» borra la verdad",
@@ -85339,6 +86831,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L375",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95442,6 +96945,17 @@
     },
     {
       "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_644a1fe7add70c69d7b1",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_6496b0b690eecc2f9720",
       "relation": "coaparece_con",
       "context": "1. La visión",
@@ -95888,6 +97402,17 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1127",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_474b069098d926c3c79b",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -100475,6 +102000,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L8",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_644a1fe7add70c69d7b1",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -111409,6 +112945,17 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_bc09a74879fae52c2b52",
+      "relation": "contiene",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -140794,6 +142341,94 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_0223a590d30445233dda",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_644a1fe7add70c69d7b1",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_b9bd3acbaa1c424aeab0",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_bc09a74879fae52c2b52",
+      "target": "sem_concepto_e5802f60f22417085bc2",
+      "relation": "menciona",
+      "context": "19. El archivo de la migración no es la verdad: producción lo es",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_be96fa21b4065e831b41",
       "target": "sem_concepto_f0a931034311922cde47",
       "relation": "menciona",
@@ -150862,7 +152497,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1584,
-    "relaciones": 7486
+    "nodos": 1587,
+    "relaciones": 7509
   }
 }

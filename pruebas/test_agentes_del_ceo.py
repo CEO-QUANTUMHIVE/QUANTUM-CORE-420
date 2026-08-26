@@ -55,6 +55,20 @@ def test_el_orden_declarado_se_conserva():
     ]
 
 
+def test_el_harness_es_una_clase_valida():
+    """DeepSeek Harness ejecuta comandos pero paga con clave de API."""
+    assert analizar_agentes(["harness:pesado"]) == [("harness", "pesado")]
+
+
+def test_el_reparto_por_peso_que_ahorra_creditos():
+    """Lo liviano al modelo directo, lo que ejecuta comandos al harness."""
+    assert analizar_agentes(["modelo", "harness:pesado", "harness:pruebas"]) == [
+        ("modelo", "*"),
+        ("harness", "pesado"),
+        ("harness", "pruebas"),
+    ]
+
+
 def test_una_misma_clase_puede_atender_dos_tipos():
     assert analizar_agentes(["modelo:documentar", "modelo:configuracion"]) == [
         ("modelo", "documentar"),

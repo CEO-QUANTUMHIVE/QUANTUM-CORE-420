@@ -392,3 +392,26 @@ que fijar el contrato que el simulacro no puede ver —acá, que la consulta
 lleve los casts explícitos—. Y toda función nueva de la base se ejercita una
 vez contra la base real antes de darla por conectada: si la tabla que debería
 llenarse está en cero, no está conectada.
+
+---
+
+## 19. El archivo de la migración no es la verdad: producción lo es
+
+**Qué pasó.** Para agregarle un parámetro a `delegar_como_dominus` había que
+reescribir la función entera —Postgres no deja sumar un argumento sin
+recrearla—. Se copió el cuerpo del archivo `20260815030000` y se aplicó. La
+función quedó rota: ese archivo decía `r.prefijo_rama` y la columna real
+siempre se llamó `prefijo_rama_autorizado`. El archivo del repositorio y lo
+aplicado en producción habían divergido en algún momento, y nadie lo notaba
+porque la función andaba.
+
+Se descubrió a los treinta segundos, al verificar contra la base. Si no se
+hubiera verificado, la delegación desde el chat habría quedado muerta sin que
+ninguna prueba lo dijera: las del panel mockean la base.
+
+**Regla.** Antes de recrear una función a partir de un archivo de migración,
+comprobar el cuerpo que está vivo (`pg_get_functiondef`) o al menos que cada
+tabla y columna que menciona exista. Un archivo aplicado hace semanas es un
+documento histórico, no el estado. Y toda migración que reemplaza algo que ya
+funcionaba se ejercita contra la base real en la misma sesión, no en la
+siguiente.

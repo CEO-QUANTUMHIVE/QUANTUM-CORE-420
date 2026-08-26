@@ -430,8 +430,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/__init__.py": {
-    "mtime": 1787278370.3936138,
-    "ast_hash": "47d7dfbf8f07b13679ce97bee76f15da",
+    "mtime": 1787776422.0659454,
+    "ast_hash": "7d504d7d0a88de8f10ade2c28027620f",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/procesador_de_fondo.py": {
@@ -840,8 +840,8 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1787641268.056123,
-    "ast_hash": "0f5e02d293a0e8e048d2c08aa45dd89e",
+    "mtime": 1787776411.6696138,
+    "ast_hash": "33ec3de45a7bedadf4b149127814701f",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1787641367.3699608,
-    "ast_hash": "1bc701a2b71a2fbb9b2878abadfbc76f",
+    "mtime": 1787776480.585169,
+    "ast_hash": "955496c54fbc7f45a0be49b33f8e7a3b",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1315,8 +1315,8 @@
     "semantic_hash": ""
   },
   "pruebas/test_agentes_del_ceo.py": {
-    "mtime": 1787640845.2211537,
-    "ast_hash": "2e92e9d5a84887867be339e31bf4e317",
+    "mtime": 1787776428.5295532,
+    "ast_hash": "a1a01c64232dcb710de25c03a5ad7b45",
     "semantic_hash": ""
   },
   "supabase/migrations/20260825010000_tipo_de_trabajo_en_la_delegacion.sql": {
@@ -1327,6 +1327,16 @@
   "supabase/retrocesos/20260825010000_tipo_de_trabajo_en_la_delegacion_down.sql": {
     "mtime": 1787775934.107084,
     "ast_hash": "26c4ea8e5dfeccd5cdbc61fb8e352f64",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_harness.py": {
+    "mtime": 1787776381.0222075,
+    "ast_hash": "79717f1587c1d7b15e8a449e018a0f17",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_harness.py": {
+    "mtime": 1787776347.281314,
+    "ast_hash": "dd769452294cf442903dbe047af6a21b",
     "semantic_hash": ""
   }
 }

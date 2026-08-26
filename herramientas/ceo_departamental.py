@@ -38,6 +38,7 @@ from nucleo.nodo_quantum.nodo import NodoQuantum  # noqa: E402
 from nucleo.nodo_quantum.perfiles import PerfilDeEjecucion, RegistroDePerfiles  # noqa: E402
 from nucleo.orquestacion.adaptador_claude_code import AdaptadorClaudeCode  # noqa: E402
 from nucleo.orquestacion.adaptador_codex import AdaptadorCodex  # noqa: E402
+from nucleo.orquestacion.adaptador_harness import AdaptadorHarness  # noqa: E402
 from nucleo.orquestacion.adaptador_modelo_directo import AdaptadorModeloDirecto  # noqa: E402
 from nucleo.proveedores.enrutador import EnrutadorDeProveedores  # noqa: E402
 from nucleo.proveedores.registro import RegistroDeProveedores  # noqa: E402
@@ -298,7 +299,7 @@ def buscar_departamento(configuracion: dict[str, str], codigo: str) -> dict[str,
     }
 
 
-CLASES_DE_AGENTE = ("modelo", "claude-code", "codex")
+CLASES_DE_AGENTE = ("modelo", "claude-code", "codex", "harness")
 
 
 class EspecificacionDeAgenteInvalida(ValueError):
@@ -436,6 +437,14 @@ def main() -> None:
                 prefijo_rama=departamento["prefijo_rama"],
                 modelo=argumentos.modelo or "sonnet",
             )
+        if clase == "harness":
+            # Ejecuta comandos como Claude Code, pero paga con clave de API.
+            # El proveedor y el modelo los resuelve la configuración de dsh.
+            return AdaptadorHarness(
+                departamento_id=departamento["departamento_id"],
+                directorio=str(directorio),
+                prefijo_rama=departamento["prefijo_rama"],
+            )
         if clase == "codex":
             return AdaptadorCodex(
                 departamento_id=departamento["departamento_id"],
@@ -511,6 +520,9 @@ def main() -> None:
         elif clase == "codex":
             quien = f"Codex / {descripcion.get('modelo') or 'modelo por defecto'}"
             paga = "suscripción de ChatGPT"
+        elif clase == "harness":
+            quien = f"DeepSeek Harness / perfil {descripcion.get('perfil')}"
+            paga = "clave de API del proveedor"
         else:
             quien = f"{descripcion.get('proveedor')} / {descripcion.get('modelo')}"
             paga = "clave de API del proveedor"
