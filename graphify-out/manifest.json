@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1787283843.7122319,
+    "mtime": 1787776110.7171774,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -805,8 +805,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/DominusChat.tsx": {
-    "mtime": 1787272499.9046624,
-    "ast_hash": "ca556be77ba05cdfe5129b97f53b6826",
+    "mtime": 1787776072.393806,
+    "ast_hash": "01d2b8e0c21e933692022293d59d4b65",
     "semantic_hash": ""
   },
   "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {
@@ -905,8 +905,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/v1/dominus/delegar/route.ts": {
-    "mtime": 1786804014.4901223,
-    "ast_hash": "3725d9e1615f95f211240433e29b47c9",
+    "mtime": 1787776042.4959462,
+    "ast_hash": "98e36903ca8cdb61a5c594d7e2fe4e47",
     "semantic_hash": ""
   },
   "interfaz/app/v1/panel/entrar/route.ts": {
@@ -920,8 +920,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/delegacion.ts": {
-    "mtime": 1786801969.178239,
-    "ast_hash": "808a389ff8a6a48f8b176ac4ae6b7cfe",
+    "mtime": 1787776006.352358,
+    "ast_hash": "78ce2f3aa2a1c7e8b9cfcab59d2ae129",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/departamentos.ts": {
@@ -945,8 +945,8 @@
     "semantic_hash": ""
   },
   "interfaz/tests/delegacion.test.mjs": {
-    "mtime": 1786802351.9309087,
-    "ast_hash": "89f2a28172cb0243aae979a71689e8dd",
+    "mtime": 1787775977.9468665,
+    "ast_hash": "74df4a6c849e8bb3f2b265dcd0fece71",
     "semantic_hash": ""
   },
   "interfaz/tests/registrar-alias.mjs": {
@@ -1317,6 +1317,16 @@
   "pruebas/test_agentes_del_ceo.py": {
     "mtime": 1787640845.2211537,
     "ast_hash": "2e92e9d5a84887867be339e31bf4e317",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260825010000_tipo_de_trabajo_en_la_delegacion.sql": {
+    "mtime": 1787775932.7119079,
+    "ast_hash": "6f80cb66501d1e734df800e6cd9fc0ad",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260825010000_tipo_de_trabajo_en_la_delegacion_down.sql": {
+    "mtime": 1787775934.107084,
+    "ast_hash": "26c4ea8e5dfeccd5cdbc61fb8e352f64",
     "semantic_hash": ""
   }
 }

@@ -15,14 +15,37 @@ import { huella } from "./supabase";
 
 export const LIMITES = { titulo: 300, descripcion: 20_000, resultado: 10_000 } as const;
 
+/**
+ * Los tres pesos que decide qué worker agarra el trabajo.
+ *
+ * `liviano` lo hace un modelo por API —barato, sin CLI, pero no ejecuta
+ * comandos—; `pesado` y `pruebas` necesitan un agente que corra cosas.
+ *
+ * La lista está cerrada acá y otra vez en la base: pedir un tipo que no
+ * existe no puede darle a un modelo acceso a un worker más caro (§17.2).
+ */
+export const TIPOS_DE_TRABAJO = ["liviano", "pesado", "pruebas"] as const;
+export const TIPO_POR_DEFECTO = "liviano";
+
+export type TipoDeTrabajo = (typeof TIPOS_DE_TRABAJO)[number];
+
 export type Propuesta = {
   departamento_codigo: string;
   departamento_nombre: string;
   titulo: string;
   descripcion: string;
   resultado_esperado: string;
+  tipo_trabajo: TipoDeTrabajo;
   clave_idempotencia: string;
 };
+
+/** Ante la duda, el trabajo lo hace el worker más barato y falla barato. */
+export function normalizarTipo(valor: unknown): TipoDeTrabajo {
+  const limpio = typeof valor === "string" ? valor.trim().toLowerCase() : "";
+  return (TIPOS_DE_TRABAJO as readonly string[]).includes(limpio)
+    ? (limpio as TipoDeTrabajo)
+    : TIPO_POR_DEFECTO;
+}
 
 /** Lo que se le explica a Dominus para que sepa proponer. */
 export function instruccionesDeDelegacion(departamentos: DepartamentoConectado[]): string {
@@ -50,12 +73,25 @@ export function instruccionesDeDelegacion(departamentos: DepartamentoConectado[]
     "con un bloque exactamente así, sin nada después:",
     "",
     "```delegacion",
-    '{"departamento": "codigo-del-departamento", "titulo": "…", "descripcion": "…", "resultado_esperado": "…"}',
+    '{"departamento": "codigo-del-departamento", "titulo": "…", "descripcion": "…", "resultado_esperado": "…", "tipo_trabajo": "liviano"}',
     "```",
     "",
     "El título es corto. La descripción dice qué hacer con suficiente detalle para",
     "que el CEO del departamento trabaje sin volver a preguntar. El resultado",
     "esperado dice cómo se sabe que quedó hecho.",
+    "",
+    "`tipo_trabajo` decide qué agente lo ejecuta, y sólo acepta tres valores:",
+    "",
+    "- `liviano` — escribir o corregir archivos y nada más: documentación,",
+    "  textos, configuración, cambios de código acotados. Lo hace un modelo por",
+    "  API, que **no puede ejecutar comandos ni correr pruebas**. Es el más",
+    "  barato y es el que corresponde a la mayoría de los pedidos.",
+    "- `pesado` — hace falta ejecutar comandos, instalar, depurar, o el cambio",
+    "  es grande y hay que verificar que compile.",
+    "- `pruebas` — el trabajo es correr la batería de pruebas o arreglarla.",
+    "",
+    "Ante la duda poné `liviano`. Si el trabajo necesita que alguien ejecute algo",
+    "para saber si quedó bien, entonces no es liviano.",
     "",
     "El bloque es una propuesta: Sergio la aprueba antes de que se ejecute. No lo",
     "pongas si te están preguntando algo, si falta información, o si el pedido no",
@@ -116,6 +152,7 @@ export async function extraerPropuesta(
       titulo,
       descripcion,
       resultado_esperado: resultado,
+      tipo_trabajo: normalizarTipo(campos.tipo_trabajo),
       clave_idempotencia: await claveDeIdempotencia(departamento.codigo, titulo),
     },
     aviso: null,

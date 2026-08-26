@@ -15,8 +15,16 @@ type Propuesta = {
   titulo: string;
   descripcion: string;
   resultado_esperado: string;
+  tipo_trabajo: "liviano" | "pesado" | "pruebas";
 };
 type Delegado = { trabajo_id: string; rama: string; departamento_nombre: string };
+
+/** Qué worker va a agarrarlo, dicho para alguien que no leyó el código. */
+const QUIEN_LO_HACE = {
+  liviano: "liviano · lo hace un modelo por API",
+  pesado: "pesado · lo hace un agente con terminal",
+  pruebas: "pruebas · lo hace un agente con terminal",
+} as const;
 type Turno = TurnoPersistido & {
   rol: "usuario" | "asistente";
   contenido: string;
@@ -177,6 +185,7 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
           titulo: propuesta.titulo,
           descripcion: propuesta.descripcion,
           resultado_esperado: propuesta.resultado_esperado,
+          tipo_trabajo: propuesta.tipo_trabajo,
         }),
       });
       const datos = await respuesta.json();
@@ -305,6 +314,9 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
                 <div style={tarjeta}>
                   <div style={{ color: "var(--suave)", fontSize: 11, letterSpacing: ".08em" }}>
                     DELEGACIÓN PROPUESTA · {turno.propuesta.departamento_nombre.toUpperCase()}
+                  </div>
+                  <div style={{ color: "var(--suave)", fontSize: 12, marginTop: 4 }}>
+                    {QUIEN_LO_HACE[turno.propuesta.tipo_trabajo] ?? QUIEN_LO_HACE.liviano}
                   </div>
                   <div style={{ fontWeight: 600, marginTop: 8 }}>{turno.propuesta.titulo}</div>
                   {turno.propuesta.descripcion && (

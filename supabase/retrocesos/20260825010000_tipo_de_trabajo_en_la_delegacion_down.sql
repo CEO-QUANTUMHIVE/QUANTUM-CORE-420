@@ -1,0 +1,159 @@
+-- Retroceso: vuelve `delegar_como_dominus` a sus cinco argumentos.
+--
+-- Los trabajos que ya se crearon con `tipo_trabajo` en su instrucción de
+-- control no se tocan: el campo sobrante es inerte para el ejecutor viejo,
+-- que lo lee como comodín. Deshacer la firma no obliga a deshacer los datos.
+
+begin;
+
+drop function if exists public.delegar_como_dominus(uuid,text,text,text,text,text);
+drop function if exists api_quantumcore.delegar_como_dominus(uuid,text,text,text,text,text);
+drop function if exists quantumcore.delegar_como_dominus(uuid,text,text,text,text,text);
+
+create or replace function quantumcore.delegar_como_dominus(
+  p_departamento_destino uuid,
+  p_titulo               text,
+  p_descripcion          text,
+  p_resultado_esperado   text,
+  p_clave_idempotencia   text
+)
+returns jsonb
+language plpgsql
+security invoker
+set search_path = ''
+as $$
+declare
+  v_usuario     uuid;
+  v_agente      uuid;
+  v_prefijo     text;
+  v_ranura      text;
+  v_objetivo    uuid;
+  v_trabajo     uuid;
+  v_instruccion jsonb;
+begin
+  -- Dominus: el administrador global activo que tiene usuario detrás.
+  select a.id, a.usuario_id into v_agente, v_usuario
+  from quantumcore.agentes a
+  where a.rol = 'administrador_global'
+    and a.estado = 'activo'
+    and a.usuario_id is not null
+  order by a.creado_en
+  limit 1;
+
+  if v_usuario is null then
+    raise exception using errcode = '42501',
+      message = 'no hay administrador global activo con usuario';
+  end if;
+
+  select r.prefijo_rama_autorizado into v_prefijo
+  from quantumcore.repositorios r
+  where r.departamento_id = p_departamento_destino
+    and r.estado = 'conectado'
+  order by r.creado_en
+  limit 1;
+
+  if v_prefijo is null then
+    raise exception using errcode = '42501',
+      message = 'el departamento destino no tiene repositorio conectado';
+  end if;
+
+  -- Nombre de rama derivado del título: sólo letras, números y guiones.
+  v_ranura := trim(both '-' from regexp_replace(lower(p_titulo), '[^a-z0-9]+', '-', 'g'));
+  v_ranura := left(nullif(v_ranura, ''), 40);
+  if v_ranura is null then
+    v_ranura := 'trabajo';
+  end if;
+
+  v_objetivo := quantumcore.crear_objetivo(
+    v_usuario, p_departamento_destino, p_titulo,
+    p_descripcion, p_resultado_esperado, p_clave_idempotencia
+  );
+
+  if v_objetivo is null then
+    select o.id into v_objetivo
+    from quantumcore.objetivos o
+    where o.creador_agente_id = v_agente
+      and o.clave_idempotencia = p_clave_idempotencia;
+  end if;
+
+  if v_objetivo is null then
+    raise exception using errcode = '42501', message = 'objetivo_no_disponible';
+  end if;
+
+  v_instruccion := jsonb_build_object(
+    'accion', v_ranura,
+    'rama', v_prefijo || v_ranura,
+    'control', jsonb_build_object(
+      'objetivo', p_titulo,
+      'descripcion', p_descripcion,
+      'resultado_esperado', p_resultado_esperado,
+      'permisos', jsonb_build_array('leer_repositorio', 'escribir_rama'),
+      'herramientas', jsonb_build_array('git', 'pruebas')
+    ),
+    'contenido_no_confiable', '[]'::jsonb,
+    'fuentes', '[]'::jsonb
+  );
+
+  v_trabajo := quantumcore.delegar_a_ceo(
+    v_usuario, v_objetivo, p_departamento_destino, v_instruccion
+  );
+
+  return jsonb_build_object(
+    'objetivo_id', v_objetivo,
+    'trabajo_id', v_trabajo,
+    'rama', v_instruccion->>'rama'
+  );
+end;
+$$;
+
+create or replace function api_quantumcore.delegar_como_dominus(
+  p_departamento_destino uuid,
+  p_titulo               text,
+  p_descripcion          text,
+  p_resultado_esperado   text,
+  p_clave_idempotencia   text
+)
+returns jsonb
+language sql
+security invoker
+set search_path = ''
+as $$
+  select quantumcore.delegar_como_dominus(
+    p_departamento_destino, p_titulo, p_descripcion,
+    p_resultado_esperado, p_clave_idempotencia
+  );
+$$;
+
+create or replace function public.delegar_como_dominus(
+  p_departamento_destino uuid,
+  p_titulo               text,
+  p_descripcion          text,
+  p_resultado_esperado   text,
+  p_clave_idempotencia   text
+)
+returns jsonb
+language sql
+security invoker
+set search_path = ''
+as $$
+  select api_quantumcore.delegar_como_dominus(
+    p_departamento_destino, p_titulo, p_descripcion,
+    p_resultado_esperado, p_clave_idempotencia
+  );
+$$;
+
+revoke all on function quantumcore.delegar_como_dominus(uuid,text,text,text,text)
+  from public, anon, authenticated;
+revoke all on function api_quantumcore.delegar_como_dominus(uuid,text,text,text,text)
+  from public, anon, authenticated;
+revoke all on function public.delegar_como_dominus(uuid,text,text,text,text)
+  from public, anon, authenticated;
+
+grant execute on function quantumcore.delegar_como_dominus(uuid,text,text,text,text)
+  to service_role;
+grant execute on function api_quantumcore.delegar_como_dominus(uuid,text,text,text,text)
+  to service_role;
+grant execute on function public.delegar_como_dominus(uuid,text,text,text,text)
+  to service_role;
+
+commit;

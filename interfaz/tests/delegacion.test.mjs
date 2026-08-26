@@ -87,3 +87,57 @@ test("sin departamentos conectados, a Dominus se le dice que no puede delegar", 
   assert.match(conLista, /`fabrica-de-agentes` — Fábrica de Agentes/);
   assert.match(conLista, /```delegacion/);
 });
+
+// ── Tipo de trabajo: qué worker agarra la delegación ─────────────────────
+
+test("el tipo propuesto viaja en la propuesta", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Refactorizar el cliente HTTP",
+    descripcion: "Sacar la duplicación y dejar las pruebas verdes.",
+    resultado_esperado: "Pruebas en verde.",
+    tipo_trabajo: "pesado",
+  }), DEPARTAMENTOS);
+  assert.equal(salida.propuesta.tipo_trabajo, "pesado");
+});
+
+test("sin tipo declarado queda liviano", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Escribir el README",
+    descripcion: "Contar qué hace.",
+    resultado_esperado: "README escrito.",
+  }), DEPARTAMENTOS);
+  assert.equal(salida.propuesta.tipo_trabajo, "liviano");
+});
+
+test("un tipo inventado por el modelo cae a liviano", async () => {
+  // La política decide, el modelo propone: pedir un tipo que no existe no
+  // puede darle acceso a un worker más caro.
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Hacer magia",
+    descripcion: "Lo que sea.",
+    resultado_esperado: "Hecho.",
+    tipo_trabajo: "superpoderoso",
+  }), DEPARTAMENTOS);
+  assert.equal(salida.propuesta.tipo_trabajo, "liviano");
+});
+
+test("el tipo se normaliza a minúsculas y sin espacios", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Correr la batería",
+    descripcion: "Toda.",
+    resultado_esperado: "Verde.",
+    tipo_trabajo: "  PRUEBAS  ",
+  }), DEPARTAMENTOS);
+  assert.equal(salida.propuesta.tipo_trabajo, "pruebas");
+});
+
+test("las instrucciones le explican a Dominus los tres tipos", () => {
+  const texto = instruccionesDeDelegacion(DEPARTAMENTOS);
+  for (const tipo of ["liviano", "pesado", "pruebas"]) {
+    assert.ok(texto.includes(tipo), `las instrucciones no nombran «${tipo}»`);
+  }
+});
