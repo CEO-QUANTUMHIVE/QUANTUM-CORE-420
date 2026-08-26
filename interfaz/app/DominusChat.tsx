@@ -16,6 +16,13 @@ type Propuesta = {
   descripcion: string;
   resultado_esperado: string;
   tipo_trabajo: "liviano" | "pesado" | "pruebas";
+  tareas: Tarea[] | null;
+};
+type Tarea = {
+  titulo: string;
+  descripcion: string;
+  resultado_esperado: string;
+  tipo_trabajo: "liviano" | "pesado" | "pruebas";
 };
 type Delegado = { trabajo_id: string; rama: string; departamento_nombre: string };
 
@@ -186,14 +193,20 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
           descripcion: propuesta.descripcion,
           resultado_esperado: propuesta.resultado_esperado,
           tipo_trabajo: propuesta.tipo_trabajo,
+          tareas: propuesta.tareas,
         }),
       });
       const datos = await respuesta.json();
       if (!respuesta.ok) throw new Error(datos.error ?? "error");
 
+      // Un plan devuelve una lista de tareas en vez de un trabajo suelto.
+      const pasos = Array.isArray(datos.tareas) ? datos.tareas : null;
       setTurnos((previos) => previos.map((turno, i) => i === indice
         ? { ...turno, delegado: {
-            trabajo_id: datos.trabajo_id, rama: datos.rama,
+            trabajo_id: pasos ? `${pasos.length} trabajos` : datos.trabajo_id,
+            rama: pasos
+              ? pasos.map((paso: { rama: string }) => paso.rama).join(", ")
+              : datos.rama,
             departamento_nombre: datos.departamento_nombre,
           } }
         : turno));
@@ -316,13 +329,27 @@ export function DominusChat({ departamentos, departamento, onCambiarDepartamento
                     DELEGACIÓN PROPUESTA · {turno.propuesta.departamento_nombre.toUpperCase()}
                   </div>
                   <div style={{ color: "var(--suave)", fontSize: 12, marginTop: 4 }}>
-                    {QUIEN_LO_HACE[turno.propuesta.tipo_trabajo] ?? QUIEN_LO_HACE.liviano}
+                    {turno.propuesta.tareas
+                      ? `plan de ${turno.propuesta.tareas.length} pasos · cada uno en su rama`
+                      : QUIEN_LO_HACE[turno.propuesta.tipo_trabajo] ?? QUIEN_LO_HACE.liviano}
                   </div>
                   <div style={{ fontWeight: 600, marginTop: 8 }}>{turno.propuesta.titulo}</div>
                   {turno.propuesta.descripcion && (
                     <div style={{ color: "var(--suave)", fontSize: 13, marginTop: 6, whiteSpace: "pre-wrap" }}>
                       {turno.propuesta.descripcion}
                     </div>
+                  )}
+                  {turno.propuesta.tareas && (
+                    <ol style={{ fontSize: 13, marginTop: 10, paddingLeft: 20, lineHeight: 1.7 }}>
+                      {turno.propuesta.tareas.map((tarea, paso) => (
+                        <li key={paso}>
+                          {tarea.titulo}
+                          <span style={{ color: "var(--suave)", fontSize: 12 }}>
+                            {" — "}{QUIEN_LO_HACE[tarea.tipo_trabajo] ?? QUIEN_LO_HACE.liviano}
+                          </span>
+                        </li>
+                      ))}
+                    </ol>
                   )}
                   <div style={{ fontSize: 13, marginTop: 8 }}>
                     <span style={{ color: "var(--suave)" }}>Se da por hecho cuando: </span>

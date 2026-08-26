@@ -29,6 +29,14 @@ export const TIPO_POR_DEFECTO = "liviano";
 
 export type TipoDeTrabajo = (typeof TIPOS_DE_TRABAJO)[number];
 
+/** Un paso de un plan. Cada uno elige su worker por su propio peso. */
+export type Tarea = {
+  titulo: string;
+  descripcion: string;
+  resultado_esperado: string;
+  tipo_trabajo: TipoDeTrabajo;
+};
+
 export type Propuesta = {
   departamento_codigo: string;
   departamento_nombre: string;
@@ -36,8 +44,38 @@ export type Propuesta = {
   descripcion: string;
   resultado_esperado: string;
   tipo_trabajo: TipoDeTrabajo;
+  /** Null cuando es una delegación simple; una lista cuando es un plan. */
+  tareas: Tarea[] | null;
   clave_idempotencia: string;
 };
+
+const LIMITE_TAREAS = 20;
+
+/**
+ * Lee la lista de pasos de un plan.
+ *
+ * Devuelve `null` si no hay plan o si lo que vino no es una lista: un campo
+ * mal escrito degrada a delegación simple en vez de perder la propuesta
+ * entera. Las tareas sin título se descartan una por una por el mismo motivo.
+ */
+export function leerTareas(valor: unknown): Tarea[] | null {
+  if (!Array.isArray(valor)) return null;
+
+  const tareas: Tarea[] = [];
+  for (const cruda of valor.slice(0, LIMITE_TAREAS)) {
+    if (!cruda || typeof cruda !== "object" || Array.isArray(cruda)) continue;
+    const campos = cruda as Record<string, unknown>;
+    const titulo = recortar(campos.titulo, LIMITES.titulo);
+    if (!titulo) continue;
+    tareas.push({
+      titulo,
+      descripcion: recortar(campos.descripcion, LIMITES.descripcion),
+      resultado_esperado: recortar(campos.resultado_esperado, LIMITES.resultado),
+      tipo_trabajo: normalizarTipo(campos.tipo_trabajo),
+    });
+  }
+  return tareas.length > 0 ? tareas : null;
+}
 
 /** Ante la duda, el trabajo lo hace el worker más barato y falla barato. */
 export function normalizarTipo(valor: unknown): TipoDeTrabajo {
@@ -92,6 +130,23 @@ export function instruccionesDeDelegacion(departamentos: DepartamentoConectado[]
     "",
     "Ante la duda poné `liviano`. Si el trabajo necesita que alguien ejecute algo",
     "para saber si quedó bien, entonces no es liviano.",
+    "",
+    "Si el pedido no se resuelve de una sola vez, proponé un plan: agregá",
+    "`tareas` con un paso por elemento, y dejá que cada paso tenga su propio",
+    "`tipo_trabajo`. Cada paso se ejecuta en su propia rama y lo agarra el",
+    "agente que le corresponde por peso, así que conviene que sean",
+    "independientes entre sí:",
+    "",
+    "```delegacion",
+    '{"departamento": "codigo", "titulo": "Plan …", "resultado_esperado": "…",',
+    ' "tareas": [',
+    '   {"titulo": "…", "descripcion": "…", "resultado_esperado": "…", "tipo_trabajo": "liviano"},',
+    '   {"titulo": "…", "descripcion": "…", "resultado_esperado": "…", "tipo_trabajo": "pesado"}',
+    " ]}",
+    "```",
+    "",
+    "Un plan admite hasta 20 pasos. Para un pedido que se resuelve de una sola",
+    "vez no uses `tareas`: una delegación simple alcanza.",
     "",
     "El bloque es una propuesta: Sergio la aprueba antes de que se ejecute. No lo",
     "pongas si te están preguntando algo, si falta información, o si el pedido no",
@@ -153,6 +208,7 @@ export async function extraerPropuesta(
       descripcion,
       resultado_esperado: resultado,
       tipo_trabajo: normalizarTipo(campos.tipo_trabajo),
+      tareas: leerTareas(campos.tareas),
       clave_idempotencia: await claveDeIdempotencia(departamento.codigo, titulo),
     },
     aviso: null,

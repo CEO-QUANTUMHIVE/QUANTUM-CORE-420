@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1787776110.7171774,
+    "mtime": 1787781087.820578,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -805,8 +805,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/DominusChat.tsx": {
-    "mtime": 1787776072.393806,
-    "ast_hash": "01d2b8e0c21e933692022293d59d4b65",
+    "mtime": 1787781046.180881,
+    "ast_hash": "0220c2f6d899c4136adcbb8ce37f6b7e",
     "semantic_hash": ""
   },
   "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md": {
@@ -905,8 +905,8 @@
     "semantic_hash": ""
   },
   "interfaz/app/v1/dominus/delegar/route.ts": {
-    "mtime": 1787776042.4959462,
-    "ast_hash": "98e36903ca8cdb61a5c594d7e2fe4e47",
+    "mtime": 1787781009.8188705,
+    "ast_hash": "555f72c6a9c36e525c8ee7df2366129e",
     "semantic_hash": ""
   },
   "interfaz/app/v1/panel/entrar/route.ts": {
@@ -920,8 +920,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/delegacion.ts": {
-    "mtime": 1787776006.352358,
-    "ast_hash": "78ce2f3aa2a1c7e8b9cfcab59d2ae129",
+    "mtime": 1787780985.7423267,
+    "ast_hash": "374e008a7638d7f507c9316bb60fbccf",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/departamentos.ts": {
@@ -945,8 +945,8 @@
     "semantic_hash": ""
   },
   "interfaz/tests/delegacion.test.mjs": {
-    "mtime": 1787775977.9468665,
-    "ast_hash": "74df4a6c849e8bb3f2b265dcd0fece71",
+    "mtime": 1787780956.94275,
+    "ast_hash": "46180fe12281f8e4837c86f744d646f5",
     "semantic_hash": ""
   },
   "interfaz/tests/registrar-alias.mjs": {
@@ -1362,6 +1362,16 @@
   "supabase/retrocesos/20260826010000_carga_de_politicas_down.sql": {
     "mtime": 1787780537.2588184,
     "ast_hash": "d38a154abc49875967dfa0ea98cf537e",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260826020000_plan_multitarea.sql": {
+    "mtime": 1787780895.407755,
+    "ast_hash": "68bdb7f1ac89aae2e70c16f65b964858",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260826020000_plan_multitarea_down.sql": {
+    "mtime": 1787780905.128013,
+    "ast_hash": "b8bfdaaf978497ce99f13e04aa873134",
     "semantic_hash": ""
   }
 }

@@ -1993,11 +1993,19 @@
       "_origin": "ast"
     },
     {
+      "id": "app_dominuschat_tarea",
+      "label": "Tarea",
+      "file_type": "code",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
       "id": "app_dominuschat_delegado",
       "label": "Delegado",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L20",
+      "source_location": "L27",
       "_origin": "ast"
     },
     {
@@ -2005,7 +2013,7 @@
       "label": "QUIEN_LO_HACE",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L23",
+      "source_location": "L30",
       "_origin": "ast"
     },
     {
@@ -2013,7 +2021,7 @@
       "label": "Turno",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L28",
+      "source_location": "L35",
       "_origin": "ast"
     },
     {
@@ -2021,7 +2029,7 @@
       "label": "Cerebro",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L37",
+      "source_location": "L44",
       "_origin": "ast"
     },
     {
@@ -2029,7 +2037,7 @@
       "label": "Departamento",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L46",
+      "source_location": "L53",
       "_origin": "ast"
     },
     {
@@ -2037,7 +2045,7 @@
       "label": "Props",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L48",
+      "source_location": "L55",
       "_origin": "ast"
     },
     {
@@ -2045,7 +2053,7 @@
       "label": "DominusChat()",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L55",
+      "source_location": "L62",
       "_origin": "ast"
     },
     {
@@ -2053,7 +2061,7 @@
       "label": "selector",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L395",
+      "source_location": "L422",
       "_origin": "ast"
     },
     {
@@ -2061,7 +2069,7 @@
       "label": "boton",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L400",
+      "source_location": "L427",
       "_origin": "ast"
     },
     {
@@ -2069,7 +2077,7 @@
       "label": "tarjeta",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L405",
+      "source_location": "L432",
       "_origin": "ast"
     },
     {
@@ -2077,7 +2085,7 @@
       "label": "AVISOS",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L413",
+      "source_location": "L440",
       "_origin": "ast"
     },
     {
@@ -2085,7 +2093,7 @@
       "label": "aviso",
       "file_type": "code",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L419",
+      "source_location": "L446",
       "_origin": "ast"
     },
     {
@@ -3425,11 +3433,27 @@
       "_origin": "ast"
     },
     {
+      "id": "servidor_delegacion_tarea",
+      "label": "Tarea",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/delegacion.ts",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
       "id": "servidor_delegacion_propuesta",
       "label": "Propuesta",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L32",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_delegacion_leertareas",
+      "label": "leerTareas()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/delegacion.ts",
+      "source_location": "L61",
       "_origin": "ast"
     },
     {
@@ -3437,7 +3461,7 @@
       "label": "normalizarTipo()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L43",
+      "source_location": "L81",
       "_origin": "ast"
     },
     {
@@ -3445,7 +3469,7 @@
       "label": "instruccionesDeDelegacion()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L51",
+      "source_location": "L89",
       "_origin": "ast"
     },
     {
@@ -3453,7 +3477,7 @@
       "label": "recortar()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L104",
+      "source_location": "L159",
       "_origin": "ast"
     },
     {
@@ -3461,7 +3485,7 @@
       "label": "extraerPropuesta()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L115",
+      "source_location": "L170",
       "_origin": "ast"
     },
     {
@@ -3469,7 +3493,7 @@
       "label": "claveDeIdempotencia()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L168",
+      "source_location": "L224",
       "_origin": "ast"
     },
     {
@@ -35237,11 +35261,20 @@
     },
     {
       "source": "app_dominuschat",
+      "target": "app_dominuschat_tarea",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/DominusChat.tsx",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dominuschat",
       "target": "app_dominuschat_delegado",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L20",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -35250,7 +35283,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L23",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -35259,7 +35292,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L28",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -35268,7 +35301,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L37",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -35277,7 +35310,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L46",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -35286,7 +35319,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L48",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -35295,7 +35328,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L55",
+      "source_location": "L62",
       "weight": 1.0
     },
     {
@@ -35304,7 +35337,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L395",
+      "source_location": "L422",
       "weight": 1.0
     },
     {
@@ -35313,7 +35346,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L400",
+      "source_location": "L427",
       "weight": 1.0
     },
     {
@@ -35322,7 +35355,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L405",
+      "source_location": "L432",
       "weight": 1.0
     },
     {
@@ -35331,7 +35364,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L413",
+      "source_location": "L440",
       "weight": 1.0
     },
     {
@@ -35340,7 +35373,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L419",
+      "source_location": "L446",
       "weight": 1.0
     },
     {
@@ -36739,6 +36772,16 @@
     {
       "source": "delegar_route",
       "target": "servidor_delegacion_clavedeidempotencia",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/app/v1/dominus/delegar/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "delegar_route",
+      "target": "servidor_delegacion_leertareas",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -39134,11 +39177,29 @@
     },
     {
       "source": "servidor_delegacion",
+      "target": "servidor_delegacion_tarea",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/delegacion.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_delegacion",
       "target": "servidor_delegacion_propuesta",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L32",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_delegacion",
+      "target": "servidor_delegacion_leertareas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/delegacion.ts",
+      "source_location": "L61",
       "weight": 1.0
     },
     {
@@ -39147,7 +39208,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L43",
+      "source_location": "L81",
       "weight": 1.0
     },
     {
@@ -39156,7 +39217,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L51",
+      "source_location": "L89",
       "weight": 1.0
     },
     {
@@ -39165,7 +39226,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L104",
+      "source_location": "L159",
       "weight": 1.0
     },
     {
@@ -39174,7 +39235,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L115",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -39183,7 +39244,27 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L168",
+      "source_location": "L224",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_delegacion_leertareas",
+      "target": "servidor_delegacion_recortar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/delegacion.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_delegacion_leertareas",
+      "target": "servidor_delegacion_normalizartipo",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/delegacion.ts",
+      "source_location": "L74",
       "weight": 1.0
     },
     {
@@ -39193,7 +39274,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L140",
+      "source_location": "L195",
       "weight": 1.0
     },
     {
@@ -39203,7 +39284,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L155",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_delegacion_extraerpropuesta",
+      "target": "servidor_delegacion_leertareas",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/delegacion.ts",
+      "source_location": "L211",
       "weight": 1.0
     },
     {
@@ -39213,7 +39304,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L156",
+      "source_location": "L212",
       "weight": 1.0
     },
     {
@@ -64777,7 +64868,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/app/DominusChat.tsx",
-      "source_location": "L126",
+      "source_location": "L133",
       "weight": 1.0
     },
     {
@@ -69660,7 +69751,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "interfaz/app/v1/dominus/delegar/route.ts",
-      "source_location": "L43",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "delegar_route_post",
+      "target": "servidor_delegacion_leertareas",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "interfaz/app/v1/dominus/delegar/route.ts",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -69671,7 +69773,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "interfaz/app/v1/dominus/delegar/route.ts",
-      "source_location": "L44",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -69682,7 +69784,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "interfaz/app/v1/dominus/delegar/route.ts",
-      "source_location": "L57",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -70419,7 +70521,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L135",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -70430,7 +70532,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "interfaz/lib/servidor/delegacion.ts",
-      "source_location": "L169",
+      "source_location": "L225",
       "weight": 1.0
     },
     {

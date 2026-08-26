@@ -141,3 +141,76 @@ test("las instrucciones le explican a Dominus los tres tipos", () => {
     assert.ok(texto.includes(tipo), `las instrucciones no nombran «${tipo}»`);
   }
 });
+
+// ── Planes: varias tareas, cada una con su worker ────────────────────────
+
+test("un plan con tareas devuelve la lista completa", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Poner el repositorio en condiciones",
+    descripcion: "Tres pasos.",
+    resultado_esperado: "Repo documentado y con pruebas verdes.",
+    tareas: [
+      { titulo: "Escribir el README", descripcion: "d", resultado_esperado: "r", tipo_trabajo: "liviano" },
+      { titulo: "Refactorizar el cliente", descripcion: "d", resultado_esperado: "r", tipo_trabajo: "pesado" },
+    ],
+  }), DEPARTAMENTOS);
+
+  assert.equal(salida.propuesta.tareas.length, 2);
+  assert.equal(salida.propuesta.tareas[0].tipo_trabajo, "liviano");
+  assert.equal(salida.propuesta.tareas[1].tipo_trabajo, "pesado");
+});
+
+test("cada tarea del plan valida su tipo por separado", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Plan",
+    resultado_esperado: "Hecho.",
+    tareas: [{ titulo: "Magia", resultado_esperado: "r", tipo_trabajo: "superpoderoso" }],
+  }), DEPARTAMENTOS);
+
+  assert.equal(salida.propuesta.tareas[0].tipo_trabajo, "liviano");
+});
+
+test("una delegación de una sola tarea no trae lista", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Escribir el README",
+    descripcion: "Contar qué hace.",
+    resultado_esperado: "README escrito.",
+  }), DEPARTAMENTOS);
+
+  assert.equal(salida.propuesta.tareas, null);
+});
+
+test("una tarea sin título se descarta en vez de romper el plan", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Plan",
+    resultado_esperado: "Hecho.",
+    tareas: [
+      { titulo: "Válida", resultado_esperado: "r" },
+      { descripcion: "sin titulo" },
+    ],
+  }), DEPARTAMENTOS);
+
+  assert.equal(salida.propuesta.tareas.length, 1);
+  assert.equal(salida.propuesta.tareas[0].titulo, "Válida");
+});
+
+test("un plan con tareas ilegibles cae a delegación simple", async () => {
+  const salida = await extraerPropuesta(bloque({
+    departamento: "fabrica-de-agentes",
+    titulo: "Plan",
+    resultado_esperado: "Hecho.",
+    tareas: "esto no es una lista",
+  }), DEPARTAMENTOS);
+
+  assert.equal(salida.propuesta.tareas, null);
+  assert.equal(salida.propuesta.titulo, "Plan");
+});
+
+test("las instrucciones le explican a Dominus cómo proponer un plan", () => {
+  const texto = instruccionesDeDelegacion(DEPARTAMENTOS);
+  assert.ok(texto.includes("tareas"), "no explica el campo tareas");
+});
