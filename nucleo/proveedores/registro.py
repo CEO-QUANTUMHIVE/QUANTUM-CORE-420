@@ -42,12 +42,21 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         url_base="",
         variable_clave="AWS_BEDROCK_REGION",
         modelos=(
+            # El primero es el que se usa si nadie elige: conviene el barato.
             "amazon.nova-2-lite-v1:0",
-            "global.anthropic.claude-sonnet-4-6",
             "global.anthropic.claude-haiku-4-5",
+            "global.anthropic.claude-sonnet-4-6",
+            # Familia Claude 5. Cuáles están habilitados depende de la cuenta
+            # y la región: comprobar con «aws bedrock list-foundation-models»
+            # antes de apoyarse en uno.
+            "global.anthropic.claude-sonnet-5",
+            "global.anthropic.claude-opus-5",
+            "global.anthropic.claude-fable-5",
             "amazon.nova-pro-v1:0",
         ),
-        notas="Usa la sesión de AWS CLI local; no guarda claves en QuantumCore.",
+        notas="Usa la sesión de AWS CLI local; no guarda claves en QuantumCore. "
+              "Fable 5 es el más capaz para razonar y planificar; Opus 5 y "
+              "Sonnet 5 para ejecutar; Haiku 4.5 y Nova Lite para lo liviano.",
     ),
     ProveedorDeclarado(
         codigo="groq",
@@ -63,6 +72,18 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
             "llama-3.1-8b-instant",
         ),
         notas="El más rápido. Mismo proveedor que el Motor de Voz.",
+    ),
+    ProveedorDeclarado(
+        codigo="omniroute",
+        nombre="OmniRoute (pasarela local a proveedores gratis)",
+        dialecto="compatible_openai",
+        url_base="",  # sale de OMNIROUTE_URL
+        variable_clave="OMNIROUTE_URL",
+        modelos=(),   # su catálogo vivo rota; el modelo sale de OMNIROUTE_MODELO
+        notas="Pasarela propia: un endpoint compatible con OpenAI delante de "
+              "cientos de proveedores, muchos gratis. Se instala aparte y "
+              "corre local. Qué modelos hay gratis cambia semana a semana, "
+              "así que el modelo se declara afuera y no se fija acá.",
     ),
     ProveedorDeclarado(
         codigo="openai",
@@ -174,6 +195,33 @@ class RegistroDeProveedores:
         """Todos los del catálogo, disponibles o no, para mostrar qué falta."""
         return list(self._todos().values())
 
+    def modelo_por_defecto(self, codigo: str) -> str:
+        """Qué modelo usar cuando nadie eligió uno.
+
+        Vive acá y no en el enrutador porque algunos proveedores lo resuelven
+        contra el entorno: OmniRoute no puede declarar una lista fija —qué hay
+        gratis rota— y Azure llama «modelo» al nombre del despliegue.
+        """
+        declarado = self._todos().get(codigo)
+        if declarado is None:
+            raise ProveedorNoRegistrado(codigo)
+
+        if codigo == "omniroute":
+            elegido = (self._entorno.get("OMNIROUTE_MODELO") or "").strip()
+            if not elegido:
+                raise ValueError(
+                    "omniroute no declara modelos porque su catálogo de gratis "
+                    "rota: poné OMNIROUTE_MODELO en el entorno o pasá uno "
+                    "explícito con --modelo"
+                )
+            return elegido
+
+        if not declarado.modelos:
+            raise ValueError(
+                f"{codigo} no declara modelos: hay que indicar uno explícito"
+            )
+        return declarado.modelos[0]
+
     # ── Construcción del adaptador ────────────────────────────────────────
 
     def obtener(self, codigo: str) -> AdaptadorDeProveedor:
@@ -193,6 +241,15 @@ class RegistroDeProveedores:
                 region=region_aws(self._entorno),
                 perfil=(self._entorno.get("AWS_PROFILE") or "").strip(),
                 ejecutable=ruta_aws_cli() or "aws",
+            )
+
+        if codigo == "omniroute":
+            # La pasarela corre local: la variable declarada es su URL, no una
+            # credencial. La clave es opcional y sólo existe si se la protegió.
+            return AdaptadorCompatibleOpenAI(
+                nombre=declarado.codigo,
+                url_base=self._entorno["OMNIROUTE_URL"].strip().rstrip("/"),
+                clave=(self._entorno.get("OMNIROUTE_API_KEY") or "local").strip(),
             )
 
         clave = self._entorno[declarado.variable_clave].strip()

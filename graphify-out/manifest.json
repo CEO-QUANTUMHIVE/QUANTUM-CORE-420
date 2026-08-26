@@ -720,13 +720,13 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/enrutador.py": {
-    "mtime": 1787272049.4088364,
-    "ast_hash": "7e47e3def6ebe0c127a69a643c4d57a9",
+    "mtime": 1787778754.692168,
+    "ast_hash": "0fe9953b2e7f91f43b143aeb44d544f4",
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1787272045.575997,
-    "ast_hash": "0b364f798b0d321a9fcf74ad87ea60a0",
+    "mtime": 1787778791.6010146,
+    "ast_hash": "d60a69ff04a02257003b66397cbeb8a7",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
@@ -1337,6 +1337,11 @@
   "pruebas/test_adaptador_harness.py": {
     "mtime": 1787776347.281314,
     "ast_hash": "dd769452294cf442903dbe047af6a21b",
+    "semantic_hash": ""
+  },
+  "pruebas/test_registro_omniroute.py": {
+    "mtime": 1787778691.211143,
+    "ast_hash": "5bd31e8fe5bbe4f0e369f65bc87babeb",
     "semantic_hash": ""
   }
 }

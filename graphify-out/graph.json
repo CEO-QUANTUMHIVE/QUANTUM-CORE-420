@@ -7473,7 +7473,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
+      "id": "proveedores_enrutador",
       "label": "enrutador.py",
       "file_type": "code",
       "source_file": "nucleo/proveedores/enrutador.py",
@@ -7557,7 +7557,7 @@
       "label": ".conversar()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L141",
+      "source_location": "L136",
       "_origin": "ast"
     },
     {
@@ -7565,7 +7565,7 @@
       "label": "Mensaje",
       "file_type": "code",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L141",
+      "source_location": "L136",
       "_origin": "ast"
     },
     {
@@ -7601,7 +7601,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "id": "proveedores_registro",
       "label": "registro.py",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
@@ -7629,7 +7629,7 @@
       "label": "RegistroDeProveedores",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L136",
+      "source_location": "L157",
       "_origin": "ast"
     },
     {
@@ -7637,7 +7637,7 @@
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L139",
+      "source_location": "L160",
       "_origin": "ast"
     },
     {
@@ -7645,7 +7645,7 @@
       "label": ".declarar_personalizado()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L145",
+      "source_location": "L166",
       "_origin": "ast"
     },
     {
@@ -7653,7 +7653,7 @@
       "label": "._todos()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L174",
       "_origin": "ast"
     },
     {
@@ -7661,7 +7661,7 @@
       "label": ".esta_disponible()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L156",
+      "source_location": "L177",
       "_origin": "ast"
     },
     {
@@ -7669,7 +7669,7 @@
       "label": ".listar_disponibles()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L170",
+      "source_location": "L191",
       "_origin": "ast"
     },
     {
@@ -7677,7 +7677,15 @@
       "label": ".listar_todos()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L173",
+      "source_location": "L194",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_registrodeproveedores_modelo_por_defecto",
+      "label": ".modelo_por_defecto()",
+      "file_type": "code",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L198",
       "_origin": "ast"
     },
     {
@@ -7685,7 +7693,7 @@
       "label": ".obtener()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L179",
+      "source_location": "L227",
       "_origin": "ast"
     },
     {
@@ -7693,7 +7701,7 @@
       "label": "AdaptadorDeProveedor",
       "file_type": "code",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L179",
+      "source_location": "L227",
       "_origin": "ast"
     },
     {
@@ -7713,27 +7721,35 @@
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_137",
+      "id": "proveedores_registro_rationale_158",
       "label": "Descubre qué proveedores tienen credencial y arma su adaptador.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L137",
+      "source_location": "L158",
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_146",
+      "id": "proveedores_registro_rationale_167",
       "label": "Agrega un proveedor que no está en el catálogo.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L146",
+      "source_location": "L167",
       "_origin": "ast"
     },
     {
-      "id": "proveedores_registro_rationale_174",
+      "id": "proveedores_registro_rationale_195",
       "label": "Todos los del catálogo, disponibles o no, para mostrar qué falta.",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L174",
+      "source_location": "L195",
+      "_origin": "ast"
+    },
+    {
+      "id": "proveedores_registro_rationale_199",
+      "label": "Qué modelo usar cuando nadie eligió uno.          Vive acá y no en el enrutado",
+      "file_type": "rationale",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L199",
       "_origin": "ast"
     },
     {
@@ -11790,6 +11806,118 @@
       "file_type": "rationale",
       "source_file": "pruebas/test_registro_departamentos.py",
       "source_location": "L120",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute",
+      "label": "test_registro_omniroute.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_esta_declarado_en_el_catalogo",
+      "label": "test_esta_declarado_en_el_catalogo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_no_esta_disponible_si_no_se_declaro_la_pasarela",
+      "label": "test_no_esta_disponible_si_no_se_declaro_la_pasarela()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_alcanza_con_la_url_porque_una_pasarela_local_no_pide_clave",
+      "label": "test_alcanza_con_la_url_porque_una_pasarela_local_no_pide_clave()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_arma_el_adaptador_contra_la_url_declarada",
+      "label": "test_arma_el_adaptador_contra_la_url_declarada()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_usa_la_clave_si_la_pasarela_esta_protegida",
+      "label": "test_usa_la_clave_si_la_pasarela_esta_protegida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L46",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_el_modelo_por_defecto_sale_del_entorno",
+      "label": "test_el_modelo_por_defecto_sale_del_entorno()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L51",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_sin_modelo_declarado_lo_dice_en_vez_de_inventar_uno",
+      "label": "test_sin_modelo_declarado_lo_dice_en_vez_de_inventar_uno()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L60",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_aparece_entre_los_disponibles_para_el_panel",
+      "label": "test_aparece_entre_los_disponibles_para_el_panel()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_test_no_pisa_a_los_demas_proveedores",
+      "label": "test_no_pisa_a_los_demas_proveedores()",
+      "file_type": "code",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_rationale_1",
+      "label": "OmniRoute como puerta única a los proveedores gratis.  OmniRoute es una pasarela",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_rationale_29",
+      "label": "Sin URL no hay pasarela: no se asume que esté corriendo en local.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L29",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_rationale_52",
+      "label": "Qué modelo gratis conviene cambia seguido: se declara afuera.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L52",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_registro_omniroute_rationale_61",
+      "label": "El catálogo vivo de OmniRoute rota; adivinar un id da un 404 opaco.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L61",
       "_origin": "ast"
     },
     {
@@ -47681,7 +47809,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
+      "source": "proveedores_enrutador",
       "target": "dataclasses",
       "relation": "imports_from",
       "context": "import",
@@ -47691,8 +47819,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_proveedor_py",
+      "source": "proveedores_enrutador",
+      "target": "proveedores_adaptador_proveedor",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -47701,8 +47829,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "source": "proveedores_enrutador",
+      "target": "proveedores_registro",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -47711,7 +47839,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
+      "source": "proveedores_enrutador",
       "target": "proveedores_enrutador_ningunproveedordisponible",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -47729,7 +47857,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
+      "source": "proveedores_enrutador",
       "target": "proveedores_enrutador_eleccion",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -47738,7 +47866,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
+      "source": "proveedores_enrutador",
       "target": "proveedores_enrutador_resultadodeenrutamiento",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -47747,7 +47875,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
+      "source": "proveedores_enrutador",
       "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -47827,7 +47955,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L141",
+      "source_location": "L136",
       "weight": 1.0
     },
     {
@@ -47837,7 +47965,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L141",
+      "source_location": "L136",
       "weight": 1.0
     },
     {
@@ -47847,7 +47975,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L141",
+      "source_location": "L136",
       "weight": 1.0
     },
     {
@@ -47917,7 +48045,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L153",
+      "source_location": "L148",
       "weight": 1.0
     },
     {
@@ -47927,7 +48055,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L165",
+      "source_location": "L160",
       "weight": 1.0
     },
     {
@@ -47937,7 +48065,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L165",
+      "source_location": "L160",
       "weight": 1.0
     },
     {
@@ -47947,7 +48075,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L180",
+      "source_location": "L175",
       "weight": 1.0
     },
     {
@@ -47957,12 +48085,12 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
-      "source_location": "L187",
+      "source_location": "L182",
       "weight": 1.0
     },
     {
       "source": "proveedores_enrutador_rationale_1",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_enrutador_py",
+      "target": "proveedores_enrutador",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/enrutador.py",
@@ -47997,7 +48125,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "source": "proveedores_registro",
       "target": "os",
       "relation": "imports",
       "context": "import",
@@ -48007,7 +48135,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "source": "proveedores_registro",
       "target": "dataclasses",
       "relation": "imports_from",
       "context": "import",
@@ -48017,8 +48145,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_aws_cli_py",
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_aws_cli",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -48027,8 +48155,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_compatible_openai",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -48037,8 +48165,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_gemini_py",
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_gemini",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -48047,8 +48175,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_proveedor_py",
+      "source": "proveedores_registro",
+      "target": "proveedores_adaptador_proveedor",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -48057,7 +48185,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "source": "proveedores_registro",
       "target": "proveedores_registro_proveedornoregistrado",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -48075,7 +48203,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "source": "proveedores_registro",
       "target": "proveedores_registro_proveedordeclarado",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -48084,12 +48212,12 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "source": "proveedores_registro",
       "target": "proveedores_registro_registrodeproveedores",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L136",
+      "source_location": "L157",
       "weight": 1.0
     },
     {
@@ -48098,7 +48226,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L139",
+      "source_location": "L160",
       "weight": 1.0
     },
     {
@@ -48107,7 +48235,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L145",
+      "source_location": "L166",
       "weight": 1.0
     },
     {
@@ -48117,7 +48245,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L145",
+      "source_location": "L166",
       "weight": 1.0
     },
     {
@@ -48126,7 +48254,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L174",
       "weight": 1.0
     },
     {
@@ -48136,7 +48264,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L153",
+      "source_location": "L174",
       "weight": 1.0
     },
     {
@@ -48145,7 +48273,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L156",
+      "source_location": "L177",
       "weight": 1.0
     },
     {
@@ -48154,7 +48282,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L170",
+      "source_location": "L191",
       "weight": 1.0
     },
     {
@@ -48164,7 +48292,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L170",
+      "source_location": "L191",
       "weight": 1.0
     },
     {
@@ -48173,7 +48301,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L173",
+      "source_location": "L194",
       "weight": 1.0
     },
     {
@@ -48183,7 +48311,16 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L173",
+      "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores",
+      "target": "proveedores_registro_registrodeproveedores_modelo_por_defecto",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L198",
       "weight": 1.0
     },
     {
@@ -48192,7 +48329,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L179",
+      "source_location": "L227",
       "weight": 1.0
     },
     {
@@ -48202,7 +48339,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L179",
+      "source_location": "L227",
       "weight": 1.0
     },
     {
@@ -48212,7 +48349,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L157",
+      "source_location": "L178",
       "weight": 1.0
     },
     {
@@ -48222,7 +48359,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L171",
+      "source_location": "L192",
       "weight": 1.0
     },
     {
@@ -48232,7 +48369,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L171",
+      "source_location": "L192",
       "weight": 1.0
     },
     {
@@ -48242,7 +48379,27 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L175",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_modelo_por_defecto",
+      "target": "proveedores_registro_registrodeproveedores_todos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_modelo_por_defecto",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L207",
       "weight": 1.0
     },
     {
@@ -48252,7 +48409,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L180",
+      "source_location": "L228",
       "weight": 1.0
     },
     {
@@ -48262,7 +48419,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L182",
+      "source_location": "L230",
       "weight": 1.0
     },
     {
@@ -48272,12 +48429,12 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L183",
+      "source_location": "L231",
       "weight": 1.0
     },
     {
       "source": "proveedores_registro_rationale_1",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_registro_py",
+      "target": "proveedores_registro",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
@@ -48294,30 +48451,39 @@
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_137",
+      "source": "proveedores_registro_rationale_158",
       "target": "proveedores_registro_registrodeproveedores",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L137",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_146",
+      "source": "proveedores_registro_rationale_167",
       "target": "proveedores_registro_registrodeproveedores_declarar_personalizado",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L146",
+      "source_location": "L167",
       "weight": 1.0
     },
     {
-      "source": "proveedores_registro_rationale_174",
+      "source": "proveedores_registro_rationale_195",
       "target": "proveedores_registro_registrodeproveedores_listar_todos",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/registro.py",
-      "source_location": "L174",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_rationale_199",
+      "target": "proveedores_registro_registrodeproveedores_modelo_por_defecto",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L199",
       "weight": 1.0
     },
     {
@@ -57709,6 +57875,153 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "nucleo_proveedores_adaptador_compatible_openai",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "nucleo_proveedores_registro",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_esta_declarado_en_el_catalogo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_no_esta_disponible_si_no_se_declaro_la_pasarela",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_alcanza_con_la_url_porque_una_pasarela_local_no_pide_clave",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_arma_el_adaptador_contra_la_url_declarada",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_usa_la_clave_si_la_pasarela_esta_protegida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_el_modelo_por_defecto_sale_del_entorno",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_sin_modelo_declarado_lo_dice_en_vez_de_inventar_uno",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_aparece_entre_los_disponibles_para_el_panel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "pruebas_test_registro_omniroute_test_no_pisa_a_los_demas_proveedores",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_rationale_1",
+      "target": "pruebas_test_registro_omniroute",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_rationale_29",
+      "target": "pruebas_test_registro_omniroute_test_no_esta_disponible_si_no_se_declaro_la_pasarela",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_rationale_52",
+      "target": "pruebas_test_registro_omniroute_test_el_modelo_por_defecto_sale_del_entorno",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_rationale_61",
+      "target": "pruebas_test_registro_omniroute_test_sin_modelo_declarado_lo_dice_en_vez_de_inventar_uno",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_renovacion_y_publicacion_py",
       "target": "pathlib",
       "relation": "imports_from",
@@ -63854,6 +64167,36 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "proveedores_registro_proveedornoregistrado",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_renovacion_y_publicacion",
       "target": "herramientas_ceo_departamental_clientedecontrolpostgres",
       "relation": "imports",
@@ -65451,6 +65794,86 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_registro_departamentos.py",
       "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_no_esta_disponible_si_no_se_declaro_la_pasarela",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_alcanza_con_la_url_porque_una_pasarela_local_no_pide_clave",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_arma_el_adaptador_contra_la_url_declarada",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_usa_la_clave_si_la_pasarela_esta_protegida",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_el_modelo_por_defecto_sale_del_entorno",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_sin_modelo_declarado_lo_dice_en_vez_de_inventar_uno",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_aparece_entre_los_disponibles_para_el_panel",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_registro_omniroute_test_no_pisa_a_los_demas_proveedores",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_registro_omniroute.py",
+      "source_location": "L74",
       "weight": 1.0
     },
     {
@@ -69648,19 +70071,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\enrutador.py",
+      "source_file": "nucleo/proveedores/enrutador.py",
       "source_location": "L68",
-      "weight": 1.0
-    },
-    {
-      "source": "proveedores_enrutador_enrutadordeproveedores_modelo_por_defecto",
-      "target": "proveedores_registro_proveedornoregistrado",
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\enrutador.py",
-      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -69670,8 +70082,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\registro.py",
-      "source_location": "L161",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L182",
       "weight": 1.0
     },
     {
@@ -69681,8 +70093,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\registro.py",
-      "source_location": "L161",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L182",
       "weight": 1.0
     },
     {
@@ -69692,8 +70104,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\registro.py",
-      "source_location": "L191",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L239",
       "weight": 1.0
     },
     {
@@ -69703,8 +70115,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\registro.py",
-      "source_location": "L193",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L241",
       "weight": 1.0
     },
     {
@@ -69714,19 +70126,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\registro.py",
-      "source_location": "L195",
-      "weight": 1.0
-    },
-    {
-      "source": "proveedores_registro_registrodeproveedores_obtener",
-      "target": "proveedores_adaptador_gemini_adaptadorgemini",
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\registro.py",
-      "source_location": "L201",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L243",
       "weight": 1.0
     },
     {
@@ -69736,8 +70137,19 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\registro.py",
-      "source_location": "L218",
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L249",
+      "weight": 1.0
+    },
+    {
+      "source": "proveedores_registro_registrodeproveedores_obtener",
+      "target": "proveedores_adaptador_gemini_adaptadorgemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/proveedores/registro.py",
+      "source_location": "L258",
       "weight": 1.0
     },
     {

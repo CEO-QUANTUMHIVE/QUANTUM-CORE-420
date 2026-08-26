@@ -127,14 +127,9 @@ class EnrutadorDeProveedores:
         return None
 
     def _modelo_por_defecto(self, codigo: str) -> str:
-        for declarado in self._registro.listar_todos():
-            if declarado.codigo == codigo:
-                if not declarado.modelos:
-                    raise ValueError(
-                        f"{codigo} no declara modelos: hay que indicar uno explícito"
-                    )
-                return declarado.modelos[0]
-        raise ProveedorNoRegistrado(codigo)
+        # Lo resuelve el registro: es quien conoce el entorno, y hay
+        # proveedores cuyo modelo por defecto sale de ahí y no de una lista.
+        return self._registro.modelo_por_defecto(codigo)
 
     # ── Conversación ──────────────────────────────────────────────────────
 
