@@ -121,7 +121,12 @@ class AdaptadorModeloDirecto:
             FORMATO,
         ])
 
-        salida = self._preguntar(peticion, FORMATO)
+        # El peso del trabajo viaja a la política de enrutamiento: es lo que
+        # deja mandar lo liviano a un modelo gratis y lo pesado a uno capaz.
+        control = carga.get("control") or {}
+        tipo = str(carga.get("tipo_trabajo") or control.get("tipo_trabajo") or "*")
+
+        salida = self._preguntar(peticion, FORMATO, capacidad="programar", tipo_trabajo=tipo)
         propuesta = self._leer_json(salida.texto)
 
         archivos = self._validar_archivos(propuesta.get("archivos") or [])
@@ -166,7 +171,10 @@ class AdaptadorModeloDirecto:
             "tokens_salida": int(getattr(salida, "tokens_salida", 0) or 0),
         }
 
-    def _preguntar(self, peticion: str, sistema: str):
+    def _preguntar(
+        self, peticion: str, sistema: str,
+        capacidad: str = "conversar", tipo_trabajo: str = "*",
+    ):
         mensajes = [
             Mensaje(rol="sistema", contenido=(
                 "Sos un agente de código de QuantumCore trabajando dentro de un "
@@ -178,6 +186,8 @@ class AdaptadorModeloDirecto:
                 mensajes, self.proveedor, self.modelo,
                 temperatura=0.2, maximo_tokens=self.maximo_tokens,
                 departamento_id=self.departamento_id,
+                capacidad=capacidad,
+                tipo_trabajo=tipo_trabajo,
             )
         except Exception as error:
             raise ErrorDeAgente(f"ningún proveedor respondió: {error}") from error

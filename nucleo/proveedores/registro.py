@@ -86,6 +86,20 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
               "así que el modelo se declara afuera y no se fija acá.",
     ),
     ProveedorDeclarado(
+        codigo="nvidia-nim",
+        nombre="NVIDIA NIM",
+        dialecto="compatible_openai",
+        url_base="https://integrate.api.nvidia.com/v1",
+        variable_clave="NVIDIA_API_KEY",
+        modelos=(
+            "meta/llama-3.3-70b-instruct",
+            "deepseek-ai/deepseek-r1",
+            "qwen/qwen2.5-coder-32b-instruct",
+        ),
+        notas="Créditos gratis para empezar. Los ids de modelo van con el "
+              "fabricante adelante; confirmarlos en build.nvidia.com.",
+    ),
+    ProveedorDeclarado(
         codigo="openai",
         nombre="OpenAI",
         dialecto="compatible_openai",
@@ -215,6 +229,17 @@ class RegistroDeProveedores:
                     "explícito con --modelo"
                 )
             return elegido
+
+        if codigo == "azure":
+            # En Azure el «modelo» es el nombre del despliegue, que es propio
+            # de cada cuenta. Si ya está declarado en el entorno, alcanza.
+            despliegue = (self._entorno.get("AZURE_OPENAI_DEPLOYMENT") or "").strip()
+            if despliegue:
+                return despliegue
+            raise ValueError(
+                "azure llama «modelo» al nombre del despliegue: poné "
+                "AZURE_OPENAI_DEPLOYMENT en el entorno o pasá uno con --modelo"
+            )
 
         if not declarado.modelos:
             raise ValueError(

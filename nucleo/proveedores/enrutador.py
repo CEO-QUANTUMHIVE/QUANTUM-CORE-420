@@ -17,6 +17,12 @@ from .registro import ProveedorNoRegistrado, RegistroDeProveedores
 
 PREFERENCIA_POR_DEFECTO = ("groq", "aws-bedrock", "vertex", "azure", "alibaba", "gemini", "openrouter", "deepseek", "openai")
 
+# `politicas_enrutamiento.capacidad` es qué hay que saber hacer —conversar,
+# programar—, no cuánto pesa el trabajo. Su CHECK exige minúsculas y guiones,
+# así que no admite `'*'`: mandar el comodín del tipo de trabajo acá hacía que
+# ninguna política pudiera coincidir.
+CAPACIDAD_POR_DEFECTO = "conversar"
+
 
 class NingunProveedorDisponible(RuntimeError):
     """Ningún proveedor tiene credencial o todos fallaron."""
@@ -56,12 +62,17 @@ class EnrutadorDeProveedores:
         departamento_id: str | None = None,
         tipo_trabajo: str = "*",
         costo_estimado: float = 0.0,
+        capacidad: str = CAPACIDAD_POR_DEFECTO,
     ) -> Eleccion:
         """Resuelve qué cerebro se usa, con o sin elección explícita.
 
         Si se pasa ``departamento_id`` y hay conexión a la base, intenta
         resolver por ``politicas_enrutamiento`` primero. Si la política no
         devuelve nada o no hay base, cae al orden de preferencia.
+
+        ``capacidad`` y ``tipo_trabajo`` son ejes distintos: la primera dice
+        qué hay que saber hacer y se compara exacto; el segundo dice cuánto
+        pesa y admite el comodín ``'*'`` del lado de la política.
         """
         if proveedor:
             if not self._registro.esta_disponible(proveedor):
@@ -70,7 +81,9 @@ class EnrutadorDeProveedores:
 
         # 1. Intentar por política de la base
         if departamento_id and self._conexion_db:
-            politica = self._consultar_politica(departamento_id, tipo_trabajo, costo_estimado)
+            politica = self._consultar_politica(
+                departamento_id, capacidad, tipo_trabajo, costo_estimado
+            )
             if politica:
                 return politica
 
@@ -89,7 +102,8 @@ class EnrutadorDeProveedores:
         )
 
     def _consultar_politica(
-        self, departamento_id: str, tipo_trabajo: str, costo_estimado: float
+        self, departamento_id: str, capacidad: str, tipo_trabajo: str,
+        costo_estimado: float,
     ) -> Eleccion | None:
         """Consulta ``seleccionar_proveedor`` en la base.
 
@@ -107,7 +121,7 @@ class EnrutadorDeProveedores:
                         from quantumcore.seleccionar_proveedor(%s, %s, %s, %s) sp
                         join quantumcore.proveedores p on p.id = sp.proveedor_id
                         """,
-                        (departamento_id, tipo_trabajo, tipo_trabajo, costo_estimado),
+                        (departamento_id, capacidad, tipo_trabajo, costo_estimado),
                     )
                     fila = cursor.fetchone()
         except Exception:
@@ -144,9 +158,10 @@ class EnrutadorDeProveedores:
         departamento_id: str | None = None,
         tipo_trabajo: str = "*",
         costo_estimado: float = 0.0,
+        capacidad: str = CAPACIDAD_POR_DEFECTO,
     ) -> ResultadoDeEnrutamiento:
         eleccion = self.elegir(
-            proveedor, modelo, departamento_id, tipo_trabajo, costo_estimado
+            proveedor, modelo, departamento_id, tipo_trabajo, costo_estimado, capacidad
         )
         intentados: list[str] = []
         motivos: list[str] = []

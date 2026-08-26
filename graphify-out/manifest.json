@@ -720,13 +720,13 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/enrutador.py": {
-    "mtime": 1787778754.692168,
-    "ast_hash": "0fe9953b2e7f91f43b143aeb44d544f4",
+    "mtime": 1787780461.471249,
+    "ast_hash": "6b666f1eaf1b129db28f8bc86daec7a3",
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1787778791.6010146,
-    "ast_hash": "d60a69ff04a02257003b66397cbeb8a7",
+    "mtime": 1787780578.1661937,
+    "ast_hash": "235c18c700f3cf19511b74fa5c43ed44",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
@@ -965,8 +965,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_modelo_directo.py": {
-    "mtime": 1787074004.139265,
-    "ast_hash": "9f55deaac345bcc3df756679c6e32b20",
+    "mtime": 1787780499.7049477,
+    "ast_hash": "51b0a79cd6786952d344fc3a2df9eed9",
     "semantic_hash": ""
   },
   "supabase/migrations/20260815030000_dominus_delega_desde_el_chat.sql": {
@@ -1342,6 +1342,26 @@
   "pruebas/test_registro_omniroute.py": {
     "mtime": 1787778691.211143,
     "ast_hash": "5bd31e8fe5bbe4f0e369f65bc87babeb",
+    "semantic_hash": ""
+  },
+  "herramientas/conectar_proveedores.py": {
+    "mtime": 1787780611.3451338,
+    "ast_hash": "c135c81b3c752f1d4b1a70c1f1a6a73a",
+    "semantic_hash": ""
+  },
+  "pruebas/test_capacidad_de_enrutamiento.py": {
+    "mtime": 1787780424.6878467,
+    "ast_hash": "d788c715d41a0c98cd5d1bedf4f047a9",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260826010000_carga_de_politicas.sql": {
+    "mtime": 1787780530.0208757,
+    "ast_hash": "f4cf252077e5ea6a80a62aee8858c132",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260826010000_carga_de_politicas_down.sql": {
+    "mtime": 1787780537.2588184,
+    "ast_hash": "d38a154abc49875967dfa0ea98cf537e",
     "semantic_hash": ""
   }
 }
