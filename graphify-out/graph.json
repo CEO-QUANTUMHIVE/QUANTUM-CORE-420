@@ -13905,6 +13905,14 @@
       "_origin": "ast"
     },
     {
+      "id": "documentacion_errores_y_trampas_20_arreglar_el_síntoma_esconde_la_causa_el_chat_nunca_guardó_nada",
+      "label": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_documentacion_estado_actual_y_continuidad_md",
       "label": "ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "file_type": "document",
@@ -16420,6 +16428,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_05bb25e469d08e4587d3",
+      "label": "quantumcore.conversaciones",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_0635f4cf0a19950a58ee",
       "label": "estado = 'promovido'",
       "file_type": "concepto",
@@ -17116,8 +17133,8 @@
       "id": "sem_concepto_1a75b9283430e98d53a3",
       "label": "service_role",
       "file_type": "concepto",
-      "source_file": "documentacion/FASE_3_ESTADO.md",
-      "source_location": "L46",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -17897,10 +17914,10 @@
     },
     {
       "id": "sem_concepto_3492ad65d05a973fef8c",
-      "label": "grant",
+      "label": "GRANT",
       "file_type": "concepto",
-      "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
-      "source_location": "L13",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18751,6 +18768,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_4ae71d07a352fa1a58f7",
+      "label": "por qué",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_4b5a118aa4b02d722ed7",
       "label": "Piloto: un trabajo de punta a punta",
       "file_type": "concepto",
@@ -18817,8 +18843,8 @@
       "id": "sem_concepto_4c6e54e917db4ad2f019",
       "label": "eventos_github",
       "file_type": "concepto",
-      "source_file": "documentacion/FASE_4_ESTADO.md",
-      "source_location": "L11",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20664,6 +20690,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L177",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_7bd1136b910508a95e92",
+      "label": "github_webhook_de_app",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22702,6 +22737,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_b49ac12a7f1addb4c685",
+      "label": "security definer",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_b4d33f73bb0d1e5635d7",
       "label": "Conversación",
       "file_type": "concepto",
@@ -23362,8 +23406,8 @@
       "id": "sem_concepto_c6f31f7a67b26465f493",
       "label": "security invoker",
       "file_type": "concepto",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24322,6 +24366,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_e3f87b1b6b323d55480d",
+      "label": "nunca se pudo leer ni escribir",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_e4e75b4d650ab862ea34",
       "label": "repositorio_id",
       "file_type": "concepto",
@@ -25096,6 +25149,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_f782b6843f4bcdeb758b",
+      "label": "grant ... to service_role",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_f78d97e28cd77f54f840",
       "label": "20260810043602_fase_2_memoria_contexto",
       "file_type": "concepto",
@@ -25434,6 +25496,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L102",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_ff5e9b1dc7d8ae6a5551",
+      "label": "42501 permission denied for table conversaciones",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -28377,6 +28448,16 @@
       "file_type": "seccion",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L820",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_7a27ce376cefbe37e260",
+      "label": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -62855,6 +62936,15 @@
       "weight": 1.0
     },
     {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_20_arreglar_el_síntoma_esconde_la_causa_el_chat_nunca_guardó_nada",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_documentacion_estado_actual_y_continuidad_md",
       "target": "documentacion_estado_actual_y_continuidad_quantumcore_estado_actual_y_cómo_continuar",
       "relation": "contains",
@@ -75288,6 +75378,17 @@
     },
     {
       "source": "sem_concepto_0268601667e2d61d41f0",
+      "target": "sem_concepto_05bb25e469d08e4587d3",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0268601667e2d61d41f0",
       "target": "sem_concepto_06d77281363617ad80ff",
       "relation": "coaparece_con",
       "context": "Hallazgos bloqueantes P0",
@@ -75519,6 +75620,17 @@
     },
     {
       "source": "sem_concepto_0268601667e2d61d41f0",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0268601667e2d61d41f0",
       "target": "sem_concepto_1e842edf6cb162029118",
       "relation": "coaparece_con",
       "context": "Implementado",
@@ -75536,6 +75648,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0268601667e2d61d41f0",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0268601667e2d61d41f0",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -75602,6 +75736,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L11",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_0268601667e2d61d41f0",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -78077,6 +78222,50 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L132",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_05bb25e469d08e4587d3",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_05bb25e469d08e4587d3",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_05bb25e469d08e4587d3",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_05bb25e469d08e4587d3",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -87905,6 +88094,17 @@
     },
     {
       "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
       "target": "sem_concepto_28fb9c0a6caae9e1c7d7",
       "relation": "coaparece_con",
       "context": "Área Trabajos del panel, conectada (20/08",
@@ -87916,12 +88116,34 @@
     },
     {
       "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
       "target": "sem_concepto_337edd01d184ea2b5d75",
       "relation": "coaparece_con",
       "context": "Implementado",
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a75b9283430e98d53a3",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -89682,7 +89904,7 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
-      "weight": 0.75,
+      "weight": 1.0,
       "_origin": "semantico_local"
     },
     {
@@ -89716,6 +89938,17 @@
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L10",
       "weight": 4.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -90749,6 +90982,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L181",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "coaparece_con",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -116868,6 +117112,17 @@
     },
     {
       "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_7a27ce376cefbe37e260",
+      "relation": "contiene",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
       "target": "sem_seccion_9364713041e1c80ea370",
       "relation": "contiene",
       "context": "Errores cometidos y trampas del terreno",
@@ -137580,6 +137835,226 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_0268601667e2d61d41f0",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_05bb25e469d08e4587d3",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_3492ad65d05a973fef8c",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_3b4eddd0b2ed30f0bf6b",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_4ae71d07a352fa1a58f7",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_4c6e54e917db4ad2f019",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_6a343fe661908af75b82",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_7bd1136b910508a95e92",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_b49ac12a7f1addb4c685",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_c6f31f7a67b26465f493",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_e3f87b1b6b323d55480d",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_f782b6843f4bcdeb758b",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_7a27ce376cefbe37e260",
+      "target": "sem_concepto_ff5e9b1dc7d8ae6a5551",
+      "relation": "menciona",
+      "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_7aabc1327d0aab9fef46",
       "target": "sem_concepto_978b5ea1e08425a6ea0d",
       "relation": "menciona",
@@ -156470,7 +156945,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1587,
-    "relaciones": 7509
+    "nodos": 1595,
+    "relaciones": 7544
   }
 }

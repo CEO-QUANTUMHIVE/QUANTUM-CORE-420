@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1787776480.585169,
-    "ast_hash": "955496c54fbc7f45a0be49b33f8e7a3b",
+    "mtime": 1787793989.0680048,
+    "ast_hash": "3857b2001045f762b03c07589071d1b9",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1397,6 +1397,16 @@
   "herramientas/equipar_departamento.py": {
     "mtime": 1787793240.4676728,
     "ast_hash": "83e90d5138e222e776aa4382170849de",
+    "semantic_hash": ""
+  },
+  "supabase/migrations/20260826030000_permisos_faltantes_service_role.sql": {
+    "mtime": 1787793892.4087853,
+    "ast_hash": "a601272f0164c56a5d314469b9a5763b",
+    "semantic_hash": ""
+  },
+  "supabase/retrocesos/20260826030000_permisos_faltantes_service_role_down.sql": {
+    "mtime": 1787793918.5362036,
+    "ast_hash": "f01044b214572311639b289fd556278b",
     "semantic_hash": ""
   }
 }

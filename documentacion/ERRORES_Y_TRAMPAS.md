@@ -415,3 +415,40 @@ tabla y columna que menciona exista. Un archivo aplicado hace semanas es un
 documento histórico, no el estado. Y toda migración que reemplaza algo que ya
 funcionaba se ejercita contra la base real en la misma sesión, no en la
 siguiente.
+
+---
+
+## 20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada
+
+**Qué pasó.** La trampa 17 arregló que la interfaz tratara un error del
+servidor como «historial vacío». El arreglo era correcto y necesario, pero se
+quedó ahí: nadie preguntó **por qué** el servidor devolvía un error.
+
+La causa estaba tres capas más abajo. `quantumcore.conversaciones` se creó sin
+un solo `GRANT`, y sus tres funciones son `security invoker`, así que corren
+con los privilegios de quien llama —`service_role` desde el panel—. PostgREST
+devolvía `42501 permission denied for table conversaciones`, que
+`lib/servidor/supabase.ts` traduce a 403.
+
+O sea: el historial de Dominus **nunca se pudo leer ni escribir** desde que
+existe la persistencia de conversaciones. Con el síntoma tapado, el sistema
+se veía sano: mostraba una conversación vacía, que es exactamente lo que se
+espera de un chat nuevo.
+
+El barrido mostró cuatro tablas más en la misma situación —`commits`,
+`ramas`, `verificaciones`, `eventos_github`—. Esas no se notaban porque el
+webhook entra por `github_webhook_de_app`, que es `security definer`.
+
+**Regla.** Cuando se arregla una interfaz para que tolere un error, hay que
+ir a ver de dónde sale ese error el mismo día. Un síntoma tapado con una
+lista vacía es indistinguible de un sistema sano.
+
+Y toda tabla nueva de `quantumcore` necesita su `grant ... to service_role`
+en la misma migración que la crea, salvo que todas sus funciones sean
+`security definer`. Se comprueba con:
+
+```sql
+select c.relname from pg_class c join pg_namespace n on n.oid = c.relnamespace
+where n.nspname = 'quantumcore' and c.relkind = 'r'
+  and not has_table_privilege('service_role', c.oid, 'SELECT');
+```
