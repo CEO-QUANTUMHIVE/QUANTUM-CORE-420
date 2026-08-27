@@ -294,12 +294,18 @@ class RegistroDeProveedores:
         if codigo == "azure":
             punto = self._entorno["AZURE_OPENAI_ENDPOINT"].strip().rstrip("/")
             version = self._entorno.get("AZURE_OPENAI_API_VERSION", "2024-10-21")
-            url_base = f"{punto}/openai/deployments"
+            # En Azure el modelo es el nombre del despliegue y va en la
+            # ruta, no en el cuerpo. Pegar «/chat/completions» al final de la
+            # raíz dejaba la URL sin despliegue y no respondía nunca.
             return AdaptadorCompatibleOpenAI(
                 nombre=declarado.codigo,
-                url_base=url_base,
+                url_base=f"{punto}/openai/deployments",
                 clave=clave,
-                cabeceras_extra={"api-key": clave, "x-api-version": version},
+                cabeceras_extra={"api-key": clave},
+                plantilla_url=(
+                    f"{punto}/openai/deployments/{{modelo}}/chat/completions"
+                    f"?api-version={version}"
+                ),
             )
 
         return AdaptadorCompatibleOpenAI(

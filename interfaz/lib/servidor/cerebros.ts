@@ -203,7 +203,21 @@ export function elegir(codigo?: string | null, modelo?: string | null) {
   if (!cerebro) {
     throw new ErrorDeCerebro("ningún cerebro tiene credencial configurada");
   }
-  return { cerebro, modelo: modelo || cerebro.modelos[0] };
+  return { cerebro, modelo: modelo || modeloPorDefecto(cerebro) };
+}
+
+/**
+ * Qué modelo usar cuando nadie eligió uno.
+ *
+ * Azure no puede declarar una lista fija: su «modelo» es el nombre del
+ * despliegue y es propio de cada cuenta. Sin esto salía `undefined` en la
+ * ruta y Azure devolvía `DeploymentNotFound`.
+ */
+export function modeloPorDefecto(cerebro: Cerebro): string {
+  if (cerebro.codigo === "azure") {
+    return (process.env.AZURE_OPENAI_DEPLOYMENT ?? "").trim();
+  }
+  return cerebro.modelos[0] ?? "";
 }
 
 const ROLES_API: Record<Rol, string> = {
@@ -284,18 +298,42 @@ async function conversarAwsCli(
   };
 }
 
+/**
+ * A dónde se le habla al proveedor.
+ *
+ * En Azure el «modelo» es el nombre del despliegue y va **adentro** de la
+ * ruta, no en el cuerpo. Además su raíz sale del entorno, así que pegarle
+ * `/chat/completions` a un `urlBase` vacío daba `/chat/completions` pelado:
+ * una URL inválida. El chat caía a la alternativa y Azure figuraba conectado
+ * sin haber contestado nunca.
+ */
+function destinoDe(cerebro: Cerebro, modelo: string): string {
+  if (cerebro.codigo === "azure") {
+    const punto = (process.env.AZURE_OPENAI_ENDPOINT ?? "").trim().replace(/\/$/, "");
+    const version = (process.env.AZURE_OPENAI_API_VERSION ?? "2024-10-21").trim();
+    return `${punto}/openai/deployments/${modelo}/chat/completions?api-version=${version}`;
+  }
+  return `${cerebro.urlBase.replace(/\/$/, "")}/chat/completions`;
+}
+
+/** Azure no usa `Authorization: Bearer`, usa su propia cabecera `api-key`. */
+function cabecerasDe(cerebro: Cerebro): Record<string, string> {
+  const comunes = { "content-type": "application/json" };
+  if (cerebro.codigo === "azure") {
+    return { ...comunes, "api-key": clave(cerebro) };
+  }
+  return { ...comunes, authorization: `Bearer ${clave(cerebro)}` };
+}
+
 async function conversarCompatible(
   cerebro: Cerebro,
   mensajes: Mensaje[],
   modelo: string,
   temperatura: number,
 ) {
-  const respuesta = await fetch(`${cerebro.urlBase.replace(/\/$/, "")}/chat/completions`, {
+  const respuesta = await fetch(destinoDe(cerebro, modelo), {
     method: "POST",
-    headers: {
-      authorization: `Bearer ${clave(cerebro)}`,
-      "content-type": "application/json",
-    },
+    headers: cabecerasDe(cerebro),
     body: JSON.stringify({
       model: modelo,
       messages: mensajes.map((m) => ({ role: ROLES_API[m.rol], content: m.contenido })),
@@ -411,7 +449,7 @@ export async function conversar(
     if (preferido === inicial.cerebro.codigo) continue;
     const alternativo = CATALOGO.find((c) => c.codigo === preferido);
     if (alternativo && estaDisponible(alternativo)) {
-      candidatos.push({ cerebro: alternativo, modelo: alternativo.modelos[0] });
+      candidatos.push({ cerebro: alternativo, modelo: modeloPorDefecto(alternativo) });
     }
   }
 

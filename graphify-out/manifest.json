@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1787795705.95352,
+    "mtime": 1787796048.76096,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -705,8 +705,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_compatible_openai.py": {
-    "mtime": 1786863409.9241877,
-    "ast_hash": "9ac8ce795c8cfe7674b4d7f65bce4439",
+    "mtime": 1787795895.5416386,
+    "ast_hash": "943eb13def542f6025e6e57b0a6d84d3",
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_gemini.py": {
@@ -725,8 +725,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1787789831.4651837,
-    "ast_hash": "50fa9bbda8928954c8677e0a44b8ccd9",
+    "mtime": 1787795895.5426388,
+    "ast_hash": "d1380189c91b909db49f336ed20efaf6",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
@@ -765,8 +765,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/cerebros.ts": {
-    "mtime": 1787795508.7172189,
-    "ast_hash": "81edb6c9a6fbce4b0f7a62c14a0fcbaf",
+    "mtime": 1787796020.7962332,
+    "ast_hash": "605c03acc312400ee3ed887567d22c68",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/github.ts": {
@@ -1407,6 +1407,11 @@
   "supabase/retrocesos/20260826030000_permisos_faltantes_service_role_down.sql": {
     "mtime": 1787793918.5362036,
     "ast_hash": "f01044b214572311639b289fd556278b",
+    "semantic_hash": ""
+  },
+  "pruebas/test_azure_url.py": {
+    "mtime": 1787795873.0961776,
+    "ast_hash": "61e0d295fff38e975976d3983df9667e",
     "semantic_hash": ""
   }
 }

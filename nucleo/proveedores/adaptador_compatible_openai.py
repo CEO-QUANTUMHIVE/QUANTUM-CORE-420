@@ -31,12 +31,16 @@ class AdaptadorCompatibleOpenAI:
         url_base: raíz de la API, sin `/chat/completions`.
         clave: credencial del proveedor. No aparece en `repr`.
         cabeceras_extra: cabeceras propias del proveedor, si las necesita.
+        plantilla_url: para proveedores que meten el modelo en la ruta en vez
+            de en el cuerpo. Se formatea con `modelo`. Azure es el caso: ahí el
+            «modelo» es el nombre del despliegue y va adentro de la URL.
     """
 
     nombre: str
     url_base: str
     clave: str = field(repr=False)
     cabeceras_extra: dict[str, str] = field(default_factory=dict)
+    plantilla_url: str = ""
 
     def conversar(
         self,
@@ -70,8 +74,14 @@ class AdaptadorCompatibleOpenAI:
             **self.cabeceras_extra,
         }
 
+        destino = (
+            self.plantilla_url.format(modelo=modelo)
+            if self.plantilla_url
+            else self.url_base.rstrip("/") + "/chat/completions"
+        )
+
         peticion = urllib.request.Request(
-            self.url_base.rstrip("/") + "/chat/completions",
+            destino,
             data=json.dumps(cuerpo).encode(),
             method="POST",
             headers=cabeceras,

@@ -3425,11 +3425,19 @@
       "_origin": "ast"
     },
     {
+      "id": "servidor_cerebros_modelopordefecto",
+      "label": "modeloPorDefecto()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L216",
+      "_origin": "ast"
+    },
+    {
       "id": "servidor_cerebros_roles_api",
       "label": "ROLES_API",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L209",
+      "source_location": "L223",
       "_origin": "ast"
     },
     {
@@ -3437,7 +3445,7 @@
       "label": "ejecutarArchivo",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L215",
+      "source_location": "L229",
       "_origin": "ast"
     },
     {
@@ -3445,7 +3453,23 @@
       "label": "conversarAwsCli()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L217",
+      "source_location": "L231",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_destinode",
+      "label": "destinoDe()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L310",
+      "_origin": "ast"
+    },
+    {
+      "id": "servidor_cerebros_cabecerasde",
+      "label": "cabecerasDe()",
+      "file_type": "code",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L320",
       "_origin": "ast"
     },
     {
@@ -3453,7 +3477,7 @@
       "label": "conversarCompatible()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L287",
+      "source_location": "L328",
       "_origin": "ast"
     },
     {
@@ -3461,7 +3485,7 @@
       "label": "conversarGemini()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L329",
+      "source_location": "L367",
       "_origin": "ast"
     },
     {
@@ -3469,7 +3493,7 @@
       "label": "conversar()",
       "file_type": "code",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L401",
+      "source_location": "L439",
       "_origin": "ast"
     },
     {
@@ -7577,7 +7601,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "id": "proveedores_adaptador_compatible_openai",
       "label": "adaptador_compatible_openai.py",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
@@ -7597,7 +7621,7 @@
       "label": ".conversar()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L41",
+      "source_location": "L45",
       "_origin": "ast"
     },
     {
@@ -7605,7 +7629,7 @@
       "label": "Mensaje",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L41",
+      "source_location": "L45",
       "_origin": "ast"
     },
     {
@@ -7613,7 +7637,7 @@
       "label": "Respuesta",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L41",
+      "source_location": "L45",
       "_origin": "ast"
     },
     {
@@ -7621,12 +7645,12 @@
       "label": "._interpretar()",
       "file_type": "code",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L91",
+      "source_location": "L101",
       "_origin": "ast"
     },
     {
       "id": "proveedores_adaptador_compatible_openai_rationale_1",
-      "label": "Adaptador para cualquier proveedor con API compatible con OpenAI.  Cubre con un",
+      "label": "Adaptador para cualquier proveedor con API compatible con OpenAI.  Cubre con u",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
       "source_location": "L1",
@@ -7634,7 +7658,7 @@
     },
     {
       "id": "proveedores_adaptador_compatible_openai_rationale_27",
-      "label": "Habla el dialecto `/chat/completions` de OpenAI.      Args:         nombre: iden",
+      "label": "Habla el dialecto `/chat/completions` de OpenAI.      Args:         nombre: i",
       "file_type": "rationale",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
       "source_location": "L27",
@@ -9614,6 +9638,78 @@
       "file_type": "code",
       "source_file": "pruebas/test_api_nodo_fase_3.py",
       "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url",
+      "label": "test_azure_url.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_url_pedida",
+      "label": "url_pedida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_test_un_proveedor_comun_pega_la_ruta_al_final",
+      "label": "test_un_proveedor_comun_pega_la_ruta_al_final()",
+      "file_type": "code",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L35",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_test_azure_mete_el_despliegue_en_la_ruta",
+      "label": "test_azure_mete_el_despliegue_en_la_ruta()",
+      "file_type": "code",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L42",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_test_azure_lleva_la_version_de_api_en_la_consulta",
+      "label": "test_azure_lleva_la_version_de_api_en_la_consulta()",
+      "file_type": "code",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_test_azure_manda_la_clave_en_su_propia_cabecera",
+      "label": "test_azure_manda_la_clave_en_su_propia_cabecera()",
+      "file_type": "code",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L53",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_test_el_despliegue_del_entorno_es_el_modelo_por_defecto",
+      "label": "test_el_despliegue_del_entorno_es_el_modelo_por_defecto()",
+      "file_type": "code",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_rationale_1",
+      "label": "Azure arma su URL distinto: el modelo es parte de la ruta.  En Azure OpenAI el «",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_azure_url_rationale_54",
+      "label": "Azure no usa `Authorization: Bearer`, usa `api-key`.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L54",
       "_origin": "ast"
     },
     {
@@ -39932,11 +40028,20 @@
     },
     {
       "source": "servidor_cerebros",
+      "target": "servidor_cerebros_modelopordefecto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L216",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
       "target": "servidor_cerebros_roles_api",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L209",
+      "source_location": "L223",
       "weight": 1.0
     },
     {
@@ -39945,7 +40050,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L215",
+      "source_location": "L229",
       "weight": 1.0
     },
     {
@@ -39954,7 +40059,25 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L217",
+      "source_location": "L231",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_destinode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L310",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros",
+      "target": "servidor_cerebros_cabecerasde",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L320",
       "weight": 1.0
     },
     {
@@ -39963,7 +40086,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L287",
+      "source_location": "L328",
       "weight": 1.0
     },
     {
@@ -39972,7 +40095,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L329",
+      "source_location": "L367",
       "weight": 1.0
     },
     {
@@ -39981,7 +40104,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L401",
+      "source_location": "L439",
       "weight": 1.0
     },
     {
@@ -40025,13 +40148,23 @@
       "weight": 1.0
     },
     {
+      "source": "servidor_cerebros_elegir",
+      "target": "servidor_cerebros_modelopordefecto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
       "source": "servidor_cerebros_conversarawscli",
       "target": "servidor_cerebros_regionaws",
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L244",
+      "source_location": "L258",
       "weight": 1.0
     },
     {
@@ -40041,17 +40174,37 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L253",
+      "source_location": "L267",
       "weight": 1.0
     },
     {
-      "source": "servidor_cerebros_conversarcompatible",
+      "source": "servidor_cerebros_cabecerasde",
       "target": "servidor_cerebros_clave",
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L296",
+      "source_location": "L323",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversarcompatible",
+      "target": "servidor_cerebros_destinode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L334",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversarcompatible",
+      "target": "servidor_cerebros_cabecerasde",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L336",
       "weight": 1.0
     },
     {
@@ -40061,7 +40214,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L364",
+      "source_location": "L402",
       "weight": 1.0
     },
     {
@@ -40071,7 +40224,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L407",
+      "source_location": "L445",
       "weight": 1.0
     },
     {
@@ -40081,7 +40234,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L413",
+      "source_location": "L451",
+      "weight": 1.0
+    },
+    {
+      "source": "servidor_cerebros_conversar",
+      "target": "servidor_cerebros_modelopordefecto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "interfaz/lib/servidor/cerebros.ts",
+      "source_location": "L452",
       "weight": 1.0
     },
     {
@@ -40091,7 +40254,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L423",
+      "source_location": "L461",
       "weight": 1.0
     },
     {
@@ -40101,7 +40264,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L425",
+      "source_location": "L463",
       "weight": 1.0
     },
     {
@@ -40111,7 +40274,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "interfaz/lib/servidor/cerebros.ts",
-      "source_location": "L426",
+      "source_location": "L464",
       "weight": 1.0
     },
     {
@@ -49271,7 +49434,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "source": "proveedores_adaptador_compatible_openai",
       "target": "json",
       "relation": "imports",
       "context": "import",
@@ -49281,7 +49444,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "source": "proveedores_adaptador_compatible_openai",
       "target": "urllib_error",
       "relation": "imports",
       "context": "import",
@@ -49291,7 +49454,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "source": "proveedores_adaptador_compatible_openai",
       "target": "urllib_request",
       "relation": "imports",
       "context": "import",
@@ -49301,7 +49464,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "source": "proveedores_adaptador_compatible_openai",
       "target": "dataclasses",
       "relation": "imports_from",
       "context": "import",
@@ -49311,8 +49474,8 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_proveedor_py",
+      "source": "proveedores_adaptador_compatible_openai",
+      "target": "proveedores_adaptador_proveedor",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -49321,7 +49484,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "source": "proveedores_adaptador_compatible_openai",
       "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -49335,7 +49498,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L41",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -49345,7 +49508,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L41",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -49355,7 +49518,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L41",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -49364,7 +49527,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L91",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -49374,7 +49537,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L91",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -49384,7 +49547,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L89",
+      "source_location": "L99",
       "weight": 1.0
     },
     {
@@ -49394,12 +49557,12 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
-      "source_location": "L101",
+      "source_location": "L111",
       "weight": 1.0
     },
     {
       "source": "proveedores_adaptador_compatible_openai_rationale_1",
-      "target": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_adaptador_compatible_openai_py",
+      "target": "proveedores_adaptador_compatible_openai",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
@@ -54154,6 +54317,148 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_api_nodo_fase_3.py",
       "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "nucleo_proveedores_adaptador_compatible_openai",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "nucleo_proveedores_adaptador_proveedor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "nucleo_proveedores_registro",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "pruebas_test_azure_url_url_pedida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "pruebas_test_azure_url_test_un_proveedor_comun_pega_la_ruta_al_final",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "pruebas_test_azure_url_test_azure_mete_el_despliegue_en_la_ruta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "pruebas_test_azure_url_test_azure_lleva_la_version_de_api_en_la_consulta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "pruebas_test_azure_url_test_azure_manda_la_clave_en_su_propia_cabecera",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "pruebas_test_azure_url_test_el_despliegue_del_entorno_es_el_modelo_por_defecto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_un_proveedor_comun_pega_la_ruta_al_final",
+      "target": "pruebas_test_azure_url_url_pedida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_azure_mete_el_despliegue_en_la_ruta",
+      "target": "pruebas_test_azure_url_url_pedida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_azure_lleva_la_version_de_api_en_la_consulta",
+      "target": "pruebas_test_azure_url_url_pedida",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_rationale_1",
+      "target": "pruebas_test_azure_url",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_rationale_54",
+      "target": "pruebas_test_azure_url_test_azure_manda_la_clave_en_su_propia_cabecera",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L54",
       "weight": 1.0
     },
     {
@@ -66869,6 +67174,36 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_azure_url",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_capacidad_de_enrutamiento",
       "target": "proveedores_enrutador_enrutadordeproveedores",
       "relation": "imports",
@@ -68256,6 +68591,66 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_agentes_del_ceo.py",
       "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_url_pedida",
+      "target": "proveedores_adaptador_proveedor_mensaje",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_un_proveedor_comun_pega_la_ruta_al_final",
+      "target": "proveedores_adaptador_compatible_openai_adaptadorcompatibleopenai",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_azure_mete_el_despliegue_en_la_ruta",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_azure_lleva_la_version_de_api_en_la_consulta",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_azure_manda_la_clave_en_su_propia_cabecera",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_azure_url_test_el_despliegue_del_entorno_es_el_modelo_por_defecto",
+      "target": "proveedores_registro_registrodeproveedores",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_azure_url.py",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -73705,8 +74100,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\adaptador_compatible_openai.py",
-      "source_location": "L85",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L95",
       "weight": 1.0
     },
     {
@@ -73716,8 +74111,8 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\nucleo\\proveedores\\adaptador_compatible_openai.py",
-      "source_location": "L94",
+      "source_file": "nucleo/proveedores/adaptador_compatible_openai.py",
+      "source_location": "L104",
       "weight": 1.0
     },
     {
