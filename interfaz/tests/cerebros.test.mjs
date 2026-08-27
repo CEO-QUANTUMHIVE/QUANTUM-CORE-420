@@ -19,11 +19,22 @@ test("AWS Bedrock exige una región explícita", () => {
   delete process.env.AWS_BEDROCK_REGION;
   delete process.env.AWS_REGION;
   delete process.env.AWS_DEFAULT_REGION;
+  const cliAnterior = process.env.PANEL_AWS_CLI;
+  delete process.env.PANEL_AWS_CLI;
   try {
     assert.equal(estaDisponible(aws), false);
+
+    // Con región pero sin permiso de lanzar procesos sigue sin estar: el
+    // entorno de Cloudflare no implementa child_process y la llamada muere
+    // con «execFile is not implemented». Ofrecerlo sería mentirle al selector.
     process.env.AWS_BEDROCK_REGION = "us-east-1";
+    assert.equal(estaDisponible(aws), false);
+
+    process.env.PANEL_AWS_CLI = "1";
     assert.equal(estaDisponible(aws), true);
   } finally {
+    if (cliAnterior === undefined) delete process.env.PANEL_AWS_CLI;
+    else process.env.PANEL_AWS_CLI = cliAnterior;
     if (anterior === undefined) delete process.env.AWS_BEDROCK_REGION;
     else process.env.AWS_BEDROCK_REGION = anterior;
     if (regionAnterior === undefined) delete process.env.AWS_REGION;

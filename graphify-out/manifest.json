@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "interfaz/.wrangler/deploy/config.json": {
-    "mtime": 1787781087.820578,
+    "mtime": 1787795705.95352,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
@@ -765,8 +765,8 @@
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/cerebros.ts": {
-    "mtime": 1787272744.6546354,
-    "ast_hash": "1fd18b7dc4440ccbfc9342800f8419af",
+    "mtime": 1787795508.7172189,
+    "ast_hash": "81edb6c9a6fbce4b0f7a62c14a0fcbaf",
     "semantic_hash": ""
   },
   "interfaz/lib/servidor/github.ts": {
@@ -1270,8 +1270,8 @@
     "semantic_hash": ""
   },
   "interfaz/tests/cerebros.test.mjs": {
-    "mtime": 1787272747.560841,
-    "ast_hash": "5c02b2b05bea4b153c439e0e03e3737b",
+    "mtime": 1787795689.9577973,
+    "ast_hash": "163c087fec532d09b41e74e51d0ec38e",
     "semantic_hash": ""
   },
   "herramientas/verificar_ceo_fabrica_local.py": {

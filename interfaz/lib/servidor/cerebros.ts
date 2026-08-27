@@ -140,8 +140,24 @@ function regionAws(): string {
   ).trim();
 }
 
+/**
+ * El panel corre sobre el entorno aislado de Cloudflare, que no implementa
+ * `child_process`: al invocar la AWS CLI devuelve «The child_process.execFile
+ * method is not implemented» y el chat cae a la alternativa. Ofrecer Bedrock
+ * en el selector sería mentir, así que se pide decir explícitamente que el
+ * servidor sí puede lanzar procesos —corriendo bajo Node pelado, por ejemplo—.
+ *
+ * El camino que funcionaría en cualquier runtime es hablarle a Bedrock por
+ * HTTP firmando con SigV4, sin CLI. Todavía no está hecho.
+ */
+function puedeLanzarProcesos(): boolean {
+  return (process.env.PANEL_AWS_CLI ?? "").trim() === "1";
+}
+
 export function estaDisponible(cerebro: Cerebro): boolean {
-  if (cerebro.dialecto === "aws_cli") return regionAws().length > 0;
+  if (cerebro.dialecto === "aws_cli") {
+    return puedeLanzarProcesos() && regionAws().length > 0;
+  }
   if (clave(cerebro).length === 0) return false;
   // Azure y Vertex necesitan además saber contra qué recurso hablan.
   if (cerebro.codigo === "azure") return (process.env.AZURE_OPENAI_ENDPOINT ?? "").trim().length > 0;
