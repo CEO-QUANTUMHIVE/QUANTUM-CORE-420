@@ -1137,6 +1137,54 @@
       "_origin": "ast"
     },
     {
+      "id": "herramientas_equipar_departamento",
+      "label": "equipar_departamento.py",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_departamento_contexto",
+      "label": "contexto()",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L56",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_departamento_redactar_memoria",
+      "label": "redactar_memoria()",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L82",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_departamento_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L146",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_departamento_rationale_1",
+      "label": "Deja un repositorio listo para que cualquier agente tome el rol de CEO.  La idea",
+      "file_type": "rationale",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_departamento_rationale_83",
+      "label": "Arma el MEMORIA.md que va a leer el agente al abrir la sesión.",
+      "file_type": "rationale",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L83",
+      "_origin": "ast"
+    },
+    {
       "id": "herramientas_generar_contenido",
       "label": "generar_contenido.py",
       "file_type": "code",
@@ -33386,6 +33434,141 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/crear_vm_oracle.ps1",
       "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "argparse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "psycopg",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "herramientas_ceo_departamental",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "herramientas_equipar_departamento_contexto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "herramientas_equipar_departamento_redactar_memoria",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento",
+      "target": "herramientas_equipar_departamento_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento_main",
+      "target": "herramientas_equipar_departamento_contexto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento_main",
+      "target": "herramientas_equipar_departamento_redactar_memoria",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L163",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento_rationale_1",
+      "target": "herramientas_equipar_departamento",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento_rationale_83",
+      "target": "herramientas_equipar_departamento_redactar_memoria",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -72076,6 +72259,17 @@
       "confidence_score": 0.8,
       "source_file": "herramientas/conectar_proveedores.py",
       "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_departamento_contexto",
+      "target": "herramientas_validar_fase_2_remota_cargar_configuracion",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "herramientas/equipar_departamento.py",
+      "source_location": "L57",
       "weight": 1.0
     },
     {

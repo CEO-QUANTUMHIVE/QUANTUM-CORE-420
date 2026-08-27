@@ -1393,5 +1393,10 @@
     "mtime": 1787792957.166873,
     "ast_hash": "7b9cd8791439c6f8e81c2634a17dd60d",
     "semantic_hash": ""
+  },
+  "herramientas/equipar_departamento.py": {
+    "mtime": 1787793240.4676728,
+    "ast_hash": "83e90d5138e222e776aa4382170849de",
+    "semantic_hash": ""
   }
 }
