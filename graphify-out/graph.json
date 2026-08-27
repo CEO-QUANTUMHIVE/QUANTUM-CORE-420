@@ -1137,6 +1137,118 @@
       "_origin": "ast"
     },
     {
+      "id": "herramientas_generar_contenido",
+      "label": "generar_contenido.py",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_errordehiggsfield",
+      "label": "ErrorDeHiggsfield",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "runtimeerror",
+      "label": "RuntimeError",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_credenciales",
+      "label": "credenciales()",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_pedir",
+      "label": "pedir()",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L59",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_buscar_urls",
+      "label": "buscar_urls()",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L83",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_esperar",
+      "label": "esperar()",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L111",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_bajar",
+      "label": "bajar()",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L133",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_py_path",
+      "label": "Path",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L133",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L140",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_rationale_1",
+      "label": "Genera contenido visual con Higgsfield y lo guarda en disco.  Esto es una herram",
+      "file_type": "rationale",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_rationale_45",
+      "label": "La API rechazó el pedido o devolvió algo que no se entiende.",
+      "file_type": "rationale",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L45",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_rationale_60",
+      "label": "Una llamada a la API. Nunca imprime la credencial.",
+      "file_type": "rationale",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L60",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_generar_contenido_rationale_84",
+      "label": "Saca las URLs de archivo de una respuesta, sin asumir su forma.      El contrato",
+      "file_type": "rationale",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L84",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_herramientas_generar_grafo_semantico_local_py",
       "label": "generar_grafo_semantico_local.py",
       "file_type": "code",
@@ -4598,14 +4710,6 @@
       "file_type": "code",
       "source_file": "nucleo/github_app/cliente.py",
       "source_location": "L21",
-      "_origin": "ast"
-    },
-    {
-      "id": "runtimeerror",
-      "label": "RuntimeError",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
       "_origin": "ast"
     },
     {
@@ -33282,6 +33386,334 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/crear_vm_oracle.ps1",
       "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "argparse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "time",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "urllib_error",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "urllib_request",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_ceo_departamental",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_generar_contenido_errordehiggsfield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_errordehiggsfield",
+      "target": "runtimeerror",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_generar_contenido_credenciales",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_generar_contenido_pedir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_generar_contenido_buscar_urls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_generar_contenido_esperar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_generar_contenido_bajar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_bajar",
+      "target": "herramientas_generar_contenido_py_path",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_bajar",
+      "target": "herramientas_generar_contenido_py_path",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido",
+      "target": "herramientas_generar_contenido_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_pedir",
+      "target": "herramientas_generar_contenido_credenciales",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_pedir",
+      "target": "herramientas_generar_contenido_errordehiggsfield",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_esperar",
+      "target": "herramientas_generar_contenido_pedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_esperar",
+      "target": "herramientas_generar_contenido_buscar_urls",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_esperar",
+      "target": "herramientas_generar_contenido_errordehiggsfield",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_main",
+      "target": "herramientas_generar_contenido_pedir",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_main",
+      "target": "herramientas_generar_contenido_esperar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_main",
+      "target": "herramientas_generar_contenido_buscar_urls",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L167",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_main",
+      "target": "herramientas_generar_contenido_py_path",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L176",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_main",
+      "target": "herramientas_generar_contenido_bajar",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L181",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_rationale_1",
+      "target": "herramientas_generar_contenido",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_rationale_45",
+      "target": "herramientas_generar_contenido_errordehiggsfield",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_rationale_60",
+      "target": "herramientas_generar_contenido_pedir",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_generar_contenido_rationale_84",
+      "target": "herramientas_generar_contenido_buscar_urls",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/generar_contenido.py",
+      "source_location": "L84",
       "weight": 1.0
     },
     {

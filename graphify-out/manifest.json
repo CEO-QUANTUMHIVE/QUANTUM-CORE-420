@@ -1388,5 +1388,10 @@
     "mtime": 1787783253.756049,
     "ast_hash": "dee67718c605865d405928b9a17b8871",
     "semantic_hash": ""
+  },
+  "herramientas/generar_contenido.py": {
+    "mtime": 1787792957.166873,
+    "ast_hash": "7b9cd8791439c6f8e81c2634a17dd60d",
+    "semantic_hash": ""
   }
 }
