@@ -98,6 +98,15 @@ class AdaptadorAWSCLI:
         if self.perfil:
             argumentos.extend(["--profile", self.perfil])
 
+        # AWS CLI v2 es un binario congelado de Python: en Windows escribe su
+        # salida con la codificación del sistema y muere con «charmap codec
+        # can't encode» ante el primer emoji que conteste el modelo. Pasa con
+        # cualquier modelo, porque depende del texto, no del proveedor.
+        # `PYTHONIOENCODING` no le hace efecto a un binario congelado; el modo
+        # UTF-8 del intérprete sí. El resto del entorno se hereda: la CLI lo
+        # necesita para encontrar la sesión de AWS.
+        entorno = {**os.environ, "PYTHONUTF8": "1"}
+
         try:
             proceso = subprocess.run(
                 argumentos,
@@ -108,6 +117,7 @@ class AdaptadorAWSCLI:
                 timeout=self.tiempo_maximo_segundos,
                 check=False,
                 shell=False,
+                env=entorno,
             )
         except FileNotFoundError as error:
             raise ErrorDeProveedor("AWS CLI no está instalada o no está en PATH") from error

@@ -50,8 +50,7 @@ from nucleo.proveedores.registro import RegistroDeProveedores  # noqa: E402
 ESCALONES: tuple[tuple[str, str, list[tuple[str, str | None, int]]], ...] = (
     # Dominus conversando y planificando: acá se justifica el mejor cerebro.
     ("conversar", "*", [
-        ("aws-bedrock", "global.anthropic.claude-fable-5", 90),
-        ("aws-bedrock", "global.anthropic.claude-opus-5", 80),
+        ("aws-bedrock", "us.anthropic.claude-sonnet-4-6", 90),
         ("groq", "openai/gpt-oss-120b", 50),
         ("omniroute", None, 30),
     ]),
@@ -60,18 +59,17 @@ ESCALONES: tuple[tuple[str, str, list[tuple[str, str | None, int]]], ...] = (
         ("omniroute", None, 90),
         ("nvidia-nim", "qwen/qwen2.5-coder-32b-instruct", 80),
         ("groq", "openai/gpt-oss-120b", 70),
-        ("aws-bedrock", "amazon.nova-2-lite-v1:0", 40),
+        ("aws-bedrock", "us.amazon.nova-2-lite-v1:0", 40),
     ]),
     # Trabajo pesado: hay que razonar de verdad sobre el código.
     ("programar", "pesado", [
-        ("aws-bedrock", "global.anthropic.claude-opus-5", 90),
-        ("aws-bedrock", "global.anthropic.claude-sonnet-5", 80),
+        ("aws-bedrock", "us.anthropic.claude-sonnet-4-6", 90),
         ("azure", None, 50),
         ("groq", "openai/gpt-oss-120b", 30),
     ]),
     # Pruebas: mismo peso que lo pesado, se separa para poder moverlo aparte.
     ("programar", "pruebas", [
-        ("aws-bedrock", "global.anthropic.claude-sonnet-5", 90),
+        ("aws-bedrock", "us.anthropic.claude-sonnet-4-6", 90),
         ("groq", "openai/gpt-oss-120b", 40),
         ("omniroute", None, 20),
     ]),

@@ -75,3 +75,33 @@ def test_el_registro_exige_cli_y_region_y_construye_el_adaptador():
         registro = RegistroDeProveedores({"AWS_BEDROCK_REGION": "us-east-1"})
         assert registro.esta_disponible("aws-bedrock")
         assert isinstance(registro.obtener("aws-bedrock"), AdaptadorAWSCLI)
+
+
+def test_fuerza_utf8_en_la_cli_porque_un_emoji_la_rompe():
+    """Un emoji en la respuesta tiraba abajo la llamada entera.
+
+    AWS CLI v2 es un binario congelado de Python. En Windows escribe su
+    salida con la codificación del sistema —cp1252— y ante cualquier carácter
+    fuera de ese juego muere con «'charmap' codec can't encode character».
+    Verificado contra Bedrock real: pasaba con Sonnet 4.6, con Haiku 4.5 y con
+    Nova, o sea con cualquier modelo, porque depende de lo que conteste.
+
+    `PYTHONIOENCODING` no alcanza sobre un binario congelado; el que sí
+    funciona es el modo UTF-8 del intérprete.
+    """
+    adaptador = AdaptadorAWSCLI(nombre="aws-bedrock", region="us-east-1")
+    with patch("subprocess.run", return_value=proceso_exitoso()) as ejecutar:
+        adaptador.conversar([Mensaje(rol="usuario", contenido="hola")], "modelo", 0.0, 64)
+
+    entorno = ejecutar.call_args.kwargs["env"]
+    assert entorno["PYTHONUTF8"] == "1"
+
+
+def test_el_entorno_heredado_no_se_pierde():
+    """La CLI necesita el resto del entorno para encontrar la sesión de AWS."""
+    adaptador = AdaptadorAWSCLI(nombre="aws-bedrock", region="us-east-1")
+    with patch.dict("os.environ", {"AWS_PROFILE_PRUEBA": "x"}, clear=False):
+        with patch("subprocess.run", return_value=proceso_exitoso()) as ejecutar:
+            adaptador.conversar([Mensaje(rol="usuario", contenido="hola")], "m", 0.0, 64)
+
+    assert ejecutar.call_args.kwargs["env"]["AWS_PROFILE_PRUEBA"] == "x"

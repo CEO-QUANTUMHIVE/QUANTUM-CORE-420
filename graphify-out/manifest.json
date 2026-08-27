@@ -725,8 +725,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1787780578.1661937,
-    "ast_hash": "235c18c700f3cf19511b74fa5c43ed44",
+    "mtime": 1787789831.4651837,
+    "ast_hash": "50fa9bbda8928954c8677e0a44b8ccd9",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
@@ -1225,13 +1225,13 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/adaptador_aws_cli.py": {
-    "mtime": 1787272041.574108,
-    "ast_hash": "984dfd32ce8a601db8f0c6b208bcb54e",
+    "mtime": 1787789728.0385633,
+    "ast_hash": "30485cdd8ed91999ce73a630ad273d33",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_aws_cli.py": {
-    "mtime": 1787272313.131946,
-    "ast_hash": "4bcdaa3f06da0c60d7d836c8588e6eab",
+    "mtime": 1787789713.4728627,
+    "ast_hash": "7e1b0099ab4e85d497b91613fe4a8ec1",
     "semantic_hash": ""
   },
   "pruebas/test_renovacion_y_publicacion.py": {
@@ -1345,8 +1345,8 @@
     "semantic_hash": ""
   },
   "herramientas/conectar_proveedores.py": {
-    "mtime": 1787780611.3451338,
-    "ast_hash": "c135c81b3c752f1d4b1a70c1f1a6a73a",
+    "mtime": 1787789887.9966,
+    "ast_hash": "5795fec68e6fab6af5be1d4d7351f5ec",
     "semantic_hash": ""
   },
   "pruebas/test_capacidad_de_enrutamiento.py": {

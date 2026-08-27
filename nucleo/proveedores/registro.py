@@ -41,22 +41,20 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         dialecto="aws_cli",
         url_base="",
         variable_clave="AWS_BEDROCK_REGION",
+        # Verificados con una llamada real el 26/08/2026. Bedrock pide el
+        # perfil de inferencia («us.») para casi todo: el id pelado del modelo
+        # da «on-demand throughput isn't supported». El primero es el que se
+        # usa si nadie elige, así que va el barato.
         modelos=(
-            # El primero es el que se usa si nadie elige: conviene el barato.
-            "amazon.nova-2-lite-v1:0",
-            "global.anthropic.claude-haiku-4-5",
-            "global.anthropic.claude-sonnet-4-6",
-            # Familia Claude 5. Cuáles están habilitados depende de la cuenta
-            # y la región: comprobar con «aws bedrock list-foundation-models»
-            # antes de apoyarse en uno.
-            "global.anthropic.claude-sonnet-5",
-            "global.anthropic.claude-opus-5",
-            "global.anthropic.claude-fable-5",
+            "us.amazon.nova-2-lite-v1:0",
+            "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+            "us.anthropic.claude-sonnet-4-6",
             "amazon.nova-pro-v1:0",
         ),
         notas="Usa la sesión de AWS CLI local; no guarda claves en QuantumCore. "
-              "Fable 5 es el más capaz para razonar y planificar; Opus 5 y "
-              "Sonnet 5 para ejecutar; Haiku 4.5 y Nova Lite para lo liviano.",
+              "La familia Claude 5 (fable-5, opus-5, sonnet-5) aparece en "
+              "list-foundation-models pero da AccessDenied: hay que pedir "
+              "acceso por modelo en la consola de Bedrock antes de usarla.",
     ),
     ProveedorDeclarado(
         codigo="groq",
