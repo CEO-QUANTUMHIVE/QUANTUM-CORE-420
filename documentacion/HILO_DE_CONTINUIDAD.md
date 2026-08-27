@@ -209,7 +209,10 @@ La base ya tiene casi todo modelado; lo que falta es enchufarlo:
   CLIs.
 - **Mover el panel fuera de GCP** antes de que se acaben los créditos. El
   `Dockerfile` no depende de nada de Google. La VM de Oracle está a medio
-  crear. **Decisión de Sergio (19/08): por ahora queda en GCP.**
+  crear. El guion `herramientas/preparar_vm_oracle.sh` ya deja Ubuntu, el
+  entorno Python y las CLIs opcionales listos sin copiar secretos, pero todavía
+  no se ejecutó contra una VM real. **Decisión de Sergio (19/08): por ahora
+  queda en GCP.**
 
 ---
 
