@@ -1,4 +1,4 @@
-"""Escribe el CLAUDE.md de la raíz: cualquier sesión abierta ahí es Dominus.
+r"""Escribe el contexto de la raíz: cualquier sesión abierta ahí es Dominus.
 
 Una sesión de Claude Code abierta en la carpeta de la federación puede hacer
 todo lo que hace Dominus —delegar, leer y escribir memoria, levantar CEOs,
@@ -57,9 +57,23 @@ se corren parado en `quantumcore-limpio`.
 
 ## Cómo se delega
 
+Son dos pasos y ninguno ejecuta trabajo del otro. Primero Dominus deja el
+pedido en la cola:
+
+```bash
+python herramientas/delegar.py --listar        # qué departamentos hay y cómo viene la cola
+python herramientas/delegar.py <codigo> "<título>" \
+    --objetivo "la instrucción completa" \
+    --resultado "cómo se sabe que está terminado" \
+    --tipo liviano
+```
+
+Después el CEO de ese departamento lo toma y lo ejecuta —puede ser en otra
+máquina, o incluso otro día—:
+
 ```bash
 python herramientas/ceo_departamental.py <codigo> "<ruta del repo>" \
-    --agente modelo --agente claude-code:pesado --un-ciclo
+    --agente codex:pesado --agente modelo:liviano --un-ciclo
 ```
 
 `--agente` se repite y acepta `CLASE:TIPO`. Las clases son `modelo`
@@ -68,6 +82,10 @@ Los tipos son el peso del trabajo: `liviano`, `pesado`, `pruebas`.
 
 El peso lo fija Dominus al delegar y decide qué worker lo agarra. Ante la
 duda, `liviano`: falla barato.
+
+Repartir por peso es lo que hace que esto salga centavos: el cerebro caro
+piensa y arma el plan, y el código repetitivo lo escribe un modelo barato.
+`--agente codex:pesado --agente modelo:liviano` es esa idea en un comando.
 
 ## Qué mirar antes de tocar nada
 
@@ -162,17 +180,23 @@ def main() -> None:
     if not raiz.is_dir():
         raise SystemExit(f"«{raiz}» no existe.")
 
-    destino = raiz / "CLAUDE.md"
-    destino.write_text(
-        PLANTILLA.format(
-            sello=datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC"),
-            mapa=dibujar_mapa(raiz),
-        ),
-        encoding="utf-8",
+    contenido = PLANTILLA.format(
+        sello=datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC"),
+        mapa=dibujar_mapa(raiz),
     )
-    print(f"Escrito: {destino}")
-    print("\nCualquier sesión abierta en esa carpeta arranca sabiendo qué es")
-    print("QuantumHive, cómo delegar y qué reglas no romper.")
+
+    # El mismo texto en los dos nombres. `CLAUDE.md` lo lee Claude Code;
+    # `AGENTS.md` lo leen Codex, Cursor y los demás. Ser Dominus no puede
+    # depender de con qué herramienta se abrió la carpeta: hasta acá, una
+    # sesión de Codex arrancaba sin saber que existía un departamento.
+    for nombre in ("CLAUDE.md", "AGENTS.md"):
+        destino = raiz / nombre
+        destino.write_text(contenido, encoding="utf-8")
+        print(f"Escrito: {destino}")
+
+    print("\nCualquier sesión abierta en esa carpeta —Claude Code, Codex,")
+    print("Cursor— arranca sabiendo qué es QuantumHive, cómo delegar y qué")
+    print("reglas no romper.")
 
 
 if __name__ == "__main__":

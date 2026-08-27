@@ -725,8 +725,8 @@
     "semantic_hash": ""
   },
   "nucleo/proveedores/registro.py": {
-    "mtime": 1787795895.5426388,
-    "ast_hash": "d1380189c91b909db49f336ed20efaf6",
+    "mtime": 1787872615.5635438,
+    "ast_hash": "969a8be017c0aa1de27f91cf1d459b46",
     "semantic_hash": ""
   },
   "pruebas/test_enrutador_proveedores.py": {
@@ -820,8 +820,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_claude_code.py": {
-    "mtime": 1786758031.191708,
-    "ast_hash": "53ffa5b05a9f8896d696c5ff374e5f2c",
+    "mtime": 1787854601.7184322,
+    "ast_hash": "d15b97df3fcc2fefd8fbf090ddc97619",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/peticion_de_agente.py": {
@@ -840,8 +840,8 @@
     "semantic_hash": ""
   },
   "herramientas/ceo_departamental.py": {
-    "mtime": 1787776411.6696138,
-    "ast_hash": "33ec3de45a7bedadf4b149127814701f",
+    "mtime": 1787871794.8606367,
+    "ast_hash": "8db24aa1aa3ba680ca3cba17850b23d5",
     "semantic_hash": ""
   },
   "nucleo/nodo_quantum/ejecutor_de_agente.py": {
@@ -1055,8 +1055,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_codex.py": {
-    "mtime": 1786986112.2225378,
-    "ast_hash": "3bb38830531be2e719a69c54a7a9898e",
+    "mtime": 1787854601.7174325,
+    "ast_hash": "4970a68faa2c76db4f8cde5350b53549",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_codex.py": {
@@ -1330,8 +1330,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_harness.py": {
-    "mtime": 1787776381.0222075,
-    "ast_hash": "79717f1587c1d7b15e8a449e018a0f17",
+    "mtime": 1787854601.7194324,
+    "ast_hash": "0014e49386bc163ad58a8f942b1f2808",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_harness.py": {
@@ -1375,8 +1375,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/espacio_de_trabajo.py": {
-    "mtime": 1787783032.9469907,
-    "ast_hash": "6711aea813c0f878e5f4c5226200aca0",
+    "mtime": 1787853948.047338,
+    "ast_hash": "47293349a7fd955161a97781e2e11d7b",
     "semantic_hash": ""
   },
   "pruebas/test_espacio_de_trabajo.py": {
@@ -1435,13 +1435,58 @@
     "semantic_hash": ""
   },
   "herramientas/equipar_federacion.py": {
-    "mtime": 1787799650.4785907,
-    "ast_hash": "36e01f5e5a3063bfb3830b8155ec17d2",
+    "mtime": 1787846164.2200582,
+    "ast_hash": "39ff10b8082d52da55df723ff63fa886",
     "semantic_hash": ""
   },
   "graphify-out/memory/query_20260827_051622_c\u00f3mo_integrar_el_departamento_de_inteligencia_inte.md": {
     "mtime": 1787807782.3912258,
     "ast_hash": "f5e74f2fbd12ea5f94fcdbedf343df14",
+    "semantic_hash": ""
+  },
+  "herramientas/delegar.py": {
+    "mtime": 1787846054.0815568,
+    "ast_hash": "f64016879f1a413659deb8e76fb1b88b",
+    "semantic_hash": ""
+  },
+  "herramientas/estado_de_proveedores.py": {
+    "mtime": 1787868241.085595,
+    "ast_hash": "1ca89fa4373671e9d396b6a6c3c6eb70",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/adaptador_opencode_cli.py": {
+    "mtime": 1787871772.7624664,
+    "ast_hash": "194ac956dc2c0c1d076693bdceccec95",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptador_opencode_cli.py": {
+    "mtime": 1787871744.7712216,
+    "ast_hash": "c9f99239cbfa3225cf12bd1445df1907",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptadores_aislamiento.py": {
+    "mtime": 1787848475.509943,
+    "ast_hash": "c61d5626244355f08f6b6cc0fe99e3ef",
+    "semantic_hash": ""
+  },
+  "pruebas/test_adaptadores_codificacion.py": {
+    "mtime": 1787845870.9719741,
+    "ast_hash": "8dc418497740d5385bc3d4df5a9b71f5",
+    "semantic_hash": ""
+  },
+  "pruebas/test_delegar.py": {
+    "mtime": 1787846072.5446973,
+    "ast_hash": "688fe0a607e207643aa2602a88dd4b0e",
+    "semantic_hash": ""
+  },
+  "pruebas/test_entrega_sin_commit.py": {
+    "mtime": 1787854581.44786,
+    "ast_hash": "1381c328bb7c21c97d77bf7bba8ff8e5",
+    "semantic_hash": ""
+  },
+  "pruebas/test_registro_multicuenta.py": {
+    "mtime": 1787813632.761424,
+    "ast_hash": "b41ff6a4e3955be898b2739a60a4c62b",
     "semantic_hash": ""
   }
 }

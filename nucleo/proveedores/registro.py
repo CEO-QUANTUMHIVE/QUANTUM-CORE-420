@@ -32,6 +32,17 @@ class ProveedorDeclarado:
     variable_clave: str
     modelos: tuple[str, ...]
     notas: str = ""
+    # Config propia de una cuenta puntual. No es secreto -mismo criterio que
+    # ya usa `url_base`-, así que se declara acá directo y no en una variable
+    # de entorno. Vacío cae al valor compartido de siempre: las cuentas del
+    # catálogo de hoy no declaran nada de esto y no cambian de comportamiento.
+    perfil: str = ""             # aws_cli: perfil de la AWS CLI
+    region: str = ""             # aws_cli: si no, sale de AWS_BEDROCK_REGION/…
+    proyecto_gcp: str = ""       # vertex: si no, sale de GCP_PROJECT
+    ubicacion_gcp: str = ""      # vertex: si no, sale de GCP_LOCATION
+    es_azure: bool = False       # compatible_openai con forma de despliegue Azure
+    endpoint_azure: str = ""     # si no, sale de AZURE_OPENAI_ENDPOINT
+    despliegue_azure: str = ""   # si no, sale de AZURE_OPENAI_DEPLOYMENT
 
 
 CATALOGO: tuple[ProveedorDeclarado, ...] = (
@@ -45,11 +56,16 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         # perfil de inferencia («us.») para casi todo: el id pelado del modelo
         # da «on-demand throughput isn't supported». El primero es el que se
         # usa si nadie elige, así que va el barato.
+        # Verificados con `list-foundation-models` contra la cuenta real
+        # 868733234966 el 27/08. Los ids con perfil «us.» dan AccessDenied en
+        # esta cuenta: los que tiene concedidos son los pelados. Qué modelos
+        # ve cada cuenta de AWS es distinto, así que esto se confirma por
+        # cuenta y no se copia de otra.
         modelos=(
-            "us.amazon.nova-2-lite-v1:0",
-            "us.anthropic.claude-haiku-4-5-20251001-v1:0",
-            "us.anthropic.claude-sonnet-4-6",
+            "amazon.nova-lite-v1:0",
+            "amazon.nova-micro-v1:0",
             "amazon.nova-pro-v1:0",
+            "anthropic.claude-3-haiku-20240307-v1:0",
         ),
         notas="Usa la sesión de AWS CLI local; no guarda claves en QuantumCore. "
               "La familia Claude 5 (fable-5, opus-5, sonnet-5) aparece en "
@@ -84,6 +100,45 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
               "así que el modelo se declara afuera y no se fija acá.",
     ),
     ProveedorDeclarado(
+        codigo="bynara",
+        nombre="Bynara (NaraRouter)",
+        dialecto="compatible_openai",
+        url_base="https://router.bynara.id/v1",
+        variable_clave="BYNARA_API_KEY",
+        modelos=(),   # su catálogo rota; el modelo sale de BYNARA_MODELO
+        notas="Router con nivel gratuito amplio y límite de peticiones por "
+              "minuto estricto. Igual que OmniRoute, el modelo se declara "
+              "afuera porque qué hay gratis cambia seguido.",
+    ),
+    ProveedorDeclarado(
+        codigo="azure-vps",
+        nombre="Azure OpenAI (cuenta quantumhive.vps, con crédito de prueba)",
+        dialecto="compatible_openai",
+        url_base="",
+        variable_clave="AZURE_VPS_API_KEY",
+        modelos=(),
+        # Segunda cuenta de Azure, aparte de la del catálogo. Es exactamente
+        # para lo que existe el multi-cuenta: dos suscripciones reales, cada
+        # una con su endpoint y su clave, sin pisarse.
+        es_azure=True,
+        endpoint_azure="https://quantumhivevps-7324-resource.openai.azure.com",
+        despliegue_azure="gpt-41-mini",
+        notas="westus3. gpt-5.x y gpt-4.1 tienen cuota 0 en esta suscripción: "
+              "hay que pedir cuota en el portal antes de poder desplegarlos.",
+    ),
+    ProveedorDeclarado(
+        codigo="cerebras",
+        nombre="Cerebras Cloud",
+        dialecto="compatible_openai",
+        url_base="https://api.cerebras.ai/v1",
+        variable_clave="CEREBRAS_API_KEY",
+        # Verificados contra la cuenta real el 27/08: la API sólo lista
+        # estos dos. Los nombres del sitio público no coinciden.
+        modelos=("gemma-4-31b", "gpt-oss-120b"),
+        notas="Hardware propio: el más rápido de todos por lejos. Nivel "
+              "gratuito amplio con límite de peticiones por minuto.",
+    ),
+    ProveedorDeclarado(
         codigo="nvidia-nim",
         nombre="NVIDIA NIM",
         dialecto="compatible_openai",
@@ -111,13 +166,21 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         dialecto="compatible_openai",
         url_base="https://openrouter.ai/api/v1",
         variable_clave="OPENROUTER_API_KEY",
+        # Verificados contra la cuenta real el 27/08. El primero es el que se
+        # usa si nadie elige, así que va uno gratis: los de pago devuelven 402
+        # sin crédito cargado, y los `:free` que uno supone por el nombre
+        # («llama-3.3-70b-instruct:free») directamente no existen -dan 404-.
+        # La lista viva sale de GET /models filtrando precio 0.
         modelos=(
+            "nvidia/nemotron-3-ultra-550b-a55b:free",
+            "minimax/minimax-m3:free",
+            "z-ai/glm-5.2:free",
             "anthropic/claude-sonnet-4.5",
-            "google/gemini-2.5-pro",
             "openai/gpt-5",
-            "meta-llama/llama-3.3-70b-instruct",
         ),
-        notas="Puerta única a cientos de modelos, incluidos los de AWS y Oracle.",
+        notas="Puerta única a cientos de modelos. Tiene ~21 gratis de verdad, "
+              "pero sus nombres rotan: confirmarlos con GET /v1/models antes "
+              "de fijar uno. Los de pago exigen crédito cargado.",
     ),
     ProveedorDeclarado(
         codigo="gemini",
@@ -125,7 +188,22 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         dialecto="gemini",
         url_base="https://generativelanguage.googleapis.com/v1beta",
         variable_clave="GOOGLE_API_KEY",
-        modelos=("gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.0-flash"),
+        # Los 2.5 ya no se entregan a claves nuevas: Google devuelve 404
+        # diciendo textualmente que hay que pasar a los 3.x. Verificado
+        # el 27/08 contra la API real.
+        modelos=("gemini-3.6-flash", "gemini-3.1-pro-preview",
+                 "gemini-3.1-flash-lite", "gemini-pro-latest"),
+    ),
+    ProveedorDeclarado(
+        codigo="gemini-vps",
+        nombre="Google AI Studio (cuenta quantumhive.vps)",
+        dialecto="gemini",
+        url_base="https://generativelanguage.googleapis.com/v1beta",
+        variable_clave="GOOGLE_VPS_API_KEY",
+        modelos=("gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-pro-latest"),
+        notas="Segunda cuenta de AI Studio. La primera (ceo@) quedó con el "
+              "proyecto bloqueado -«project has been denied access»- y cuota "
+              "en cero, así que ésta es la que conviene probar primero.",
     ),
     ProveedorDeclarado(
         codigo="vertex",
@@ -140,9 +218,12 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         codigo="alibaba",
         nombre="Alibaba DashScope",
         dialecto="compatible_openai",
+        # Cada workspace de Model Studio tiene su PROPIO endpoint, no el
+        # global: con la URL genérica la misma clave da 401. Sale de
+        # DASHSCOPE_URL, que es lo que muestra el panel del workspace.
         url_base="https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
         variable_clave="DASHSCOPE_API_KEY",
-        modelos=("qwen-max", "qwen-plus", "qwen-turbo"),
+        modelos=("qwen-plus", "qwen-max", "qwen-turbo", "qwen3-coder-plus"),
     ),
     ProveedorDeclarado(
         codigo="deepseek",
@@ -160,6 +241,7 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
         variable_clave="AZURE_OPENAI_API_KEY",
         modelos=(),   # el modelo es el nombre del despliegue
         notas="Requiere AZURE_OPENAI_ENDPOINT. El modelo es el nombre del despliegue.",
+        es_azure=True,
     ),
 )
 
@@ -191,13 +273,19 @@ class RegistroDeProveedores:
         if declarado is None:
             return False
         if declarado.dialecto == "aws_cli":
-            return bool(ruta_aws_cli() and region_aws(self._entorno))
+            region = declarado.region or region_aws(self._entorno)
+            return bool(ruta_aws_cli() and region)
         if not (self._entorno.get(declarado.variable_clave) or "").strip():
             return False
-        if codigo == "azure":
-            return bool((self._entorno.get("AZURE_OPENAI_ENDPOINT") or "").strip())
-        if codigo == "vertex":
-            return bool((self._entorno.get("GCP_PROJECT") or "").strip())
+        if declarado.es_azure:
+            return bool(
+                declarado.endpoint_azure
+                or (self._entorno.get("AZURE_OPENAI_ENDPOINT") or "").strip()
+            )
+        if declarado.dialecto == "vertex":
+            return bool(
+                declarado.proyecto_gcp or (self._entorno.get("GCP_PROJECT") or "").strip()
+            )
         return True
 
     def listar_disponibles(self) -> list[ProveedorDeclarado]:
@@ -218,25 +306,29 @@ class RegistroDeProveedores:
         if declarado is None:
             raise ProveedorNoRegistrado(codigo)
 
-        if codigo == "omniroute":
-            elegido = (self._entorno.get("OMNIROUTE_MODELO") or "").strip()
+        if codigo in ("omniroute", "bynara"):
+            variable = f"{codigo.upper()}_MODELO"
+            elegido = (self._entorno.get(variable) or "").strip()
             if not elegido:
                 raise ValueError(
-                    "omniroute no declara modelos porque su catálogo de gratis "
-                    "rota: poné OMNIROUTE_MODELO en el entorno o pasá uno "
+                    f"{codigo} no declara modelos porque su catálogo de gratis "
+                    f"rota: poné {variable} en el entorno o pasá uno "
                     "explícito con --modelo"
                 )
             return elegido
 
-        if codigo == "azure":
+        if declarado.es_azure:
             # En Azure el «modelo» es el nombre del despliegue, que es propio
-            # de cada cuenta. Si ya está declarado en el entorno, alcanza.
-            despliegue = (self._entorno.get("AZURE_OPENAI_DEPLOYMENT") or "").strip()
+            # de cada cuenta. Si ya está declarado -acá o en el entorno-, alcanza.
+            despliegue = (
+                declarado.despliegue_azure or self._entorno.get("AZURE_OPENAI_DEPLOYMENT") or ""
+            ).strip()
             if despliegue:
                 return despliegue
             raise ValueError(
-                "azure llama «modelo» al nombre del despliegue: poné "
-                "AZURE_OPENAI_DEPLOYMENT en el entorno o pasá uno con --modelo"
+                f"{codigo} llama «modelo» al nombre del despliegue: declará "
+                "despliegue_azure, poné AZURE_OPENAI_DEPLOYMENT en el entorno, "
+                "o pasá uno con --modelo"
             )
 
         if not declarado.modelos:
@@ -254,15 +346,15 @@ class RegistroDeProveedores:
         if not self.esta_disponible(codigo):
             raise ProveedorNoRegistrado(
                 f"{codigo} no tiene credencial: falta {declarado.variable_clave}"
-                + (" o AZURE_OPENAI_ENDPOINT" if codigo == "azure" else "")
-                + (" o GCP_PROJECT" if codigo == "vertex" else "")
+                + (" o AZURE_OPENAI_ENDPOINT" if declarado.es_azure and not declarado.endpoint_azure else "")
+                + (" o GCP_PROJECT" if declarado.dialecto == "vertex" and not declarado.proyecto_gcp else "")
             )
 
         if declarado.dialecto == "aws_cli":
             return AdaptadorAWSCLI(
                 nombre=declarado.codigo,
-                region=region_aws(self._entorno),
-                perfil=(self._entorno.get("AWS_PROFILE") or "").strip(),
+                region=declarado.region or region_aws(self._entorno),
+                perfil=declarado.perfil or (self._entorno.get("AWS_PROFILE") or "").strip(),
                 ejecutable=ruta_aws_cli() or "aws",
             )
 
@@ -277,12 +369,20 @@ class RegistroDeProveedores:
 
         clave = self._entorno[declarado.variable_clave].strip()
 
+        if codigo == "alibaba":
+            propia = (self._entorno.get("DASHSCOPE_URL") or "").strip().rstrip("/")
+            return AdaptadorCompatibleOpenAI(
+                nombre=declarado.codigo,
+                url_base=propia or declarado.url_base,
+                clave=clave,
+            )
+
         if declarado.dialecto == "vertex":
             return AdaptadorGemini(
                 nombre=declarado.codigo,
                 clave=clave,
-                proyecto=self._entorno["GCP_PROJECT"].strip(),
-                region=(self._entorno.get("GCP_LOCATION") or "us-east4").strip(),
+                proyecto=(declarado.proyecto_gcp or self._entorno["GCP_PROJECT"]).strip(),
+                region=(declarado.ubicacion_gcp or self._entorno.get("GCP_LOCATION") or "us-east4").strip(),
             )
 
         if declarado.dialecto == "gemini":
@@ -291,8 +391,10 @@ class RegistroDeProveedores:
             )
 
         url_base = declarado.url_base
-        if codigo == "azure":
-            punto = self._entorno["AZURE_OPENAI_ENDPOINT"].strip().rstrip("/")
+        if declarado.es_azure:
+            punto = (
+                declarado.endpoint_azure or self._entorno["AZURE_OPENAI_ENDPOINT"]
+            ).strip().rstrip("/")
             version = self._entorno.get("AZURE_OPENAI_API_VERSION", "2024-10-21")
             # En Azure el modelo es el nombre del despliegue y va en la
             # ruta, no en el cuerpo. Pegar «/chat/completions» al final de la

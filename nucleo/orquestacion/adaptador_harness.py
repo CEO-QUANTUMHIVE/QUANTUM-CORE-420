@@ -31,6 +31,7 @@ import subprocess
 from dataclasses import dataclass
 from typing import Any
 
+from .espacio_de_trabajo import confirmar_lo_que_haya, espacio_para_rama
 from .peticion_de_agente import armar_consulta, armar_peticion
 
 TIEMPO_LIMITE_POR_DEFECTO = 1800  # media hora
@@ -58,6 +59,7 @@ class AdaptadorHarness:
     perfil_lectura: str | None = None
     tiempo_limite: int = TIEMPO_LIMITE_POR_DEFECTO
     ejecutable: str = "dsh"
+    autor: tuple[str, str] = ("QuantumCore", "ceo@quantumhive.com.ar")
 
     # ── Contrato de departamento ──────────────────────────────────────────
 
@@ -91,14 +93,41 @@ class AdaptadorHarness:
         return self._ejecutar(armar_consulta(recurso, parametros), self.perfil_lectura)
 
     def accionar(self, accion: str, control: dict[str, Any]) -> dict[str, Any]:
-        """Pide una acción al agente dentro de su repositorio."""
-        return self._ejecutar(
-            armar_peticion(accion, control, self.prefijo_rama), self.perfil
-        )
+        """Pide una acción al agente dentro de un espacio propio de su rama.
+
+        La rama se le pide además en el texto de la petición, pero eso es una
+        instrucción, no una garantía: el 27/08 un agente entregó un archivo
+        correcto directamente sobre el árbol de trabajo del usuario. Un espacio
+        aislado no depende de que el agente obedezca.
+        """
+        peticion = armar_peticion(accion, control, self.prefijo_rama)
+        rama = str(control.get("rama") or "").strip()
+        if not rama:
+            return self._ejecutar(peticion, self.perfil)
+
+        with espacio_para_rama(self.directorio, rama) as espacio:
+            salida = self._ejecutar(peticion, self.perfil, directorio=str(espacio))
+            huella = confirmar_lo_que_haya(
+                espacio, str(control.get("titulo") or accion), self.autor
+            )
+            if huella is None and salida.get("estado") == "completada":
+                # El agente contestó que sí y no escribió nada. Dar eso por
+                # completado deja un trabajo cerrado sin resultado, que es
+                # indistinguible de uno hecho: la peor clase de falla.
+                salida = {
+                    **salida,
+                    "estado": "fallida",
+                    "resultado": "sin_cambios: el agente no dejó nada escrito "
+                                 f"en «{rama}»",
+                }
+            return {**salida, "rama": rama, "commit": huella}
 
     # ── Interno ───────────────────────────────────────────────────────────
 
-    def _ejecutar(self, peticion: str, perfil: str) -> dict[str, Any]:
+    def _ejecutar(self, peticion: str, perfil: str,
+                  directorio: str | None = None) -> dict[str, Any]:
+        # El espacio de la rama cuando lo hay; el repositorio si no.
+        donde = directorio or self.directorio
         # La petición va como argumento posicional al final, sin pasar por un
         # shell: nada de lo que traiga el texto se interpreta como comando.
         argumentos = [self.ejecutable, "--profile", perfil, peticion]
@@ -106,9 +135,14 @@ class AdaptadorHarness:
         try:
             proceso = subprocess.run(
                 argumentos,
-                cwd=self.directorio,
+                cwd=donde,
                 capture_output=True,
                 text=True,
+                # Ver `adaptador_codex.py`: sin esto, el primer emoji que
+                # escriba el agente tumba la delegacion con un error que no
+                # nombra la codificacion.
+                encoding="utf-8",
+                errors="replace",
                 timeout=self.tiempo_limite,
             )
         except subprocess.TimeoutExpired as error:

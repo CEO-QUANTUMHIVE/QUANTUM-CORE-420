@@ -99,11 +99,19 @@ def espacio_para_rama(
     if destino.exists():
         _retirar(raiz, destino)
 
+    # Los ganchos quedan apagados a propósito. `git worktree add` dispara
+    # `post-checkout`, y en este repositorio ese gancho reconstruye el grafo
+    # de Graphify entero: medido, 25 s con la máquina libre y más de 120 s
+    # -el límite de acá- con un agente trabajando al lado. Un espacio de
+    # trabajo es infraestructura, no un checkout de Sergio: el grafo se
+    # actualiza una vez al confirmar, no una vez por cada worktree que abre
+    # un CEO. Sin esto, delegar sobre este repositorio fallaba siempre.
+    sin_ganchos = ("-c", "core.hooksPath=/dev/null")
     existe = bool(_git(raiz, "branch", "--list", rama).strip())
     if existe:
-        _git(raiz, "worktree", "add", str(destino), rama)
+        _git(raiz, *sin_ganchos, "worktree", "add", str(destino), rama)
     else:
-        _git(raiz, "worktree", "add", "-b", rama, str(destino))
+        _git(raiz, *sin_ganchos, "worktree", "add", "-b", rama, str(destino))
 
     try:
         yield destino
@@ -127,3 +135,35 @@ def _retirar(raiz: Path, destino: Path) -> None:
             _git(raiz, "worktree", "prune")
         except ErrorDeEspacio:
             pass
+
+
+def confirmar_lo_que_haya(
+    espacio: Path | str,
+    mensaje: str,
+    autor: tuple[str, str],
+) -> str | None:
+    """Confirma lo que el agente haya dejado escrito. Devuelve la huella.
+
+    Los agentes de CLI escriben los archivos ellos mismos: a diferencia de
+    `AdaptadorModeloDirecto`, nadie sabe de antemano qué rutas van a tocar.
+    Por eso acá se confirma lo que aparezca, en vez de una lista declarada.
+
+    Devuelve `None` si el agente no escribió nada. No se hace un commit vacío
+    a propósito: un commit sin cambios hace pasar por trabajo hecho algo que
+    no se hizo, y esa es exactamente la clase de mentira que este repositorio
+    ya pagó cara.
+    """
+    espacio = Path(espacio)
+    if not _git(espacio, "status", "--porcelain"):
+        return None
+
+    _git(espacio, "add", "-A")
+    nombre, correo = autor
+    asunto = (mensaje.strip().splitlines() or ["Trabajo del agente"])[0][:72]
+    _git(
+        espacio,
+        "-c", f"user.name={nombre}",
+        "-c", f"user.email={correo}",
+        "commit", "-m", asunto,
+    )
+    return _git(espacio, "rev-parse", "--short", "HEAD")

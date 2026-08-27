@@ -38,6 +38,7 @@ from nucleo.nodo_quantum.nodo import NodoQuantum  # noqa: E402
 from nucleo.nodo_quantum.perfiles import PerfilDeEjecucion, RegistroDePerfiles  # noqa: E402
 from nucleo.orquestacion.adaptador_claude_code import AdaptadorClaudeCode  # noqa: E402
 from nucleo.orquestacion.adaptador_codex import AdaptadorCodex  # noqa: E402
+from nucleo.orquestacion.adaptador_opencode_cli import AdaptadorOpenCodeCLI  # noqa: E402
 from nucleo.orquestacion.adaptador_harness import AdaptadorHarness  # noqa: E402
 from nucleo.orquestacion.adaptador_modelo_directo import AdaptadorModeloDirecto  # noqa: E402
 from nucleo.proveedores.enrutador import EnrutadorDeProveedores  # noqa: E402
@@ -299,7 +300,7 @@ def buscar_departamento(configuracion: dict[str, str], codigo: str) -> dict[str,
     }
 
 
-CLASES_DE_AGENTE = ("modelo", "claude-code", "codex", "harness")
+CLASES_DE_AGENTE = ("modelo", "claude-code", "codex", "opencode", "harness")
 
 
 class EspecificacionDeAgenteInvalida(ValueError):
@@ -444,6 +445,15 @@ def main() -> None:
                 departamento_id=departamento["departamento_id"],
                 directorio=str(directorio),
                 prefijo_rama=departamento["prefijo_rama"],
+            )
+        if clase == "opencode":
+            # Trae su propio catálogo gratis -`opencode/*-free`- y los de
+            # `opencode-go/*`. Sin --modelo usa el de su sesión.
+            return AdaptadorOpenCodeCLI(
+                departamento_id=departamento["departamento_id"],
+                directorio=str(directorio),
+                prefijo_rama=departamento["prefijo_rama"],
+                modelo=argumentos.modelo,
             )
         if clase == "codex":
             return AdaptadorCodex(
