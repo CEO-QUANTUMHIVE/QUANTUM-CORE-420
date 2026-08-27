@@ -1185,6 +1185,46 @@
       "_origin": "ast"
     },
     {
+      "id": "herramientas_equipar_federacion",
+      "label": "equipar_federacion.py",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_federacion_dibujar_mapa",
+      "label": "dibujar_mapa()",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L136",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_federacion_py_path",
+      "label": "Path",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L136",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_federacion_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L151",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_equipar_federacion_rationale_1",
+      "label": "Escribe el CLAUDE.md de la raíz: cualquier sesión abierta ahí es Dominus.  Una s",
+      "file_type": "rationale",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
       "id": "herramientas_federacion",
       "label": "federacion.py",
       "file_type": "code",
@@ -16741,6 +16781,38 @@
       "label": "Source Nodes",
       "file_type": "document",
       "source_file": "graphify-out/memory/query_20260810_062441_qué_piezas_conectan_la_fase_3_de_quantumcore.md",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte",
+      "label": "query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
+      "file_type": "document",
+      "source_file": "graphify-out/memory/query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_q_cómo_integrar_el_departamento_de_inteligencia_interna_con_quantumcore_github_memoria_capacidades_objetivos_y_arquitectura_sin_duplicar_responsabilidades",
+      "label": "Q: Cómo integrar el Departamento de Inteligencia Interna con QuantumCore, GitHub, memoria, capacidades, objetivos y arquitectura sin duplicar responsabilidades",
+      "file_type": "document",
+      "source_file": "graphify-out/memory/query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
+      "source_location": "L9",
+      "_origin": "ast"
+    },
+    {
+      "id": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_answer",
+      "label": "Answer",
+      "file_type": "document",
+      "source_file": "graphify-out/memory/query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
+      "source_location": "L11",
+      "_origin": "ast"
+    },
+    {
+      "id": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_source_nodes",
+      "label": "Source Nodes",
+      "file_type": "document",
+      "source_file": "graphify-out/memory/query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
       "source_location": "L15",
       "_origin": "ast"
     },
@@ -34274,6 +34346,113 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/equipar_departamento.py",
       "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "argparse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "herramientas_federacion",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "herramientas_equipar_federacion_dibujar_mapa",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion_dibujar_mapa",
+      "target": "herramientas_equipar_federacion_py_path",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "herramientas_equipar_federacion_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion_main",
+      "target": "herramientas_equipar_federacion_py_path",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion_main",
+      "target": "herramientas_equipar_federacion_dibujar_mapa",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L169",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion_rationale_1",
+      "target": "herramientas_equipar_federacion",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -67295,6 +67474,33 @@
       "weight": 1.0
     },
     {
+      "source": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte",
+      "target": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_q_cómo_integrar_el_departamento_de_inteligencia_interna_con_quantumcore_github_memoria_capacidades_objetivos_y_arquitectura_sin_duplicar_responsabilidades",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/memory/query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_q_cómo_integrar_el_departamento_de_inteligencia_interna_con_quantumcore_github_memoria_capacidades_objetivos_y_arquitectura_sin_duplicar_responsabilidades",
+      "target": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_answer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/memory/query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_q_cómo_integrar_el_departamento_de_inteligencia_interna_con_quantumcore_github_memoria_capacidades_objetivos_y_arquitectura_sin_duplicar_responsabilidades",
+      "target": "memory_query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte_source_nodes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/memory/query_20260827_051622_cómo_integrar_el_departamento_de_inteligencia_inte.md",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_interfaz_readme_md",
       "target": "interfaz_readme_interfaz_de_quantumcore",
       "relation": "contains",
@@ -67726,6 +67932,26 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/conectar_proveedores.py",
       "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "herramientas_federacion_descubrir_modulos",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion",
+      "target": "herramientas_federacion_registrados_en_la_base",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -69956,6 +70182,26 @@
       "confidence": "EXTRACTED",
       "source_file": "herramientas/conectar_proveedores.py",
       "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion_dibujar_mapa",
+      "target": "herramientas_federacion_registrados_en_la_base",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_equipar_federacion_dibujar_mapa",
+      "target": "herramientas_federacion_descubrir_modulos",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/equipar_federacion.py",
+      "source_location": "L143",
       "weight": 1.0
     },
     {
