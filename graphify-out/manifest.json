@@ -1423,5 +1423,15 @@
     "mtime": 1787797986.5504625,
     "ast_hash": "7e6dcdc6207602ec88507b094ab59fb8",
     "semantic_hash": ""
+  },
+  "herramientas/federacion.py": {
+    "mtime": 1787798586.3524196,
+    "ast_hash": "b4401419202b752027e7c859950a988a",
+    "semantic_hash": ""
+  },
+  "pruebas/test_federacion.py": {
+    "mtime": 1787798552.4709547,
+    "ast_hash": "dea28403fc3d24d4da58380ef8109756",
+    "semantic_hash": ""
   }
 }
