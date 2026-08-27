@@ -430,8 +430,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/__init__.py": {
-    "mtime": 1787776422.0659454,
-    "ast_hash": "7d504d7d0a88de8f10ade2c28027620f",
+    "mtime": 1787798051.9647002,
+    "ast_hash": "8c471e4a9d89a0c5eba5da3e2b468c0a",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/procesador_de_fondo.py": {
@@ -1412,6 +1412,16 @@
   "pruebas/test_azure_url.py": {
     "mtime": 1787795873.0961776,
     "ast_hash": "61e0d295fff38e975976d3983df9667e",
+    "semantic_hash": ""
+  },
+  "nucleo/orquestacion/servidor_ceo.py": {
+    "mtime": 1787798027.0705676,
+    "ast_hash": "6107c43cc302dc9268f31f3ee6549403",
+    "semantic_hash": ""
+  },
+  "pruebas/test_servidor_ceo.py": {
+    "mtime": 1787797986.5504625,
+    "ast_hash": "7e6dcdc6207602ec88507b094ab59fb8",
     "semantic_hash": ""
   }
 }

@@ -8,6 +8,7 @@ from .adaptador_harness import AdaptadorHarness
 from .adaptador_opencode import AdaptadorOpenCode
 from .procesador_de_fondo import ProcesadorDeFondo
 from .registro_departamentos import RegistroDeDepartamentos
+from .servidor_ceo import crear_servidor
 from .servicio_orquestador import (
     ServicioOrquestador,
     SolicitudDeDelegacion,
@@ -24,6 +25,7 @@ __all__ = [
     "AdaptadorOpenCode",
     "ProcesadorDeFondo",
     "RegistroDeDepartamentos",
+    "crear_servidor",
     "ServicioOrquestador",
     "SolicitudDeDelegacion",
     "SolicitudDeObjetivo",

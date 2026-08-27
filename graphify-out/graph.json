@@ -7505,6 +7505,70 @@
       "_origin": "ast"
     },
     {
+      "id": "orquestacion_servidor_ceo",
+      "label": "servidor_ceo.py",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servidor_ceo_ejecutor",
+      "label": "Ejecutor",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L43",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servidor_ceo_ejecutor_ejecutar",
+      "label": ".ejecutar()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_servidor_ceo_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servidor_ceo_crear_servidor",
+      "label": "crear_servidor()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "threadinghttpserver",
+      "label": "ThreadingHTTPServer",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servidor_ceo_rationale_1",
+      "label": "El CEO de un departamento, atendiendo por HTTP.  Hasta acá un CEO era un proceso",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_servidor_ceo_rationale_56",
+      "label": "Arma el servidor. No lo arranca: eso lo decide quien lo llama.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L56",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_nucleo_proveedores_init_py",
       "label": "__init__.py",
       "file_type": "code",
@@ -13254,6 +13318,190 @@
       "file_type": "code",
       "source_file": "pruebas/test_servicio_orquestador.py",
       "source_location": "L71",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo",
+      "label": "test_servidor_ceo.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "label": "EjecutorFalso",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_ejecutorfalso_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "exception",
+      "label": "Exception",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_ejecutorfalso_ejecutar",
+      "label": ".ejecutar()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_contexto_falso",
+      "label": "contexto_falso()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L43",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_servidor",
+      "label": "servidor()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_adaptador",
+      "label": "adaptador()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
+      "id": "adaptadoropencode",
+      "label": "AdaptadorOpenCode",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_el_adaptador_generico_puede_describirlo",
+      "label": "test_el_adaptador_generico_puede_describirlo()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_el_servidor_cumple_el_contrato_de_departamento",
+      "label": "test_el_servidor_cumple_el_contrato_de_departamento()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L82",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_una_consulta_llega_con_su_recurso_y_parametros",
+      "label": "test_una_consulta_llega_con_su_recurso_y_parametros()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L87",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_una_accion_llega_al_ejecutor",
+      "label": "test_una_accion_llega_al_ejecutor()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L94",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_sin_token_no_atiende",
+      "label": "test_sin_token_no_atiende()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L104",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_con_el_token_equivocado_tampoco",
+      "label": "test_con_el_token_equivocado_tampoco()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L110",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_un_departamento_ajeno_se_rechaza",
+      "label": "test_un_departamento_ajeno_se_rechaza()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L117",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_una_ruta_desconocida_no_existe",
+      "label": "test_una_ruta_desconocida_no_existe()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L129",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_test_si_el_agente_falla_no_filtra_el_detalle_interno",
+      "label": "test_si_el_agente_falla_no_filtra_el_detalle_interno()",
+      "file_type": "code",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L141",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_rationale_1",
+      "label": "El CEO de un departamento, atendiendo por HTTP.  Hasta acá un CEO era un proceso",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_rationale_29",
+      "label": "Hace de `EjecutorDeAgente` sin ejecutar nada.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L29",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_rationale_118",
+      "label": "Un CEO atiende su departamento y ninguno más.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L118",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_servidor_ceo_rationale_142",
+      "label": "Un error del agente no puede devolver rastros ni rutas al que pregunta.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L142",
       "_origin": "ast"
     },
     {
@@ -44694,12 +44942,22 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_servidor_ceo",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -49209,6 +49467,170 @@
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/servicio_orquestador.py",
       "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "hmac",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "logging",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "collections_abc",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "http_server",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "orquestacion_servidor_ceo_ejecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_ejecutor",
+      "target": "protocol",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_ejecutor",
+      "target": "orquestacion_servidor_ceo_ejecutor_ejecutar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_ejecutor_ejecutar",
+      "target": "nucleo_orquestacion_servidor_ceo_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo",
+      "target": "orquestacion_servidor_ceo_crear_servidor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_crear_servidor",
+      "target": "orquestacion_servidor_ceo_ejecutor",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_crear_servidor",
+      "target": "nucleo_orquestacion_servidor_ceo_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_crear_servidor",
+      "target": "threadinghttpserver",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_crear_servidor",
+      "target": "threadinghttpserver",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_rationale_1",
+      "target": "orquestacion_servidor_ceo",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_servidor_ceo_rationale_56",
+      "target": "orquestacion_servidor_ceo_crear_servidor",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/servidor_ceo.py",
+      "source_location": "L56",
       "weight": 1.0
     },
     {
@@ -62512,6 +62934,397 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "threading",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "nucleo_orquestacion_adaptador_departamento",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "nucleo_orquestacion_adaptador_opencode",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "nucleo_orquestacion_servidor_ceo",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "target": "pruebas_test_servidor_ceo_ejecutorfalso_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso_init",
+      "target": "pruebas_test_servidor_ceo_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso_init",
+      "target": "exception",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "target": "pruebas_test_servidor_ceo_ejecutorfalso_ejecutar",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso_ejecutar",
+      "target": "pruebas_test_servidor_ceo_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_contexto_falso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_contexto_falso",
+      "target": "pruebas_test_servidor_ceo_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_servidor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_adaptador",
+      "target": "adaptadoropencode",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_el_adaptador_generico_puede_describirlo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_el_servidor_cumple_el_contrato_de_departamento",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_una_consulta_llega_con_su_recurso_y_parametros",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_una_accion_llega_al_ejecutor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_sin_token_no_atiende",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_con_el_token_equivocado_tampoco",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_un_departamento_ajeno_se_rechaza",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_una_ruta_desconocida_no_existe",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "pruebas_test_servidor_ceo_test_si_el_agente_falla_no_filtra_el_detalle_interno",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_servidor",
+      "target": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_adaptador",
+      "target": "adaptadoropencode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_el_adaptador_generico_puede_describirlo",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_el_servidor_cumple_el_contrato_de_departamento",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_una_consulta_llega_con_su_recurso_y_parametros",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_una_accion_llega_al_ejecutor",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_sin_token_no_atiende",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_con_el_token_equivocado_tampoco",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_un_departamento_ajeno_se_rechaza",
+      "target": "adaptadoropencode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_si_el_agente_falla_no_filtra_el_detalle_interno",
+      "target": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_si_el_agente_falla_no_filtra_el_detalle_interno",
+      "target": "pruebas_test_servidor_ceo_adaptador",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_rationale_1",
+      "target": "pruebas_test_servidor_ceo",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_rationale_29",
+      "target": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_rationale_118",
+      "target": "pruebas_test_servidor_ceo_test_un_departamento_ajeno_se_rechaza",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_rationale_142",
+      "target": "pruebas_test_servidor_ceo_test_si_el_agente_falla_no_filtra_el_detalle_interno",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_agents_md",
       "target": "agents_agents_md",
       "relation": "contains",
@@ -65765,12 +66578,22 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador",
+      "target": "orquestacion_servidor_ceo",
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -66365,12 +67188,22 @@
     },
     {
       "source": "orquestacion_init",
-      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "target": "orquestacion_servidor_ceo_crear_servidor",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
       "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_init",
+      "target": "orquestacion_servicio_orquestador_servicioorquestador",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/__init__.py",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -66380,7 +67213,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -66390,7 +67223,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -66400,7 +67233,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/__init__.py",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -67951,6 +68784,46 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_servicio_orquestador.py",
       "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo",
+      "target": "orquestacion_servidor_ceo_crear_servidor",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -69941,6 +70814,36 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_servicio_orquestador.py",
       "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_adaptador",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_un_departamento_ajeno_se_rechaza",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_test_si_el_agente_falla_no_filtra_el_detalle_interno",
+      "target": "orquestacion_servidor_ceo_crear_servidor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L144",
       "weight": 1.0
     },
     {
@@ -72752,6 +73655,114 @@
       "weight": 0.8
     },
     {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_py_any",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "exception",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "adaptadoropencode",
+      "target": "orquestacion_adaptador_departamento_adaptadordedepartamento",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L20",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_py_any",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "exception",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "adaptadoropencode",
+      "target": "orquestacion_adaptador_opencode_adaptadoropencode",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_ejecutorfalso",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_py_any",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "exception",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
+      "source": "adaptadoropencode",
+      "target": "orquestacion_adaptador_opencode_errordeconexion",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L21",
+      "weight": 0.8
+    },
+    {
       "source": "herramientas_ceo_departamental_main",
       "target": "herramientas_iniciar_panel_py_path",
       "relation": "calls",
@@ -74226,6 +75237,17 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_enrutador_proveedores_test_politica_cae_a_preferencia_si_la_base_falla",
+      "target": "exception",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\pruebas\\test_enrutador_proveedores.py",
+      "source_location": "L351",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_github_app_testvalidacionfirma_test_firma_valida_no_lanza",
       "target": "github_app_webhook_validar_firma",
       "relation": "calls",
@@ -74377,6 +75399,17 @@
       "confidence_score": 1.0,
       "source_file": "C:\\Users\\sergio\\Desktop\\quantumcore-limpio\\pruebas\\test_registro_departamentos.py",
       "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_servidor_ceo_servidor",
+      "target": "orquestacion_servidor_ceo_crear_servidor",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "pruebas/test_servidor_ceo.py",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
