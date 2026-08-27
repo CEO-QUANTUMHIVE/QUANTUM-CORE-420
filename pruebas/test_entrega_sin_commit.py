@@ -95,3 +95,47 @@ def test_si_el_agente_ya_fallo_no_se_le_cambia_el_motivo(nombre, adaptador):
 
     assert salida["estado"] == "fallida"
     assert "cuota" in salida["resultado"]
+
+
+# ── La rama viaja envuelta ────────────────────────────────────────────────
+
+def _envuelto(rama: str) -> dict[str, Any]:
+    """Como se la entrega `EjecutorDeAgente._carga`, no como uno supondría."""
+    return {
+        "control": {"rama": rama, "titulo": "Escribir algo"},
+        "contenido_no_confiable": (),
+        "fuentes": (),
+    }
+
+
+@pytest.mark.parametrize("nombre,adaptador", _adaptadores())
+def test_encuentra_la_rama_aunque_venga_envuelta(nombre, adaptador):
+    """El ejecutor envuelve el control: `rama` queda un nivel más adentro.
+
+    Buscarla sólo en la raíz hacía que el adaptador creyera que no había
+    rama y saltara el espacio aislado entero. El aislamiento existía y no
+    se usaba nunca; que un trabajo terminara en su rama dependía de que el
+    agente obedeciera la instrucción del prompt.
+    """
+    modulo = type(adaptador).__module__
+    with patch(f"{modulo}.espacio_para_rama", return_value=_EspacioFalso()) as espacio, \
+         patch(f"{modulo}.confirmar_lo_que_haya", return_value="abc1234"), \
+         patch.object(type(adaptador), "_ejecutar",
+                      return_value={"estado": "completada", "resultado": "ok"}):
+        salida = adaptador.accionar("escribir", _envuelto(RAMA))
+
+    espacio.assert_called_once(), f"{nombre}: no abrió el espacio de la rama"
+    assert espacio.call_args[0][1] == RAMA
+    assert salida["rama"] == RAMA
+    assert salida["commit"] == "abc1234"
+
+
+@pytest.mark.parametrize("nombre,adaptador", _adaptadores())
+def test_envuelta_y_sin_commit_tampoco_completa(nombre, adaptador):
+    modulo = type(adaptador).__module__
+    with patch(f"{modulo}.espacio_para_rama", return_value=_EspacioFalso()), \
+         patch(f"{modulo}.confirmar_lo_que_haya", return_value=None), \
+         patch.object(type(adaptador), "_ejecutar",
+                      return_value={"estado": "completada", "resultado": "ok"}):
+        salida = adaptador.accionar("escribir", _envuelto(RAMA))
+    assert salida["estado"] == "fallida"

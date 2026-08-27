@@ -452,3 +452,156 @@ select c.relname from pg_class c join pg_namespace n on n.oid = c.relnamespace
 where n.nspname = 'quantumcore' and c.relkind = 'r'
   and not has_table_privilege('service_role', c.oid, 'SELECT');
 ```
+
+---
+
+## 21. Verificar el resultado y creer que verificaste el mecanismo
+
+**Qué pasó.** Se puso aislamiento por rama en los adaptadores de CLI: cada
+agente tenía que trabajar en su propio `git worktree` y confirmar ahí. Se
+delegó un README de prueba, se miró el repositorio, y estaba: rama creada,
+commit hecho, árbol limpio. Se dio el mecanismo por bueno.
+
+No lo era. `EjecutorDeAgente._carga` **envuelve** el control antes de
+entregárselo al adaptador:
+
+```python
+return {"control": control, "contenido_no_confiable": ..., "fuentes": ...}
+```
+
+El adaptador buscaba `control["rama"]` y la rama estaba en
+`control["control"]["rama"]`. Nunca la encontraba, así que **saltaba el
+espacio aislado entero** y corría sobre el árbol de trabajo de Sergio.
+
+El README había terminado en su rama porque a Codex se le pide la rama
+además en el texto de la petición, y esa vez obedeció. El trabajo siguiente
+no obedeció, y recién ahí se vio.
+
+**Lo caro no fue el bug: fue haberlo declarado arreglado.** Durante horas se
+creyó que había aislamiento. Si los cuatro CEO hubieran corrido en paralelo
+en ese estado, se habrían pisado el árbol entre ellos y el trabajo del
+usuario en el medio.
+
+**Regla.** Un resultado correcto no prueba que el mecanismo funcione: prueba
+que esa vez salió bien. Si el agente puede llegar al mismo resultado
+obedeciendo una instrucción del prompt, verificar el resultado no distingue
+entre «el sistema lo garantizó» y «el modelo hizo caso». Para saberlo hay que
+observar el mecanismo —que el worktree se haya abierto— y no su efecto.
+
+Es la trampa 8 con otra cara: no preguntes qué devolvió, preguntá qué quedó
+escrito. Acá hay que ir un paso más: preguntá **quién** lo escribió.
+
+---
+
+## 22. Un trabajo sin commit marcado como completado
+
+**Qué pasó.** Se delegó una auditoría a Inteligencia Interna. El CEO informó
+`COMPLETADO`, la base guardó `estado='completado'` con `avance={}`, y no
+existía el archivo pedido, ni un commit, ni nada en el árbol. El agente
+corrió, contestó que sí, y no escribió una línea.
+
+`confirmar_lo_que_haya` ya se negaba a hacer un commit vacío —eso estaba
+bien—, pero devolver `None` no alcanzaba: el adaptador informaba `completada`
+igual y el trabajo se cerraba como hecho.
+
+Es la primera advertencia del `CLAUDE.md` en estado puro: un fallo tapado se
+ve igual que un sistema sano. Una cola llena de trabajos «hechos» que no
+existen es peor que una cola de fallos, porque nadie los vuelve a mirar.
+
+**Regla.** Un trabajo que pidió una rama y no dejó commit **no está
+terminado**. Los cuatro adaptadores devuelven `fallida` con motivo
+`sin_cambios`. Y toda promoción a un estado final se decide por lo que quedó
+escrito, nunca por lo que el agente dijo de sí mismo.
+
+---
+
+## 23. El gancho de git corriendo dentro de la infraestructura
+
+**Qué pasó.** Delegar cualquier trabajo sobre QuantumCore fallaba con
+`ErrorDeEspacio: git worktree no terminó a tiempo`. El límite es de 120 s y
+`git worktree add` sobre 280 archivos versionados no puede tardar eso.
+
+`git worktree add` dispara `post-checkout`, y en este repositorio ese gancho
+**reconstruye el grafo de Graphify entero**: 1.408 nodos, 5.612 relaciones.
+Medido: 25 s con la máquina libre, más de 120 s con un agente trabajando al
+lado. Cada espacio de trabajo que abría un CEO recalculaba el grafo.
+
+**Regla.** Un worktree que abre el sistema para trabajar es infraestructura,
+no un checkout de Sergio. Va con `-c core.hooksPath=/dev/null`. Los ganchos
+existen para lo que hace una persona; dispararlos por cada operación interna
+multiplica su costo por la cantidad de agentes. Bajó de 25 s a 0,7 s.
+
+---
+
+## 24. La página de códigos del sistema comiéndose la salida del agente
+
+**Qué pasó.** El CEO de la Fábrica falló con:
+
+```
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x9d
+AttributeError: 'NoneType' object has no attribute 'splitlines'
+```
+
+El segundo error es consecuencia del primero. `subprocess.run(text=True)` sin
+`encoding` decodifica con la página de códigos del sistema —cp1252 en
+Windows—, el hilo lector muere al primer byte que no sabe leer,
+`proceso.stdout` queda en `None`, y quien lo parsea revienta con un error que
+no menciona la codificación por ningún lado. El byte era el `0x9d` de una
+comilla tipográfica que escribió el agente.
+
+Lo caro: `adaptador_aws_cli.py` **ya tenía la cura** desde que Bedrock moría
+con emojis, con su comentario y todo. Nunca se aplicó a los otros tres
+adaptadores. Los tres caminos de delegación —codex, claude-code, harness—
+estaban rotos por lo mismo, y el diagnóstico hubo que hacerlo de cero.
+
+**Regla.** Todo `subprocess.run` que lea texto de otro programa lleva
+`encoding="utf-8", errors="replace"`. Y cuando se arregla una trampa en un
+adaptador, hay que preguntarse en el momento cuáles de sus hermanos tienen la
+misma herida: se buscan con un `grep` y se curan juntos, o el próximo la
+vuelve a pagar entera.
+
+---
+
+## 25. Recortar el presupuesto de tokens en una prueba de vida
+
+**Qué pasó.** La herramienta que mide qué proveedor responde le mandaba a
+cada uno una pregunta mínima con `maximo_tokens=32`. La idea era «prueba
+barata». La cuenta `gemini-vps` figuró rota durante toda una tanda de
+medición, con el motivo «respuesta sin texto».
+
+No estaba rota. Los modelos con razonamiento gastan el presupuesto pensando y
+devuelven texto vacío si es chico. Con el tope sacado responde en 2,7 s. Por
+poco se descarta un proveedor sano por un número inventado —el 32 no salía de
+ningún lado, lo puso quien escribió el script.
+
+**Regla.** Una prueba de vida no ahorra nada recortando la respuesta: la
+pregunta ya es de veinte tokens. Un tope corto no abarata, hace fallar en
+falso. Y un número que no sale de ninguna medición no debería estar en el
+código.
+
+---
+
+## 26. Un catálogo de modelos envejece sin avisar
+
+**Qué pasó.** Cuatro proveedores figuraban rotos y ninguno lo estaba por su
+culpa:
+
+- Los `:free` de OpenRouter del catálogo —`meta-llama/llama-3.3-70b-instruct:free`,
+  `deepseek/deepseek-chat-v3.1:free`— daban 404: **no existen**. Se habían
+  supuesto por el nombre. Los 21 gratis reales salen de `GET /v1/models`
+  filtrando precio 0, y tienen otros nombres.
+- Los Gemini 2.5 devolvían 404 con el mensaje de Google diciendo que ya no se
+  entregan a claves nuevas y que hay que usar los 3.x.
+- Los ids de Bedrock cambian **por cuenta**: los que una tenía concedidos con
+  perfil `us.` daban `AccessDenied` en otra, que sólo aceptaba los pelados.
+- Cerebras listaba dos modelos y ninguno de los cuatro que anunciaba su sitio.
+
+**Regla.** Un catálogo de modelos escrito a mano es un documento histórico,
+igual que un archivo de migración (trampa 19). Antes de declarar roto un
+proveedor, pedirle su lista de modelos y comparar. Y lo que rota seguido
+—qué hay gratis— no se fija en el código: se declara en el entorno, como ya
+hacen `omniroute` y `bynara`.
+
+Corolario del mismo día: Cloudflare devuelve `403 error 1010` a un cliente
+sin `User-Agent`. Es la trampa 10 otra vez, y se volvió a pagar por consultar
+una API con `urllib` a mano en vez de usar el adaptador que ya la respeta.

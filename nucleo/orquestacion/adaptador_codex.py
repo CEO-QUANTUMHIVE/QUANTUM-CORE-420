@@ -32,7 +32,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from .espacio_de_trabajo import confirmar_lo_que_haya, espacio_para_rama
+from .espacio_de_trabajo import (
+    confirmar_lo_que_haya,
+    espacio_para_rama,
+    rama_del_control,
+    titulo_del_control,
+)
 from .peticion_de_agente import armar_consulta, armar_peticion
 
 TIEMPO_LIMITE_POR_DEFECTO = 1800  # media hora
@@ -90,7 +95,7 @@ class AdaptadorCodex:
         agente obedezca: la rama ya está puesta antes de que empiece.
         """
         peticion = armar_peticion(accion, control, self.prefijo_rama)
-        rama = str(control.get("rama") or "").strip()
+        rama = rama_del_control(control)
         if not rama:
             return self._ejecutar(peticion, sandbox="workspace-write", aprobar_solo=True)
 
@@ -100,7 +105,7 @@ class AdaptadorCodex:
                 directorio=str(espacio),
             )
             huella = confirmar_lo_que_haya(
-                espacio, str(control.get("titulo") or accion), self.autor
+                espacio, titulo_del_control(control, accion), self.autor
             )
             if huella is None and salida.get("estado") == "completada":
                 # El agente contestó que sí y no escribió nada. Dar eso por

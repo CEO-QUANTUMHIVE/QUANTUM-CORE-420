@@ -6085,7 +6085,7 @@
       "label": "ErrorDeAgente",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L30",
+      "source_location": "L35",
       "_origin": "ast"
     },
     {
@@ -6093,7 +6093,7 @@
       "label": "AdaptadorClaudeCode",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L35",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -6101,7 +6101,7 @@
       "label": ".describir()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L48",
+      "source_location": "L53",
       "_origin": "ast"
     },
     {
@@ -6109,7 +6109,7 @@
       "label": "Any",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L48",
+      "source_location": "L53",
       "_origin": "ast"
     },
     {
@@ -6117,7 +6117,7 @@
       "label": ".consultar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L60",
+      "source_location": "L65",
       "_origin": "ast"
     },
     {
@@ -6125,7 +6125,7 @@
       "label": ".accionar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L69",
+      "source_location": "L74",
       "_origin": "ast"
     },
     {
@@ -6133,7 +6133,7 @@
       "label": "._ejecutar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L103",
+      "source_location": "L108",
       "_origin": "ast"
     },
     {
@@ -6145,43 +6145,43 @@
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_claude_code_rationale_31",
-      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
-      "file_type": "rationale",
-      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L31",
-      "_origin": "ast"
-    },
-    {
       "id": "orquestacion_adaptador_claude_code_rationale_36",
-      "label": "Invoca Claude Code en modo no interactivo dentro de un repositorio.",
+      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
       "source_location": "L36",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_claude_code_rationale_49",
+      "id": "orquestacion_adaptador_claude_code_rationale_41",
+      "label": "Invoca Claude Code en modo no interactivo dentro de un repositorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_claude_code_rationale_54",
       "label": "Declara el agente y su alcance. No lo ejecuta.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L49",
+      "source_location": "L54",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_claude_code_rationale_61",
+      "id": "orquestacion_adaptador_claude_code_rationale_66",
       "label": "Lee sin modificar. Corre en modo plan, que no permite escribir.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L61",
+      "source_location": "L66",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_claude_code_rationale_70",
+      "id": "orquestacion_adaptador_claude_code_rationale_75",
       "label": "Pide una acción al agente dentro de un espacio propio de su rama.          La",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L70",
+      "source_location": "L75",
       "_origin": "ast"
     },
     {
@@ -6197,7 +6197,7 @@
       "label": "ErrorDeAgente",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L45",
+      "source_location": "L50",
       "_origin": "ast"
     },
     {
@@ -6205,7 +6205,7 @@
       "label": "AdaptadorCodex",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L50",
+      "source_location": "L55",
       "_origin": "ast"
     },
     {
@@ -6213,7 +6213,7 @@
       "label": ".describir()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L64",
+      "source_location": "L69",
       "_origin": "ast"
     },
     {
@@ -6221,7 +6221,7 @@
       "label": "Any",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L64",
+      "source_location": "L69",
       "_origin": "ast"
     },
     {
@@ -6229,7 +6229,7 @@
       "label": ".consultar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L75",
+      "source_location": "L80",
       "_origin": "ast"
     },
     {
@@ -6237,7 +6237,7 @@
       "label": ".accionar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L83",
+      "source_location": "L88",
       "_origin": "ast"
     },
     {
@@ -6245,7 +6245,7 @@
       "label": "._ejecutar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L119",
+      "source_location": "L124",
       "_origin": "ast"
     },
     {
@@ -6253,7 +6253,7 @@
       "label": "._leer_eventos()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L222",
+      "source_location": "L227",
       "_origin": "ast"
     },
     {
@@ -6261,7 +6261,7 @@
       "label": "._leer_ultimo_mensaje()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L240",
+      "source_location": "L245",
       "_origin": "ast"
     },
     {
@@ -6273,43 +6273,43 @@
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_codex_rationale_46",
-      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
-      "file_type": "rationale",
-      "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L46",
-      "_origin": "ast"
-    },
-    {
       "id": "orquestacion_adaptador_codex_rationale_51",
-      "label": "Invoca Codex en modo no interactivo (`codex exec`) dentro de un repositorio.",
+      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
       "source_location": "L51",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_codex_rationale_76",
+      "id": "orquestacion_adaptador_codex_rationale_56",
+      "label": "Invoca Codex en modo no interactivo (`codex exec`) dentro de un repositorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L56",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_codex_rationale_81",
       "label": "Lee sin modificar. Corre en sandbox de sólo lectura.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L76",
+      "source_location": "L81",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_codex_rationale_84",
+      "id": "orquestacion_adaptador_codex_rationale_89",
       "label": "Pide una acción al agente dentro de un espacio propio de su rama.          La",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L84",
+      "source_location": "L89",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_codex_rationale_223",
+      "id": "orquestacion_adaptador_codex_rationale_228",
       "label": "Cada línea de stdout es un evento JSON. Ignora las que no lo son.          En",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L223",
+      "source_location": "L228",
       "_origin": "ast"
     },
     {
@@ -6509,7 +6509,7 @@
       "label": "ErrorDeAgente",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L41",
+      "source_location": "L46",
       "_origin": "ast"
     },
     {
@@ -6517,7 +6517,7 @@
       "label": "LecturaNoGarantizada",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L45",
+      "source_location": "L50",
       "_origin": "ast"
     },
     {
@@ -6525,7 +6525,7 @@
       "label": "AdaptadorHarness",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L50",
+      "source_location": "L55",
       "_origin": "ast"
     },
     {
@@ -6533,7 +6533,7 @@
       "label": ".describir()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L66",
+      "source_location": "L71",
       "_origin": "ast"
     },
     {
@@ -6541,7 +6541,7 @@
       "label": "Any",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L66",
+      "source_location": "L71",
       "_origin": "ast"
     },
     {
@@ -6549,7 +6549,7 @@
       "label": ".consultar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L79",
+      "source_location": "L84",
       "_origin": "ast"
     },
     {
@@ -6557,7 +6557,7 @@
       "label": ".accionar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L95",
+      "source_location": "L100",
       "_origin": "ast"
     },
     {
@@ -6565,7 +6565,7 @@
       "label": "._ejecutar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L127",
+      "source_location": "L132",
       "_origin": "ast"
     },
     {
@@ -6577,51 +6577,51 @@
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_harness_rationale_42",
+      "id": "orquestacion_adaptador_harness_rationale_47",
       "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L42",
-      "_origin": "ast"
-    },
-    {
-      "id": "orquestacion_adaptador_harness_rationale_46",
-      "label": "Se pidió una consulta y no hay un perfil que impida escribir.",
-      "file_type": "rationale",
-      "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L46",
+      "source_location": "L47",
       "_origin": "ast"
     },
     {
       "id": "orquestacion_adaptador_harness_rationale_51",
-      "label": "Invoca `dsh` en modo headless dentro del repositorio del departamento.",
+      "label": "Se pidió una consulta y no hay un perfil que impida escribir.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
       "source_location": "L51",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_harness_rationale_67",
+      "id": "orquestacion_adaptador_harness_rationale_56",
+      "label": "Invoca `dsh` en modo headless dentro del repositorio del departamento.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L56",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_harness_rationale_72",
       "label": "Declara el agente y su alcance. No lo ejecuta.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L67",
+      "source_location": "L72",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_harness_rationale_80",
+      "id": "orquestacion_adaptador_harness_rationale_85",
       "label": "Lee sin modificar, si y sólo si hay un perfil que lo garantice.          El co",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L80",
+      "source_location": "L85",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_harness_rationale_96",
+      "id": "orquestacion_adaptador_harness_rationale_101",
       "label": "Pide una acción al agente dentro de un espacio propio de su rama.          La",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L96",
+      "source_location": "L101",
       "_origin": "ast"
     },
     {
@@ -6941,7 +6941,7 @@
       "label": "ErrorDeAgente",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L34",
+      "source_location": "L39",
       "_origin": "ast"
     },
     {
@@ -6949,7 +6949,7 @@
       "label": "AdaptadorOpenCodeCLI",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L39",
+      "source_location": "L44",
       "_origin": "ast"
     },
     {
@@ -6957,7 +6957,7 @@
       "label": ".describir()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L52",
+      "source_location": "L57",
       "_origin": "ast"
     },
     {
@@ -6965,7 +6965,7 @@
       "label": "Any",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L52",
+      "source_location": "L57",
       "_origin": "ast"
     },
     {
@@ -6973,7 +6973,7 @@
       "label": ".consultar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L63",
+      "source_location": "L68",
       "_origin": "ast"
     },
     {
@@ -6981,7 +6981,7 @@
       "label": ".accionar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L70",
+      "source_location": "L75",
       "_origin": "ast"
     },
     {
@@ -6989,7 +6989,7 @@
       "label": "._ejecutar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L92",
+      "source_location": "L97",
       "_origin": "ast"
     },
     {
@@ -6997,7 +6997,7 @@
       "label": "._leer_salida()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L144",
+      "source_location": "L149",
       "_origin": "ast"
     },
     {
@@ -7005,47 +7005,47 @@
       "label": "._texto_de()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L173",
+      "source_location": "L178",
       "_origin": "ast"
     },
     {
       "id": "orquestacion_adaptador_opencode_cli_rationale_1",
-      "label": "Adaptador de OpenCode (la CLI) como agente de un departamento.  Cuarta clase de",
+      "label": "Adaptador de OpenCode (la CLI) como agente de un departamento.  Cuarta clase d",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
       "source_location": "L1",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_opencode_cli_rationale_35",
-      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
-      "file_type": "rationale",
-      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L35",
-      "_origin": "ast"
-    },
-    {
       "id": "orquestacion_adaptador_opencode_cli_rationale_40",
-      "label": "Invoca `opencode run` en modo no interactivo dentro de un repositorio.",
+      "label": "El agente no pudo ejecutarse o devolvió algo que no se entiende.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
       "source_location": "L40",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_opencode_cli_rationale_71",
-      "label": "Pide una acción al agente dentro de un espacio propio de su rama.",
+      "id": "orquestacion_adaptador_opencode_cli_rationale_45",
+      "label": "Invoca `opencode run` en modo no interactivo dentro de un repositorio.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L71",
+      "source_location": "L45",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_adaptador_opencode_cli_rationale_145",
-      "label": "Devuelve el JSON de la salida, o `None` si no hay ninguno.          `--format js",
+      "id": "orquestacion_adaptador_opencode_cli_rationale_76",
+      "label": "Pide una acción al agente dentro de un espacio propio de su rama.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L145",
+      "source_location": "L76",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_adaptador_opencode_cli_rationale_150",
+      "label": "Devuelve el JSON de la salida, o `None` si no hay ninguno.          `--format",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
+      "source_location": "L150",
       "_origin": "ast"
     },
     {
@@ -7061,7 +7061,7 @@
       "label": "ErrorDeEspacio",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L35",
+      "source_location": "L36",
       "_origin": "ast"
     },
     {
@@ -7069,7 +7069,7 @@
       "label": "_git()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L39",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -7077,7 +7077,7 @@
       "label": "Path",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L39",
+      "source_location": "L40",
       "_origin": "ast"
     },
     {
@@ -7085,7 +7085,7 @@
       "label": "ruta_de_espacio()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L57",
+      "source_location": "L58",
       "_origin": "ast"
     },
     {
@@ -7093,7 +7093,7 @@
       "label": "espacio_para_rama()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "_origin": "ast"
     },
     {
@@ -7101,7 +7101,7 @@
       "label": "_retirar()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L123",
+      "source_location": "L124",
       "_origin": "ast"
     },
     {
@@ -7109,7 +7109,31 @@
       "label": "confirmar_lo_que_haya()",
       "file_type": "code",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L140",
+      "source_location": "L141",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "label": "rama_del_control()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L173",
+      "_origin": "ast"
+    },
+    {
+      "id": "nucleo_orquestacion_espacio_de_trabajo_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L173",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "label": "titulo_del_control()",
+      "file_type": "code",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L191",
       "_origin": "ast"
     },
     {
@@ -7121,51 +7145,67 @@
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_espacio_de_trabajo_rationale_36",
+      "id": "orquestacion_espacio_de_trabajo_rationale_37",
       "label": "No se pudo preparar un espacio de trabajo aislado.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L36",
+      "source_location": "L37",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_espacio_de_trabajo_rationale_40",
+      "id": "orquestacion_espacio_de_trabajo_rationale_41",
       "label": "Corre git sin pasar por un shell y devuelve su salida.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L40",
+      "source_location": "L41",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_espacio_de_trabajo_rationale_58",
+      "id": "orquestacion_espacio_de_trabajo_rationale_59",
       "label": "Dónde vive el espacio de esa rama para ese repositorio.      La ruta sale de u",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L58",
+      "source_location": "L59",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_espacio_de_trabajo_rationale_74",
+      "id": "orquestacion_espacio_de_trabajo_rationale_75",
       "label": "Entrega un directorio propio para trabajar `rama`, y lo retira al salir.",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L74",
+      "source_location": "L75",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_espacio_de_trabajo_rationale_124",
+      "id": "orquestacion_espacio_de_trabajo_rationale_125",
       "label": "Saca el espacio y su registro, sin arriesgar el trabajo ya confirmado.      Nu",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L124",
+      "source_location": "L125",
       "_origin": "ast"
     },
     {
-      "id": "orquestacion_espacio_de_trabajo_rationale_145",
+      "id": "orquestacion_espacio_de_trabajo_rationale_146",
       "label": "Confirma lo que el agente haya dejado escrito. Devuelve la huella.      Los ag",
       "file_type": "rationale",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L145",
+      "source_location": "L146",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_espacio_de_trabajo_rationale_174",
+      "label": "Saca la rama del control, venga suelta o envuelta.      `EjecutorDeAgente._car",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L174",
+      "_origin": "ast"
+    },
+    {
+      "id": "orquestacion_espacio_de_trabajo_rationale_192",
+      "label": "El título del trabajo, para el mensaje del commit. Mismo envoltorio.",
+      "file_type": "rationale",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L192",
       "_origin": "ast"
     },
     {
@@ -11881,6 +11921,38 @@
       "_origin": "ast"
     },
     {
+      "id": "pruebas_test_entrega_sin_commit_envuelto",
+      "label": "_envuelto()",
+      "file_type": "code",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L102",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_entrega_sin_commit_py_any",
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L102",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_entrega_sin_commit_test_encuentra_la_rama_aunque_venga_envuelta",
+      "label": "test_encuentra_la_rama_aunque_venga_envuelta()",
+      "file_type": "code",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L112",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_entrega_sin_commit_test_envuelta_y_sin_commit_tampoco_completa",
+      "label": "test_envuelta_y_sin_commit_tampoco_completa()",
+      "file_type": "code",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L134",
+      "_origin": "ast"
+    },
+    {
       "id": "pruebas_test_entrega_sin_commit_rationale_1",
       "label": "Un trabajo con rama que no dejó commit no está completado.  El 27/08 se delegó u",
       "file_type": "rationale",
@@ -11910,6 +11982,22 @@
       "file_type": "rationale",
       "source_file": "pruebas/test_entrega_sin_commit.py",
       "source_location": "L88",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_entrega_sin_commit_rationale_103",
+      "label": "Como se la entrega `EjecutorDeAgente._carga`, no como uno supondría.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L103",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_entrega_sin_commit_rationale_113",
+      "label": "El ejecutor envuelve el control: `rama` queda un nivel más adentro.      Buscarl",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L113",
       "_origin": "ast"
     },
     {
@@ -15489,6 +15577,54 @@
       "_origin": "ast"
     },
     {
+      "id": "documentacion_errores_y_trampas_21_verificar_el_resultado_y_creer_que_verificaste_el_mecanismo",
+      "label": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_errores_y_trampas_22_un_trabajo_sin_commit_marcado_como_completado",
+      "label": "22. Un trabajo sin commit marcado como completado",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_errores_y_trampas_23_el_gancho_de_git_corriendo_dentro_de_la_infraestructura",
+      "label": "23. El gancho de git corriendo dentro de la infraestructura",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_errores_y_trampas_24_la_página_de_códigos_del_sistema_comiéndose_la_salida_del_agente",
+      "label": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_errores_y_trampas_25_recortar_el_presupuesto_de_tokens_en_una_prueba_de_vida",
+      "label": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_errores_y_trampas_26_un_catálogo_de_modelos_envejece_sin_avisar",
+      "label": "26. Un catálogo de modelos envejece sin avisar",
+      "file_type": "document",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_documentacion_estado_actual_y_continuidad_md",
       "label": "ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "file_type": "document",
@@ -18486,6 +18622,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_132643b815ff68050bd4",
+      "label": "ErrorDeEspacio: git worktree no terminó a tiempo",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_135043622941ac8ebac3",
       "label": "cryptography>=42,<45",
       "file_type": "concepto",
@@ -18522,11 +18667,29 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_140bedbf9c3f6d56a984",
+      "label": "None",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_145f123b326311c1421c",
       "label": "configuracion_instancia.usuario_autoridad_id",
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_14a0e911adc8220faa6f",
+      "label": "403 error 1010",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18738,6 +18901,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_1a1942bb2c36e32e0044",
+      "label": "adaptador_aws_cli.py",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_1a75b9283430e98d53a3",
       "label": "service_role",
       "file_type": "concepto",
@@ -18819,6 +18991,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_1d5c7bc50155e476a875",
+      "label": "avance=",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_1d9474425e8a578a29c5",
       "label": "Paso 6: Commit",
       "file_type": "concepto",
@@ -18833,6 +19014,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L216",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_1e7c1eef4a629325a890",
+      "label": "COMPLETADO",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19170,6 +19360,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_29f4aa3ae13fe03baca7",
+      "label": "Lo caro no fue el bug: fue haberlo declarado arreglado",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_2b256b7093c40ae882bb",
       "label": "test_sergio_inicia_objetivo_y_dominus_delega",
       "file_type": "concepto",
@@ -19404,6 +19603,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_31d81e9a8e5cc850c3f4",
+      "label": "envuelve",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_31e06f7d89feb99a0e6c",
       "label": "chat",
       "file_type": "concepto",
@@ -19589,6 +19797,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L12",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_382939dab338a1abc731",
+      "label": "EjecutorDeAgente._carga",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19967,6 +20184,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_41098bd73bd851d49ce4",
+      "label": "0x9d",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20394,6 +20620,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_4b67d05d32127bf9bfa5",
+      "label": "confirmar_lo_que_haya",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_4b8bf26256e0c9a742fc",
       "label": "quantumcore.trabajos",
       "file_type": "concepto",
@@ -20417,6 +20652,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L46",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_4bbaa42da8eee9cee182",
+      "label": "ya tenía la cura",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20547,6 +20791,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_4de1456cd3e4d4ed808f",
+      "label": "omniroute",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_4df76f4a3ae3ff482ddb",
       "label": "La GitHub App sigue en `repository_selection: all",
       "file_type": "concepto",
@@ -20642,6 +20895,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_507fb7ef49b3f53632a4",
+      "label": "git worktree add",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20970,6 +21232,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_5b364531deeb37642808",
+      "label": "encoding=\"utf-8\", errors=\"replace\"",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_5b636485fff16d2bf3c6",
       "label": "La organización de Workspace prohíbe `allUsers",
       "file_type": "concepto",
@@ -21290,6 +21561,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L13",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_623de9b3047c59b9c8a6",
+      "label": "control[\"control\"][\"rama\"",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22023,6 +22303,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_7479141fc1d2fe200d35",
+      "label": "git worktree",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_74d0bcdaac34558820f4",
       "label": "2 — Que Dominus lea antes de hablar",
       "file_type": "concepto",
@@ -22212,6 +22501,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_79adb2a2fce5c6ba215f",
+      "label": "us",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_79c483552d9b6b730fe1",
       "label": "agent_bindings",
       "file_type": "concepto",
@@ -22311,6 +22609,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_7c1809becb765284b95e",
+      "label": "AccessDenied",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_7c6f4cc5055ffc846eb9",
       "label": "referencias_grafo",
       "file_type": "concepto",
@@ -22325,6 +22632,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_7c8ece08806dc19d072c",
+      "label": "estado='completado'",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23661,6 +23977,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_a0ce1299da67c97c02ff",
+      "label": "post-checkout",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_a0d008ab8fe87335f183",
       "label": "FOR UPDATE",
       "file_type": "concepto",
@@ -23702,6 +24027,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L283",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_a1f840d8fc404cc891b2",
+      "label": "no existen",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23958,6 +24292,24 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_a8e6fcff19854c841892",
+      "label": "subprocess.run(text=True",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_a8fb41af7d3c57b3ec6e",
+      "label": "urllib",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_a942b37ccfaf5a813b14",
       "label": "Postgres",
       "file_type": "concepto",
@@ -24125,6 +24477,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L207",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_ad95d5fa651ba86d8923",
+      "label": "free",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24615,6 +24976,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_bccc86317c281a19e56f",
+      "label": "CLAUDE.md",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_bcdc1b61e45a47022d53",
       "label": "CEOVoz",
       "file_type": "concepto",
@@ -24975,11 +25345,29 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_c4afc07069c3b6a3bfae",
+      "label": "gemini-vps",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_c4bf106dec3e020dccfe",
       "label": "completar_trabajo",
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L41",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_c4eea6bb63a04e016810",
+      "label": "fallida",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25047,6 +25435,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_c8284cadd9f8d65c3729",
+      "label": "quién",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_c857d09db23e6822e360",
       "label": "claude",
       "file_type": "concepto",
@@ -25079,6 +25476,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L154",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_c9b2481462f54f94ec57",
+      "label": "proceso.stdout",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25380,6 +25786,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_d168e335511b6136c968",
+      "label": "reconstruye el grafo de Graphify entero",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_d16ae8171f4f47c17cdf",
       "label": "Sergio - autoridad final",
       "file_type": "concepto",
@@ -25412,6 +25827,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L263",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_d24c4412c71e4dc92baa",
+      "label": "sin_cambios",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25529,6 +25953,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L123",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_d4815aa1ac326a93645d",
+      "label": "control[\"rama\"",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26064,6 +26497,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_e60183267d0e7e6cca0b",
+      "label": "por cuenta",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_e6791f408b88e5e6c926",
       "label": "--agente codex",
       "file_type": "concepto",
@@ -26145,6 +26587,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_e8424ea5339b85a750ab",
+      "label": "encoding",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_e84384b4153e07735764",
       "label": "AWS_BEDROCK_REGION",
       "file_type": "concepto",
@@ -26222,6 +26673,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L357",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_ea5e37bbc925a0e3a555",
+      "label": "maximo_tokens=32",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26364,8 +26824,8 @@
       "id": "sem_concepto_ed6fdbea338b92587414",
       "label": "completada",
       "file_type": "concepto",
-      "source_file": "documentacion/FASE_1_ESTADO.md",
-      "source_location": "L5",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26546,6 +27006,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L177",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_f168dfb18b5a26109372",
+      "label": "bynara",
+      "file_type": "concepto",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -30051,6 +30520,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_793127ff5222b1376d83",
+      "label": "23. El gancho de git corriendo dentro de la infraestructura",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_799d25b49a0d7e88f6f2",
       "label": "20. Rescate de la aplicación anterior",
       "file_type": "seccion",
@@ -30301,6 +30780,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_850ea2afbb5b3a3fa774",
+      "label": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_861368a2d5443741f2e5",
       "label": "Levantar el panel",
       "file_type": "seccion",
@@ -30516,6 +31005,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/GLOSARIO.md",
       "source_location": "L109",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_911f3a7ee15640bfae8f",
+      "label": "22. Un trabajo sin commit marcado como completado",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -31057,6 +31556,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L35",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "label": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -32081,6 +32590,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_de4abc92c25e15d389f9",
+      "label": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_de699dc52666733533b7",
       "label": "Hallazgos bloqueantes P0",
       "file_type": "seccion",
@@ -32206,6 +32725,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L127",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "label": "26. Un catálogo de modelos envejece sin avisar",
+      "file_type": "seccion",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -47254,7 +47783,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L25",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -47263,7 +47792,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L30",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -47272,7 +47801,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L30",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -47281,7 +47810,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L35",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -47290,7 +47819,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L48",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -47300,7 +47829,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L48",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -47309,7 +47838,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L60",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -47319,7 +47848,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L60",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -47328,7 +47857,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L69",
+      "source_location": "L74",
       "weight": 1.0
     },
     {
@@ -47338,7 +47867,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L69",
+      "source_location": "L74",
       "weight": 1.0
     },
     {
@@ -47347,7 +47876,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L103",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -47357,7 +47886,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L103",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -47367,7 +47896,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L67",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -47377,7 +47906,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L80",
+      "source_location": "L85",
       "weight": 1.0
     },
     {
@@ -47387,7 +47916,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L129",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -47400,17 +47929,8 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_claude_code_rationale_31",
-      "target": "orquestacion_adaptador_claude_code_errordeagente",
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L31",
-      "weight": 1.0
-    },
-    {
       "source": "orquestacion_adaptador_claude_code_rationale_36",
-      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "target": "orquestacion_adaptador_claude_code_errordeagente",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
@@ -47418,30 +47938,39 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_claude_code_rationale_49",
+      "source": "orquestacion_adaptador_claude_code_rationale_41",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_rationale_54",
       "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_describir",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L49",
+      "source_location": "L54",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_claude_code_rationale_61",
+      "source": "orquestacion_adaptador_claude_code_rationale_66",
       "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_consultar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L61",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_claude_code_rationale_70",
+      "source": "orquestacion_adaptador_claude_code_rationale_75",
       "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L70",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -47541,7 +48070,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L36",
+      "source_location": "L41",
       "weight": 1.0
     },
     {
@@ -47550,7 +48079,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L45",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -47559,7 +48088,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L45",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -47568,7 +48097,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L50",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -47577,7 +48106,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L64",
+      "source_location": "L69",
       "weight": 1.0
     },
     {
@@ -47587,7 +48116,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L64",
+      "source_location": "L69",
       "weight": 1.0
     },
     {
@@ -47596,7 +48125,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L75",
+      "source_location": "L80",
       "weight": 1.0
     },
     {
@@ -47606,7 +48135,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L75",
+      "source_location": "L80",
       "weight": 1.0
     },
     {
@@ -47615,7 +48144,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L83",
+      "source_location": "L88",
       "weight": 1.0
     },
     {
@@ -47625,7 +48154,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L83",
+      "source_location": "L88",
       "weight": 1.0
     },
     {
@@ -47634,7 +48163,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L119",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
@@ -47644,7 +48173,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L119",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
@@ -47653,7 +48182,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L222",
+      "source_location": "L227",
       "weight": 1.0
     },
     {
@@ -47663,7 +48192,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L222",
+      "source_location": "L227",
       "weight": 1.0
     },
     {
@@ -47672,7 +48201,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L240",
+      "source_location": "L245",
       "weight": 1.0
     },
     {
@@ -47682,7 +48211,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L81",
+      "source_location": "L86",
       "weight": 1.0
     },
     {
@@ -47692,7 +48221,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L95",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -47702,7 +48231,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L132",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -47712,7 +48241,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L184",
+      "source_location": "L189",
       "weight": 1.0
     },
     {
@@ -47722,7 +48251,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L209",
+      "source_location": "L214",
       "weight": 1.0
     },
     {
@@ -47732,7 +48261,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L243",
+      "source_location": "L248",
       "weight": 1.0
     },
     {
@@ -47745,17 +48274,8 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_codex_rationale_46",
-      "target": "orquestacion_adaptador_codex_errordeagente",
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L46",
-      "weight": 1.0
-    },
-    {
       "source": "orquestacion_adaptador_codex_rationale_51",
-      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "target": "orquestacion_adaptador_codex_errordeagente",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
@@ -47763,30 +48283,39 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_codex_rationale_76",
+      "source": "orquestacion_adaptador_codex_rationale_56",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_rationale_81",
       "target": "orquestacion_adaptador_codex_adaptadorcodex_consultar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L76",
+      "source_location": "L81",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_codex_rationale_84",
+      "source": "orquestacion_adaptador_codex_rationale_89",
       "target": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L84",
+      "source_location": "L89",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_codex_rationale_223",
+      "source": "orquestacion_adaptador_codex_rationale_228",
       "target": "orquestacion_adaptador_codex_adaptadorcodex_leer_eventos",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L223",
+      "source_location": "L228",
       "weight": 1.0
     },
     {
@@ -48224,7 +48753,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L35",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -48233,7 +48762,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L41",
+      "source_location": "L46",
       "weight": 1.0
     },
     {
@@ -48242,7 +48771,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L41",
+      "source_location": "L46",
       "weight": 1.0
     },
     {
@@ -48251,7 +48780,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L45",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -48260,7 +48789,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L45",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -48269,7 +48798,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L50",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -48278,7 +48807,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L66",
+      "source_location": "L71",
       "weight": 1.0
     },
     {
@@ -48288,7 +48817,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L66",
+      "source_location": "L71",
       "weight": 1.0
     },
     {
@@ -48297,7 +48826,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L79",
+      "source_location": "L84",
       "weight": 1.0
     },
     {
@@ -48307,7 +48836,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L79",
+      "source_location": "L84",
       "weight": 1.0
     },
     {
@@ -48316,7 +48845,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L95",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -48326,7 +48855,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L95",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -48335,7 +48864,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L127",
+      "source_location": "L132",
       "weight": 1.0
     },
     {
@@ -48345,7 +48874,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L127",
+      "source_location": "L132",
       "weight": 1.0
     },
     {
@@ -48355,7 +48884,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L87",
+      "source_location": "L92",
       "weight": 1.0
     },
     {
@@ -48365,7 +48894,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L93",
+      "source_location": "L98",
       "weight": 1.0
     },
     {
@@ -48375,7 +48904,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L106",
+      "source_location": "L111",
       "weight": 1.0
     },
     {
@@ -48385,7 +48914,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L149",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -48398,26 +48927,17 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_harness_rationale_42",
+      "source": "orquestacion_adaptador_harness_rationale_47",
       "target": "orquestacion_adaptador_harness_errordeagente",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L42",
-      "weight": 1.0
-    },
-    {
-      "source": "orquestacion_adaptador_harness_rationale_46",
-      "target": "orquestacion_adaptador_harness_lecturanogarantizada",
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L46",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
       "source": "orquestacion_adaptador_harness_rationale_51",
-      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "target": "orquestacion_adaptador_harness_lecturanogarantizada",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
@@ -48425,30 +48945,39 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_harness_rationale_67",
+      "source": "orquestacion_adaptador_harness_rationale_56",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_rationale_72",
       "target": "orquestacion_adaptador_harness_adaptadorharness_describir",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L67",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_harness_rationale_80",
+      "source": "orquestacion_adaptador_harness_rationale_85",
       "target": "orquestacion_adaptador_harness_adaptadorharness_consultar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L80",
+      "source_location": "L85",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_harness_rationale_96",
+      "source": "orquestacion_adaptador_harness_rationale_101",
       "target": "orquestacion_adaptador_harness_adaptadorharness_accionar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L96",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -49343,7 +49872,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L29",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -49352,7 +49881,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L34",
+      "source_location": "L39",
       "weight": 1.0
     },
     {
@@ -49361,7 +49890,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L34",
+      "source_location": "L39",
       "weight": 1.0
     },
     {
@@ -49370,7 +49899,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L39",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -49379,7 +49908,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L52",
+      "source_location": "L57",
       "weight": 1.0
     },
     {
@@ -49389,7 +49918,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L52",
+      "source_location": "L57",
       "weight": 1.0
     },
     {
@@ -49398,7 +49927,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L63",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -49408,7 +49937,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L63",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -49417,7 +49946,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L70",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -49427,7 +49956,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L70",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -49436,7 +49965,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L92",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -49446,7 +49975,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L92",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -49455,7 +49984,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L144",
+      "source_location": "L149",
       "weight": 1.0
     },
     {
@@ -49465,7 +49994,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L144",
+      "source_location": "L149",
       "weight": 1.0
     },
     {
@@ -49474,7 +50003,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L173",
+      "source_location": "L178",
       "weight": 1.0
     },
     {
@@ -49484,7 +50013,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L173",
+      "source_location": "L178",
       "weight": 1.0
     },
     {
@@ -49494,7 +50023,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L68",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -49504,7 +50033,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L75",
+      "source_location": "L80",
       "weight": 1.0
     },
     {
@@ -49514,7 +50043,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L101",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -49524,7 +50053,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L127",
+      "source_location": "L132",
       "weight": 1.0
     },
     {
@@ -49534,7 +50063,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L132",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -49547,17 +50076,8 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_opencode_cli_rationale_35",
-      "target": "orquestacion_adaptador_opencode_cli_errordeagente",
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L35",
-      "weight": 1.0
-    },
-    {
       "source": "orquestacion_adaptador_opencode_cli_rationale_40",
-      "target": "orquestacion_adaptador_opencode_cli_adaptadoropencodecli",
+      "target": "orquestacion_adaptador_opencode_cli_errordeagente",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
@@ -49565,21 +50085,30 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_opencode_cli_rationale_71",
+      "source": "orquestacion_adaptador_opencode_cli_rationale_45",
+      "target": "orquestacion_adaptador_opencode_cli_adaptadoropencodecli",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_cli_rationale_76",
       "target": "orquestacion_adaptador_opencode_cli_adaptadoropencodecli_accionar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L71",
+      "source_location": "L76",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_adaptador_opencode_cli_rationale_145",
+      "source": "orquestacion_adaptador_opencode_cli_rationale_150",
       "target": "orquestacion_adaptador_opencode_cli_adaptadoropencodecli_leer_salida",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L145",
+      "source_location": "L150",
       "weight": 1.0
     },
     {
@@ -49654,11 +50183,21 @@
     },
     {
       "source": "orquestacion_espacio_de_trabajo",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_espacio_de_trabajo",
       "target": "orquestacion_espacio_de_trabajo_errordeespacio",
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -49667,7 +50206,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -49676,7 +50215,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L39",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -49686,7 +50225,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L39",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -49695,7 +50234,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L57",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -49705,7 +50244,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L57",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -49715,7 +50254,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L57",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -49724,7 +50263,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -49734,7 +50273,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -49744,7 +50283,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -49753,7 +50292,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L123",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
@@ -49763,7 +50302,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L123",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
@@ -49772,7 +50311,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L140",
+      "source_location": "L141",
       "weight": 1.0
     },
     {
@@ -49782,7 +50321,45 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L140",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_espacio_de_trabajo",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L173",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "target": "nucleo_orquestacion_espacio_de_trabajo_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L173",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_espacio_de_trabajo",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "target": "nucleo_orquestacion_espacio_de_trabajo_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L191",
       "weight": 1.0
     },
     {
@@ -49792,7 +50369,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L47",
+      "source_location": "L48",
       "weight": 1.0
     },
     {
@@ -49802,7 +50379,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L65",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -49812,7 +50389,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L85",
+      "source_location": "L86",
       "weight": 1.0
     },
     {
@@ -49822,7 +50399,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L88",
+      "source_location": "L89",
       "weight": 1.0
     },
     {
@@ -49832,7 +50409,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L94",
+      "source_location": "L95",
       "weight": 1.0
     },
     {
@@ -49842,7 +50419,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L100",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -49852,7 +50429,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L110",
+      "source_location": "L111",
       "weight": 1.0
     },
     {
@@ -49862,7 +50439,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L130",
+      "source_location": "L131",
       "weight": 1.0
     },
     {
@@ -49872,7 +50449,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L156",
+      "source_location": "L157",
       "weight": 1.0
     },
     {
@@ -49882,7 +50459,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L157",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -49895,57 +50472,75 @@
       "weight": 1.0
     },
     {
-      "source": "orquestacion_espacio_de_trabajo_rationale_36",
+      "source": "orquestacion_espacio_de_trabajo_rationale_37",
       "target": "orquestacion_espacio_de_trabajo_errordeespacio",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L36",
+      "source_location": "L37",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_espacio_de_trabajo_rationale_40",
+      "source": "orquestacion_espacio_de_trabajo_rationale_41",
       "target": "orquestacion_espacio_de_trabajo_git",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L40",
+      "source_location": "L41",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_espacio_de_trabajo_rationale_58",
+      "source": "orquestacion_espacio_de_trabajo_rationale_59",
       "target": "orquestacion_espacio_de_trabajo_ruta_de_espacio",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L58",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_espacio_de_trabajo_rationale_74",
+      "source": "orquestacion_espacio_de_trabajo_rationale_75",
       "target": "orquestacion_espacio_de_trabajo_espacio_para_rama",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L74",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_espacio_de_trabajo_rationale_124",
+      "source": "orquestacion_espacio_de_trabajo_rationale_125",
       "target": "orquestacion_espacio_de_trabajo_retirar",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L124",
+      "source_location": "L125",
       "weight": 1.0
     },
     {
-      "source": "orquestacion_espacio_de_trabajo_rationale_145",
+      "source": "orquestacion_espacio_de_trabajo_rationale_146",
       "target": "orquestacion_espacio_de_trabajo_confirmar_lo_que_haya",
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
-      "source_location": "L145",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_espacio_de_trabajo_rationale_174",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_espacio_de_trabajo_rationale_192",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/espacio_de_trabajo.py",
+      "source_location": "L192",
       "weight": 1.0
     },
     {
@@ -61459,6 +62054,43 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_entrega_sin_commit",
+      "target": "pruebas_test_entrega_sin_commit_envuelto",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_envuelto",
+      "target": "pruebas_test_entrega_sin_commit_py_any",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit",
+      "target": "pruebas_test_entrega_sin_commit_test_encuentra_la_rama_aunque_venga_envuelta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit",
+      "target": "pruebas_test_entrega_sin_commit_test_envuelta_y_sin_commit_tampoco_completa",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
       "source": "pruebas_test_entrega_sin_commit_test_sin_commit_la_accion_no_puede_decir_que_completo",
       "target": "pruebas_test_entrega_sin_commit_espaciofalso",
       "relation": "calls",
@@ -61486,6 +62118,46 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_entrega_sin_commit.py",
       "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_test_encuentra_la_rama_aunque_venga_envuelta",
+      "target": "pruebas_test_entrega_sin_commit_espaciofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_test_encuentra_la_rama_aunque_venga_envuelta",
+      "target": "pruebas_test_entrega_sin_commit_envuelto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_test_envuelta_y_sin_commit_tampoco_completa",
+      "target": "pruebas_test_entrega_sin_commit_espaciofalso",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_test_envuelta_y_sin_commit_tampoco_completa",
+      "target": "pruebas_test_entrega_sin_commit_envuelto",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L140",
       "weight": 1.0
     },
     {
@@ -61522,6 +62194,24 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_entrega_sin_commit.py",
       "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_rationale_103",
+      "target": "pruebas_test_entrega_sin_commit_envuelto",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_rationale_113",
+      "target": "pruebas_test_entrega_sin_commit_test_encuentra_la_rama_aunque_venga_envuelta",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L113",
       "weight": 1.0
     },
     {
@@ -68230,6 +68920,60 @@
       "weight": 1.0
     },
     {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_21_verificar_el_resultado_y_creer_que_verificaste_el_mecanismo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_22_un_trabajo_sin_commit_marcado_como_completado",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_23_el_gancho_de_git_corriendo_dentro_de_la_infraestructura",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_24_la_página_de_códigos_del_sistema_comiéndose_la_salida_del_agente",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_25_recortar_el_presupuesto_de_tokens_en_una_prueba_de_vida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_errores_y_trampas_errores_cometidos_y_trampas_del_terreno",
+      "target": "documentacion_errores_y_trampas_26_un_catálogo_de_modelos_envejece_sin_avisar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_documentacion_estado_actual_y_continuidad_md",
       "target": "documentacion_estado_actual_y_continuidad_quantumcore_estado_actual_y_cómo_continuar",
       "relation": "contains",
@@ -71515,12 +72259,32 @@
     },
     {
       "source": "orquestacion_adaptador_claude_code",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code",
       "target": "orquestacion_peticion_de_agente_armar_consulta",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L25",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -71530,7 +72294,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L25",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -71555,12 +72319,32 @@
     },
     {
       "source": "orquestacion_adaptador_codex",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex",
       "target": "orquestacion_peticion_de_agente_armar_consulta",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L36",
+      "source_location": "L41",
       "weight": 1.0
     },
     {
@@ -71570,7 +72354,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L36",
+      "source_location": "L41",
       "weight": 1.0
     },
     {
@@ -71595,12 +72379,32 @@
     },
     {
       "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness",
       "target": "orquestacion_peticion_de_agente_armar_consulta",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L35",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -71610,7 +72414,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L35",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -71685,12 +72489,32 @@
     },
     {
       "source": "orquestacion_adaptador_opencode_cli",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_cli",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_cli",
       "target": "orquestacion_peticion_de_agente_armar_consulta",
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L29",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -71700,7 +72524,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L29",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -77677,6 +78501,15 @@
       "weight": 0.8
     },
     {
+      "source": "pruebas_test_entrega_sin_commit_py_any",
+      "target": "orquestacion_adaptador_claude_code_adaptadorclaudecode",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L24",
+      "weight": 0.8
+    },
+    {
       "source": "pruebas_test_entrega_sin_commit_espaciofalso",
       "target": "orquestacion_adaptador_codex_adaptadorcodex",
       "relation": "uses",
@@ -77686,7 +78519,25 @@
       "weight": 0.8
     },
     {
+      "source": "pruebas_test_entrega_sin_commit_py_any",
+      "target": "orquestacion_adaptador_codex_adaptadorcodex",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L25",
+      "weight": 0.8
+    },
+    {
       "source": "pruebas_test_entrega_sin_commit_espaciofalso",
+      "target": "orquestacion_adaptador_harness_adaptadorharness",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "pruebas/test_entrega_sin_commit.py",
+      "source_location": "L26",
+      "weight": 0.8
+    },
+    {
+      "source": "pruebas_test_entrega_sin_commit_py_any",
       "target": "orquestacion_adaptador_harness_adaptadorharness",
       "relation": "uses",
       "confidence": "INFERRED",
@@ -80246,7 +81097,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L77",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -80257,7 +81119,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L82",
+      "source_location": "L87",
       "weight": 1.0
     },
     {
@@ -80268,7 +81130,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
-      "source_location": "L86",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_claude_code_adaptadorclaudecode_accionar",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_claude_code.py",
+      "source_location": "L92",
       "weight": 1.0
     },
     {
@@ -80279,23 +81152,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L78",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
       "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
       "target": "orquestacion_peticion_de_agente_armar_peticion",
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L92",
-      "weight": 1.0
-    },
-    {
-      "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
-      "target": "orquestacion_espacio_de_trabajo_espacio_para_rama",
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -80306,13 +81168,46 @@
     },
     {
       "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
-      "target": "orquestacion_espacio_de_trabajo_confirmar_lo_que_haya",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "target": "orquestacion_espacio_de_trabajo_espacio_para_rama",
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
       "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "target": "orquestacion_espacio_de_trabajo_confirmar_lo_que_haya",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_codex_adaptadorcodex_accionar",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_codex.py",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -80323,7 +81218,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L135",
+      "source_location": "L140",
       "weight": 1.0
     },
     {
@@ -80334,7 +81229,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_codex.py",
-      "source_location": "L241",
+      "source_location": "L246",
       "weight": 1.0
     },
     {
@@ -80345,7 +81240,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L93",
+      "source_location": "L98",
       "weight": 1.0
     },
     {
@@ -80356,7 +81251,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L103",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L109",
       "weight": 1.0
     },
     {
@@ -80367,7 +81273,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L108",
+      "source_location": "L113",
       "weight": 1.0
     },
     {
@@ -80378,7 +81284,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_harness.py",
-      "source_location": "L110",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_harness_adaptadorharness_accionar",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_harness.py",
+      "source_location": "L116",
       "weight": 1.0
     },
     {
@@ -80433,7 +81350,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L65",
+      "source_location": "L70",
       "weight": 1.0
     },
     {
@@ -80444,7 +81361,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L72",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_cli_adaptadoropencodecli_accionar",
+      "target": "orquestacion_espacio_de_trabajo_rama_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
+      "source_location": "L78",
       "weight": 1.0
     },
     {
@@ -80455,7 +81383,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L77",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -80466,7 +81394,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
-      "source_location": "L79",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "orquestacion_adaptador_opencode_cli_adaptadoropencodecli_accionar",
+      "target": "orquestacion_espacio_de_trabajo_titulo_del_control",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "nucleo/orquestacion/adaptador_opencode_cli.py",
+      "source_location": "L85",
       "weight": 1.0
     },
     {
@@ -90942,6 +91881,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_132643b815ff68050bd4",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_132643b815ff68050bd4",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_132643b815ff68050bd4",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_132643b815ff68050bd4",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_132643b815ff68050bd4",
+      "target": "sem_concepto_507fb7ef49b3f53632a4",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_135043622941ac8ebac3",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
@@ -91283,6 +92277,94 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_1a1942bb2c36e32e0044",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_1d5c7bc50155e476a875",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_1e7c1eef4a629325a890",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_31d270f09c8a2af3329c",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_140bedbf9c3f6d56a984",
+      "target": "sem_concepto_41098bd73bd851d49ce4",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_145f123b326311c1421c",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "coaparece_con",
@@ -91323,6 +92405,61 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L13",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14a0e911adc8220faa6f",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14a0e911adc8220faa6f",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14a0e911adc8220faa6f",
+      "target": "sem_concepto_4de1456cd3e4d4ed808f",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14a0e911adc8220faa6f",
+      "target": "sem_concepto_79adb2a2fce5c6ba215f",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_14a0e911adc8220faa6f",
+      "target": "sem_concepto_7c1809becb765284b95e",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -92131,6 +93268,28 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_1d5c7bc50155e476a875",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_1e7c1eef4a629325a890",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_1e842edf6cb162029118",
       "relation": "coaparece_con",
       "context": "Implementado",
@@ -92186,6 +93345,17 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_2b9530d722a7b24a771c",
       "relation": "coaparece_con",
       "context": "Hallazgos altos P1",
@@ -92204,6 +93374,17 @@
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L30",
       "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1645a130998fad986302",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -94924,6 +96105,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_1a1942bb2c36e32e0044",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a1942bb2c36e32e0044",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a1942bb2c36e32e0044",
+      "target": "sem_concepto_31d270f09c8a2af3329c",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1a1942bb2c36e32e0044",
+      "target": "sem_concepto_41098bd73bd851d49ce4",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_1a75b9283430e98d53a3",
       "target": "sem_concepto_1c61d4d7123053d90256",
       "relation": "coaparece_con",
@@ -95452,6 +96677,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_1d5c7bc50155e476a875",
+      "target": "sem_concepto_1e7c1eef4a629325a890",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1d5c7bc50155e476a875",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1d5c7bc50155e476a875",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_1da805f3d03b12871eb8",
       "target": "sem_concepto_22c4f06e392547985c3e",
       "relation": "coaparece_con",
@@ -95492,6 +96750,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L216",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1e7c1eef4a629325a890",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_1e7c1eef4a629325a890",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96740,6 +98020,17 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_29f4aa3ae13fe03baca7",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_2ba17be7ed325ffc6bb1",
       "relation": "coaparece_con",
       "context": "8. Creerle a `row_to_json` sobre una función que devuelve un tipo compuesto",
@@ -96757,7 +98048,7 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
-      "weight": 1.0,
+      "weight": 2.5,
       "_origin": "semantico_local"
     },
     {
@@ -96795,6 +98086,28 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_31d270f09c8a2af3329c",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_31d81e9a8e5cc850c3f4",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_3492ad65d05a973fef8c",
       "relation": "coaparece_con",
       "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
@@ -96812,7 +98125,18 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L41",
-      "weight": 0.75,
+      "weight": 1.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_382939dab338a1abc731",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -96834,7 +98158,7 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L41",
-      "weight": 1.0,
+      "weight": 1.25,
       "_origin": "semantico_local"
     },
     {
@@ -96856,6 +98180,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L102",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_41098bd73bd851d49ce4",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96971,12 +98306,34 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_4de1456cd3e4d4ed808f",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_4e8b2c7e625843f7e74e",
       "relation": "coaparece_con",
       "context": "11. Culpar al modelo de un bug propio",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L230",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_507fb7ef49b3f53632a4",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97081,12 +98438,34 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_79adb2a2fce5c6ba215f",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_79e669a8f4ec9e37509c",
       "relation": "coaparece_con",
       "context": "12. Desplegar sin mirar la cuota de la región",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L254",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_7c1809becb765284b95e",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97202,6 +98581,17 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_c4afc07069c3b6a3bfae",
+      "relation": "coaparece_con",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_c6b9c79357cde34b262e",
       "relation": "coaparece_con",
       "context": "3. Una verificación que se borraba a sí misma",
@@ -97252,6 +98642,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L85",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_26ce006516b6c1a14c13",
+      "target": "sem_concepto_ea5e37bbc925a0e3a555",
+      "relation": "coaparece_con",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97527,6 +98928,50 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L816",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29f4aa3ae13fe03baca7",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29f4aa3ae13fe03baca7",
+      "target": "sem_concepto_31d81e9a8e5cc850c3f4",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29f4aa3ae13fe03baca7",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_29f4aa3ae13fe03baca7",
+      "target": "sem_concepto_382939dab338a1abc731",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97840,6 +99285,28 @@
     },
     {
       "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_31d270f09c8a2af3329c",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_31d81e9a8e5cc850c3f4",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
       "target": "sem_concepto_3492ad65d05a973fef8c",
       "relation": "coaparece_con",
       "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
@@ -97851,12 +99318,78 @@
     },
     {
       "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.5,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_382939dab338a1abc731",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_41098bd73bd851d49ce4",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
       "context": "19. El archivo de la migración no es la verdad: producción lo es",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_4de1456cd3e4d4ed808f",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_507fb7ef49b3f53632a4",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97906,12 +99439,45 @@
     },
     {
       "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_79adb2a2fce5c6ba215f",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_7c1809becb765284b95e",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
       "target": "sem_concepto_a942b37ccfaf5a813b14",
       "relation": "coaparece_con",
       "context": "19. El archivo de la migración no es la verdad: producción lo es",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L398",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_c4afc07069c3b6a3bfae",
+      "relation": "coaparece_con",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97934,6 +99500,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L357",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_2bd4f5c67139b75a434c",
+      "target": "sem_concepto_ea5e37bbc925a0e3a555",
+      "relation": "coaparece_con",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -98983,6 +100560,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_31d270f09c8a2af3329c",
+      "target": "sem_concepto_41098bd73bd851d49ce4",
+      "relation": "coaparece_con",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_31d81e9a8e5cc850c3f4",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_31d81e9a8e5cc850c3f4",
+      "target": "sem_concepto_382939dab338a1abc731",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_31e06f7d89feb99a0e6c",
       "target": "sem_concepto_36033babfb48ec64e197",
       "relation": "coaparece_con",
@@ -99787,6 +101397,17 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_382939dab338a1abc731",
+      "relation": "coaparece_con",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_388a95947ca216981a71",
       "relation": "coaparece_con",
       "context": "Decisiones pendientes de Sergio",
@@ -99947,7 +101568,7 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L41",
-      "weight": 0.25,
+      "weight": 0.5,
       "_origin": "semantico_local"
     },
     {
@@ -100563,6 +102184,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L154",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_36033babfb48ec64e197",
+      "target": "sem_concepto_507fb7ef49b3f53632a4",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -103148,6 +104780,17 @@
       "confidence": "INFERRED",
       "source_file": "README.md",
       "source_location": "L47",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_507fb7ef49b3f53632a4",
+      "relation": "coaparece_con",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -111160,6 +112803,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_4de1456cd3e4d4ed808f",
+      "target": "sem_concepto_79adb2a2fce5c6ba215f",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4de1456cd3e4d4ed808f",
+      "target": "sem_concepto_7c1809becb765284b95e",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_4e5f067186e07df0cb60",
       "target": "sem_concepto_840f9bf83e18664c6da3",
       "relation": "coaparece_con",
@@ -114159,6 +115824,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L7",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_79adb2a2fce5c6ba215f",
+      "target": "sem_concepto_7c1809becb765284b95e",
+      "relation": "coaparece_con",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -118273,6 +119949,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L64",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_c4afc07069c3b6a3bfae",
+      "target": "sem_concepto_ea5e37bbc925a0e3a555",
+      "relation": "coaparece_con",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -123965,12 +125652,45 @@
     },
     {
       "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_793127ff5222b1376d83",
+      "relation": "contiene",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
       "target": "sem_seccion_7a27ce376cefbe37e260",
       "relation": "contiene",
       "context": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_850ea2afbb5b3a3fa774",
+      "relation": "contiene",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_911f3a7ee15640bfae8f",
+      "relation": "contiene",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -124020,6 +125740,17 @@
     },
     {
       "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "relation": "contiene",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
       "target": "sem_seccion_ba17d8872a4e6aaea25d",
       "relation": "contiene",
       "context": "10. `Python-urllib` está en la lista negra de Cloudflare",
@@ -124059,6 +125790,28 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L158",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_de4abc92c25e15d389f9",
+      "relation": "contiene",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_eb12107b7aae345c3ca5",
+      "target": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "relation": "contiene",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -144688,6 +146441,105 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_132643b815ff68050bd4",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_507fb7ef49b3f53632a4",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_a0ce1299da67c97c02ff",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_793127ff5222b1376d83",
+      "target": "sem_concepto_d168e335511b6136c968",
+      "relation": "menciona",
+      "context": "23. El gancho de git corriendo dentro de la infraestructura",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L518",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_7a27ce376cefbe37e260",
       "target": "sem_concepto_0268601667e2d61d41f0",
       "relation": "menciona",
@@ -146998,6 +148850,50 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_850ea2afbb5b3a3fa774",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_850ea2afbb5b3a3fa774",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_850ea2afbb5b3a3fa774",
+      "target": "sem_concepto_c4afc07069c3b6a3bfae",
+      "relation": "menciona",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_850ea2afbb5b3a3fa774",
+      "target": "sem_concepto_ea5e37bbc925a0e3a555",
+      "relation": "menciona",
+      "context": "25. Recortar el presupuesto de tokens en una prueba de vida",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L565",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_861368a2d5443741f2e5",
       "target": "sem_concepto_a97d7492edeb30eaf7b2",
       "relation": "menciona",
@@ -147819,6 +149715,138 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_140bedbf9c3f6d56a984",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_1645a130998fad986302",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_1d5c7bc50155e476a875",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_1e7c1eef4a629325a890",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_4b67d05d32127bf9bfa5",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_7c8ece08806dc19d072c",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_bccc86317c281a19e56f",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_c4eea6bb63a04e016810",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_d24c4412c71e4dc92baa",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_911f3a7ee15640bfae8f",
+      "target": "sem_concepto_ed6fdbea338b92587414",
+      "relation": "menciona",
+      "context": "22. Un trabajo sin commit marcado como completado",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L496",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -150657,6 +152685,138 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/ARQUITECTURA.md",
       "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_140bedbf9c3f6d56a984",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_1a1942bb2c36e32e0044",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_31d270f09c8a2af3329c",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_41098bd73bd851d49ce4",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_4bbaa42da8eee9cee182",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_5b364531deeb37642808",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_a8e6fcff19854c841892",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_c9b2481462f54f94ec57",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_e8424ea5339b85a750ab",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a9a7787b7dcbe7b76eb0",
+      "target": "sem_concepto_faefbbbf05cb9cfb1811",
+      "relation": "menciona",
+      "context": "24. La página de códigos del sistema comiéndose la salida del agente",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L536",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -158812,6 +160972,116 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_29f4aa3ae13fe03baca7",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_31d81e9a8e5cc850c3f4",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_382939dab338a1abc731",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_623de9b3047c59b9c8a6",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_7479141fc1d2fe200d35",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_c8284cadd9f8d65c3729",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de4abc92c25e15d389f9",
+      "target": "sem_concepto_d4815aa1ac326a93645d",
+      "relation": "menciona",
+      "context": "21. Verificar el resultado y creer que verificaste el mecanismo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_de699dc52666733533b7",
       "target": "sem_concepto_0268601667e2d61d41f0",
       "relation": "menciona",
@@ -160150,6 +162420,138 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L127",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_14a0e911adc8220faa6f",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_26ce006516b6c1a14c13",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_2bd4f5c67139b75a434c",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_4de1456cd3e4d4ed808f",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_79adb2a2fce5c6ba215f",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_7c1809becb765284b95e",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_a1f840d8fc404cc891b2",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_a510e50665127ebf4514",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_a8fb41af7d3c57b3ec6e",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_ad95d5fa651ba86d8923",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_e60183267d0e7e6cca0b",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_e4d1d518fdbf1d1ecb91",
+      "target": "sem_concepto_f168dfb18b5a26109372",
+      "relation": "menciona",
+      "context": "26. Un catálogo de modelos envejece sin avisar",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
+      "source_location": "L584",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -163798,7 +166200,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1595,
-    "relaciones": 7544
+    "nodos": 1638,
+    "relaciones": 7677
   }
 }

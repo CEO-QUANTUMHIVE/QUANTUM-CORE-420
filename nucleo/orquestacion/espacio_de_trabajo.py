@@ -26,6 +26,7 @@ import tempfile
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
+from typing import Any
 
 RAMAS_PROHIBIDAS = frozenset({"main", "master"})
 CARPETA_DE_ESPACIOS = "quantumcore-espacios"
@@ -167,3 +168,34 @@ def confirmar_lo_que_haya(
         "commit", "-m", asunto,
     )
     return _git(espacio, "rev-parse", "--short", "HEAD")
+
+
+def rama_del_control(control: dict[str, Any]) -> str:
+    """Saca la rama del control, venga suelta o envuelta.
+
+    `EjecutorDeAgente._carga` envuelve el control -`{"control": {...},
+    "contenido_no_confiable": ...}`- antes de entregárselo al adaptador. Buscar
+    `rama` sólo en la raíz devolvía siempre vacío: el espacio aislado no se
+    abría nunca y que el trabajo terminara en su rama dependía de que el
+    agente obedeciera la instrucción del prompt. A veces obedecía.
+    """
+    directa = str(control.get("rama") or "").strip()
+    if directa:
+        return directa
+    adentro = control.get("control")
+    if isinstance(adentro, dict):
+        return str(adentro.get("rama") or "").strip()
+    return ""
+
+
+def titulo_del_control(control: dict[str, Any], accion: str) -> str:
+    """El título del trabajo, para el mensaje del commit. Mismo envoltorio."""
+    directo = str(control.get("titulo") or "").strip()
+    if directo:
+        return directo
+    adentro = control.get("control")
+    if isinstance(adentro, dict):
+        anidado = str(adentro.get("titulo") or "").strip()
+        if anidado:
+            return anidado
+    return accion

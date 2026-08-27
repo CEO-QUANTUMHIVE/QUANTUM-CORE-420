@@ -820,8 +820,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_claude_code.py": {
-    "mtime": 1787854601.7184322,
-    "ast_hash": "d15b97df3fcc2fefd8fbf090ddc97619",
+    "mtime": 1787873023.053236,
+    "ast_hash": "c3b25156ddc0489a33f6a669ff441824",
     "semantic_hash": ""
   },
   "nucleo/orquestacion/peticion_de_agente.py": {
@@ -995,8 +995,8 @@
     "semantic_hash": ""
   },
   "documentacion/ERRORES_Y_TRAMPAS.md": {
-    "mtime": 1787793989.0680048,
-    "ast_hash": "3857b2001045f762b03c07589071d1b9",
+    "mtime": 1787874224.644571,
+    "ast_hash": "5fe5f9f22984d77c37df27edc4c14a8b",
     "semantic_hash": ""
   },
   "documentacion/planes/PLAN_OPERATIVO.md": {
@@ -1055,8 +1055,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_codex.py": {
-    "mtime": 1787854601.7174325,
-    "ast_hash": "4970a68faa2c76db4f8cde5350b53549",
+    "mtime": 1787873023.0522368,
+    "ast_hash": "192a25eab3c674746849a2123f97d266",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_codex.py": {
@@ -1330,8 +1330,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_harness.py": {
-    "mtime": 1787854601.7194324,
-    "ast_hash": "0014e49386bc163ad58a8f942b1f2808",
+    "mtime": 1787873023.0552351,
+    "ast_hash": "68f57d5e58a7602d57d1e09671448b21",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_harness.py": {
@@ -1375,8 +1375,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/espacio_de_trabajo.py": {
-    "mtime": 1787853948.047338,
-    "ast_hash": "47293349a7fd955161a97781e2e11d7b",
+    "mtime": 1787873023.0512364,
+    "ast_hash": "31c8f6ee12ead0593585425eb285073a",
     "semantic_hash": ""
   },
   "pruebas/test_espacio_de_trabajo.py": {
@@ -1455,8 +1455,8 @@
     "semantic_hash": ""
   },
   "nucleo/orquestacion/adaptador_opencode_cli.py": {
-    "mtime": 1787871772.7624664,
-    "ast_hash": "194ac956dc2c0c1d076693bdceccec95",
+    "mtime": 1787873023.0562346,
+    "ast_hash": "783c0496531e46125f5e02157bfbe0e9",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_opencode_cli.py": {
@@ -1480,8 +1480,8 @@
     "semantic_hash": ""
   },
   "pruebas/test_entrega_sin_commit.py": {
-    "mtime": 1787854581.44786,
-    "ast_hash": "1381c328bb7c21c97d77bf7bba8ff8e5",
+    "mtime": 1787873002.0884762,
+    "ast_hash": "e00fc2efde0d18161b3c1c2c44ee617e",
     "semantic_hash": ""
   },
   "pruebas/test_registro_multicuenta.py": {
