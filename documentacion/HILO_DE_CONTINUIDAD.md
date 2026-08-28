@@ -57,6 +57,17 @@ código con cualquier modelo con clave vía `-m proveedor/modelo`: gratis, Azure
 AWS, nubes. **No hace falta un CLI por nube.** Codex y Claude Code quedan sólo
 como primeros escalones «gratis al margen» mientras tengan cuota.
 
+**QuantumCore no compite con los workers; los gobierna.** Duda que salió esta
+sesión: «¿para qué QuantumCore si dsh —DeepSeek Harness— es mejor?». dsh es un
+*worker* (un agente, una tarea, shell + edición). QuantumCore es el
+*orquestador*: federación de 8 departamentos en repos distintos, cola durable
+en Postgres, identidad/permisos/auditoría, router de cuota, memoria por
+departamento. Son capas distintas. Regla: **QuantumCore se queda fino y delega
+TODO el código al mejor worker.** Ahí dsh no compite con QuantumCore sino con
+OpenCode —y como OpenCode ya es cheap+capable+universal, `AdaptadorHarness`
+(dsh) queda **redundante y sin enchufar a ningún departamento**: candidato a
+sacar para mantener todo liviano.
+
 Cadena de costo, de gratis-al-margen a metered:
 
 ```
@@ -89,10 +100,37 @@ El agente arranca, el turno falla por cuota, no toca nada. Antes de la trampa
 29 eso quedaba como trabajo `completado` con `avance = {}`. Ahora se marca
 `fallido` y, con la cadena, cae al siguiente agente.
 
-**Y los modelos gratis de OpenCode son demasiado lentos para ser la cola.** Un
-probe pidiéndole a `opencode-go/deepseek-v4-flash` escribir un `HOLA.txt`
-trivial no terminó en varios minutos. La cola práctica de la cadena tiene que
-ser **Azure/AWS con un modelo inteligente conectado a OpenCode**, no lo gratis.
+**El «gratis lento» era un diagnóstico equivocado, ya corregido.** El cuelgue
+no eran los modelos: era `opencode.db` inflada a **2.7 GB** —la base local de
+sesiones de OpenCode— que ahogaba cada `opencode run` (un probe corrió 20 min
+sin escribir nada). Se rotó y se borró; OpenCode arranca con base fresca.
+
+Con la base limpia y el **id correcto**, un free anda perfecto:
+`opencode/mimo-v2.5-free` escribió el archivo de prueba en **36 s, costo 0**.
+La cola de la cadena de OpenCode es **mimo** (Sergio: «mimo siempre anda bien»).
+Ojo con los ids: los free reales son `opencode/mimo-v2.5-free`,
+`opencode/big-pickle`, `opencode/hy3-free`, `opencode/nemotron-3-ultra-free`,
+`opencode/nemotron-3.5-lightning-free`. Los `opencode-go/*` son tier de
+créditos (pago), NO free —usar uno de esos fue el error del primer probe—.
+
+### Nubes conectadas a OpenCode (`~/.config/opencode/opencode.jsonc`)
+
+Se agregaron tres proveedores al bloque `provider`, con claves por `${VAR}`
+(nunca incrustadas):
+
+- **`azure-vps`** (`@ai-sdk/azure`): recurso `quantumhivevps-7324-resource`,
+  clave `AZURE_VPS_API_KEY`, despliegue `gpt-41-mini`. **Es la cuenta con
+  crédito** (la otra, `azure`/`AZURE_OPENAI_*`, no tiene). Verificado vivo,
+  1.1 s. Si la clave no está en el entorno: `opencode auth login` → azure-vps.
+- **`alibaba`** (BLOQUEADO): la clave es de **workspace** (`sk-ws-...`); el
+  endpoint de workspace da 403 «access denied» y el público da 401 «incorrect
+  API key». Fix en la **consola de Alibaba**: dar acceso al workspace, o crear
+  una API key pública (no-workspace). No es código.
+- **`amazon-bedrock`** (BLOQUEADO): `ValidationException` hasta pedir **acceso
+  a los modelos en la consola de Bedrock** (Model access → request). Usa la
+  AWS CLI ya logueada; región de `AWS_BEDROCK_REGION`.
+
+Azure: Sergio pidió los modelos grandes (aprobación de cuota pendiente).
 
 ### Lo que sigue, en orden, para Codex-como-Dominus
 
