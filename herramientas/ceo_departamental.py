@@ -320,15 +320,18 @@ def analizar_agentes(especificaciones: list[str] | None) -> list[tuple[str, str]
     atiende sólo los trabajos de ese tipo. Sin declarar nada queda el modelo
     directo de comodín: es el piso que no depende de ninguna CLI instalada.
 
-    Dos agentes para el mismo tipo se rechazan. Si los dos dicen atender
-    «refactor», quién ejecuta lo decidiría el orden del diccionario, que no es
-    una regla que nadie haya tomado.
+    Varios agentes para el mismo tipo **no** son ambiguos: forman una cadena de
+    respaldo en el orden en que se declararon. `codex:liviano opencode:liviano`
+    quiere decir «probá Codex —suscripción, gratis al margen—, y si se queda
+    sin cuota, caé a OpenCode». El ejecutor recorre la cadena; el primero que
+    deja trabajo escrito la corta. Sólo se rechaza el duplicado exacto —la misma
+    clase para el mismo tipo—, que no agrega un respaldo, repite el primero.
     """
     if not especificaciones:
         return [("modelo", "*")]
 
     pares: list[tuple[str, str]] = []
-    tomados: dict[str, str] = {}
+    vistos: set[tuple[str, str]] = set()
     for cruda in especificaciones:
         clase, separador, tipo = str(cruda).partition(":")
         clase = clase.strip()
@@ -347,14 +350,14 @@ def analizar_agentes(especificaciones: list[str] | None) -> list[tuple[str, str]
             raise EspecificacionDeAgenteInvalida(
                 f"«{cruda}» abre los dos puntos y no dice para qué tipo de trabajo"
             )
-        if tipo in tomados:
+        if (clase, tipo) in vistos:
             donde = "de comodín" if tipo == "*" else f"para «{tipo}»"
             raise EspecificacionDeAgenteInvalida(
-                f"«{clase}» y «{tomados[tipo]}» quedan los dos {donde}: "
-                "no habría forma de elegir cuál ejecuta"
+                f"«{clase}» {donde} está declarado dos veces: repetir la misma "
+                "clase no agrega un respaldo, sólo el mismo agente otra vez"
             )
 
-        tomados[tipo] = clase
+        vistos.add((clase, tipo))
         pares.append((clase, tipo))
 
     return pares

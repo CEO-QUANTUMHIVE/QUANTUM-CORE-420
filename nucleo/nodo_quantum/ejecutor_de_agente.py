@@ -36,9 +36,18 @@ class EjecutorDeAgente:
 
     Si llega un trabajo sin un adaptador específico para su tipo, se usa el
     comodín ``"*"`` del mismo departamento. Si tampoco existe, se rechaza.
+
+    Para un mismo ``(departamento, tipo)`` se puede registrar más de un
+    adaptador: quedan como una **cadena de respaldo** en el orden en que se
+    registraron. El ejecutor la recorre y, si un agente falla sin dejar nada
+    escrito —una suscripción sin cuota, una CLI que no está instalada—, pasa al
+    siguiente. Es el fallback por cuota que OmniRoute no da: OmniRoute enruta
+    modelos de API, no CLIs de código que escriben archivos.
     """
 
-    adaptadores: dict[tuple[str, str], AdaptadorDeDepartamento] = field(default_factory=dict)
+    adaptadores: dict[tuple[str, str], list[AdaptadorDeDepartamento]] = field(
+        default_factory=dict
+    )
     accion_por_defecto: str = "ejecutar_trabajo"
 
     def registrar(
@@ -49,7 +58,11 @@ class EjecutorDeAgente:
     ) -> None:
         if not isinstance(adaptador, AdaptadorDeDepartamento):
             raise TypeError("el adaptador no cumple AdaptadorDeDepartamento")
-        self.adaptadores[(str(departamento_id), str(tipo_trabajo))] = adaptador
+        # Se agrega al final: registrar dos veces el mismo par arma la cadena
+        # de respaldo en orden. El primero es el preferido; el resto, respaldo.
+        self.adaptadores.setdefault((str(departamento_id), str(tipo_trabajo)), []).append(
+            adaptador
+        )
 
     def ejecutar(self, trabajo: dict[str, Any]) -> dict[str, Any]:
         departamento = str(trabajo.get("departamento_id") or "")
@@ -58,8 +71,8 @@ class EjecutorDeAgente:
             or (trabajo.get("instruccion_control") or {}).get("tipo_trabajo")
             or ""
         )
-        adaptador = self._resolver(departamento, tipo)
-        if adaptador is None:
+        cadena = self._resolver(departamento, tipo)
+        if not cadena:
             raise DepartamentoSinAdaptador(
                 f"este nodo no atiende al departamento {departamento or '(vacío)'}"
                 + (f" con tipo «{tipo}»" if tipo else "")
@@ -67,13 +80,58 @@ class EjecutorDeAgente:
 
         control = trabajo.get("instruccion_control") or {}
         accion = str(control.get("accion") or trabajo.get("titulo") or self.accion_por_defecto)
+        carga = self._carga(trabajo, control)
 
-        salida = adaptador.accionar(accion, self._carga(trabajo, control))
+        saltados: list[dict[str, Any]] = []
+        for indice, adaptador in enumerate(cadena):
+            es_ultimo = indice == len(cadena) - 1
+            try:
+                salida = adaptador.accionar(accion, carga)
+            except Exception as error:  # noqa: BLE001 — se prueba el siguiente
+                # Un solo adaptador que revienta se comporta como siempre: la
+                # excepción sube y el nodo la registra. Con cadena, en cambio,
+                # una CLI que no está no puede tumbar el trabajo entero.
+                if es_ultimo and not saltados:
+                    raise
+                saltados.append(
+                    self._salto(adaptador, f"{type(error).__name__}: {error}")
+                )
+                continue
 
+            estado = str(salida.get("estado") or "completada").strip().lower()
+            # Un fallo sin commit es un agente que no dejó nada: se prueba el
+            # siguiente. Un fallo CON commit ya escribió: encadenar lo pisaría,
+            # así que se corta y se devuelve tal cual.
+            sin_trabajo = estado == "fallida" and not salida.get("commit")
+            if not sin_trabajo:
+                return self._formar_resultado(adaptador, salida, trabajo, saltados)
+
+            saltados.append(self._salto(adaptador, str(salida.get("resultado") or "sin_cambios")))
+
+        # Ninguno de la cadena pudo. Se devuelve un fallo con el rastro de todos
+        # los intentos, para que el nodo lo marque fallido (ver trampa 29) con
+        # un motivo que diga qué se probó.
+        motivo = "; ".join(f"{s['agente']}: {s['motivo']}" for s in saltados)
+        sintetico = {"estado": "fallida", "resultado": f"ningún agente pudo — {motivo}"}
+        return self._formar_resultado(cadena[-1], sintetico, trabajo, saltados)
+
+    def _formar_resultado(
+        self,
+        adaptador: AdaptadorDeDepartamento,
+        salida: dict[str, Any],
+        trabajo: dict[str, Any],
+        saltados: list[dict[str, Any]],
+    ) -> dict[str, Any]:
+        evidencias = self._evidencias(trabajo, salida)
+        # Cada agente que se saltó queda escrito: por qué falló y quién era.
+        evidencias += [
+            {"tipo": "agente_saltado", "agente": s["agente"], "motivo": s["motivo"]}
+            for s in saltados
+        ]
         return {
             "estado": salida.get("estado", "completada"),
             "resumen": salida.get("resultado", ""),
-            "evidencias": self._evidencias(trabajo, salida),
+            "evidencias": evidencias,
             "resultado": {
                 # El protocolo no obliga a declarar `agente`; si el adaptador
                 # no lo dice, sirve su tipo para saber quién ejecutó.
@@ -86,8 +144,18 @@ class EjecutorDeAgente:
                 "tokens_salida": salida.get("tokens_salida", 0),
                 "modelo": salida.get("modelo"),
                 "proveedor": salida.get("proveedor"),
+                # Los agentes que se probaron y no pudieron, para la cola.
+                "agentes_saltados": saltados,
             },
         }
+
+    @staticmethod
+    def _salto(adaptador: AdaptadorDeDepartamento, motivo: str) -> dict[str, str]:
+        try:
+            agente = adaptador.describir().get("agente") or type(adaptador).__name__
+        except Exception:  # noqa: BLE001 — un describir roto no puede tapar el motivo
+            agente = type(adaptador).__name__
+        return {"agente": str(agente), "motivo": motivo[:300]}
 
     # ── Interno ───────────────────────────────────────────────────────────
 
@@ -109,13 +177,13 @@ class EjecutorDeAgente:
 
     def _resolver(
         self, departamento: str, tipo: str
-    ) -> AdaptadorDeDepartamento | None:
-        """Busca el adaptador específico, luego el comodín del departamento."""
+    ) -> list[AdaptadorDeDepartamento]:
+        """La cadena específica del tipo, o la del comodín. Vacía si no hay."""
         if tipo:
             clave = (departamento, tipo)
-            if clave in self.adaptadores:
+            if self.adaptadores.get(clave):
                 return self.adaptadores[clave]
-        return self.adaptadores.get((departamento, "*"))
+        return self.adaptadores.get((departamento, "*"), [])
 
     @staticmethod
     def _evidencias(trabajo: dict[str, Any], salida: dict[str, Any]) -> list[dict[str, Any]]:

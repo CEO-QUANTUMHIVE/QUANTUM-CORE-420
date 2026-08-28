@@ -84,16 +84,35 @@ def test_una_clase_desconocida_se_rechaza_nombrando_las_validas():
     assert "kimi" in str(error.value)
 
 
-def test_dos_agentes_para_el_mismo_tipo_es_ambiguo_y_se_rechaza():
-    """Si dos workers dicen atender «refactor», no hay forma de elegir."""
+def test_dos_clases_para_el_mismo_tipo_forman_una_cadena_de_respaldo():
+    """Dos workers distintos para «refactor» ya no son ambiguos: son cadena.
+
+    El orden es la preferencia: primero Codex —suscripción, gratis al margen—,
+    y si se queda sin cuota, cae a OpenCode.
+    """
+    assert analizar_agentes(["codex:refactor", "opencode:refactor"]) == [
+        ("codex", "refactor"),
+        ("opencode", "refactor"),
+    ]
+
+
+def test_dos_comodines_forman_una_cadena_para_todo_el_departamento():
+    assert analizar_agentes(["codex", "opencode"]) == [
+        ("codex", "*"),
+        ("opencode", "*"),
+    ]
+
+
+def test_la_misma_clase_repetida_para_un_tipo_se_rechaza():
+    """Repetir la misma clase no agrega respaldo: es el mismo agente otra vez."""
     with pytest.raises(EspecificacionDeAgenteInvalida) as error:
-        analizar_agentes(["claude-code:refactor", "codex:refactor"])
-    assert "refactor" in str(error.value)
+        analizar_agentes(["codex:liviano", "codex:liviano"])
+    assert "dos veces" in str(error.value)
 
 
-def test_dos_comodines_tambien_son_ambiguos():
+def test_la_misma_clase_repetida_de_comodin_se_rechaza():
     with pytest.raises(EspecificacionDeAgenteInvalida):
-        analizar_agentes(["modelo", "claude-code"])
+        analizar_agentes(["modelo", "modelo"])
 
 
 def test_el_tipo_vacio_despues_de_los_dos_puntos_se_rechaza():

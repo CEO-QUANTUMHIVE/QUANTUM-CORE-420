@@ -202,3 +202,114 @@ def test_sin_consumo_del_adaptador_los_tokens_quedan_en_cero():
     assert salida["resultado"]["tokens_entrada"] == 0
     assert salida["resultado"]["tokens_salida"] == 0
     assert salida["resultado"]["modelo"] is None
+
+
+# ── Cadena de respaldo: cuota agotada pasa al siguiente ────────────────────
+#
+# Un agente de suscripción sin cuota devuelve estado="fallida" sin dejar commit
+# (ver trampa 30). Registrar varios adaptadores para el mismo tipo arma una
+# cadena ordenada: el ejecutor prueba en orden y, si uno falla sin escribir
+# nada, registra el motivo y pasa al siguiente. Es el respaldo por cuota que
+# OmniRoute no puede dar, porque no enruta CLIs de código sino modelos de API.
+
+
+class AdaptadorSinCuota(AdaptadorFalso):
+    """Falla como un agente sin cuota: estado fallida, sin commit."""
+
+    def __init__(self, departamento_id: str, motivo: str = "sin cuota") -> None:
+        super().__init__(departamento_id)
+        self._motivo = motivo
+
+    def accionar(self, accion, control):
+        self.llamadas.append(("accionar", {"accion": accion, "control": control}))
+        return {"estado": "fallida", "resultado": f"sin_cambios: {self._motivo}", "commit": None}
+
+
+class AdaptadorFallaPeroEscribio(AdaptadorFalso):
+    """Falla, pero ya dejó un commit: la cadena no debe seguir y pisarlo."""
+
+    def accionar(self, accion, control):
+        self.llamadas.append(("accionar", {"accion": accion, "control": control}))
+        return {"estado": "fallida", "resultado": "pruebas en rojo", "commit": "abc1234"}
+
+
+class AdaptadorQueRevienta(AdaptadorFalso):
+    """Lanza, como una CLI que no está instalada."""
+
+    def accionar(self, accion, control):
+        self.llamadas.append(("accionar", {}))
+        raise RuntimeError("no se encontró el ejecutable «codex»")
+
+
+def _corrio(adaptador) -> bool:
+    return any(nombre == "accionar" for nombre, _ in adaptador.llamadas)
+
+
+def test_si_el_primero_no_deja_nada_prueba_el_siguiente():
+    e = EjecutorDeAgente()
+    primero, segundo = AdaptadorSinCuota(WEB), AdaptadorFalso(WEB)
+    e.registrar(WEB, primero)
+    e.registrar(WEB, segundo)
+    salida = e.ejecutar(trabajo())
+    assert _corrio(primero) and _corrio(segundo)
+    assert salida["estado"] == "aceptada", "el segundo agente completó el trabajo"
+
+
+def test_el_agente_saltado_queda_registrado_con_su_motivo():
+    e = EjecutorDeAgente()
+    e.registrar(WEB, AdaptadorSinCuota(WEB, "You've hit your usage limit"))
+    e.registrar(WEB, AdaptadorFalso(WEB))
+    salida = e.ejecutar(trabajo())
+    saltados = [ev for ev in salida["evidencias"] if ev["tipo"] == "agente_saltado"]
+    assert saltados, "el intento fallido tiene que quedar escrito"
+    assert "usage limit" in saltados[0]["motivo"]
+
+
+def test_si_el_primero_ya_escribio_no_se_prueba_el_siguiente():
+    """Un fallo con commit no cascadea: encadenar pisaría lo ya escrito."""
+    e = EjecutorDeAgente()
+    primero, segundo = AdaptadorFallaPeroEscribio(WEB), AdaptadorFalso(WEB)
+    e.registrar(WEB, primero)
+    e.registrar(WEB, segundo)
+    salida = e.ejecutar(trabajo())
+    assert _corrio(primero) and not _corrio(segundo)
+    assert salida["estado"] == "fallida"
+
+
+def test_el_primero_que_completa_corta_la_cadena():
+    e = EjecutorDeAgente()
+    primero, segundo = AdaptadorFalso(WEB), AdaptadorFalso(WEB)
+    e.registrar(WEB, primero)
+    e.registrar(WEB, segundo)
+    e.ejecutar(trabajo())
+    assert _corrio(primero) and not _corrio(segundo)
+
+
+def test_una_excepcion_del_agente_tambien_cascadea():
+    e = EjecutorDeAgente()
+    primero, segundo = AdaptadorQueRevienta(WEB), AdaptadorFalso(WEB)
+    e.registrar(WEB, primero)
+    e.registrar(WEB, segundo)
+    salida = e.ejecutar(trabajo())
+    assert _corrio(primero) and _corrio(segundo)
+    assert salida["estado"] == "aceptada"
+    saltados = [ev for ev in salida["evidencias"] if ev["tipo"] == "agente_saltado"]
+    assert saltados and "codex" in saltados[0]["motivo"]
+
+
+def test_si_ninguno_puede_el_trabajo_falla_con_el_rastro():
+    e = EjecutorDeAgente()
+    e.registrar(WEB, AdaptadorSinCuota(WEB, "sin cuota A"))
+    e.registrar(WEB, AdaptadorSinCuota(WEB, "sin cuota B"))
+    salida = e.ejecutar(trabajo())
+    assert salida["estado"] == "fallida"
+    saltados = [ev for ev in salida["evidencias"] if ev["tipo"] == "agente_saltado"]
+    assert len(saltados) == 2, "los dos intentos fallidos tienen que quedar escritos"
+
+
+def test_un_solo_adaptador_que_revienta_sigue_propagando():
+    """Sin cadena, el comportamiento no cambia: la excepción sube al nodo."""
+    e = EjecutorDeAgente()
+    e.registrar(WEB, AdaptadorQueRevienta(WEB))
+    with pytest.raises(RuntimeError, match="codex"):
+        e.ejecutar(trabajo())
