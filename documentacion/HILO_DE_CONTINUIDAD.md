@@ -122,10 +122,12 @@ Se agregaron tres proveedores al bloque `provider`, con claves por `${VAR}`
   clave `AZURE_VPS_API_KEY`, despliegue `gpt-41-mini`. **Es la cuenta con
   crédito** (la otra, `azure`/`AZURE_OPENAI_*`, no tiene). Verificado vivo,
   1.1 s. Si la clave no está en el entorno: `opencode auth login` → azure-vps.
-- **`alibaba`** (BLOQUEADO): la clave es de **workspace** (`sk-ws-...`); el
-  endpoint de workspace da 403 «access denied» y el público da 401 «incorrect
-  API key». Fix en la **consola de Alibaba**: dar acceso al workspace, o crear
-  una API key pública (no-workspace). No es código.
+- **`alibaba`** ANDA (verificado, `qwen-plus` 1.8 s). El 403 «Workspace
+  endpoint access denied» era un **typo de una letra** en el host de
+  `DASHSCOPE_URL`: la clave de workspace es de `...gehuf1e9` y la URL apuntaba
+  a `...gehaf1e9`. Corregido en `.env.local`. Alibaba internacional obliga
+  claves de workspace (`sk-ws-`), así que el endpoint correcto es el del
+  workspace, no el público.
 - **`amazon-bedrock`** (BLOQUEADO): `ValidationException` hasta pedir **acceso
   a los modelos en la consola de Bedrock** (Model access → request). Usa la
   AWS CLI ya logueada; región de `AWS_BEDROCK_REGION`.
