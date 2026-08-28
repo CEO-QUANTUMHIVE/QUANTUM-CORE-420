@@ -1121,7 +1121,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_herramientas_crear_vm_oracle_ps1",
+      "id": "herramientas_crear_vm_oracle",
       "label": "crear_vm_oracle.ps1",
       "file_type": "code",
       "source_file": "herramientas/crear_vm_oracle.ps1",
@@ -1822,6 +1822,102 @@
       "file_type": "code",
       "source_file": "herramientas/interruptor_aws.ps1",
       "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_preparar_vm_oracle",
+      "label": "preparar_vm_oracle.sh",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "c_users_sergio_desktop_quantumhive_federado_quantumcore_limpio_herramientas_preparar_vm_oracle_sh__entry",
+      "label": "preparar_vm_oracle.sh script",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_preparar_vm_oracle_mostrar_ayuda",
+      "label": "mostrar_ayuda()",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L16",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_preparar_vm_oracle_fallar",
+      "label": "fallar()",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L40",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_preparar_vm_oracle_agregar_agente",
+      "label": "agregar_agente()",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L45",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_preparar_vm_oracle_comando_de_agente",
+      "label": "comando_de_agente()",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L118",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_preparar_vm_oracle_paquete_de_agente",
+      "label": "paquete_de_agente()",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L126",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "herramientas_preparar_vm_oracle_verificar",
+      "label": "verificar()",
+      "file_type": "code",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L134",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
       "_origin": "ast"
     },
     {
@@ -12529,6 +12625,94 @@
       "_origin": "ast"
     },
     {
+      "id": "pruebas_test_finales_de_linea",
+      "label": "test_finales_de_linea.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_guiones",
+      "label": "_guiones()",
+      "file_type": "code",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_py_path",
+      "label": "Path",
+      "file_type": "code",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_test_hay_guiones_de_shell_versionados",
+      "label": "test_hay_guiones_de_shell_versionados()",
+      "file_type": "code",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L42",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_test_git_saca_el_guion_en_lf",
+      "label": "test_git_saca_el_guion_en_lf()",
+      "file_type": "code",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_test_el_guion_no_tiene_retornos_de_carro_en_el_disco",
+      "label": "test_el_guion_no_tiene_retornos_de_carro_en_el_disco()",
+      "file_type": "code",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L62",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_rationale_1",
+      "label": "Un guion de shell tiene que salir del repositorio en LF, siempre.  El 27/08 se",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_rationale_34",
+      "label": "Los `.sh` que git tiene versionados, no los que haya sueltos.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_rationale_43",
+      "label": "Si no hay ninguno, las pruebas de abajo pasarían sin comprobar nada.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L43",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_rationale_49",
+      "label": "`git check-attr` es quien decide, no lo que uno lea en un archivo.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L49",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_finales_de_linea_rationale_63",
+      "label": "La comprobación de verdad: lo que se copiaría a la VM tal cual está.",
+      "file_type": "rationale",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L63",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_github_a_memoria_py",
       "label": "test_github_a_memoria.py",
       "file_type": "code",
@@ -13566,6 +13750,54 @@
       "file_type": "code",
       "source_file": "pruebas/test_nodo_quantum.py",
       "source_location": "L85",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_preparar_vm_oracle",
+      "label": "test_preparar_vm_oracle.py",
+      "file_type": "code",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_preparar_vm_oracle_test_el_guion_tiene_sintaxis_bash_valida",
+      "label": "test_el_guion_tiene_sintaxis_bash_valida()",
+      "file_type": "code",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_preparar_vm_oracle_test_la_ayuda_no_necesita_una_vm_ni_hace_cambios",
+      "label": "test_la_ayuda_no_necesita_una_vm_ni_hace_cambios()",
+      "file_type": "code",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_preparar_vm_oracle_test_un_agente_desconocido_se_rechaza_antes_de_tocar_el_sistema",
+      "label": "test_un_agente_desconocido_se_rechaza_antes_de_tocar_el_sistema()",
+      "file_type": "code",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_preparar_vm_oracle_test_no_ejecuta_instaladores_descargados_ni_npm_como_root",
+      "label": "test_no_ejecuta_instaladores_descargados_ni_npm_como_root()",
+      "file_type": "code",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L51",
+      "_origin": "ast"
+    },
+    {
+      "id": "pruebas_test_preparar_vm_oracle_test_el_aprovisionador_indica_el_siguiente_paso",
+      "label": "test_el_aprovisionador_indica_el_siguiente_paso()",
+      "file_type": "code",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L59",
       "_origin": "ast"
     },
     {
@@ -16217,7 +16449,7 @@
       "_origin": "ast"
     },
     {
-      "id": "c_users_sergio_desktop_quantumcore_limpio_documentacion_hilo_de_continuidad_md",
+      "id": "documentacion_hilo_de_continuidad",
       "label": "HILO_DE_CONTINUIDAD.md",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
@@ -16325,7 +16557,7 @@
       "label": "Memoria evolutiva (19/08)",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "ast"
     },
     {
@@ -16333,7 +16565,7 @@
       "label": "Robustez del bucle del CEO (19/08, `d844769`)",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "_origin": "ast"
     },
     {
@@ -16341,7 +16573,7 @@
       "label": "Área Trabajos del panel, conectada (20/08)",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "ast"
     },
     {
@@ -16349,7 +16581,7 @@
       "label": "Cierre de sesión (20/08)",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "ast"
     },
     {
@@ -16357,7 +16589,7 @@
       "label": "Comandos",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L332",
+      "source_location": "L335",
       "_origin": "ast"
     },
     {
@@ -16365,7 +16597,7 @@
       "label": "Para arrancar la sesión nueva",
       "file_type": "document",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "_origin": "ast"
     },
     {
@@ -17233,6 +17465,54 @@
       "_origin": "ast"
     },
     {
+      "id": "documentacion_preparar_vm_oracle",
+      "label": "PREPARAR_VM_ORACLE.md",
+      "file_type": "document",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_preparar_vm_oracle_preparar_la_vm_de_oracle",
+      "label": "Preparar la VM de Oracle",
+      "file_type": "document",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_preparar_vm_oracle_primera_preparación",
+      "label": "Primera preparación",
+      "file_type": "document",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_preparar_vm_oracle_qué_deja_listo",
+      "label": "Qué deja listo",
+      "file_type": "document",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_preparar_vm_oracle_autenticación_y_verificación",
+      "label": "Autenticación y verificación",
+      "file_type": "document",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
+      "_origin": "ast"
+    },
+    {
+      "id": "documentacion_preparar_vm_oracle_arranque_focalizado_del_ceo",
+      "label": "Arranque focalizado del CEO",
+      "file_type": "document",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L79",
+      "_origin": "ast"
+    },
+    {
       "id": "c_users_sergio_desktop_quantumcore_limpio_documentacion_resumen_para_chatgpt_md",
       "label": "RESUMEN_PARA_CHATGPT.md",
       "file_type": "document",
@@ -18095,7 +18375,7 @@
       "label": "api_quantumcore.trabajos",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18464,7 +18744,7 @@
       "label": "20260819020000_actualizar_y_armar.sql",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18842,7 +19122,7 @@
       "label": "publicar_resultado",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18941,7 +19221,7 @@
       "label": "actualizado_en",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -18986,7 +19266,7 @@
       "label": "segundos_maximos",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19013,7 +19293,7 @@
       "label": "mutable",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19148,7 +19428,7 @@
       "label": "historial_inmutable",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19184,7 +19464,7 @@
       "label": "revertir_memoria",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19337,7 +19617,7 @@
       "label": "20260820010000_trabajos_del_panel.sql",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19481,7 +19761,7 @@
       "label": "registrar_evento_interno",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19661,7 +19941,7 @@
       "label": "aprobada",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -19715,7 +19995,7 @@
       "label": "quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20039,7 +20319,7 @@
       "label": "Panel redesplegado",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20561,7 +20841,7 @@
       "label": "gen_random_uuid",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20821,8 +21101,8 @@
       "id": "sem_concepto_4e61ccc7252c26fd7416",
       "label": "psycopg",
       "file_type": "concepto",
-      "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
-      "source_location": "L15",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20930,7 +21210,7 @@
       "label": "correlacion_id",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20966,7 +21246,16 @@
       "label": "sólo de `usuario_autoridad_id",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_524afb3ad94e005e0014",
+      "label": "sudo npm",
+      "file_type": "concepto",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -20976,6 +21265,15 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/README.md",
       "source_location": "L17",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_535892915503062c1d48",
+      "label": "--agente",
+      "file_type": "concepto",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21164,7 +21462,7 @@
       "label": "20260819050000_reflejo_automatico.sql",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21362,7 +21660,7 @@
       "label": "MEMORIA_EVOLUTIVA_OK ",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21614,7 +21912,7 @@
       "label": "useEffect",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21695,7 +21993,7 @@
       "label": "renovar_reserva",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21731,7 +22029,7 @@
       "label": "Documento para seguir con ChatGPT",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21812,7 +22110,7 @@
       "label": "public.trabajos_del_panel",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22001,7 +22299,7 @@
       "label": "resumenes_reflejar_en_global",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22199,7 +22497,7 @@
       "label": "actualizar_resumen_departamento",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22465,6 +22763,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_7804a56a5c7636cc0581",
+      "label": "ubuntu",
+      "file_type": "concepto",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_785c2f1439a0dd199483",
       "label": "ARQUITECTURA.md",
       "file_type": "concepto",
@@ -22649,7 +22956,7 @@
       "label": "borrar_resumen_departamento",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22694,7 +23001,7 @@
       "label": "CEO-QUANTUMHIVE",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22955,7 +23262,7 @@
       "label": "eventos.correlacion_id",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23000,7 +23307,7 @@
       "label": "GitHub App verificada en funcionamiento",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23027,7 +23334,7 @@
       "label": "Migración `20260820010000_trabajos_del_panel.sql",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23144,7 +23451,7 @@
       "label": "20260819010000_memoria_mutable.sql",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23342,7 +23649,7 @@
       "label": "page.tsx",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23486,7 +23793,7 @@
       "label": "armar_memoria_global",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23711,7 +24018,7 @@
       "label": "verificarPanel",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23873,7 +24180,7 @@
       "label": "20260819030000_revertir_y_borrar.sql",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23990,7 +24297,7 @@
       "label": "FOR UPDATE",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24026,7 +24333,7 @@
       "label": "jsonb",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24071,7 +24378,7 @@
       "label": "api_quantumcore.departamentos",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24431,7 +24738,7 @@
       "label": "graphify query",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24504,6 +24811,15 @@
       "file_type": "concepto",
       "source_file": "documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L269",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_concepto_ae992e63f8acabf5c097",
+      "label": "--agente modelo",
+      "file_type": "concepto",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25079,7 +25395,7 @@
       "label": "memorias_globales_origen_tipo_check",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25871,7 +26187,7 @@
       "label": "NodoQuantum.ejecutar_un_ciclo",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26105,7 +26421,7 @@
       "label": "ClienteDeControlPostgres",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26146,6 +26462,15 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_concepto_db1ad8b8f56ebf331e0e",
+      "label": "ceo_departamental.py --agente modelo",
+      "file_type": "concepto",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_concepto_dc070c3b53dda372df70",
       "label": "eventos_fallidos",
       "file_type": "concepto",
@@ -26168,7 +26493,7 @@
       "label": "--agente claude-code",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26177,7 +26502,7 @@
       "label": "borrar_memoria_global",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26195,7 +26520,7 @@
       "label": "usuario_autoridad_id",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26222,7 +26547,7 @@
       "label": "no hay token fijo que guardar ni copiar",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26510,7 +26835,7 @@
       "label": "--agente codex",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26546,7 +26871,7 @@
       "label": "20260819040000_origen_tipo_global.sql",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26555,7 +26880,7 @@
       "label": "validar_memoria_global",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26573,7 +26898,7 @@
       "label": "publicar_rechazo",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26663,7 +26988,7 @@
       "label": "vigente",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26780,7 +27105,7 @@
       "label": "origen_tipo",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -27032,7 +27357,7 @@
       "label": "Not logged in",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -27590,7 +27915,7 @@
       "label": "16 repos",
       "file_type": "concepto",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -27725,6 +28050,15 @@
       "label": "documentacion/planes/PLAN_OPERATIVO.md",
       "file_type": "documento",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
+      "source_location": "L1",
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_documento_93a5735057f6f2ad2b1a",
+      "label": "documentacion/PREPARAR_VM_ORACLE.md",
+      "file_type": "documento",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -28240,16 +28574,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_139a736fcbcb791191d0",
-      "label": "Área Trabajos del panel, conectada (20/08",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_15868d36cd32cf902eab",
       "label": "Propósito",
       "file_type": "seccion",
@@ -28406,6 +28730,16 @@
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L1",
       "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_1bad1bc30341f08ba5f1",
+      "label": "Memoria evolutiva (19/08",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -28745,16 +29079,6 @@
       "file_type": "seccion",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1143",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_2833c088e32b246beb55",
-      "label": "Cierre de sesión (20/08",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -30140,6 +30464,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_68c619d39b94dd304e94",
+      "label": "Comandos",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L335",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_68dfce486cab9dd39dc9",
       "label": "Fase 0 - Auditoría y contrato rector",
       "file_type": "seccion",
@@ -30195,16 +30529,6 @@
       "file_type": "seccion",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L8",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_6c79e15e6789d00dd6c8",
-      "label": "Robustez del bucle del CEO (19/08, `d844769",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -30485,16 +30809,6 @@
       "file_type": "seccion",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L49",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_774c110a67900ab1b2bc",
-      "label": "Para arrancar la sesión nueva",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -31170,6 +31484,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_99c674e54b5a69cc1d46",
+      "label": "Área Trabajos del panel, conectada (20/08",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_9a2bf3536b1030569bf1",
       "label": "Efectos externos no idempotentes",
       "file_type": "seccion",
@@ -31186,6 +31510,16 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L128",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_9b404f487423ad81a541",
+      "label": "Primera preparación",
+      "file_type": "seccion",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -31225,6 +31559,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L64",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_9d8e9082934a474f190d",
+      "label": "Para arrancar la sesión nueva",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L364",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -31470,6 +31814,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_a6d3663c9595b6f8a834",
+      "label": "Robustez del bucle del CEO (19/08, `d844769",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_a6eb05d97060020497c7",
       "label": "Fronteras",
       "file_type": "seccion",
@@ -31630,16 +31984,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_ae6438eccabc3a4863b5",
-      "label": "Memoria evolutiva (19/08",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_af0b39fe038e35c2483e",
       "label": "Registros",
       "file_type": "seccion",
@@ -31710,6 +32054,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_b2a2cd5e28041d6f918e",
+      "label": "Arranque focalizado del CEO",
+      "file_type": "seccion",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L79",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_b3446da86d5e732f992f",
       "label": "Abrir la demostración visual",
       "file_type": "seccion",
@@ -31725,6 +32079,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L178",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_b4f35732d948b8be9195",
+      "label": "Qué deja listo",
+      "file_type": "seccion",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -31840,16 +32204,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_bb5bfda83407c89f6f01",
-      "label": "Comandos",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L332",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_bbb70a538655f77076f3",
       "label": "14.1 Plano central de QuantumCore",
       "file_type": "seccion",
@@ -31955,6 +32309,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L10",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_c0aacfafa7e166e48db1",
+      "label": "Autenticación y verificación",
+      "file_type": "seccion",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -32360,16 +32724,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_d39e14eb8cb98a461078",
-      "label": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
-      "file_type": "seccion",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
-      "nivel": 1,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_d43f5e8dcac72ef48156",
       "label": "Elementos que faltan",
       "file_type": "seccion",
@@ -32610,6 +32964,16 @@
       "extractor_version": "1.0.0"
     },
     {
+      "id": "sem_seccion_de8696e8db24fd3e3e18",
+      "label": "Cierre de sesión (20/08",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "nivel": 2,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
       "id": "sem_seccion_dea85503ac38ffd8e6eb",
       "label": "3. Decisiones aprobadas conceptualmente",
       "file_type": "seccion",
@@ -32816,6 +33180,16 @@
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L846",
       "nivel": 3,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_eb8840469589fe0431f6",
+      "label": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
+      "file_type": "seccion",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L352",
+      "nivel": 1,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -33085,6 +33459,16 @@
       "file_type": "seccion",
       "source_file": "documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
       "source_location": "L185",
+      "nivel": 1,
+      "_origin": "semantico_local",
+      "extractor_version": "1.0.0"
+    },
+    {
+      "id": "sem_seccion_f83cd178af41a3dd0ef3",
+      "label": "Preparar la VM de Oracle",
+      "file_type": "seccion",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
       "nivel": 1,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -35656,7 +36040,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_crear_vm_oracle_ps1",
+      "source": "herramientas_crear_vm_oracle",
       "target": "herramientas_crear_vm_oracle_invocar",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -37563,6 +37947,119 @@
       "source_file": "herramientas/iniciar_panel.py",
       "source_location": "L88",
       "weight": 1.0
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle",
+      "target": "c_users_sergio_desktop_quantumhive_federado_quantumcore_limpio_herramientas_preparar_vm_oracle_sh__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle",
+      "target": "herramientas_preparar_vm_oracle_mostrar_ayuda",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle",
+      "target": "herramientas_preparar_vm_oracle_fallar",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle",
+      "target": "herramientas_preparar_vm_oracle_agregar_agente",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle",
+      "target": "herramientas_preparar_vm_oracle_comando_de_agente",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle",
+      "target": "herramientas_preparar_vm_oracle_paquete_de_agente",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle",
+      "target": "herramientas_preparar_vm_oracle_verificar",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "c_users_sergio_desktop_quantumhive_federado_quantumcore_limpio_herramientas_preparar_vm_oracle_sh__entry",
+      "target": "herramientas_preparar_vm_oracle_fallar",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L62",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "c_users_sergio_desktop_quantumhive_federado_quantumcore_limpio_herramientas_preparar_vm_oracle_sh__entry",
+      "target": "herramientas_preparar_vm_oracle_agregar_agente",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L72",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "c_users_sergio_desktop_quantumhive_federado_quantumcore_limpio_herramientas_preparar_vm_oracle_sh__entry",
+      "target": "herramientas_preparar_vm_oracle_mostrar_ayuda",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L80",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "c_users_sergio_desktop_quantumhive_federado_quantumcore_limpio_herramientas_preparar_vm_oracle_sh__entry",
+      "target": "herramientas_preparar_vm_oracle_verificar",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L194",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "herramientas_preparar_vm_oracle_agregar_agente",
+      "target": "herramientas_preparar_vm_oracle_fallar",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "herramientas/preparar_vm_oracle.sh",
+      "source_location": "L49",
+      "weight": 1.0,
+      "context": "call"
     },
     {
       "source": "c_users_sergio_desktop_quantumcore_limpio_herramientas_probar_concurrencia_fase_3_py",
@@ -63504,6 +64001,157 @@
       "weight": 1.0
     },
     {
+      "source": "pruebas_test_finales_de_linea",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea",
+      "target": "pruebas_test_finales_de_linea_guiones",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_guiones",
+      "target": "pruebas_test_finales_de_linea_py_path",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea",
+      "target": "pruebas_test_finales_de_linea_test_hay_guiones_de_shell_versionados",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea",
+      "target": "pruebas_test_finales_de_linea_test_git_saca_el_guion_en_lf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_test_git_saca_el_guion_en_lf",
+      "target": "pruebas_test_finales_de_linea_py_path",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea",
+      "target": "pruebas_test_finales_de_linea_test_el_guion_no_tiene_retornos_de_carro_en_el_disco",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_test_el_guion_no_tiene_retornos_de_carro_en_el_disco",
+      "target": "pruebas_test_finales_de_linea_py_path",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_test_hay_guiones_de_shell_versionados",
+      "target": "pruebas_test_finales_de_linea_guiones",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_rationale_1",
+      "target": "pruebas_test_finales_de_linea",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_rationale_34",
+      "target": "pruebas_test_finales_de_linea_guiones",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_rationale_43",
+      "target": "pruebas_test_finales_de_linea_test_hay_guiones_de_shell_versionados",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_rationale_49",
+      "target": "pruebas_test_finales_de_linea_test_git_saca_el_guion_en_lf",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_finales_de_linea_rationale_63",
+      "target": "pruebas_test_finales_de_linea_test_el_guion_no_tiene_retornos_de_carro_en_el_disco",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_finales_de_linea.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
       "source": "c_users_sergio_desktop_quantumcore_limpio_pruebas_test_github_a_memoria_py",
       "target": "pathlib",
       "relation": "imports_from",
@@ -65615,6 +66263,91 @@
       "confidence": "EXTRACTED",
       "source_file": "pruebas/test_nodo_quantum.py",
       "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "shutil",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "subprocess",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "pruebas_test_preparar_vm_oracle_test_el_guion_tiene_sintaxis_bash_valida",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "pruebas_test_preparar_vm_oracle_test_la_ayuda_no_necesita_una_vm_ni_hace_cambios",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "pruebas_test_preparar_vm_oracle_test_un_agente_desconocido_se_rechaza_antes_de_tocar_el_sistema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "pruebas_test_preparar_vm_oracle_test_no_ejecuta_instaladores_descargados_ni_npm_como_root",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "pruebas_test_preparar_vm_oracle",
+      "target": "pruebas_test_preparar_vm_oracle_test_el_aprovisionador_indica_el_siguiente_paso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pruebas/test_preparar_vm_oracle.py",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -69577,7 +70310,7 @@
       "weight": 1.0
     },
     {
-      "source": "c_users_sergio_desktop_quantumcore_limpio_documentacion_hilo_de_continuidad_md",
+      "source": "documentacion_hilo_de_continuidad",
       "target": "documentacion_hilo_de_continuidad_hilo_de_continuidad",
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -69690,7 +70423,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 1.0
     },
     {
@@ -69699,7 +70432,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 1.0
     },
     {
@@ -69708,7 +70441,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 1.0
     },
     {
@@ -69717,7 +70450,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 1.0
     },
     {
@@ -69726,7 +70459,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L332",
+      "source_location": "L335",
       "weight": 1.0
     },
     {
@@ -69735,7 +70468,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 1.0
     },
     {
@@ -70681,6 +71414,51 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_preparar_vm_oracle",
+      "target": "documentacion_preparar_vm_oracle_preparar_la_vm_de_oracle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_preparar_vm_oracle_preparar_la_vm_de_oracle",
+      "target": "documentacion_preparar_vm_oracle_primera_preparación",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_preparar_vm_oracle_preparar_la_vm_de_oracle",
+      "target": "documentacion_preparar_vm_oracle_qué_deja_listo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_preparar_vm_oracle_preparar_la_vm_de_oracle",
+      "target": "documentacion_preparar_vm_oracle_autenticación_y_verificación",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "documentacion_preparar_vm_oracle_preparar_la_vm_de_oracle",
+      "target": "documentacion_preparar_vm_oracle_arranque_focalizado_del_ceo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -84099,7 +84877,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84110,7 +84888,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84121,7 +84899,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84132,7 +84910,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -84143,7 +84921,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -90622,7 +91400,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -90633,7 +91411,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -90644,7 +91422,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -90677,7 +91455,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -90688,7 +91466,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95528,7 +96306,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95539,7 +96317,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95550,7 +96328,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95561,7 +96339,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95572,7 +96350,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -95946,7 +96724,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96034,7 +96812,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96067,7 +96845,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96078,7 +96856,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96155,7 +96933,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96188,7 +96966,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96287,7 +97065,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96309,7 +97087,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96441,7 +97219,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96452,7 +97230,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96463,7 +97241,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96639,7 +97417,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96650,7 +97428,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96661,7 +97439,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96672,7 +97450,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96716,7 +97494,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96727,7 +97505,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96738,7 +97516,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -96749,7 +97527,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97255,7 +98033,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97266,7 +98044,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97277,7 +98055,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97442,7 +98220,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -97453,7 +98231,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -98839,7 +99617,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -98850,7 +99628,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -100258,7 +101036,7 @@
       "context": "Memoria evolutiva (19/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L219",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -101336,7 +102114,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -101347,7 +102125,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -101358,7 +102136,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -101369,7 +102147,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -101611,7 +102389,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -102876,7 +103654,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -102887,7 +103665,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -103184,7 +103962,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -103921,7 +104699,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -104116,6 +104894,17 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_4373a2c223004067a108",
       "relation": "coaparece_con",
+      "context": "Preparar la VM de Oracle",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_4373a2c223004067a108",
+      "relation": "coaparece_con",
       "context": "Qué es QuantumCore",
       "confidence": "INFERRED",
       "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
@@ -104141,7 +104930,7 @@
       "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L286",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -104721,6 +105510,17 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_4d7594e57f7d03f35ede",
       "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "coaparece_con",
       "context": "Esquema del sistema (simplificado",
       "confidence": "INFERRED",
       "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
@@ -104758,6 +105558,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L263",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_4e61ccc7252c26fd7416",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -104813,6 +105624,28 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L58",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_524afb3ad94e005e0014",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_535892915503062c1d48",
+      "relation": "coaparece_con",
+      "context": "Primera preparación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -104924,6 +105757,17 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L178",
       "weight": 0.75,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "coaparece_con",
+      "context": "Autenticación y verificación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -105142,7 +105986,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -105176,6 +106020,17 @@
       "confidence": "INFERRED",
       "source_file": "README.md",
       "source_location": "L47",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_7804a56a5c7636cc0581",
+      "relation": "coaparece_con",
+      "context": "Autenticación y verificación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -105296,7 +106151,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -105854,6 +106709,17 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_a942b37ccfaf5a813b14",
       "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
       "context": "Esquema del sistema (simplificado",
       "confidence": "INFERRED",
       "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
@@ -105945,7 +106811,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.5,
       "_origin": "semantico_local"
     },
@@ -105978,7 +106844,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -105990,6 +106856,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L86",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106176,7 +107053,7 @@
       "context": "Comandos",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L332",
+      "source_location": "L335",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106347,12 +107224,23 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_db1ad8b8f56ebf331e0e",
+      "relation": "coaparece_con",
+      "context": "Primera preparación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_dc808ced0cdbae2c4ad1",
       "relation": "coaparece_con",
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106363,7 +107251,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106374,7 +107262,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106429,7 +107317,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106561,7 +107449,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106585,6 +107473,17 @@
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L7",
       "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_3c1e68934eabc4efd6a3",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "coaparece_con",
+      "context": "Arranque focalizado del CEO",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L79",
+      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -106649,7 +107548,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -106660,7 +107559,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -111528,6 +112427,17 @@
     },
     {
       "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_4e61ccc7252c26fd7416",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
       "target": "sem_concepto_50051ed158a96072f8db",
       "relation": "coaparece_con",
       "context": "Arquitectura federada",
@@ -111545,6 +112455,17 @@
       "confidence": "INFERRED",
       "source_file": "README.md",
       "source_location": "L47",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_524afb3ad94e005e0014",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -112212,6 +113133,17 @@
       "source": "sem_concepto_4d7594e57f7d03f35ede",
       "target": "sem_concepto_a942b37ccfaf5a813b14",
       "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
       "context": "Esquema del sistema (simplificado",
       "confidence": "INFERRED",
       "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
@@ -112315,6 +113247,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L133",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4d7594e57f7d03f35ede",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -112858,6 +113801,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_4e61ccc7252c26fd7416",
+      "target": "sem_concepto_524afb3ad94e005e0014",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4e61ccc7252c26fd7416",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_4e61ccc7252c26fd7416",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_4e8b2c7e625843f7e74e",
       "target": "sem_concepto_6c45cb72a36e63d522aa",
       "relation": "coaparece_con",
@@ -113045,6 +114021,39 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_concepto_524afb3ad94e005e0014",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_524afb3ad94e005e0014",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_535892915503062c1d48",
+      "target": "sem_concepto_db1ad8b8f56ebf331e0e",
+      "relation": "coaparece_con",
+      "context": "Primera preparación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_concepto_535a264a0eca72b89d65",
       "target": "sem_concepto_55a644b0c0bf9a0c2b15",
       "relation": "coaparece_con",
@@ -113195,6 +114204,17 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L1004",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_53d1f2f860eec2424056",
+      "target": "sem_concepto_7804a56a5c7636cc0581",
+      "relation": "coaparece_con",
+      "context": "Autenticación y verificación",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -114767,7 +115787,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -114778,7 +115798,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -114789,7 +115809,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -114822,7 +115842,7 @@
       "context": "Cierre de sesión (20/08",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
+      "source_location": "L317",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -114921,7 +115941,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -114932,7 +115952,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -115251,7 +116271,7 @@
       "context": "Robustez del bucle del CEO (19/08, `d844769",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L272",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -118634,6 +119654,17 @@
     },
     {
       "source": "sem_concepto_a942b37ccfaf5a813b14",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "coaparece_con",
+      "context": "Qué deja listo",
+      "confidence": "INFERRED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 0.25,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_concepto_a942b37ccfaf5a813b14",
       "target": "sem_concepto_c0e230164fdc442c804e",
       "relation": "coaparece_con",
       "context": "7.5 Búsqueda",
@@ -118903,7 +119934,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -119046,7 +120077,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -119057,7 +120088,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -119068,7 +120099,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -119079,7 +120110,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -119167,7 +120198,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -119211,7 +120242,7 @@
       "context": "Para arrancar la sesión nueva",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
+      "source_location": "L364",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -120190,7 +121221,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -120201,7 +121232,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -120212,7 +121243,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -120223,7 +121254,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -120234,7 +121265,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -120289,7 +121320,7 @@
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -123341,6 +124372,61 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_documento_93a5735057f6f2ad2b1a",
+      "target": "sem_seccion_9b404f487423ad81a541",
+      "relation": "contiene",
+      "context": "Primera preparación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_93a5735057f6f2ad2b1a",
+      "target": "sem_seccion_b2a2cd5e28041d6f918e",
+      "relation": "contiene",
+      "context": "Arranque focalizado del CEO",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_93a5735057f6f2ad2b1a",
+      "target": "sem_seccion_b4f35732d948b8be9195",
+      "relation": "contiene",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_93a5735057f6f2ad2b1a",
+      "target": "sem_seccion_c0aacfafa7e166e48db1",
+      "relation": "contiene",
+      "context": "Autenticación y verificación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_93a5735057f6f2ad2b1a",
+      "target": "sem_seccion_f83cd178af41a3dd0ef3",
+      "relation": "contiene",
+      "context": "Preparar la VM de Oracle",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_documento_a6b1e6ee753839e67e29",
       "target": "sem_seccion_0e587e1cb6cc465282e8",
       "relation": "contiene",
@@ -123529,12 +124615,12 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_139a736fcbcb791191d0",
+      "target": "sem_seccion_1bad1bc30341f08ba5f1",
       "relation": "contiene",
-      "context": "Área Trabajos del panel, conectada (20/08",
+      "context": "Memoria evolutiva (19/08",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
+      "source_location": "L219",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -123557,17 +124643,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L178",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_2833c088e32b246beb55",
-      "relation": "contiene",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -123617,12 +124692,12 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_6c79e15e6789d00dd6c8",
+      "target": "sem_seccion_68c619d39b94dd304e94",
       "relation": "contiene",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "context": "Comandos",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
+      "source_location": "L335",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -123650,17 +124725,6 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_774c110a67900ab1b2bc",
-      "relation": "contiene",
-      "context": "Para arrancar la sesión nueva",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_ab10a4c1073ee82d8333",
       "target": "sem_seccion_80c7db095bb02f264516",
       "relation": "contiene",
       "context": "Lo primero que tenés que leer, en este orden",
@@ -123683,12 +124747,34 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_ae6438eccabc3a4863b5",
+      "target": "sem_seccion_99c674e54b5a69cc1d46",
       "relation": "contiene",
-      "context": "Memoria evolutiva (19/08",
+      "context": "Área Trabajos del panel, conectada (20/08",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_9d8e9082934a474f190d",
+      "relation": "contiene",
+      "context": "Para arrancar la sesión nueva",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_a6d3663c9595b6f8a834",
+      "relation": "contiene",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -123705,17 +124791,6 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_bb5bfda83407c89f6f01",
-      "relation": "contiene",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L332",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_ab10a4c1073ee82d8333",
       "target": "sem_seccion_caceaf54beee9d10ce47",
       "relation": "contiene",
       "context": "Errores de diagnóstico de sesiones anteriores, ya corregidos",
@@ -123727,12 +124802,23 @@
     },
     {
       "source": "sem_documento_ab10a4c1073ee82d8333",
-      "target": "sem_seccion_d39e14eb8cb98a461078",
+      "target": "sem_seccion_de8696e8db24fd3e3e18",
+      "relation": "contiene",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_documento_ab10a4c1073ee82d8333",
+      "target": "sem_seccion_eb8840469589fe0431f6",
       "relation": "contiene",
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
+      "source_location": "L352",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -129479,193 +130565,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_03fe1c2fcae7d46f14f3",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_1a75b9283430e98d53a3",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_1c61d4d7123053d90256",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_28fb9c0a6caae9e1c7d7",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_43b7ded56e929d47380d",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_637f0bcbe38da473a42d",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_66ad208bdd3cdf3865f9",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_86f31701902dd7904ec3",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_8f0ba0a0afb5ef0f1777",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_995d27d8be4cbcfc3fe8",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_a1bebb5410c4e1a6d03a",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_a2a77438bed5ade90427",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_a86a0cf7b2f4dc3979f7",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_c6f31f7a67b26465f493",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_139a736fcbcb791191d0",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "menciona",
-      "context": "Área Trabajos del panel, conectada (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L283",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_15868d36cd32cf902eab",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -130245,6 +131144,402 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/FASE_5A_ESTADO.md",
       "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_0ebb3a5a379122e1425a",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_1da805f3d03b12871eb8",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_22c4f06e392547985c3e",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_2464732dadb7fd972ed3",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_2eee54e7afca7821c9e3",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_32f2b6b628d5126ab6f9",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_3b5874b62148d69016b4",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_3bdcb92302c59c1ca394",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_4a323f9fad2b17460805",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_511161880ecbffd519a5",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_5213e7b4ecd5cd113920",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_58bda847fb6dd5ba217a",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_5d5545f3ca6cd672f664",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_5fc06b508e5d7d8d21be",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_6b55d203bcce99a5ec23",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_710b3a51ba86c21983d2",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_74234e98afe7498fb5da",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_7d7ed578e310800a1249",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_80e0b40269e42746f2c1",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_8458ea6cf7c40a3918c1",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_8a4fd978e0fb117a58b1",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_9dc39dd818c0a98d9bcc",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_a0d008ab8fe87335f183",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_be648a6cba6c86c11735",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_dd3c78c5ab23b7436d24",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_e734148feb4ea1834b45",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_e774837205db9707299b",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_e9eda3cbf9c6c72e28ba",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_ec3d7a913cabc0626ac9",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_1bad1bc30341f08ba5f1",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Memoria evolutiva (19/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L219",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -132456,149 +133751,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L1143",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_19d47d4bba24a2e76973",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_341bd9cb6eda62652895",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_3d3b52b9ca6f5ece941d",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_64eb23e24e1156bd587d",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_7fa826c9ef722e23c7f7",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_85b8f7bcf2462dd7b8c5",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_9a881b9b9f2384947529",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_c1e9075ec2f631360c5f",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_ddb74ce732fd60cdf3c9",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_f0a931034311922cde47",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_2833c088e32b246beb55",
-      "target": "sem_concepto_ff6dc939f34c25f7d440",
-      "relation": "menciona",
-      "context": "Cierre de sesión (20/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L314",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -143460,6 +144612,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_68c619d39b94dd304e94",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L335",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_68c619d39b94dd304e94",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "menciona",
+      "context": "Comandos",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L335",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_68dfce486cab9dd39dc9",
       "target": "sem_concepto_04654ccd2dc499e6f379",
       "relation": "menciona",
@@ -143665,127 +144839,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_1839a55e954f1305fd86",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_1d0ac2842f129708db0a",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_649835c119dabe1b2d06",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_690d5a38695bf4fd3c80",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_74234e98afe7498fb5da",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_a942b37ccfaf5a813b14",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_c1c1aecd14d0d7a31939",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_c4bf106dec3e020dccfe",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_d2890423dc6831582091",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_d97834a70a638ca0ae86",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_6c79e15e6789d00dd6c8",
-      "target": "sem_concepto_e7dc0edf1e83f5f7b80b",
-      "relation": "menciona",
-      "context": "Robustez del bucle del CEO (19/08, `d844769",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L269",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -146184,61 +147237,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L49",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_774c110a67900ab1b2bc",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Para arrancar la sesión nueva",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_774c110a67900ab1b2bc",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Para arrancar la sesión nueva",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_774c110a67900ab1b2bc",
-      "target": "sem_concepto_aaef3928cdb8052e107b",
-      "relation": "menciona",
-      "context": "Para arrancar la sesión nueva",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_774c110a67900ab1b2bc",
-      "target": "sem_concepto_ac9901529af3e8cd1664",
-      "relation": "menciona",
-      "context": "Para arrancar la sesión nueva",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_774c110a67900ab1b2bc",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "menciona",
-      "context": "Para arrancar la sesión nueva",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L361",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -150632,6 +151630,193 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_03fe1c2fcae7d46f14f3",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_1a75b9283430e98d53a3",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_1c61d4d7123053d90256",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_28fb9c0a6caae9e1c7d7",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_43b7ded56e929d47380d",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_474b069098d926c3c79b",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_637f0bcbe38da473a42d",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_66ad208bdd3cdf3865f9",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_86f31701902dd7904ec3",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_8f0ba0a0afb5ef0f1777",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_995d27d8be4cbcfc3fe8",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_a1bebb5410c4e1a6d03a",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_a2a77438bed5ade90427",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_a86a0cf7b2f4dc3979f7",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_c6f31f7a67b26465f493",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_99c674e54b5a69cc1d46",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Área Trabajos del panel, conectada (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_9a2bf3536b1030569bf1",
       "target": "sem_concepto_f73cfbc59ceec6ae5412",
       "relation": "menciona",
@@ -150672,6 +151857,39 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L128",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9b404f487423ad81a541",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Primera preparación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9b404f487423ad81a541",
+      "target": "sem_concepto_535892915503062c1d48",
+      "relation": "menciona",
+      "context": "Primera preparación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9b404f487423ad81a541",
+      "target": "sem_concepto_db1ad8b8f56ebf331e0e",
+      "relation": "menciona",
+      "context": "Primera preparación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L14",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -150925,6 +152143,61 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L64",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9d8e9082934a474f190d",
+      "target": "sem_concepto_36033babfb48ec64e197",
+      "relation": "menciona",
+      "context": "Para arrancar la sesión nueva",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9d8e9082934a474f190d",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Para arrancar la sesión nueva",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9d8e9082934a474f190d",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "Para arrancar la sesión nueva",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9d8e9082934a474f190d",
+      "target": "sem_concepto_ac9901529af3e8cd1664",
+      "relation": "menciona",
+      "context": "Para arrancar la sesión nueva",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_9d8e9082934a474f190d",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Para arrancar la sesión nueva",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L364",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -152084,6 +153357,127 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_1839a55e954f1305fd86",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_1d0ac2842f129708db0a",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_649835c119dabe1b2d06",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_690d5a38695bf4fd3c80",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_74234e98afe7498fb5da",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_c1c1aecd14d0d7a31939",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_c4bf106dec3e020dccfe",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_d2890423dc6831582091",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_d97834a70a638ca0ae86",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_a6d3663c9595b6f8a834",
+      "target": "sem_concepto_e7dc0edf1e83f5f7b80b",
+      "relation": "menciona",
+      "context": "Robustez del bucle del CEO (19/08, `d844769",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_a6eb05d97060020497c7",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "menciona",
@@ -153008,402 +154402,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_0ebb3a5a379122e1425a",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_1da805f3d03b12871eb8",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_22c4f06e392547985c3e",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_2464732dadb7fd972ed3",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_2eee54e7afca7821c9e3",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_32f2b6b628d5126ab6f9",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_3b5874b62148d69016b4",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_3bdcb92302c59c1ca394",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_4a323f9fad2b17460805",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_511161880ecbffd519a5",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_5213e7b4ecd5cd113920",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_58bda847fb6dd5ba217a",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_5d5545f3ca6cd672f664",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_5fc06b508e5d7d8d21be",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_6b55d203bcce99a5ec23",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_710b3a51ba86c21983d2",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_74234e98afe7498fb5da",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_7d7ed578e310800a1249",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_80e0b40269e42746f2c1",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_8458ea6cf7c40a3918c1",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_8a4fd978e0fb117a58b1",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_92d1be5b56d1da7c8d4a",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_9dc39dd818c0a98d9bcc",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_9e6f1cc3ca83e0fb3b0b",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_a0d008ab8fe87335f183",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_be648a6cba6c86c11735",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_dc8fb3b088ae6f0b085b",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_dd3c78c5ab23b7436d24",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_e734148feb4ea1834b45",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_e774837205db9707299b",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_e9eda3cbf9c6c72e28ba",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_ec3d7a913cabc0626ac9",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_ae6438eccabc3a4863b5",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "menciona",
-      "context": "Memoria evolutiva (19/08",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L216",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_af0b39fe038e35c2483e",
       "target": "sem_concepto_fc703d255d6b6035b986",
       "relation": "menciona",
@@ -153767,6 +154765,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_b2a2cd5e28041d6f918e",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Arranque focalizado del CEO",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b2a2cd5e28041d6f918e",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Arranque focalizado del CEO",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_b405550819190093d900",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "menciona",
@@ -153807,6 +154827,94 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L178",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_4d7594e57f7d03f35ede",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_4e61ccc7252c26fd7416",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_524afb3ad94e005e0014",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_a942b37ccfaf5a813b14",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_ae992e63f8acabf5c097",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_e52226005623e20d6861",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_b4f35732d948b8be9195",
+      "target": "sem_concepto_fc703d255d6b6035b986",
+      "relation": "menciona",
+      "context": "Qué deja listo",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L40",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -155230,28 +156338,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_bb5bfda83407c89f6f01",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L332",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_bb5bfda83407c89f6f01",
-      "target": "sem_concepto_c1e9075ec2f631360c5f",
-      "relation": "menciona",
-      "context": "Comandos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L332",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_bbb70a538655f77076f3",
       "target": "sem_concepto_0268601667e2d61d41f0",
       "relation": "menciona",
@@ -156469,6 +157555,39 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c0aacfafa7e166e48db1",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Autenticación y verificación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c0aacfafa7e166e48db1",
+      "target": "sem_concepto_53d1f2f860eec2424056",
+      "relation": "menciona",
+      "context": "Autenticación y verificación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_c0aacfafa7e166e48db1",
+      "target": "sem_concepto_7804a56a5c7636cc0581",
+      "relation": "menciona",
+      "context": "Autenticación y verificación",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L55",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -158878,72 +159997,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
       "source_location": "L15",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_d39e14eb8cb98a461078",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_d39e14eb8cb98a461078",
-      "target": "sem_concepto_aaef3928cdb8052e107b",
-      "relation": "menciona",
-      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_d39e14eb8cb98a461078",
-      "target": "sem_concepto_dc808ced0cdbae2c4ad1",
-      "relation": "menciona",
-      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_d39e14eb8cb98a461078",
-      "target": "sem_concepto_dd57c82858fbbf63b657",
-      "relation": "menciona",
-      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_d39e14eb8cb98a461078",
-      "target": "sem_concepto_e6791f408b88e5e6c926",
-      "relation": "menciona",
-      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_d39e14eb8cb98a461078",
-      "target": "sem_concepto_f18a2548c063c5a2b156",
-      "relation": "menciona",
-      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
-      "source_location": "L349",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -161555,6 +162608,149 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_19d47d4bba24a2e76973",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_341bd9cb6eda62652895",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_3d3b52b9ca6f5ece941d",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_64eb23e24e1156bd587d",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_7914bc576c564cf76048",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_7fa826c9ef722e23c7f7",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_85b8f7bcf2462dd7b8c5",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_9a881b9b9f2384947529",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_c1e9075ec2f631360c5f",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_ddb74ce732fd60cdf3c9",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_f0a931034311922cde47",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_de8696e8db24fd3e3e18",
+      "target": "sem_concepto_ff6dc939f34c25f7d440",
+      "relation": "menciona",
+      "context": "Cierre de sesión (20/08",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_df00d07e63cc81835e34",
       "target": "sem_concepto_0a313d91c141f047a2eb",
       "relation": "menciona",
@@ -163421,6 +164617,72 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L846",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_eb8840469589fe0431f6",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L352",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_eb8840469589fe0431f6",
+      "target": "sem_concepto_aaef3928cdb8052e107b",
+      "relation": "menciona",
+      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L352",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_eb8840469589fe0431f6",
+      "target": "sem_concepto_dc808ced0cdbae2c4ad1",
+      "relation": "menciona",
+      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L352",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_eb8840469589fe0431f6",
+      "target": "sem_concepto_dd57c82858fbbf63b657",
+      "relation": "menciona",
+      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L352",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_eb8840469589fe0431f6",
+      "target": "sem_concepto_e6791f408b88e5e6c926",
+      "relation": "menciona",
+      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L352",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_eb8840469589fe0431f6",
+      "target": "sem_concepto_f18a2548c063c5a2b156",
+      "relation": "menciona",
+      "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
+      "source_location": "L352",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -165394,6 +166656,28 @@
       "_origin": "semantico_local"
     },
     {
+      "source": "sem_seccion_f83cd178af41a3dd0ef3",
+      "target": "sem_concepto_3c1e68934eabc4efd6a3",
+      "relation": "menciona",
+      "context": "Preparar la VM de Oracle",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
+      "source": "sem_seccion_f83cd178af41a3dd0ef3",
+      "target": "sem_concepto_4373a2c223004067a108",
+      "relation": "menciona",
+      "context": "Preparar la VM de Oracle",
+      "confidence": "EXTRACTED",
+      "source_file": "documentacion/PREPARAR_VM_ORACLE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "semantico_local"
+    },
+    {
       "source": "sem_seccion_f8b271886822f3dd435e",
       "target": "sem_concepto_04654ccd2dc499e6f379",
       "relation": "menciona",
@@ -166200,7 +167484,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 1638,
-    "relaciones": 7677
+    "nodos": 1649,
+    "relaciones": 7723
   }
 }

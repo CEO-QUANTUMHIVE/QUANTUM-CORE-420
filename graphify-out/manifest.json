@@ -880,8 +880,8 @@
     "semantic_hash": ""
   },
   "herramientas/crear_vm_oracle.ps1": {
-    "mtime": 1786780924.3222768,
-    "ast_hash": "dd226f2aa1fd581d8495de7c620f6fbe",
+    "mtime": 1787875531.7628424,
+    "ast_hash": "ab0de47ebe7e7ddf647f2ab667e30ce8",
     "semantic_hash": ""
   },
   "herramientas/registrar_departamento.py": {
@@ -1005,8 +1005,8 @@
     "semantic_hash": ""
   },
   "documentacion/HILO_DE_CONTINUIDAD.md": {
-    "mtime": 1787251523.6106472,
-    "ast_hash": "f91ab03089d01270cdd18f2a99478244",
+    "mtime": 1787875531.6498797,
+    "ast_hash": "046f1584417189e773cf3827e1f424ba",
     "semantic_hash": ""
   },
   "pruebas/test_adaptador_modelo_directo.py": {
@@ -1487,6 +1487,26 @@
   "pruebas/test_registro_multicuenta.py": {
     "mtime": 1787813632.761424,
     "ast_hash": "b41ff6a4e3955be898b2739a60a4c62b",
+    "semantic_hash": ""
+  },
+  "herramientas/preparar_vm_oracle.sh": {
+    "mtime": 1787875531.763842,
+    "ast_hash": "b10246fd188343b3d873bade9a1581dc",
+    "semantic_hash": ""
+  },
+  "pruebas/test_finales_de_linea.py": {
+    "mtime": 1787875531.765841,
+    "ast_hash": "101ddd6e1666332b29b4835c4cf629c7",
+    "semantic_hash": ""
+  },
+  "pruebas/test_preparar_vm_oracle.py": {
+    "mtime": 1787875531.7668412,
+    "ast_hash": "4a865d220479697800d40c8f6a20ea4d",
+    "semantic_hash": ""
+  },
+  "documentacion/PREPARAR_VM_ORACLE.md": {
+    "mtime": 1787875531.651879,
+    "ast_hash": "dd0064450f310f70111fc6b8fb50634c",
     "semantic_hash": ""
   }
 }
