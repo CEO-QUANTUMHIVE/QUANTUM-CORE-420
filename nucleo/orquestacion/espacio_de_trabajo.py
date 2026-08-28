@@ -32,6 +32,14 @@ RAMAS_PROHIBIDAS = frozenset({"main", "master"})
 CARPETA_DE_ESPACIOS = "quantumcore-espacios"
 TIEMPO_LIMITE_GIT = 120
 
+# Rutas que un worktree ensucia solo, sin que el agente las toque. El watcher
+# de Graphify regenera `graphify-out/` en cuanto cambia cualquier archivo, así
+# que el árbol nunca queda limpio aunque el agente no haya escrito una línea.
+# Contarlas como trabajo hizo que un CEO cerrara como COMPLETADO un arreglo que
+# nunca ocurrió; arrastrarlas al commit generó conflictos al reintegrar. El
+# grafo de verdad se reconstruye en el repositorio principal, no en el worktree.
+RUIDO_QUE_NO_ES_TRABAJO = ("graphify-out",)
+
 
 class ErrorDeEspacio(RuntimeError):
     """No se pudo preparar un espacio de trabajo aislado."""
@@ -142,6 +150,7 @@ def confirmar_lo_que_haya(
     espacio: Path | str,
     mensaje: str,
     autor: tuple[str, str],
+    ruido: tuple[str, ...] = RUIDO_QUE_NO_ES_TRABAJO,
 ) -> str | None:
     """Confirma lo que el agente haya dejado escrito. Devuelve la huella.
 
@@ -153,12 +162,24 @@ def confirmar_lo_que_haya(
     a propósito: un commit sin cambios hace pasar por trabajo hecho algo que
     no se hizo, y esa es exactamente la clase de mentira que este repositorio
     ya pagó cara.
+
+    `ruido` son rutas que el worktree ensucia solo -Graphify regenerándose- y
+    que no cuentan como trabajo: si es lo único que cambió, se devuelve `None`
+    igual que si el árbol estuviera limpio, y nunca se arrastran al commit.
     """
     espacio = Path(espacio)
-    if not _git(espacio, "status", "--porcelain"):
+    exclusiones = [f":(exclude){ruta}" for ruta in ruido]
+    alcance = [".", *exclusiones]
+
+    # El trabajo de verdad es lo que cambió por fuera del ruido. Si no hay
+    # nada, el agente no escribió: da igual que el grafo se haya regenerado.
+    if not _git(espacio, "status", "--porcelain", "--", *alcance):
         return None
 
-    _git(espacio, "add", "-A")
+    # Se agrega sólo lo que es trabajo. El grafo regenerado se queda sin
+    # confirmar -se reconstruye en el repositorio principal-, y así el commit
+    # no arrastra un `graphify-out/` que después choca al reintegrar.
+    _git(espacio, "add", "-A", "--", *alcance)
     nombre, correo = autor
     asunto = (mensaje.strip().splitlines() or ["Trabajo del agente"])[0][:72]
     _git(

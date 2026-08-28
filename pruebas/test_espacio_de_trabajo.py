@@ -23,9 +23,12 @@ import pytest
 
 from nucleo.orquestacion.espacio_de_trabajo import (
     ErrorDeEspacio,
+    confirmar_lo_que_haya,
     espacio_para_rama,
     ruta_de_espacio,
 )
+
+AUTOR = ("Prueba", "prueba@quantumhive.com.ar")
 
 
 def git(raiz: Path, *argumentos: str) -> str:
@@ -178,3 +181,59 @@ def test_el_espacio_se_retira_aunque_el_trabajo_falle(repositorio: Path):
             ruta = espacio
             raise RuntimeError("el agente explotó")
     assert ruta is not None and not ruta.exists()
+
+
+# ── El ruido del grafo no es trabajo ──────────────────────────────────────
+#
+# Se delegó un arreglo a un CEO. El agente no encontró el archivo -estaba en
+# otra rama- y no escribió una línea. Pero el watcher de Graphify regenera
+# `graphify-out/` solo, así que el árbol quedó sucio igual, `confirmar_lo_que_haya`
+# vio cambios y confirmó: el trabajo se cerró como COMPLETADO con un commit que
+# sólo tenía ruido de grafo. Un fallo tapado se ve igual que un sistema sano.
+
+
+def test_solo_el_grafo_cambiado_no_cuenta_como_trabajo(repositorio: Path):
+    """Si lo único que se movió es graphify-out, el agente no hizo nada."""
+    grafo = repositorio / "graphify-out"
+    grafo.mkdir()
+    (grafo / "graph.json").write_text("nodos originales\n", encoding="utf-8")
+    git(repositorio, "add", "-A")
+    git(repositorio, "commit", "-m", "grafo inicial")
+    cabeza = git(repositorio, "rev-parse", "HEAD")
+
+    # El watcher regenera el grafo; el agente no tocó nada más.
+    (grafo / "graph.json").write_text("nodos regenerados por el watcher\n", encoding="utf-8")
+
+    huella = confirmar_lo_que_haya(repositorio, "Arreglo que no pasó", AUTOR)
+
+    assert huella is None, "el ruido del grafo se confirmó como si fuera trabajo"
+    assert git(repositorio, "rev-parse", "HEAD") == cabeza, "hubo un commit que no debía existir"
+
+
+def test_trabajo_real_se_confirma_sin_arrastrar_el_grafo(repositorio: Path):
+    """Con trabajo real, el commit lleva el archivo del agente, no el grafo.
+
+    El grafo se reconstruye en el repositorio de verdad al reintegrar; meter
+    la versión que regeneró un worktree sólo genera conflictos como los que ya
+    costaron un merge a mano.
+    """
+    grafo = repositorio / "graphify-out"
+    grafo.mkdir()
+    (grafo / "graph.json").write_text("v1\n", encoding="utf-8")
+    git(repositorio, "add", "-A")
+    git(repositorio, "commit", "-m", "grafo inicial")
+
+    # El agente escribe de verdad, y el watcher además regenera el grafo.
+    (repositorio / "arreglo.py").write_text("print('arreglado')\n", encoding="utf-8")
+    (grafo / "graph.json").write_text("v2 regenerado\n", encoding="utf-8")
+
+    huella = confirmar_lo_que_haya(repositorio, "El arreglo de verdad", AUTOR)
+
+    assert huella is not None
+    tocados = git(repositorio, "show", "--name-only", "--format=", "HEAD").split()
+    assert "arreglo.py" in tocados
+    assert not any(t.startswith("graphify-out") for t in tocados), (
+        "el commit arrastró el grafo regenerado y eso genera conflictos al reintegrar"
+    )
+    # El grafo sigue sucio en el árbol -no se perdió-, sólo no se confirmó.
+    assert "graphify-out/graph.json" in git(repositorio, "status", "--porcelain")
