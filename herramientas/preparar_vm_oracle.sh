@@ -210,12 +210,25 @@ chmod 700 "$DIRECTORIO_ESTADO" "$DIRECTORIO_ESTADO/repositorios" \
     "$DIRECTORIO_CONFIGURACION"
 
 if [[ ${#AGENTES[@]} -gt 0 ]]; then
-    printf 'Instalando Node.js y npm desde Ubuntu...\n'
-    sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y nodejs npm
+    VERSION_NODE=0
+    if command -v node >/dev/null 2>&1; then
+        VERSION_NODE="$(node -p 'Number(process.versions.node.split(".")[0])')"
+    fi
 
-    VERSION_NODE="$(node -p 'Number(process.versions.node.split(".")[0])')"
+    if ((VERSION_NODE < 18)); then
+        printf 'Instalando Node.js desde el repositorio configurado...\n'
+        # El paquete de NodeSource ya trae npm. Pedir además el paquete `npm`
+        # de Ubuntu 24.04 provoca el conflicto `nodejs : Conflicts: npm`.
+        sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y nodejs
+        VERSION_NODE="$(node -p 'Number(process.versions.node.split(".")[0])')"
+    else
+        printf 'Reutilizando Node.js %s ya instalado.\n' "$VERSION_NODE"
+    fi
+
     ((VERSION_NODE >= 18)) || fallar \
         "Ubuntu instaló Node.js $VERSION_NODE; las CLIs requieren Node.js 18 o superior."
+    command -v npm >/dev/null 2>&1 || fallar \
+        "La instalación de Node.js no dejó npm disponible; revisá el repositorio configurado."
 
     mkdir -p "$PREFIJO_NPM"
     npm config set prefix "$PREFIJO_NPM"
