@@ -75,5 +75,17 @@ class NodoQuantum:
             self._cliente.publicar_rechazo(trabajo, motivo)
             return ResultadoDeCiclo("fallido", trabajo_id, motivo)
 
+        # Que el ejecutor no haya lanzado no quiere decir que el agente haya
+        # trabajado. Un adaptador devuelve estado="fallida" cuando el agente no
+        # dejó commit -«sin_cambios»-: eso es un fallo, no un trabajo hecho.
+        # Antes esto se publicaba como completado igual, y un arreglo que nunca
+        # ocurrió quedaba escrito como terminado. Sólo se completa lo que el
+        # adaptador declara terminado; cualquier otro estado es un fallo con su
+        # motivo, igual que una excepción.
+        if str(resultado.get("estado") or "").strip().lower() == "fallida":
+            motivo = str(resultado.get("resumen") or "el agente no dejó trabajo escrito")[:500]
+            self._cliente.publicar_rechazo(trabajo, motivo)
+            return ResultadoDeCiclo("fallido", trabajo_id, motivo)
+
         self._cliente.publicar_resultado(trabajo, resultado)
         return ResultadoDeCiclo("completado", trabajo_id)

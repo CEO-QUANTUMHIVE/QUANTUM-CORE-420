@@ -1,3 +1,5 @@
+import shutil
+import tempfile
 from pathlib import Path
 
 from nucleo.nodo_quantum.nodo import NodoQuantum
@@ -90,3 +92,77 @@ def test_ruta_fuera_del_repositorio_se_rechaza(tmp_path):
     nodo = NodoQuantum(cliente, ejecutor, RegistroDePerfiles([perfil(tmp_path)]))
     assert nodo.ejecutar_un_ciclo().motivo == "ruta_no_autorizada"
     assert ejecutor.ejecuciones == 0
+
+
+# ── Un resultado «fallida» no es un trabajo completado ────────────────────
+#
+# El 27/08 se delegó un arreglo. El agente no dejó commit -mi guardia de
+# `confirmar_lo_que_haya` lo detectó y el adaptador devolvió estado="fallida"
+# con «sin_cambios»-, y aún así el trabajo quedó `completado`: el nodo sólo
+# distinguía «el ejecutor lanzó excepción» de «no lanzó», y nunca miraba el
+# estado que el adaptador informaba. Un fallo limpio se veía igual que un
+# éxito. Estas pruebas no usan tmp_path a propósito: su base queda a veces con
+# permisos rotos en Windows y falla la infraestructura, no lo que se prueba.
+
+
+class EjecutorConEstado:
+    """Ejecutor que informa el estado que se le pida, sin lanzar."""
+
+    def __init__(self, salida):
+        self.salida = salida
+        self.ejecuciones = 0
+
+    def ejecutar(self, trabajo):
+        self.ejecuciones += 1
+        return self.salida
+
+
+def _perfil_en_disco():
+    base = Path(tempfile.mkdtemp(prefix="quantumcore-nodo-"))
+    return base, PerfilDeEjecucion(
+        codigo="codigo-controlado@v1",
+        repositorio_id="repo-1",
+        raiz_permitida=base,
+        acciones=frozenset({"probar"}),
+        herramientas=frozenset({"pytest"}),
+        destinos_red=frozenset(),
+        referencias_secretos=frozenset(),
+        segundos_maximos=300,
+        costo_maximo=1.0,
+    )
+
+
+def test_un_resultado_fallida_no_se_marca_completado():
+    base, p = _perfil_en_disco()
+    try:
+        cliente = ClienteFalso(trabajo_valido())
+        ejecutor = EjecutorConEstado(
+            {"estado": "fallida",
+             "resumen": "sin_cambios: el agente no dejó nada escrito en «rama»",
+             "evidencias": []}
+        )
+        nodo = NodoQuantum(cliente, ejecutor, RegistroDePerfiles([p]))
+        resultado = nodo.ejecutar_un_ciclo()
+
+        assert resultado.estado == "fallido", "un estado «fallida» se cerró como completado"
+        assert cliente.resultados == [], "no se puede publicar como completado un fallo"
+        assert cliente.rechazos, "el fallo tiene que quedar escrito con su motivo"
+        assert "sin_cambios" in cliente.rechazos[0][1]
+    finally:
+        shutil.rmtree(base, ignore_errors=True)
+
+
+def test_un_resultado_normal_sigue_completando():
+    """El arreglo no rompe el camino feliz: un estado de éxito completa igual."""
+    base, p = _perfil_en_disco()
+    try:
+        cliente = ClienteFalso(trabajo_valido())
+        ejecutor = EjecutorConEstado({"estado": "completada", "evidencias": ["ok"]})
+        nodo = NodoQuantum(cliente, ejecutor, RegistroDePerfiles([p]))
+        resultado = nodo.ejecutar_un_ciclo()
+
+        assert resultado.estado == "completado"
+        assert len(cliente.resultados) == 1
+        assert cliente.rechazos == []
+    finally:
+        shutil.rmtree(base, ignore_errors=True)
