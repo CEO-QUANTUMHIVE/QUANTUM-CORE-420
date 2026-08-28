@@ -1,16 +1,144 @@
 # Hilo de continuidad
 
-Para arrancar una sesión nueva sin reconstruir nada. Fecha: 20 de agosto de 2026.
+Para arrancar una sesión nueva sin reconstruir nada.
 Rama: `codex/fase-4-coordinacion-git`, pusheada a origin, árbol limpio.
-Último commit: `5e0d7f1` — `feat: el área Trabajos del panel lee de la base real`.
+Último commit: `2049d20` — `feat: cadena de respaldo de agentes`.
 
-Esta vez la sesión que sigue puede ser en **OpenCode**, no en Claude Code. Lo
-de abajo no asume ninguna herramienta en particular — asume el repositorio,
-la base y el plan, que son los mismos para cualquiera.
+La sesión que sigue puede ser en **cualquiera de los tres CLI** —Claude Code,
+Codex u OpenCode— abierta en el raíz federado. Ahí viven `CLAUDE.md` y
+`AGENTS.md` (idénticos): quien abra los lee y ya sabe que es Dominus y cómo
+orquestar. Lo de abajo no asume ninguna herramienta: asume el repositorio, la
+base y el plan, que son los mismos para todas.
 
-Esta vez la sesión que sigue puede ser en **OpenCode**, no en Claude Code. Lo
-de abajo no asume ninguna herramienta en particular — asume el repositorio,
-la base y el plan, que son los mismos para cualquiera.
+---
+
+## HANDOFF · 28 de agosto de 2026 (madrugada)
+
+> Escrito por Dominus/Claude para que Codex retome sin perder nada. Se agotaba
+> el límite semanal de Claude (3–4 días sin esa CLI). Codex conserva cuota
+> semanal —sólo se gastó la de 5 h—, así que la sesión que sigue es **Codex en
+> el raíz federado**.
+
+### Lo que se hizo esta sesión (todo pusheado)
+
+Seis commits sobre `codex/fase-4-coordinacion-git`, de `1e24edb` a `2049d20`.
+**441 pruebas pasan** (`pytest pruebas/ --ignore=pruebas/test_nodo_quantum.py`;
+las 3 de `test_nodo_quantum` que fallan son el `tmp_path` roto de Windows, no
+código).
+
+1. **Guion de la VM de Oracle** (`herramientas/preparar_vm_oracle.sh`),
+   delegado a un CEO y verificado contra el repo, no contra lo que informó.
+   Primera prueba real de que el aislamiento por rama se activa.
+2. **Finales de línea en LF** (`.gitattributes` + prueba): el guion salía en
+   CRLF y moría en la VM. Trampa 27.
+3. **El ruido de Graphify no cuenta como trabajo**: `confirmar_lo_que_haya`
+   ignora `graphify-out/`. Trampa 28.
+4. **El nodo honra el estado del adaptador**: un `fallida` ya no se marca
+   `completado`. Trampa 29.
+5. **Cadena de respaldo de agentes**: el ejecutor prueba una lista ordenada;
+   cuota agotada pasa al siguiente. Es la pieza nueva, ver abajo.
+6. **Cuatro trampas nuevas** (27–30) en `ERRORES_Y_TRAMPAS.md`, que ya va en 30.
+
+### La arquitectura que se decidió (respetala)
+
+El respaldo por cuota son **dos capas distintas**:
+
+- **Capa de modelos** (qué modelo de API responde): la hace **OmniRoute** —ya
+  está como proveedor en `nucleo/proveedores/registro.py`, lee `OMNIROUTE_URL`,
+  su catálogo rota solo—. Para la clase `modelo`, apoyarse en OmniRoute en vez
+  del catálogo a mano (que envejece: trampa 26).
+- **Capa de agentes** (qué CLI de código escribe): OmniRoute **no puede** —no
+  enruta CLIs—. Esa cascada vive en el ejecutor (`EjecutorDeAgente`), y es lo
+  que se construyó esta sesión.
+
+**OpenCode es el CLI universal de código.** Ya tiene logueados OpenAI, Azure,
+azurefoundry, Nvidia, OpenCode Go, OpenCode Zen (`opencode auth list`). Escribe
+código con cualquier modelo con clave vía `-m proveedor/modelo`: gratis, Azure,
+AWS, nubes. **No hace falta un CLI por nube.** Codex y Claude Code quedan sólo
+como primeros escalones «gratis al margen» mientras tengan cuota.
+
+Cadena de costo, de gratis-al-margen a metered:
+
+```
+Codex (ChatGPT Plus)  →  Claude Code (sub)  →  OpenCode gratis
+   →  OpenCode Azure/AWS (créditos)  →  modelo por API (último recurso)
+```
+
+Se declara al levantar un CEO, repitiendo `--agente`:
+
+```
+python herramientas/ceo_departamental.py <depto> "<ruta>" \
+  --agente codex:liviano --agente opencode:liviano --un-ciclo
+```
+
+Antes eso se rechazaba; ahora es la cadena. Sólo se rechaza el duplicado exacto
+(misma clase dos veces). El primero que deja commit corta la cadena; si ninguno
+puede, el trabajo falla con el rastro de todos los intentos.
+
+### Causa raíz operativa de por qué las delegaciones no escribían
+
+**Codex está sin cuota semanal de golpe no —tenía—, pero durante esta sesión
+devolvía `usage limit`.** Correr la invocación real del adaptador lo mostró:
+
+```
+error | "You've hit your usage limit..."
+turn.failed
+```
+
+El agente arranca, el turno falla por cuota, no toca nada. Antes de la trampa
+29 eso quedaba como trabajo `completado` con `avance = {}`. Ahora se marca
+`fallido` y, con la cadena, cae al siguiente agente.
+
+**Y los modelos gratis de OpenCode son demasiado lentos para ser la cola.** Un
+probe pidiéndole a `opencode-go/deepseek-v4-flash` escribir un `HOLA.txt`
+trivial no terminó en varios minutos. La cola práctica de la cadena tiene que
+ser **Azure/AWS con un modelo inteligente conectado a OpenCode**, no lo gratis.
+
+### Lo que sigue, en orden, para Codex-como-Dominus
+
+1. **Conectar modelos inteligentes de AWS (Bedrock) y Azure a OpenCode.** Auth
+   ya tiene Azure/azurefoundry; falta habilitar y elegir modelos buenos
+   (Sergio: pedir cuota de modelos grandes en Azure y acceso a modelos en
+   Bedrock desde la consola). Objetivo: cuando Claude y Codex se agotan, abrir
+   OpenCode con créditos de nube y seguir orquestando.
+2. **Definir la cadena real por peso en cada CEO** y probarla de punta a punta
+   con un trabajo que deje diff real (no ruido de grafo).
+3. **Terminar el arreglo del npm** (delegado y pendiente): en
+   `preparar_vm_oracle.sh`, `apt-get install -y nodejs npm` choca en Ubuntu
+   24.04 (`nodejs : Conflicts: npm`). Arreglo: instalar sólo `nodejs`
+   (NodeSource ya trae npm) o reusar el node presente si es >=18. La VM ya tiene
+   node v20. Delegarlo por la cadena.
+4. **Panel de proveedores**: rama `quantumcore/panel-de-control-de-proveedores`
+   (`b1d9443`) con la migración `20260827010000_panel_de_control_de_proveedores.sql`
+   **sin aplicar** —espera el OK de Sergio—. Integrar y empalmar la medición
+   viva (`herramientas/estado_de_proveedores.py`) en la vista del panel.
+5. **`.mcp.json` en el raíz federado**: no existe. Sin él, los tres CLI abiertos
+   en el raíz no cargan las herramientas externas. Es la única pieza que le
+   falta a la fórmula del raíz (CLAUDE.md y AGENTS.md ya están).
+
+### Capacidad futura pedida por Sergio
+
+**Tres worktrees, un CLI por worktree, orquestando departamentos distintos en
+paralelo.** El aislamiento por rama ya está (esta sesión lo confirmó); el
+siguiente paso es un worktree por CLI para correr varios CEO a la vez sin
+pisarse. No empezado.
+
+### Bloqueos que necesitan la consola de Sergio
+
+- Azure: cuota 0 para modelos grandes (`gpt-5.2`/`gpt-4.1` bloqueados; sólo
+  `gpt-4.1-mini` desplegado).
+- AWS Bedrock: `ValidationException: Operation not allowed` — falta pedir
+  acceso a los modelos.
+- Alibaba: `Workspace endpoint access denied`.
+- Gemini (cuenta ceo@): proyecto denegado por Google.
+
+### Entorno de la VM de Oracle
+
+Ubuntu 24.04, Node v20, 190 GB libres, federación clonada, rama de trabajo al
+día. Entrada: `ssh -i ~/Downloads/ssh-key-2026-08-26.key ubuntu@150.136.89.118`.
+`.env.local` **no viaja** (gitignored): la VM necesita sus propias credenciales
+antes de correr CEOs. El guion de preparación se corre pasándolo por LF limpio
+(`git show <rama>:herramientas/preparar_vm_oracle.sh | ssh ... 'cat > ~/... && bash ...'`).
 
 ---
 
@@ -20,11 +148,12 @@ la base y el plan, que son los mismos para cualquiera.
    Antes de abrir un archivo para buscar algo: `graphify query "..."`. Sólo se
    salta si ya sabés la ruta exacta, o si el grafo no cubre lo que buscás —y
    en ese caso, `graphify update`, no buscar a mano—.
-2. `documentacion/ERRORES_Y_TRAMPAS.md` — dieciséis errores ya cometidos acá y
-   la regla que salió de cada uno. Leerlo entero ahorra horas. Las últimas dos
-   —15 y 16— son de esta fase: no confiar en que una CLI se comporta como su
-   documentación dice, verificar contra el binario real, y el rodeo por
-   `usuario_id` para el CEO de servicio (identidad).
+2. `documentacion/ERRORES_Y_TRAMPAS.md` — **treinta** errores ya cometidos acá
+   y la regla que salió de cada uno. Leerlo entero ahorra horas. Las últimas
+   —21 a 30— son de esta fase de coordinación y delegación: verificar el
+   mecanismo y no sólo el resultado, el ruido del grafo que disfraza el trabajo
+   vacío, el nodo que ignoraba el estado del adaptador, los finales de línea que
+   matan un guion en la VM, y el agente sin cuota que entrega nada.
 3. `documentacion/planes/PLAN_OPERATIVO.md` — el plan maestro. Seis pasos,
    en orden, con el porqué de cada uno. Este hilo dice cuáles ya están.
 
