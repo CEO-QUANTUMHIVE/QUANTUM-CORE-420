@@ -605,3 +605,114 @@ hacen `omniroute` y `bynara`.
 Corolario del mismo día: Cloudflare devuelve `403 error 1010` a un cliente
 sin `User-Agent`. Es la trampa 10 otra vez, y se volvió a pagar por consultar
 una API con `urllib` a mano en vez de usar el adaptador que ya la respeta.
+
+---
+
+## 27. La prueba pasa en la máquina que mete el defecto
+
+**Qué pasó.** Un CEO escribió `herramientas/preparar_vm_oracle.sh` en su rama.
+El blob del commit estaba en LF limpio, cinco pruebas en verde, todo perfecto.
+Se copió a la VM de Oracle y murió en la línea 7:
+
+```
+/tmp/preparar_vm_oracle.sh: line 7: $'\r': command not found
+/tmp/preparar_vm_oracle.sh: line 8: set: pipefail: invalid option name
+```
+
+El guion no tenía nada malo. Lo rompía el repositorio al sacarlo: se trabaja
+con `core.autocrlf=true` en Windows y no había `.gitattributes`, así que git
+convertía el archivo a CRLF en el checkout. Llegaba a Linux con un retorno de
+carro por línea, y bash lo leía como parte del comando. El error no nombra la
+codificación ni el final de línea: dice que no encuentra un comando `\r`.
+
+Lo peor: **las cinco pruebas pasaban porque corrían en la misma máquina que
+metía el defecto.** `bash -n` en Git Bash tolera el CRLF. El fallo sólo se ve
+cuando el archivo cruza a la máquina de destino, que es justo donde no había
+prueba.
+
+**Regla.** Todo lo que un intérprete de Linux vaya a leer —`.sh`, `.service`,
+`Dockerfile`, `.env`— se declara `text eol=lf` en `.gitattributes`, y una
+prueba lo lee del disco en bytes y falla si encuentra `\r\n`. Una prueba que
+corre en la máquina de origen no prueba el destino: para eso hace falta mirar
+los bytes, no la sintaxis.
+
+---
+
+## 28. El artefacto generado ensucia el árbol y disfraza el trabajo vacío
+
+**Qué pasó.** Se delegó un arreglo a un CEO sobre una base que no tenía el
+archivo a tocar —error aparte, ver trampa 21 sobre verificar la base—. El
+agente no encontró el archivo y no escribió una línea. Aun así el trabajo se
+cerró como `COMPLETADO`, con un commit que sólo tenía `graphify-out/`
+regenerado.
+
+`confirmar_lo_que_haya` ya se negaba a hacer un commit vacío (trampa 22). Pero
+miraba `git status --porcelain` entero, y el watcher de Graphify regenera
+`graphify-out/` en cuanto cambia cualquier cosa: el árbol **nunca** queda
+limpio, aunque el agente no haya hecho nada. «Hay cambios» dejó de significar
+«el agente trabajó».
+
+Y arrastrar ese grafo al commit tenía su segunda cara: al reintegrar la rama,
+`graphify-out/graph.json` chocaba con el de la base y había que resolver un
+merge a mano de 26.000 líneas de artefacto generado.
+
+**Regla.** Un artefacto que se regenera solo no cuenta como trabajo. Al
+decidir si el agente hizo algo, se excluye `graphify-out/` del estado
+(`:(exclude)graphify-out`); si es lo único que cambió, es `sin_cambios`. Y no
+se confirma nunca: el grafo se reconstruye en el repositorio principal, no en
+el worktree del agente. Vale para cualquier salida generada que viva en el
+árbol.
+
+---
+
+## 29. El nodo miraba si el ejecutor lanzó, no lo que informó
+
+**Qué pasó.** El adaptador detectaba bien el fallo: Codex sin cuota devolvía un
+evento `turn.failed`, y el adaptador respondía `estado="fallida"` con su
+motivo. Pero el nodo lo cerraba como `completado` igual.
+
+`NodoQuantum.ejecutar_un_ciclo` tenía dos caminos: si el ejecutor lanzaba una
+excepción, `fallido`; si no lanzaba, `completado`. Nunca miraba el campo
+`estado` que el resultado traía adentro:
+
+```python
+resultado = self._ejecutor.ejecutar(trabajo)   # {"estado": "fallida", ...}
+self._cliente.publicar_resultado(trabajo, resultado)
+return ResultadoDeCiclo("completado", trabajo_id)   # ignora resultado["estado"]
+```
+
+Un fallo limpio —el agente informó que falló, sin reventar el proceso— se veía
+idéntico a un éxito. Toda la cadena de guardias de abajo (trampas 22 y 28)
+detectaba el `sin_cambios` correctamente, y el nodo tiraba esa señal a la
+basura en el último paso.
+
+**Regla.** «No lanzó excepción» no es «tuvo éxito». Un contrato que devuelve un
+estado se honra: si el estado dice `fallida`, es un fallo con su motivo, igual
+que una excepción. La verificación no termina en la capa que produce la señal;
+termina en la que la escribe.
+
+---
+
+## 30. Un agente sin cuota no falla ruidoso: entrega nada
+
+**Qué pasó.** Dos delegaciones seguidas a Codex no escribieron una línea. No
+había error de instalación, ni de prompt, ni de permisos: la suscripción de
+ChatGPT estaba agotada. Corriendo la invocación exacta del adaptador a mano
+apareció el motivo, que hasta entonces quedaba tapado:
+
+```
+error      | "You've hit your usage limit. Upgrade to Pro..."
+turn.failed
+```
+
+El agente arranca, el turno falla al instante por cuota, y no toca ningún
+archivo. Visto desde la cola —antes de arreglar la trampa 29— era un trabajo
+`completado` con `avance = {}` y sin commit: la firma exacta de un agente sin
+nafta.
+
+**Regla.** Cuando una delegación no deja nada escrito, antes de sospechar del
+código, correr la invocación real del agente y leer sus eventos: la falla por
+cuota vive ahí, no en el estado del trabajo. Y un CEO que depende de una sola
+suscripción tiene un único punto de falla; por eso el trabajo de código se
+reparte a ejecutores con nafta propia —OpenCode con modelos gratis, o un
+`modelo` por API— en vez de apoyarse siempre en la misma cuenta.
