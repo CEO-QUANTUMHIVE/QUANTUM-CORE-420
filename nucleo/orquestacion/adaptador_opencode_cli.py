@@ -105,7 +105,10 @@ class AdaptadorOpenCodeCLI:
         if ejecutable is None:
             raise ErrorDeAgente(f"no se encontró el ejecutable «{self.ejecutable}»")
 
-        argumentos = [ejecutable, "run", "--format", "json"]
+        # ``--pure`` evita que una tarea departamental cargue instrucciones,
+        # plugins o MCP heredados del checkout. El servicio de Oracle además
+        # fija un perfil XDG mínimo; ambas barreras son deliberadas.
+        argumentos = [ejecutable, "--pure", "run", "--format", "json"]
         if self.modelo:
             argumentos += ["-m", self.modelo]
         argumentos.append(peticion)

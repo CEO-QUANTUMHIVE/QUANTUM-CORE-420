@@ -12,6 +12,7 @@ tenga a Claude Code para lo pesado y al modelo directo para lo liviano.
 import pytest
 
 from herramientas.ceo_departamental import (
+    ClienteDeControlPostgres,
     EspecificacionDeAgenteInvalida,
     analizar_agentes,
 )
@@ -129,3 +130,63 @@ def test_se_limpian_los_espacios_alrededor():
     assert analizar_agentes([" claude-code : refactor "]) == [
         ("claude-code", "refactor")
     ]
+
+
+class _CursorDeReclamo:
+    def __init__(self):
+        self.llamadas = []
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        return False
+
+    def execute(self, consulta, parametros):
+        self.llamadas.append((consulta, parametros))
+
+    def fetchone(self):
+        return (None,)
+
+
+class _ConexionDeReclamo:
+    def __init__(self, cursor):
+        self._cursor = cursor
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        return False
+
+    def cursor(self):
+        return self._cursor
+
+    def commit(self):
+        pass
+
+
+def test_el_cliente_filtra_el_reclamo_por_los_carriles_atendidos(monkeypatch):
+    cursor = _CursorDeReclamo()
+    monkeypatch.setattr(
+        "psycopg.connect", lambda **_: _ConexionDeReclamo(cursor)
+    )
+    cliente = ClienteDeControlPostgres(
+        {}, "dept-1", "repo-1", "agente-1", frozenset({"pruebas", "liviano"})
+    )
+    assert cliente.reclamar() is None
+    consulta, parametros = cursor.llamadas[0]
+    assert "%s::text[]" in consulta
+    assert parametros[-1] == ["liviano", "pruebas"]
+
+
+def test_un_worker_comodin_no_restringe_el_reclamo(monkeypatch):
+    cursor = _CursorDeReclamo()
+    monkeypatch.setattr(
+        "psycopg.connect", lambda **_: _ConexionDeReclamo(cursor)
+    )
+    cliente = ClienteDeControlPostgres(
+        {}, "dept-1", "repo-1", "agente-1", frozenset({"*", "pruebas"})
+    )
+    assert cliente.reclamar() is None
+    assert cursor.llamadas[0][1][-1] is None

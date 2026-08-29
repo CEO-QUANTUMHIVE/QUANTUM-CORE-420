@@ -55,11 +55,17 @@ class ClienteDeControlPostgres:
     """
 
     def __init__(self, configuracion: dict[str, str], departamento_id: str,
-                 repositorio_id: str, agente_id: str) -> None:
+                 repositorio_id: str, agente_id: str,
+                 tipos_trabajo: frozenset[str] | None = None) -> None:
         self._configuracion = configuracion
         self._departamento_id = departamento_id
         self._repositorio_id = repositorio_id
         self._agente_id = agente_id
+        self._tipos_trabajo = (
+            None
+            if tipos_trabajo is None or "*" in tipos_trabajo
+            else sorted(set(tipos_trabajo))
+        )
         self._tokens: dict[str, str] = {}
 
     def _uno(self, consulta: str, parametros: tuple) -> Any:
@@ -91,11 +97,11 @@ class ClienteDeControlPostgres:
                 cursor.execute(
                     """
                     select quantumcore.reclamar_trabajo(
-                      %s,%s,%s,%s,%s,interval '5 minutes'
+                      %s,%s,%s,%s,%s,interval '5 minutes',%s::text[]
                     )
                     """,
                     (self._departamento_id, self._repositorio_id,
-                     self._agente_id, None, huella),
+                     self._agente_id, None, huella, self._tipos_trabajo),
                 )
                 cursor.execute(
                     """
@@ -504,7 +510,7 @@ def main() -> None:
             repositorio_id=departamento["repositorio_id"],
             raiz_permitida=directorio.resolve(),
             acciones=frozenset({"leer", "escribir", "ejecutar_pruebas"}),
-            herramientas=frozenset({"git", "pruebas", "claude-code", "codex"}),
+            herramientas=frozenset({"git", "pruebas", "claude-code", "codex", "opencode"}),
             destinos_red=frozenset(),
             referencias_secretos=frozenset(),
             segundos_maximos=1800,
@@ -516,6 +522,7 @@ def main() -> None:
         ClienteDeControlPostgres(
             configuracion, departamento["departamento_id"],
             departamento["repositorio_id"], departamento["agente_id"],
+            frozenset(tipo for _, tipo in agentes),
         ),
         ejecutor,
         perfiles,

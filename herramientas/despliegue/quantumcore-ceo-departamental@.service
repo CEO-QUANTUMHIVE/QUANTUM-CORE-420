@@ -1,0 +1,50 @@
+[Unit]
+Description=QuantumCore - CEO departamental en Oracle (%i)
+Documentation=https://github.com/CEO-QUANTUMHIVE/QUANTUM-CORE-420
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+ConditionPathExists=%h/.config/quantumcore/trabajadores/%i.env
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/quantumcore/trabajadores/%i.env
+ExecStart=%h/.local/share/quantumcore/despliegue/ejecutar_ceo_oracle.sh %i
+
+# El CEO ya contiene su bucle de consulta cada 15 segundos. systemd sólo lo
+# mantiene vivo y lo recupera si el proceso o la VM se reinician.
+Restart=always
+RestartSec=15s
+TimeoutStartSec=60s
+TimeoutStopSec=45s
+KillSignal=SIGINT
+KillMode=mixed
+
+# Límites conservadores para poder alojar varios workers en la misma VM.
+CPUAccounting=true
+CPUQuota=200%
+MemoryAccounting=true
+MemoryHigh=2G
+MemoryMax=3G
+TasksMax=256
+LimitNOFILE=4096
+
+# Endurecimiento compatible con OpenCode, Git y worktrees bajo el HOME.
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=%h
+ProtectControlGroups=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+LockPersonality=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+SystemCallArchitectures=native
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=default.target

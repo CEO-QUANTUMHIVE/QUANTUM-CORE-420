@@ -86,6 +86,14 @@ def test_pide_la_salida_en_json():
     assert argumentos[argumentos.index("--format") + 1] == "json"
 
 
+def test_ejecuta_en_modo_puro():
+    with patch("shutil.which", return_value="/usr/bin/opencode"), \
+         patch("subprocess.run", return_value=_proceso('{"text":"listo"}')) as correr:
+        _adaptador().consultar("memoria", {})
+    argumentos = correr.call_args[0][0]
+    assert argumentos[1:3] == ["--pure", "run"]
+
+
 # ── Las tres lecciones de la sesión ───────────────────────────────────────
 
 def test_lee_la_salida_como_utf8():
