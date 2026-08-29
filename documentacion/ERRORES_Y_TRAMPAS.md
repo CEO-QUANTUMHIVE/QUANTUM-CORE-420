@@ -716,3 +716,22 @@ cuota vive ahí, no en el estado del trabajo. Y un CEO que depende de una sola
 suscripción tiene un único punto de falla; por eso el trabajo de código se
 reparte a ejecutores con nafta propia —OpenCode con modelos gratis, o un
 `modelo` por API— en vez de apoyarse siempre en la misma cuenta.
+
+---
+
+## 31. Una sonda de modelo no es una sesión de trabajo
+
+**Qué pasó.** Para comprobar si un proveedor respondía se lanzó una sonda
+desde la raíz federada. OpenCode cargó las instrucciones de Dominus, skills,
+memoria y contexto del proyecto antes de pedir una respuesta de cinco tokens.
+La llamada terminó enviando casi 39.000 tokens de entrada para contestar una
+palabra. Repetir eso por cada modelo convierte una prueba de disponibilidad en
+una quema de cuota y créditos.
+
+**Regla.** Toda certificación de proveedor o modelo se ejecuta desde un
+directorio vacío y con un perfil de sonda: sin `AGENTS.md`, `CLAUDE.md`,
+Graphify, memoria, plugins, MCP, herramientas, LSP ni historial. El prompt es
+mínimo, la salida está limitada y hay tiempo máximo externo. Primero se prueba
+el transporte directamente y en paralelo; después se valida con OpenCode sólo
+una muestra representativa de los modelos aprobados. El contexto completo se
+entrega únicamente al worker ya elegido para una actividad real.

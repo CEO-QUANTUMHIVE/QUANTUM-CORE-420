@@ -1,0 +1,1165 @@
+{
+  "proveedor": "alibaba",
+  "verificado_en": "2026-08-29T05:31:27.642832+00:00",
+  "region": "ap-southeast-1",
+  "total_catalogo": 164,
+  "resumen": {
+    "sin_acceso": 3,
+    "error": 13,
+    "listo_chat": 109,
+    "no_chat": 24,
+    "timeout": 6,
+    "no_disponible": 2,
+    "degradado": 7
+  },
+  "resultados": [
+    {
+      "modelo": "ZHIPU/GLM-5.3",
+      "estado": "sin_acceso",
+      "http": 400,
+      "latencia_ms": 741,
+      "detalle": "The product is not activated, please confirm that you have activated products and try again after activation."
+    },
+    {
+      "modelo": "ccai-pro",
+      "estado": "error",
+      "http": 500,
+      "latencia_ms": 917,
+      "detalle": "Inference engine abort. Finish reason: [STOP_ENGINE_ABORT]."
+    },
+    {
+      "modelo": "deepseek-v3.2",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1072,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "deepseek-v4-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1698,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "deepseek-v4-flash-0731",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 3051,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "deepseek-v4-pro",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2511,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "deepseek-v4-pro-0813",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1621,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "glm-5.1",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 5161,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "glm-5.2",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1300,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "glm-5.2-fast-preview",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 932,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "kimi-k2.7-code",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2020,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "kimi-k3",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 7063,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "kimi/kimi-k3",
+      "estado": "sin_acceso",
+      "http": 400,
+      "latencia_ms": 777,
+      "detalle": "The product is not activated, please confirm that you have activated products and try again after activation."
+    },
+    {
+      "modelo": "qvq-max",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 944,
+      "detalle": "current user api does not support http call"
+    },
+    {
+      "modelo": "qwen-audio-3.0-asr-flash",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 719,
+      "detalle": "sin detalle"
+    },
+    {
+      "modelo": "qwen-coder-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 999,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 833,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-flash-character",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 904,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-image-2.0",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 7639,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-image-2.0-2026-03-03",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 7610,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-image-2.0-pro",
+      "estado": "timeout",
+      "http": null,
+      "latencia_ms": 31262,
+      "detalle": "tiempo máximo agotado"
+    },
+    {
+      "modelo": "qwen-image-2.0-pro-2026-03-03",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 29741,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-image-2.0-pro-2026-04-22",
+      "estado": "timeout",
+      "http": null,
+      "latencia_ms": 31269,
+      "detalle": "tiempo máximo agotado"
+    },
+    {
+      "modelo": "qwen-image-2.0-pro-2026-06-22",
+      "estado": "timeout",
+      "http": null,
+      "latencia_ms": 31241,
+      "detalle": "tiempo máximo agotado"
+    },
+    {
+      "modelo": "qwen-image-3.0",
+      "estado": "timeout",
+      "http": null,
+      "latencia_ms": 31337,
+      "detalle": "tiempo máximo agotado"
+    },
+    {
+      "modelo": "qwen-image-3.0-pro",
+      "estado": "timeout",
+      "http": null,
+      "latencia_ms": 31272,
+      "detalle": "tiempo máximo agotado"
+    },
+    {
+      "modelo": "qwen-image-edit",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 2233,
+      "detalle": "input image count must be between 1 and 3, got 0"
+    },
+    {
+      "modelo": "qwen-image-edit-max",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 2278,
+      "detalle": "For image editing, the message must contain 1~3 image content items. Got 0 image items."
+    },
+    {
+      "modelo": "qwen-image-edit-max-2026-01-16",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1605,
+      "detalle": "For image editing, the message must contain 1~3 image content items. Got 0 image items."
+    },
+    {
+      "modelo": "qwen-image-edit-plus",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 2218,
+      "detalle": "For image editing, the message must contain 1~3 image content items. Got 0 image items."
+    },
+    {
+      "modelo": "qwen-image-edit-plus-2025-10-30",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1825,
+      "detalle": "For image editing, the message must contain 1~3 image content items. Got 0 image items."
+    },
+    {
+      "modelo": "qwen-image-edit-plus-2025-12-15",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 2063,
+      "detalle": "For image editing, the message must contain 1~3 image content items. Got 0 image items."
+    },
+    {
+      "modelo": "qwen-image-max",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 741,
+      "detalle": "content parameter's length invalid, please check the request parameters."
+    },
+    {
+      "modelo": "qwen-image-max-2025-12-30",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1227,
+      "detalle": "content parameter's length invalid, please check the request parameters."
+    },
+    {
+      "modelo": "qwen-image-plus",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1125,
+      "detalle": "content parameter's length invalid, please check the request parameters."
+    },
+    {
+      "modelo": "qwen-image-plus-2026-01-09",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1254,
+      "detalle": "content parameter's length invalid, please check the request parameters."
+    },
+    {
+      "modelo": "qwen-max",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1018,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-mt-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 877,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-mt-lite",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 800,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-mt-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 886,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-mt-turbo",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 862,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-omni-turbo",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2052,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1090,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus-2025-01-25",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 975,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus-2025-04-28",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 829,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus-2025-07-14",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1499,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus-2025-09-11",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 898,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus-2025-12-01",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1135,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus-character",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 924,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-plus-latest",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1060,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-turbo",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 924,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-vl-max",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 871,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-vl-ocr-2025-11-20",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 869,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen-vl-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 897,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen2-7b-instruct",
+      "estado": "no_disponible",
+      "http": 404,
+      "latencia_ms": 701,
+      "detalle": "Model not exist."
+    },
+    {
+      "modelo": "qwen3-14b",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 992,
+      "detalle": "parameter.enable_thinking must be set to false for non-streaming calls"
+    },
+    {
+      "modelo": "qwen3-235b-a22b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2106,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-235b-a22b-instruct-2507",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1013,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-235b-a22b-thinking-2507",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2875,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-30b-a3b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2362,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-30b-a3b-instruct-2507",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 832,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-30b-a3b-thinking-2507",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2277,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-32b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2319,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-8b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2326,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-asr-flash-2026-02-10",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 882,
+      "detalle": "<400> InternalError.Algo.InvalidParameter: The dedicated task `asr` corresponding to the current service does not support this input."
+    },
+    {
+      "modelo": "qwen3-asr-flash-realtime",
+      "estado": "degradado",
+      "http": 500,
+      "latencia_ms": 863,
+      "detalle": "An internal error has occured, please try again later or contact service support."
+    },
+    {
+      "modelo": "qwen3-asr-flash-realtime-2025-10-27",
+      "estado": "degradado",
+      "http": 500,
+      "latencia_ms": 813,
+      "detalle": "An internal error has occured, please try again later or contact service support."
+    },
+    {
+      "modelo": "qwen3-asr-flash-realtime-2026-02-10",
+      "estado": "degradado",
+      "http": 500,
+      "latencia_ms": 770,
+      "detalle": "An internal error has occured, please try again later or contact service support."
+    },
+    {
+      "modelo": "qwen3-coder-480b-a35b-instruct",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1301,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-coder-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1091,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-coder-next",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1191,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-coder-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1321,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-coder-plus-2025-07-22",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1309,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-coder-plus-2025-09-23",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1264,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-livetranslate-flash",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1588,
+      "detalle": "The input translation_options is not supported."
+    },
+    {
+      "modelo": "qwen3-livetranslate-flash-2025-12-01",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1575,
+      "detalle": "The input translation_options is not supported."
+    },
+    {
+      "modelo": "qwen3-livetranslate-flash-realtime",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 825,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-livetranslate-flash-realtime-2025-09-22",
+      "estado": "sin_acceso",
+      "http": 403,
+      "latencia_ms": 753,
+      "detalle": "Access denied"
+    },
+    {
+      "modelo": "qwen3-max",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1303,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-max-2025-09-23",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1652,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-max-2026-01-23",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1285,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-max-preview",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1513,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-next-80b-a3b-instruct",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 975,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-next-80b-a3b-thinking",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 3315,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-omni-30b-a3b-captioner",
+      "estado": "degradado",
+      "http": 400,
+      "latencia_ms": 1025,
+      "detalle": "<400> InternalError.Algo.InvalidParameter: The input format error"
+    },
+    {
+      "modelo": "qwen3-omni-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 913,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-omni-flash-2025-09-15",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1011,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-omni-flash-2025-12-01",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 873,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-omni-flash-realtime",
+      "estado": "degradado",
+      "http": 500,
+      "latencia_ms": 1468,
+      "detalle": "An internal error has occured, please try again later or contact service support."
+    },
+    {
+      "modelo": "qwen3-omni-flash-realtime-2025-09-15",
+      "estado": "degradado",
+      "http": 500,
+      "latencia_ms": 831,
+      "detalle": "An internal error has occured, please try again later or contact service support."
+    },
+    {
+      "modelo": "qwen3-omni-flash-realtime-2025-12-01",
+      "estado": "degradado",
+      "http": 500,
+      "latencia_ms": 1481,
+      "detalle": "An internal error has occured, please try again later or contact service support."
+    },
+    {
+      "modelo": "qwen3-s2s-flash-realtime",
+      "estado": "error",
+      "http": 500,
+      "latencia_ms": 810,
+      "detalle": "There are no suitable clusters."
+    },
+    {
+      "modelo": "qwen3-tts-flash",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1324,
+      "detalle": "The voice property is required."
+    },
+    {
+      "modelo": "qwen3-tts-flash-2025-09-18",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1204,
+      "detalle": "<400> InternalError.Algo.InvalidParameter: Field required: input.text"
+    },
+    {
+      "modelo": "qwen3-tts-flash-2025-11-27",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1092,
+      "detalle": "The voice property is required."
+    },
+    {
+      "modelo": "qwen3-tts-flash-realtime",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2106,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-flash-realtime-2025-09-18",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2476,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-flash-realtime-2025-11-27",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2039,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-instruct-flash",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1911,
+      "detalle": "<400> InternalError.Algo.InvalidParameter: Field required: input.text"
+    },
+    {
+      "modelo": "qwen3-tts-instruct-flash-2026-01-26",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 2102,
+      "detalle": "<400> InternalError.Algo.InvalidParameter: Field required: input.text"
+    },
+    {
+      "modelo": "qwen3-tts-instruct-flash-realtime",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2056,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-instruct-flash-realtime-2026-01-22",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2341,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-vc-2026-01-22",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1135,
+      "detalle": "The voice property is required."
+    },
+    {
+      "modelo": "qwen3-tts-vc-realtime-2025-11-27",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2051,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-vc-realtime-2026-01-15",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2241,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-vd-2026-01-26",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1154,
+      "detalle": "The voice property is required."
+    },
+    {
+      "modelo": "qwen3-tts-vd-realtime-2025-12-16",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 1989,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-tts-vd-realtime-2026-01-15",
+      "estado": "error",
+      "http": 400,
+      "latencia_ms": 2151,
+      "detalle": "Invalid message type: "
+    },
+    {
+      "modelo": "qwen3-vl-235b-a22b-instruct",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 932,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-vl-235b-a22b-thinking",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 4630,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-vl-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1007,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-vl-flash-2025-10-15",
+      "estado": "timeout",
+      "http": null,
+      "latencia_ms": 30477,
+      "detalle": "tiempo máximo agotado"
+    },
+    {
+      "modelo": "qwen3-vl-flash-2026-01-22",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1008,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-vl-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1257,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-vl-plus-2025-09-23",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1039,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3-vl-plus-2025-12-19",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1026,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-122b-a10b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1746,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-27b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 8962,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-35b-a3b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2463,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-397b-a17b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 4211,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1801,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-flash-2026-02-23",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2658,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-livetranslate-flash-realtime",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 766,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-livetranslate-flash-realtime-2026-05-19",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 823,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1069,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-flash-2026-03-15",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1083,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-flash-realtime",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 731,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-flash-realtime-2026-03-15",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 711,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1625,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-plus-2026-03-15",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1597,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-plus-realtime",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1187,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-omni-plus-realtime-2026-03-15",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1112,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 25769,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-plus-2026-02-15",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 7777,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.5-plus-2026-04-20",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 5949,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.6-27b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 8837,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.6-35b-a3b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 4239,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.6-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 5487,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.6-flash-2026-04-16",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 5378,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.6-max-preview",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 7558,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.6-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 6144,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.6-plus-2026-04-02",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 9019,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 3205,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-flash-2026-07-15",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 3492,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-max",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 11034,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-max-2026-05-17",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 5209,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-max-2026-05-20",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 7846,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-max-2026-06-08",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 6454,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-max-preview",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 5406,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 7231,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-plus-2026-05-26",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 10935,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.7-text-embedding",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 698,
+      "detalle": "url error, please check url！ For details, see: https://www.alibabacloud.com/help/en/model-studio/error-code#error-url"
+    },
+    {
+      "modelo": "qwen3.8-2.4t-a95b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2626,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.8-27b",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1697,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.8-flash",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1316,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwen3.8-max",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 2465,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwq-plus",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 6110,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "qwq-plus-2025-03-05",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 1234,
+      "detalle": "This model only support stream mode, please enable the stream parameter to access the model. "
+    },
+    {
+      "modelo": "text-embedding-v3",
+      "estado": "no_disponible",
+      "http": 404,
+      "latencia_ms": 729,
+      "detalle": "Unsupported model `text-embedding-v3` for OpenAI compatibility mode."
+    },
+    {
+      "modelo": "text-embedding-v4",
+      "estado": "no_chat",
+      "http": 400,
+      "latencia_ms": 728,
+      "detalle": "url error, please check url！ For details, see: https://www.alibabacloud.com/help/en/model-studio/error-code#error-url"
+    },
+    {
+      "modelo": "tongyi-tingwu-slp",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 1546,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "wan2.7-image",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 10056,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "wan2.7-image-pro",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 28222,
+      "detalle": "respuesta válida"
+    },
+    {
+      "modelo": "z-image-turbo",
+      "estado": "listo_chat",
+      "http": 200,
+      "latencia_ms": 8200,
+      "detalle": "respuesta válida"
+    }
+  ]
+}

@@ -10,8 +10,10 @@ claves: ejecuta ``aws bedrock-runtime converse`` sin pasar por un shell.
 
 from __future__ import annotations
 
+import json
 import os
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
+from pathlib import Path
 
 from .adaptador_aws_cli import AdaptadorAWSCLI, region_aws, ruta_aws_cli
 from .adaptador_compatible_openai import AdaptadorCompatibleOpenAI
@@ -247,6 +249,32 @@ CATALOGO: tuple[ProveedorDeclarado, ...] = (
 
 POR_CODIGO = {p.codigo: p for p in CATALOGO}
 
+PREFERENCIA_ALIBABA_CODIGO = (
+    "qwen3-coder-flash",
+    "qwen-coder-plus",
+    "qwen3-coder-next",
+    "qwen3-coder-plus",
+    "qwen3-coder-480b-a35b-instruct",
+    "qwen3.8-flash",
+    "deepseek-v3.2",
+    "glm-5.2-fast-preview",
+    "kimi-k2.7-code",
+    "qwen-plus",
+)
+
+MARCAS_DE_MODELO_ESPECIALIZADO = (
+    "image",
+    "audio",
+    "asr",
+    "tts",
+    "embedding",
+    "realtime",
+    "livetranslate",
+    "tingwu",
+    "wan2",
+    "z-image",
+)
+
 
 class RegistroDeProveedores:
     """Descubre qué proveedores tienen credencial y arma su adaptador."""
@@ -266,7 +294,47 @@ class RegistroDeProveedores:
     # ── Consulta ──────────────────────────────────────────────────────────
 
     def _todos(self) -> dict[str, ProveedorDeclarado]:
-        return {**POR_CODIGO, **self._personalizados}
+        todos = {**POR_CODIGO, **self._personalizados}
+        alibaba = todos.get("alibaba")
+        certificados = self._modelos_certificados_para_agentes("alibaba")
+        if alibaba is not None and certificados is not None:
+            todos["alibaba"] = replace(alibaba, modelos=certificados)
+        return todos
+
+    def _modelos_certificados_para_agentes(
+        self,
+        codigo: str,
+    ) -> tuple[str, ...] | None:
+        """Carga un inventario vivo; ``None`` conserva el catálogo embebido."""
+
+        raiz = (
+            self._entorno.get("QUANTUMCORE_CERTIFICACIONES_DIR")
+            or str(Path.home() / ".local/share/quantumcore/certificaciones")
+        )
+        ruta = Path(raiz) / f"{codigo}.json"
+        if not ruta.is_file():
+            return None
+        try:
+            datos = json.loads(ruta.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            return None
+        if datos.get("proveedor") != codigo:
+            return None
+        modelos = {
+            str(item["modelo"])
+            for item in datos.get("resultados", [])
+            if isinstance(item, dict)
+            and item.get("modelo")
+            and item.get("estado") == "listo_chat"
+            and item.get("http") == 200
+            and not any(
+                marca in str(item["modelo"]).lower()
+                for marca in MARCAS_DE_MODELO_ESPECIALIZADO
+            )
+        }
+        preferidos = [modelo for modelo in PREFERENCIA_ALIBABA_CODIGO if modelo in modelos]
+        restantes = sorted(modelos.difference(preferidos))
+        return tuple([*preferidos, *restantes])
 
     def esta_disponible(self, codigo: str) -> bool:
         declarado = self._todos().get(codigo)
