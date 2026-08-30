@@ -102,6 +102,24 @@ def test_usa_el_agente_build_para_poder_escribir():
     assert argumentos[argumentos.index("--agent") + 1] == "build"
 
 
+def test_pasa_el_worktree_como_directorio_explicito():
+    with patch("shutil.which", return_value="/usr/bin/opencode"), \
+         patch("subprocess.run", return_value=_proceso('{"text":"listo"}')) as correr:
+        _adaptador().consultar("memoria", {})
+    argumentos = correr.call_args[0][0]
+    assert argumentos[argumentos.index("--dir") + 1] == "."
+
+
+def test_pasa_el_worktree_de_la_rama_al_cli():
+    with patch(f"{MODULO}.espacio_para_rama", return_value=_EspacioFalso("/tmp/wt")), \
+         patch(f"{MODULO}.confirmar_lo_que_haya", return_value="abc1234"), \
+         patch("shutil.which", return_value="/usr/bin/opencode"), \
+         patch("subprocess.run", return_value=_proceso('{"text":"listo"}')) as correr:
+        _adaptador().accionar("escribir", {"rama": RAMA, "titulo": "T"})
+    argumentos = correr.call_args[0][0]
+    assert argumentos[argumentos.index("--dir") + 1] == "/tmp/wt"
+
+
 # ── Las tres lecciones de la sesión ───────────────────────────────────────
 
 def test_lee_la_salida_como_utf8():

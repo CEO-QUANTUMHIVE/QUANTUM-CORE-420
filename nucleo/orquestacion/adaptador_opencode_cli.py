@@ -114,6 +114,8 @@ class AdaptadorOpenCodeCLI:
             "run",
             "--agent",
             "build",
+            "--dir",
+            donde,
             "--format",
             "json",
         ]
