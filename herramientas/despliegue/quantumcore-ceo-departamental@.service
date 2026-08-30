@@ -36,10 +36,11 @@ NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=strict
 ReadWritePaths=%h
-ProtectControlGroups=true
-ProtectKernelTunables=true
-ProtectKernelModules=true
-ProtectKernelLogs=true
+# El servicio corre en el gestor systemd del usuario. Las protecciones
+# ProtectKernel* y ProtectControlGroups fuerzan manipulación de capacidades
+# que Oracle Linux rechaza allí con 218/CAPABILITIES. El proceso ya carece de
+# privilegios; se mantienen el filesystem de sólo lectura, NoNewPrivileges y
+# las restricciones de llamadas y familias de red.
 LockPersonality=true
 RestrictRealtime=true
 RestrictSUIDSGID=true

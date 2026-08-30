@@ -174,6 +174,20 @@ def test_el_instalador_no_sourcea_la_configuracion_privada() -> None:
     assert "source " not in ejecutor
 
 
+def test_la_unidad_no_exige_capacidades_del_gestor_de_usuario() -> None:
+    contenido = UNIDAD.read_text(encoding="utf-8")
+    for directiva in (
+        "ProtectControlGroups=true",
+        "ProtectKernelTunables=true",
+        "ProtectKernelModules=true",
+        "ProtectKernelLogs=true",
+    ):
+        assert directiva not in contenido
+    assert "NoNewPrivileges=true" in contenido
+    assert "ProtectSystem=strict" in contenido
+    assert "ReadWritePaths=%h" in contenido
+
+
 def test_activar_requiere_una_bandera_explicita() -> None:
     contenido = INSTALADOR.read_text(encoding="utf-8")
     assert "ACTIVAR=0" in contenido
