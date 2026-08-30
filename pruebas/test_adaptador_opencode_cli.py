@@ -166,3 +166,38 @@ def test_una_salida_ilegible_no_pasa_por_exito():
          patch("subprocess.run", return_value=_proceso("esto no es json", codigo=1)):
         with pytest.raises(ErrorDeAgente):
             _adaptador().consultar("x", {})
+
+
+def test_resume_texto_tokens_costo_y_modelo_del_jsonl():
+    salida_jsonl = "\n".join([
+        json.dumps({"type": "step_start", "sessionID": "ses_1", "part": {"type": "step-start"}}),
+        json.dumps({
+            "type": "text",
+            "sessionID": "ses_1",
+            "part": {"type": "text", "text": "archivo creado"},
+        }),
+        json.dumps({
+            "type": "step_finish",
+            "sessionID": "ses_1",
+            "part": {
+                "type": "step-finish",
+                "tokens": {
+                    "input": 298,
+                    "output": 27,
+                    "reasoning": 0,
+                    "cache": {"read": 6784, "write": 0},
+                },
+                "cost": 0.0001516,
+            },
+        }),
+    ])
+    with patch("shutil.which", return_value="/usr/bin/opencode"), \
+         patch("subprocess.run", return_value=_proceso(salida_jsonl)):
+        resultado = _adaptador(modelo="alibaba/qwen-plus").consultar("x", {})
+    assert resultado["resultado"] == "archivo creado"
+    assert resultado["sesion_id"] == "ses_1"
+    assert resultado["tokens_entrada"] == 7082
+    assert resultado["tokens_salida"] == 27
+    assert resultado["costo_usd"] == pytest.approx(0.0001516)
+    assert resultado["modelo"] == "alibaba/qwen-plus"
+    assert resultado["proveedor"] == "alibaba"

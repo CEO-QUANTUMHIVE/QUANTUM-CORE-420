@@ -152,39 +152,73 @@ class AdaptadorOpenCodeCLI:
             "estado": "fallida" if proceso.returncode != 0 else "completada",
             "resultado": texto,
             "sesion_id": datos.get("sessionID") or datos.get("session_id"),
-            # OpenCode con su catálogo gratis no publica un costo por turno.
-            # No se inventa un número donde no hay ninguno.
-            "costo_usd": 0.0,
+            "costo_usd": float(datos.get("costo_usd") or 0.0),
+            "tokens_entrada": int(datos.get("tokens_entrada") or 0),
+            "tokens_salida": int(datos.get("tokens_salida") or 0),
+            "modelo": self.modelo,
+            "proveedor": self.modelo.split("/", 1)[0] if self.modelo and "/" in self.modelo else None,
             "turnos": 1,
         }
 
     @staticmethod
     def _leer_salida(salida: str) -> dict[str, Any] | None:
-        """Devuelve el JSON de la salida, o `None` si no hay ninguno.
-
-        `--format json` puede emitir un objeto por línea. Se toma el último
-        que parsee: es el que trae el resultado del turno.
-        """
+        """Resume el flujo JSONL sin perder texto, tokens ni costo."""
         if not salida:
             return None
+        eventos: list[dict[str, Any]] = []
         try:
             entero = json.loads(salida)
             if isinstance(entero, dict):
-                return entero
+                eventos.append(entero)
         except json.JSONDecodeError:
             pass
+        if not eventos:
+            for linea in salida.splitlines():
+                linea = linea.strip()
+                if not linea.startswith("{"):
+                    continue
+                try:
+                    objeto = json.loads(linea)
+                except json.JSONDecodeError:
+                    continue
+                if isinstance(objeto, dict):
+                    eventos.append(objeto)
+        if not eventos:
+            return None
 
-        ultimo = None
-        for linea in salida.splitlines():
-            linea = linea.strip()
-            if not linea.startswith("{"):
+        textos: list[str] = []
+        tokens_entrada = 0
+        tokens_salida = 0
+        costo_usd = 0.0
+        sesion_id = None
+        for evento in eventos:
+            sesion_id = evento.get("sessionID") or evento.get("session_id") or sesion_id
+            parte = evento.get("part")
+            if not isinstance(parte, dict):
+                parte = evento
+            texto = parte.get("text")
+            if isinstance(texto, str) and texto.strip():
+                textos.append(texto.strip())
+            if parte.get("type") != "step-finish":
                 continue
-            try:
-                objeto = json.loads(linea)
-            except json.JSONDecodeError:
-                continue
-            if isinstance(objeto, dict):
-                ultimo = objeto
+            tokens = parte.get("tokens")
+            if isinstance(tokens, dict):
+                cache = tokens.get("cache")
+                if not isinstance(cache, dict):
+                    cache = {}
+                tokens_entrada += int(tokens.get("input") or 0)
+                tokens_entrada += int(cache.get("read") or 0)
+                tokens_entrada += int(cache.get("write") or 0)
+                tokens_salida += int(tokens.get("output") or 0)
+            costo_usd += float(parte.get("cost") or 0.0)
+
+        ultimo = dict(eventos[-1])
+        if textos:
+            ultimo["text"] = "\n".join(textos)
+        ultimo["sessionID"] = sesion_id
+        ultimo["tokens_entrada"] = tokens_entrada
+        ultimo["tokens_salida"] = tokens_salida
+        ultimo["costo_usd"] = costo_usd
         return ultimo
 
     @staticmethod
