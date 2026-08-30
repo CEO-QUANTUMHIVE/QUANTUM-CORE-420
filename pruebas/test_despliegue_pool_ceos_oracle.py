@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import json
 import shutil
 import subprocess
 import tempfile
@@ -16,6 +17,7 @@ DESPLIEGUE = RAIZ / "herramientas" / "despliegue"
 INSTALADOR = DESPLIEGUE / "instalar_pool_ceos_oracle.sh"
 EJECUTOR = DESPLIEGUE / "ejecutar_ceo_oracle.sh"
 UNIDAD = DESPLIEGUE / "quantumcore-ceo-departamental@.service"
+CONFIGURACION_ALIBABA = DESPLIEGUE / "opencode-alibaba-minimo.jsonc"
 MIGRACION_CARRIL = RAIZ / "supabase" / "migrations" / "20260829010000_reclamo_por_carril.sql"
 RETROCESO_CARRIL = RAIZ / "supabase" / "retrocesos" / "20260829010000_reclamo_por_carril_down.sql"
 
@@ -197,3 +199,14 @@ def test_el_reclamo_filtra_por_carril_antes_del_skip_locked() -> None:
     assert RETROCESO_CARRIL.is_file()
     retroceso = RETROCESO_CARRIL.read_text(encoding="utf-8").lower()
     assert "drop function if exists quantumcore.reclamar_trabajo" in retroceso
+
+
+def test_la_configuracion_minima_declara_los_dos_modelos_alibaba() -> None:
+    configuracion = json.loads(CONFIGURACION_ALIBABA.read_text(encoding="utf-8"))
+    proveedor = configuracion["provider"]["alibaba"]
+    assert proveedor["npm"] == "@ai-sdk/openai-compatible"
+    assert proveedor["options"]["baseURL"] == (
+        "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    )
+    assert set(proveedor["models"]) == {"qwen-plus", "qwen3-coder-flash"}
+    assert "apiKey" not in proveedor["options"]

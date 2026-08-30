@@ -53,7 +53,8 @@ export XDG_CACHE_HOME="$PERFIL/cache"
 export OPENCODE_CONFIG_DIR="$PERFIL/directorio"
 ```
 
-Colocar la configuración revisada de Alibaba en
+Copiar la configuración mínima versionada
+`herramientas/despliegue/opencode-alibaba-minimo.jsonc` a
 `$PERFIL/config/opencode/opencode.jsonc` y autenticar ese perfil con
 `opencode auth login`. La autenticación queda en
 `$PERFIL/data/opencode/auth.json`; no debe pegarse en la orden del servicio ni
