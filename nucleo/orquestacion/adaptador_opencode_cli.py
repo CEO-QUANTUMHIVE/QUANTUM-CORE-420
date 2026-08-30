@@ -108,7 +108,15 @@ class AdaptadorOpenCodeCLI:
         # ``--pure`` evita que una tarea departamental cargue instrucciones,
         # plugins o MCP heredados del checkout. El servicio de Oracle además
         # fija un perfil XDG mínimo; ambas barreras son deliberadas.
-        argumentos = [ejecutable, "--pure", "run", "--format", "json"]
+        argumentos = [
+            ejecutable,
+            "--pure",
+            "run",
+            "--agent",
+            "build",
+            "--format",
+            "json",
+        ]
         if self.modelo:
             argumentos += ["-m", self.modelo]
         argumentos.append(peticion)

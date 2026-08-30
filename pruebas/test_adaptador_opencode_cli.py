@@ -94,6 +94,14 @@ def test_ejecuta_en_modo_puro():
     assert argumentos[1:3] == ["--pure", "run"]
 
 
+def test_usa_el_agente_build_para_poder_escribir():
+    with patch("shutil.which", return_value="/usr/bin/opencode"), \
+         patch("subprocess.run", return_value=_proceso('{"text":"listo"}')) as correr:
+        _adaptador().consultar("memoria", {})
+    argumentos = correr.call_args[0][0]
+    assert argumentos[argumentos.index("--agent") + 1] == "build"
+
+
 # ── Las tres lecciones de la sesión ───────────────────────────────────────
 
 def test_lee_la_salida_como_utf8():

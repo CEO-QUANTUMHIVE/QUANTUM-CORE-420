@@ -224,3 +224,15 @@ def test_la_configuracion_minima_declara_los_dos_modelos_alibaba() -> None:
     )
     assert set(proveedor["models"]) == {"qwen-plus", "qwen3-coder-flash"}
     assert "apiKey" not in proveedor["options"]
+    permisos = configuracion["permission"]
+    assert permisos["*"] == "allow"
+    for permiso in (
+        "external_directory",
+        "task",
+        "skill",
+        "webfetch",
+        "websearch",
+        "question",
+        "doom_loop",
+    ):
+        assert permisos[permiso] == "deny"

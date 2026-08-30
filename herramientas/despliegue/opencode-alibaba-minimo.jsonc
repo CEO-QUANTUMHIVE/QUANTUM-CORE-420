@@ -16,5 +16,15 @@
         }
       }
     }
+  },
+  "permission": {
+    "*": "allow",
+    "external_directory": "deny",
+    "task": "deny",
+    "skill": "deny",
+    "webfetch": "deny",
+    "websearch": "deny",
+    "question": "deny",
+    "doom_loop": "deny"
   }
 }
