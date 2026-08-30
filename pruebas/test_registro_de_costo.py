@@ -61,6 +61,7 @@ def resultado_con_consumo():
             "tokens_salida": 45,
             "modelo": "gpt-4o",
             "proveedor": "openai",
+            "segundos": 7,
         }
     }
 
@@ -78,6 +79,7 @@ def test_registra_el_costo_con_idempotencia_por_trabajo():
     assert parametros[6] == 0.0               # importe
     assert parametros[7] == 120               # tokens_entrada
     assert parametros[8] == 45                # tokens_salida
+    assert parametros[9] == 7                 # segundos
     assert parametros[-2] == "trabajo:t-1:entrega"  # clave_idempotencia
 
 

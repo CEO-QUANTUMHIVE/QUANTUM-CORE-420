@@ -228,6 +228,7 @@ class ClienteDeControlPostgres:
         importe = detalle.get("costo_usd") or 0.0
         tokens_entrada = int(detalle.get("tokens_entrada") or 0)
         tokens_salida = int(detalle.get("tokens_salida") or 0)
+        segundos = int(detalle.get("segundos") or 0)
         modelo = detalle.get("modelo")
         clave = f"trabajo:{trabajo_id}:entrega"
         detalle_json = json.dumps({
@@ -244,7 +245,7 @@ class ClienteDeControlPostgres:
                 "%s::text,%s::numeric,%s::bigint,%s::bigint,%s::integer,"
                 "%s::text,%s::jsonb)",
                 (self._departamento_id, trabajo_id, None, None, None,
-                 modelo, importe, tokens_entrada, tokens_salida, 0,
+                 modelo, importe, tokens_entrada, tokens_salida, segundos,
                  clave, detalle_json),
             )
         except Exception as error:

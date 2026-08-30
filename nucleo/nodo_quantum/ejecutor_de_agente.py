@@ -142,6 +142,7 @@ class EjecutorDeAgente:
                 # no lo reportan quedan en 0/None.
                 "tokens_entrada": salida.get("tokens_entrada", 0),
                 "tokens_salida": salida.get("tokens_salida", 0),
+                "segundos": salida.get("segundos", 0),
                 "modelo": salida.get("modelo"),
                 "proveedor": salida.get("proveedor"),
                 # Los agentes que se probaron y no pudieron, para la cola.

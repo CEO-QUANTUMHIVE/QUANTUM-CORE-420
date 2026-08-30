@@ -20,8 +20,10 @@ el agente no dejó un commit.
 from __future__ import annotations
 
 import json
+import math
 import shutil
 import subprocess
+import time
 from dataclasses import dataclass
 from typing import Any
 
@@ -123,6 +125,7 @@ class AdaptadorOpenCodeCLI:
             argumentos += ["-m", self.modelo]
         argumentos.append(peticion)
 
+        inicio = time.monotonic()
         try:
             proceso = subprocess.run(
                 argumentos,
@@ -156,7 +159,10 @@ class AdaptadorOpenCodeCLI:
             "tokens_entrada": int(datos.get("tokens_entrada") or 0),
             "tokens_salida": int(datos.get("tokens_salida") or 0),
             "modelo": self.modelo,
-            "proveedor": self.modelo.split("/", 1)[0] if self.modelo and "/" in self.modelo else None,
+            "proveedor": self.modelo.split("/", 1)[0]
+            if self.modelo and "/" in self.modelo
+            else None,
+            "segundos": max(1, math.ceil(time.monotonic() - inicio)),
             "turnos": 1,
         }
 

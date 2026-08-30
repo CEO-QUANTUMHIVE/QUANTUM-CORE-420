@@ -201,3 +201,4 @@ def test_resume_texto_tokens_costo_y_modelo_del_jsonl():
     assert resultado["costo_usd"] == pytest.approx(0.0001516)
     assert resultado["modelo"] == "alibaba/qwen-plus"
     assert resultado["proveedor"] == "alibaba"
+    assert resultado["segundos"] >= 1
