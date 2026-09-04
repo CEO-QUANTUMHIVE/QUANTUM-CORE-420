@@ -22,6 +22,8 @@ no se confundan.
 from __future__ import annotations
 
 import json
+import os
+import sys
 from unittest.mock import MagicMock, patch
 
 import pytest
@@ -75,6 +77,48 @@ def test_el_modelo_elegido_viaja_al_cli():
     argumentos = correr.call_args[0][0]
     assert "-m" in argumentos
     assert argumentos[argumentos.index("-m") + 1] == "opencode/nemotron-3-ultra-free"
+
+
+def test_envia_la_peticion_completa_por_stdin_sin_shell():
+    peticion = "primera línea\nsegunda línea\ntercera línea con & | %"
+    with patch("shutil.which", return_value="/usr/bin/opencode"), \
+         patch("subprocess.run", return_value=_proceso('{"text":"listo"}')) as correr:
+        _adaptador(modelo="azure/gpt-oss-120b")._ejecutar(peticion)
+
+    argumentos = correr.call_args.args[0]
+    opciones = correr.call_args.kwargs
+    assert peticion not in argumentos
+    assert opciones["input"] == peticion
+    assert opciones.get("shell", False) is False
+    assert argumentos[argumentos.index("-m") + 1] == "azure/gpt-oss-120b"
+
+
+@pytest.mark.skipif(os.name != "nt", reason="regresión específica del shim .cmd de npm")
+def test_el_shim_cmd_recibe_un_prompt_multilinea_completo_por_stdin(tmp_path):
+    capturador = tmp_path / "capturar.py"
+    capturador.write_text(
+        "import json, sys\n"
+        "entrada = sys.stdin.buffer.read().decode('utf-8')\n"
+        "captura = {'argumentos': sys.argv[1:], 'stdin': entrada}\n"
+        "print(json.dumps({'text': json.dumps(captura, ensure_ascii=False)}))\n",
+        encoding="utf-8",
+    )
+    shim = tmp_path / "opencode.cmd"
+    shim.write_text(
+        f'@ECHO OFF\n"{sys.executable}" "%~dp0capturar.py" %*\n',
+        encoding="utf-8",
+    )
+    peticion = "primera línea\nsegunda línea\ntercera línea con & | %"
+
+    with patch("shutil.which", return_value=str(shim)):
+        resultado = _adaptador(modelo="azure/gpt-oss-120b")._ejecutar(peticion)
+
+    captura = json.loads(resultado["resultado"])
+    assert captura["stdin"].splitlines() == peticion.splitlines()
+    assert peticion not in captura["argumentos"]
+    assert captura["argumentos"][captura["argumentos"].index("-m") + 1] == (
+        "azure/gpt-oss-120b"
+    )
 
 
 def test_pide_la_salida_en_json():

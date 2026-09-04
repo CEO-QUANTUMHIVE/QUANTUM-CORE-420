@@ -123,7 +123,6 @@ class AdaptadorOpenCodeCLI:
         ]
         if self.modelo:
             argumentos += ["-m", self.modelo]
-        argumentos.append(peticion)
 
         inicio = time.monotonic()
         try:
@@ -138,7 +137,11 @@ class AdaptadorOpenCodeCLI:
                 encoding="utf-8",
                 errors="replace",
                 timeout=self.tiempo_limite,
-                stdin=subprocess.DEVNULL,
+                # OpenCode acepta la petición por stdin. Es necesario en
+                # Windows: el shim npm `.cmd` vuelve a interpretar los
+                # argumentos y corta un texto multilínea en el primer salto.
+                # Así el contenido no confiable tampoco pasa por el shell.
+                input=peticion,
             )
         except subprocess.TimeoutExpired as error:
             raise ErrorDeAgente(f"el agente superó {self.tiempo_limite} s") from error
