@@ -6,20 +6,17 @@ adentro y ya sabe qué herramientas tiene, cómo se trabaja y qué pasó antes.
 
 Ahora bien, hay una línea que conviene no cruzar:
 
-**El repositorio lleva la capacidad. El plano de control lleva el estado.**
+**El repositorio lleva la capacidad y el detalle. QuantumCore coordina.**
 
-- Capacidad —skills, MCP, grafo, reglas— viaja con el repositorio, funciona
-  sin red y es distinta en cada departamento. Ahí sí va adentro.
-- Estado —memoria, eventos, trabajos, costos— vive en la base central,
-  porque Dominus tiene que leer *a través de* todos los departamentos para
-  planificar. Si la memoria estuviera desparramada en seis repositorios,
-  responder «qué pasó esta semana» obligaría a clonarlos todos. Y seis
-  bases son seis juegos de migraciones, retrocesos y credenciales.
+- Capacidad —skills, MCP, grafo, reglas y manifiesto— viaja con el repositorio.
+- El detalle interno —sesiones, planes, trabajos, memoria, ingestas, procesos
+  e informes— pertenece a la base propia del módulo.
+- QuantumCore conserva objetivos globales, trabajos entre departamentos,
+  eventos, costos agregados y resúmenes promovidos. No clona el negocio.
 
-`MEMORIA.md` es la excepción que confirma la regla: es una **proyección de
-sólo lectura** de lo que ya está en la base, escrita en el repositorio para
-que un agente tenga contexto sin consultar nada. No es una segunda fuente de
-verdad; se regenera y se pisa.
+`MEMORIA.md` es una **proyección de sólo lectura** del contexto promovido a
+QuantumCore. La memoria detallada sigue en el departamento; el archivo se
+regenera y no se convierte en una segunda fuente de verdad.
 
     python herramientas/equipar_departamento.py fabrica-de-agentes "<ruta>"
     python herramientas/equipar_departamento.py <codigo> <ruta> --solo-memoria
@@ -38,8 +35,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import psycopg  # noqa: E402
 
 from herramientas.ceo_departamental import cargar_configuracion  # noqa: E402
+from nucleo.orquestacion.contrato_ceo_departamental import (  # noqa: E402
+    VERSION_CONTRATO_CEO,
+    crear_manifiesto_departamental,
+)
 
 LIMITE_DE_CONTEXTO = 10
+INICIO_BLOQUE_CEO = "<!-- quantumhive:ceo-departamental:inicio -->"
+FIN_BLOQUE_CEO = "<!-- quantumhive:ceo-departamental:fin -->"
+CARPETA_PLANTILLAS = (
+    Path(__file__).resolve().parents[1] / "plantillas" / "ceo_departamental"
+)
 
 # Servidores MCP que le sirven a cualquier departamento. Los propios de cada
 # uno se agregan a mano en su `.mcp.json`; esto es el piso.
@@ -143,6 +149,211 @@ def redactar_memoria(codigo: str, datos: dict) -> str:
     return "\n".join(lineas)
 
 
+def redactar_contrato_ceo(codigo: str, nombre: str) -> str:
+    return f"""# Contrato del CEO de {nombre}
+
+Versión: `{VERSION_CONTRATO_CEO}` · Departamento: `{codigo}`
+
+## Autoridad
+
+El CEO gobierna sólo este departamento. Planifica, descompone, delega,
+controla dependencias, valida entregas y consolida informes. No es Alibaba,
+Azure, Codex, Claude ni otro worker: esos son recursos reemplazables del pool.
+
+## Plano de control local
+
+La base propia del módulo conserva sesiones, planes, trabajos internos,
+dependencias, entregas, memoria detallada, decisiones, hechos operativos,
+ejecuciones de procesos, ingestas, informes y bandejas de eventos. La plantilla
+SQL y su retroceso están en `.quantumhive/plantillas/`.
+
+`MEMORIA.md` es una proyección para arrancar sin red; `graphify-out/` explica
+el repositorio; ninguno reemplaza la base durable.
+
+## Ciclo obligatorio
+
+1. Recuperar memoria, estado operativo y grafo local.
+2. Convertir el objetivo en trabajos con alcance y aceptación verificables.
+3. Declarar dependencias antes de ejecutar y separar alcances paralelos.
+4. Enrutar por capacidad, salud y costo; el pool es elástico, no una lista fija.
+5. Exigir a cada worker evidencia, resultado y consumo medido.
+6. Revisar, probar e integrar antes de cerrar el trabajo.
+7. Registrar clientes, ingestas, procesos, despliegues, incidentes y costos.
+8. Mantener el detalle local y elevar a Dominus sólo bloqueos, riesgos,
+   decisiones entre departamentos, hitos verificados y métricas agregadas.
+
+## Escalado
+
+Se escala a Dominus cuando el asunto cruza departamentos, cambia un contrato
+global, excede presupuesto o permisos, o bloquea un objetivo federado. Se
+escala a Sergio cuando hace falta autoridad humana para una acción sensible,
+irreversible o de costo material.
+"""
+
+
+def redactar_bloque_agentes(codigo: str) -> str:
+    return f"""{INICIO_BLOQUE_CEO}
+## Rol: CEO departamental de `{codigo}`
+
+Esta sesión dirige una miniempresa autónoma dentro de QuantumHive. El CEO
+planifica y delega; no se convierte en el worker. Antes de actuar lee
+`MEMORIA.md`, `.quantumhive/CONTRATO_CEO.md`,
+`.quantumhive/departamento.json` y consulta `graphify-out/`.
+
+- Crear trabajos pequeños con alcance, dependencias, aceptación y presupuesto.
+- Delegar implementación y pruebas en ramas o worktrees aislados.
+- Usar `python herramientas/delegar_trabajo.py ...` para dejar cada pedido en
+  la cola durable; el comando delega al CEO, nunca a un proveedor concreto.
+- Elegir workers por capacidad, salud y costo; ningún proveedor define al CEO.
+- No ejecutar dos trabajos paralelos sobre el mismo alcance.
+- Validar evidencia y recorrido real antes de integrar o declarar terminado.
+- Registrar operación, ingestas, procesos, incidentes, costos e informes.
+- Mantener el detalle dentro del módulo y elevar a Dominus sólo lo relevante.
+- Pedir a Dominus coordinación interdepartamental y a Sergio autorizaciones
+  sensibles, irreversibles o de costo material.
+
+El pool es elástico: la concurrencia depende del plan, los alcances y los
+límites vigentes; nunca de una cantidad fija de workers.
+{FIN_BLOQUE_CEO}"""
+
+
+def actualizar_bloque_agentes(ruta: Path, codigo: str) -> None:
+    bloque = redactar_bloque_agentes(codigo)
+    if ruta.exists():
+        contenido = ruta.read_text(encoding="utf-8")
+        inicio = contenido.find(INICIO_BLOQUE_CEO)
+        fin = contenido.find(FIN_BLOQUE_CEO)
+        if inicio >= 0 and fin >= inicio:
+            fin += len(FIN_BLOQUE_CEO)
+            nuevo = contenido[:inicio].rstrip() + "\n\n" + bloque + contenido[fin:]
+        else:
+            nuevo = contenido.rstrip() + "\n\n" + bloque + "\n"
+    else:
+        nuevo = f"# Reglas del departamento\n\n{bloque}\n"
+    ruta.write_text(nuevo, encoding="utf-8")
+
+
+def _combinar_piso(actual: object, piso: object) -> object:
+    """Agrega campos del contrato sin borrar configuración propia del módulo."""
+    if isinstance(actual, dict) and isinstance(piso, dict):
+        combinado = dict(actual)
+        for clave, valor in piso.items():
+            combinado[clave] = (
+                _combinar_piso(combinado[clave], valor)
+                if clave in combinado
+                else valor
+            )
+        return combinado
+    if isinstance(actual, list) and isinstance(piso, list):
+        return list(actual) + [valor for valor in piso if valor not in actual]
+    return actual
+
+
+def _aplicar_invariantes_manifiesto(actual: dict, piso: dict) -> dict:
+    """Conserva extensiones, pero no permite desactivar garantías del contrato."""
+    combinado = _combinar_piso(actual, piso)
+    assert isinstance(combinado, dict)
+    combinado["version_contrato"] = piso["version_contrato"]
+    combinado.setdefault("departamento", {}).update(piso["departamento"])
+    combinado.setdefault("ceo", {}).update(piso["ceo"])
+
+    plano = combinado.setdefault("plano_local", {})
+    tablas = list(plano.get("tablas_requeridas") or [])
+    plano.update(
+        {
+            clave: valor
+            for clave, valor in piso["plano_local"].items()
+            if clave != "tablas_requeridas"
+        }
+    )
+    plano["tablas_requeridas"] = tablas + [
+        tabla
+        for tabla in piso["plano_local"]["tablas_requeridas"]
+        if tabla not in tablas
+    ]
+
+    combinado.setdefault("enrutamiento", {}).update(piso["enrutamiento"])
+    informes = combinado.setdefault("informes", {})
+    for clave in ("hechos_controlados", "elevar"):
+        valores = list(informes.get(clave) or [])
+        informes[clave] = valores + [
+            valor for valor in piso["informes"][clave] if valor not in valores
+        ]
+    informes["detalle_permanece_local"] = True
+    return combinado
+
+
+def equipar_archivos(raiz: Path, codigo: str, datos: dict) -> None:
+    """Instala el contrato portable sin pisar personalizaciones del módulo."""
+    departamento = datos.get("departamento") or {}
+    repositorio = datos.get("repositorio") or {}
+    nombre = departamento.get("nombre") or codigo
+
+    carpeta = raiz / ".quantumhive"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    manifiesto_nuevo = crear_manifiesto_departamental(
+        codigo=codigo,
+        nombre=nombre,
+        repositorio=repositorio.get("identificador"),
+        prefijo_rama=(
+            repositorio.get("prefijo_rama")
+            or repositorio.get("prefijo_rama_autorizado")
+        ),
+    )
+    ruta_manifiesto = carpeta / "departamento.json"
+    if ruta_manifiesto.exists():
+        actual = json.loads(ruta_manifiesto.read_text(encoding="utf-8"))
+        codigo_actual = (actual.get("departamento") or {}).get("codigo")
+        if codigo_actual and codigo_actual != codigo:
+            raise SystemExit(
+                f"el manifiesto pertenece a «{codigo_actual}», no a «{codigo}»"
+            )
+        manifiesto_nuevo = _aplicar_invariantes_manifiesto(actual, manifiesto_nuevo)
+    ruta_manifiesto.write_text(
+        json.dumps(manifiesto_nuevo, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+    (carpeta / "CONTRATO_CEO.md").write_text(
+        redactar_contrato_ceo(codigo, nombre), encoding="utf-8"
+    )
+    actualizar_bloque_agentes(raiz / "AGENTS.md", codigo)
+
+    destino_plantillas = carpeta / "plantillas"
+    destino_plantillas.mkdir(parents=True, exist_ok=True)
+    for nombre_plantilla in (
+        "plano_control_departamental.sql",
+        "plano_control_departamental_down.sql",
+    ):
+        origen = CARPETA_PLANTILLAS / nombre_plantilla
+        (destino_plantillas / nombre_plantilla).write_text(
+            origen.read_text(encoding="utf-8"), encoding="utf-8"
+        )
+
+    herramientas = raiz / "herramientas"
+    herramientas.mkdir(parents=True, exist_ok=True)
+    delegador = herramientas / "delegar_trabajo.py"
+    if not delegador.exists():
+        delegador.write_text(
+            (CARPETA_PLANTILLAS / "delegar_trabajo.py").read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+
+    skill = raiz / ".claude" / "skills" / "ceo-departamental"
+    skill.mkdir(parents=True, exist_ok=True)
+    (skill / "SKILL.md").write_text(
+        "---\nname: ceo-departamental\n"
+        "description: Planifica, delega, valida e informa el trabajo interno "
+        "de este módulo.\n"
+        "---\n\n"
+        "# CEO departamental\n\n"
+        "Leer `MEMORIA.md`, `.quantumhive/CONTRATO_CEO.md` y el grafo local. "
+        "Aplicar el ciclo del contrato; delegar la implementación en workers "
+        "acotados y elevar a Dominus sólo información globalmente relevante.\n",
+        encoding="utf-8",
+    )
+
+
 def main() -> None:
     analizador = argparse.ArgumentParser(
         description="Deja un repositorio listo para que un agente sea su CEO."
@@ -166,6 +377,9 @@ def main() -> None:
 
     if argumentos.solo_memoria:
         return
+
+    equipar_archivos(raiz, argumentos.codigo, datos)
+    print("  CEO fractal      manifiesto, contrato, skill, base y retroceso")
 
     # `.mcp.json` no se pisa: puede tener servidores propios del departamento.
     mcp = raiz / ".mcp.json"
