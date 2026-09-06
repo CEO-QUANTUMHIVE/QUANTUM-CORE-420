@@ -254,6 +254,22 @@ def test_trabajo_real_se_confirma_sin_arrastrar_el_grafo(repositorio: Path):
     assert "graphify-out/graph.json" in git(repositorio, "status", "--porcelain")
 
 
+def test_confirma_trabajo_aunque_graphify_este_ignorado(repositorio: Path):
+    (repositorio / ".gitignore").write_text("graphify-out/\n", encoding="utf-8")
+    git(repositorio, "add", ".gitignore")
+    git(repositorio, "commit", "-m", "ignorar grafo")
+    grafo = repositorio / "graphify-out"
+    grafo.mkdir()
+    (grafo / "graph.json").write_text("ruido\n", encoding="utf-8")
+    (repositorio / "trabajo.txt").write_text("real\n", encoding="utf-8")
+
+    huella = confirmar_lo_que_haya(repositorio, "Trabajo real", AUTOR)
+
+    assert huella is not None
+    assert "trabajo.txt" in git(repositorio, "show", "--name-only", "--format=", "HEAD")
+    assert "graphify-out" not in git(repositorio, "show", "--name-only", "--format=", "HEAD")
+
+
 def test_reconoce_el_commit_que_hizo_el_agente(repositorio: Path):
     cabeza_inicial = huella_actual(repositorio)
     (repositorio / "hecho_por_agente.txt").write_text("listo\n", encoding="utf-8")

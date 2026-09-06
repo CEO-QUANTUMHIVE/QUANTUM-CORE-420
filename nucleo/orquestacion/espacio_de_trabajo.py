@@ -176,10 +176,13 @@ def confirmar_lo_que_haya(
     if not _git(espacio, "status", "--porcelain", "--", *alcance):
         return None
 
-    # Se agrega sólo lo que es trabajo. El grafo regenerado se queda sin
-    # confirmar -se reconstruye en el repositorio principal-, y así el commit
-    # no arrastra un `graphify-out/` que después choca al reintegrar.
-    _git(espacio, "add", "-A", "--", *alcance)
+    # Git para Windows no aplica de forma consistente los pathspec de exclusión
+    # al hacer ``add`` cuando la misma ruta también está ignorada. Agregamos el
+    # árbol y retiramos del índice el ruido de infraestructura; los archivos no
+    # se borran ni se revierten.
+    _git(espacio, "add", "-A", "--", ".")
+    for ruta in ruido:
+        _git(espacio, "reset", "-q", "HEAD", "--", ruta)
     nombre, correo = autor
     asunto = (mensaje.strip().splitlines() or ["Trabajo del agente"])[0][:72]
     _git(
