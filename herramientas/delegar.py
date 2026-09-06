@@ -144,7 +144,8 @@ def main() -> None:
     print(f"  rama     {salida['rama']}")
     print("\nPara que lo ejecute su CEO:")
     print(f"  python herramientas/ceo_departamental.py {argumentos.departamento} "
-          f'"<ruta del repo>" --agente codex --un-ciclo')
+          f'"<ruta del repo>" --agente opencode:{argumentos.tipo} '
+          "--modelo azure-vps/gpt-5-mini-codigo --un-ciclo")
 
 
 if __name__ == "__main__":

@@ -212,6 +212,19 @@ def test_solo_el_grafo_cambiado_no_cuenta_como_trabajo(repositorio: Path):
     assert git(repositorio, "rev-parse", "HEAD") == cabeza, "hubo un commit que no debía existir"
 
 
+def test_un_worktree_anidado_no_cuenta_como_trabajo(repositorio: Path):
+    """Una CLI no puede cerrar una entrega dejando sólo su infraestructura."""
+    carpeta = repositorio / ".worktrees"
+    carpeta.mkdir()
+    (carpeta / "resto.txt").write_text("no es producto\n", encoding="utf-8")
+    cabeza = git(repositorio, "rev-parse", "HEAD")
+
+    huella = confirmar_lo_que_haya(repositorio, "Entrega falsa", AUTOR)
+
+    assert huella is None
+    assert git(repositorio, "rev-parse", "HEAD") == cabeza
+
+
 def test_trabajo_real_se_confirma_sin_arrastrar_el_grafo(repositorio: Path):
     """Con trabajo real, el commit lleva el archivo del agente, no el grafo.
 

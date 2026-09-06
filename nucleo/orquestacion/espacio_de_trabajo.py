@@ -38,7 +38,7 @@ TIEMPO_LIMITE_GIT = 120
 # Contarlas como trabajo hizo que un CEO cerrara como COMPLETADO un arreglo que
 # nunca ocurrió; arrastrarlas al commit generó conflictos al reintegrar. El
 # grafo de verdad se reconstruye en el repositorio principal, no en el worktree.
-RUIDO_QUE_NO_ES_TRABAJO = ("graphify-out",)
+RUIDO_QUE_NO_ES_TRABAJO = ("graphify-out", ".worktrees")
 
 
 class ErrorDeEspacio(RuntimeError):
