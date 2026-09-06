@@ -24,6 +24,8 @@ import pytest
 from nucleo.orquestacion.espacio_de_trabajo import (
     ErrorDeEspacio,
     confirmar_lo_que_haya,
+    confirmar_o_reconocer_commit,
+    huella_actual,
     espacio_para_rama,
     ruta_de_espacio,
 )
@@ -237,3 +239,24 @@ def test_trabajo_real_se_confirma_sin_arrastrar_el_grafo(repositorio: Path):
     )
     # El grafo sigue sucio en el árbol -no se perdió-, sólo no se confirmó.
     assert "graphify-out/graph.json" in git(repositorio, "status", "--porcelain")
+
+
+def test_reconoce_el_commit_que_hizo_el_agente(repositorio: Path):
+    cabeza_inicial = huella_actual(repositorio)
+    (repositorio / "hecho_por_agente.txt").write_text("listo\n", encoding="utf-8")
+    git(repositorio, "add", "hecho_por_agente.txt")
+    git(repositorio, "commit", "-m", "trabajo del agente")
+
+    huella = confirmar_o_reconocer_commit(
+        repositorio, cabeza_inicial, "respaldo", AUTOR
+    )
+
+    assert huella == git(repositorio, "rev-parse", "--short", "HEAD")
+
+
+def test_sin_archivos_ni_commit_sigue_siendo_sin_cambios(repositorio: Path):
+    cabeza_inicial = huella_actual(repositorio)
+
+    assert confirmar_o_reconocer_commit(
+        repositorio, cabeza_inicial, "nada", AUTOR
+    ) is None

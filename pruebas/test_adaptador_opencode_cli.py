@@ -156,7 +156,8 @@ def test_pasa_el_worktree_como_directorio_explicito():
 
 def test_pasa_el_worktree_de_la_rama_al_cli():
     with patch(f"{MODULO}.espacio_para_rama", return_value=_EspacioFalso("/tmp/wt")), \
-         patch(f"{MODULO}.confirmar_lo_que_haya", return_value="abc1234"), \
+         patch(f"{MODULO}.huella_actual", return_value="base123"), \
+         patch(f"{MODULO}.confirmar_o_reconocer_commit", return_value="abc1234"), \
          patch("shutil.which", return_value="/usr/bin/opencode"), \
          patch("subprocess.run", return_value=_proceso('{"text":"listo"}')) as correr:
         _adaptador().accionar("escribir", {"rama": RAMA, "titulo": "T"})
@@ -176,7 +177,8 @@ def test_lee_la_salida_como_utf8():
 
 def test_trabaja_en_el_espacio_de_su_rama():
     with patch(f"{MODULO}.espacio_para_rama", return_value=_EspacioFalso("/tmp/wt")) as espacio, \
-         patch(f"{MODULO}.confirmar_lo_que_haya", return_value="abc1234"), \
+         patch(f"{MODULO}.huella_actual", return_value="base123"), \
+         patch(f"{MODULO}.confirmar_o_reconocer_commit", return_value="abc1234"), \
          patch("shutil.which", return_value="/usr/bin/opencode"), \
          patch("subprocess.run", return_value=_proceso('{"text":"ok"}')) as correr:
         salida = _adaptador().accionar("escribir", {"rama": RAMA, "titulo": "T"})
@@ -187,7 +189,8 @@ def test_trabaja_en_el_espacio_de_su_rama():
 
 def test_sin_commit_no_dice_que_completo():
     with patch(f"{MODULO}.espacio_para_rama", return_value=_EspacioFalso()), \
-         patch(f"{MODULO}.confirmar_lo_que_haya", return_value=None), \
+         patch(f"{MODULO}.huella_actual", return_value="base123"), \
+         patch(f"{MODULO}.confirmar_o_reconocer_commit", return_value=None), \
          patch("shutil.which", return_value="/usr/bin/opencode"), \
          patch("subprocess.run", return_value=_proceso('{"text":"ok"}')):
         salida = _adaptador().accionar("escribir", {"rama": RAMA})

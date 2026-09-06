@@ -191,6 +191,38 @@ def confirmar_lo_que_haya(
     return _git(espacio, "rev-parse", "--short", "HEAD")
 
 
+def huella_actual(espacio: Path | str, corta: bool = False) -> str:
+    """Devuelve el commit actual para detectar commits hechos por el agente."""
+    formato = "--short" if corta else "--verify"
+    return _git(Path(espacio), "rev-parse", formato, "HEAD")
+
+
+def confirmar_o_reconocer_commit(
+    espacio: Path | str,
+    cabeza_inicial: str,
+    mensaje: str,
+    autor: tuple[str, str],
+) -> str | None:
+    """Confirma cambios sueltos o reconoce un commit nuevo del propio agente.
+
+    Algunas CLI dejan archivos para que QuantumCore los confirme y otras hacen
+    el commit por su cuenta. Un árbol limpio no significa ``sin_cambios`` si
+    ``HEAD`` avanzó durante la ejecución.
+    """
+    huella = confirmar_lo_que_haya(espacio, mensaje, autor)
+    if huella is not None:
+        return huella
+
+    cabeza_final = huella_actual(espacio)
+    if cabeza_final == cabeza_inicial:
+        return None
+
+    # Sólo aceptamos que la rama haya avanzado desde la cabeza entregada. Un
+    # reset o un cambio hacia una historia ajena no cuenta como una entrega.
+    _git(Path(espacio), "merge-base", "--is-ancestor", cabeza_inicial, cabeza_final)
+    return huella_actual(espacio, corta=True)
+
+
 def rama_del_control(control: dict[str, Any]) -> str:
     """Saca la rama del control, venga suelta o envuelta.
 

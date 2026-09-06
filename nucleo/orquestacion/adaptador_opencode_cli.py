@@ -28,8 +28,9 @@ from dataclasses import dataclass
 from typing import Any
 
 from .espacio_de_trabajo import (
-    confirmar_lo_que_haya,
+    confirmar_o_reconocer_commit,
     espacio_para_rama,
+    huella_actual,
     rama_del_control,
     titulo_del_control,
 )
@@ -82,9 +83,13 @@ class AdaptadorOpenCodeCLI:
             return self._ejecutar(peticion)
 
         with espacio_para_rama(self.directorio, rama) as espacio:
+            cabeza_inicial = huella_actual(espacio)
             salida = self._ejecutar(peticion, directorio=str(espacio))
-            huella = confirmar_lo_que_haya(
-                espacio, titulo_del_control(control, accion), self.autor
+            huella = confirmar_o_reconocer_commit(
+                espacio,
+                cabeza_inicial,
+                titulo_del_control(control, accion),
+                self.autor,
             )
             if huella is None and salida.get("estado") == "completada":
                 salida = {
