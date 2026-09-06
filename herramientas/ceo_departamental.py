@@ -309,6 +309,31 @@ def buscar_departamento(configuracion: dict[str, str], codigo: str) -> dict[str,
 
 CLASES_DE_AGENTE = ("modelo", "claude-code", "codex", "opencode", "harness")
 
+VARIABLES_OPENCODE_POR_PROVEEDOR = {
+    "azure-vps": "AZURE_VPS_API_KEY",
+}
+
+
+def preparar_entorno_opencode(modelo: str | None) -> None:
+    """Carga sólo la credencial que necesita el proveedor OpenCode elegido.
+
+    Los modelos directos ya reciben una copia explícita de ``.env.local``, pero
+    OpenCode es un proceso hijo y sólo ve ``os.environ``. No volcamos todas las
+    variables privadas al worker: se permite únicamente la clave asociada al
+    prefijo del modelo solicitado.
+    """
+    proveedor = str(modelo or "").partition("/")[0]
+    variable = VARIABLES_OPENCODE_POR_PROVEEDOR.get(proveedor)
+    if not variable:
+        return
+
+    valor = os.environ.get(variable) or leer_variables_del_entorno().get(variable, "")
+    if not valor:
+        raise SystemExit(
+            f"Falta {variable} en el entorno o .env.local para usar {proveedor} en OpenCode."
+        )
+    os.environ[variable] = valor
+
 
 class EspecificacionDeAgenteInvalida(ValueError):
     """Un `--agente` desconocido, mal escrito, o que le pisa el tipo a otro."""
@@ -459,6 +484,7 @@ def main() -> None:
         if clase == "opencode":
             # Trae su propio catálogo gratis -`opencode/*-free`- y los de
             # `opencode-go/*`. Sin --modelo usa el de su sesión.
+            preparar_entorno_opencode(argumentos.modelo)
             return AdaptadorOpenCodeCLI(
                 departamento_id=departamento["departamento_id"],
                 directorio=str(directorio),

@@ -9,12 +9,17 @@ Acá se cubre la traducción de los ``--agente`` a pares
 tenga a Claude Code para lo pesado y al modelo directo para lo liviano.
 """
 
+import os
+
 import pytest
+
+import herramientas.ceo_departamental as modulo_ceo
 
 from herramientas.ceo_departamental import (
     ClienteDeControlPostgres,
     EspecificacionDeAgenteInvalida,
     analizar_agentes,
+    preparar_entorno_opencode,
 )
 
 
@@ -31,6 +36,31 @@ def test_lista_vacia_equivale_a_no_declarar_nada():
 
 def test_una_clase_sola_atiende_todo_el_departamento():
     assert analizar_agentes(["claude-code"]) == [("claude-code", "*")]
+
+
+def test_opencode_azure_carga_solo_su_credencial(monkeypatch):
+    monkeypatch.delenv("AZURE_VPS_API_KEY", raising=False)
+    monkeypatch.delenv("OTRO_SECRETO", raising=False)
+    monkeypatch.setattr(
+        modulo_ceo,
+        "leer_variables_del_entorno",
+        lambda: {"AZURE_VPS_API_KEY": "clave-de-prueba", "OTRO_SECRETO": "no-copiar"},
+    )
+
+    preparar_entorno_opencode("azure-vps/gpt-5-mini-codigo")
+
+    assert os.environ["AZURE_VPS_API_KEY"] == "clave-de-prueba"
+    assert "OTRO_SECRETO" not in os.environ
+
+
+def test_opencode_no_carga_secretos_para_otro_proveedor(monkeypatch):
+    monkeypatch.delenv("AZURE_VPS_API_KEY", raising=False)
+    consultar = lambda: pytest.fail("no debía leer .env.local")
+    monkeypatch.setattr(modulo_ceo, "leer_variables_del_entorno", consultar)
+
+    preparar_entorno_opencode("opencode/mimo-v2.5-free")
+
+    assert "AZURE_VPS_API_KEY" not in os.environ
 
 
 # ── El reparto por tipo de trabajo ────────────────────────────────────────
