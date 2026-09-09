@@ -148,7 +148,8 @@ def redactar_contexto_federado(codigo: str, datos: dict) -> str:
     departamentos = federacion.get("departamentos") or []
     proveedores = federacion.get("proveedores") or []
     locales = federacion.get("referencias_locales") or []
-    sello = datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC")
+    ahora = datetime.now(timezone.utc)
+    sello = ahora.strftime("%d/%m/%Y %H:%M UTC")
     lineas = [
         "# Contexto operativo de QuantumHive",
         "",
@@ -177,10 +178,18 @@ def redactar_contexto_federado(codigo: str, datos: dict) -> str:
     for proveedor in proveedores:
         capacidades = ", ".join(proveedor.get("capacidades") or []) or "sin declarar"
         verificacion = proveedor.get("ultima_verificacion_en") or "sin prueba reciente"
+        salud_vigente = False
+        if proveedor.get("ultima_verificacion_en"):
+            try:
+                verificada = datetime.fromisoformat(proveedor["ultima_verificacion_en"])
+                salud_vigente = (ahora - verificada).total_seconds() <= 3600
+            except (TypeError, ValueError):
+                pass
         alias = proveedor.get("credencial_alias") or "sin referencia central"
         lineas.append(
-            f"- `{proveedor['codigo']}` — {proveedor['nombre']}; estado "
-            f"`{proveedor['estado']}`; capacidades: {capacidades}; "
+            f"- `{proveedor['codigo']}` — {proveedor['nombre']}; estado registrado "
+            f"`{proveedor['estado']}`; salud vigente: "
+            f"`{'sí' if salud_vigente else 'no_verificada'}`; capacidades: {capacidades}; "
             f"credencial: `{alias}`; última verificación: {verificacion}."
         )
     if not proveedores:

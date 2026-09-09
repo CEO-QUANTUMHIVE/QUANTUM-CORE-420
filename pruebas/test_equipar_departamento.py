@@ -66,6 +66,7 @@ def test_equipa_un_ceo_fractal_sin_borrar_reglas_propias(tmp_path: Path):
     assert "alibaba-dashscope" in contexto
     assert "azure-vps-api" in contexto
     assert "DASHSCOPE_API_KEY" not in contexto
+    assert "salud vigente: `no_verificada`" in contexto
     assert (tmp_path / ".claude" / "skills" / "ceo-departamental" / "SKILL.md").is_file()
     assert (tmp_path / "herramientas" / "delegar_trabajo.py").is_file()
 
