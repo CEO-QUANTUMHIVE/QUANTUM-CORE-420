@@ -15,6 +15,28 @@ def datos():
             "identificador": "CEO-QUANTUMHIVE/quantum-asistente-trader",
             "prefijo_rama_autorizado": "codex/",
         },
+        "federacion": {
+            "dominus": "quantumcore",
+            "departamentos": [
+                {"codigo": "asistente-trader", "nombre": "Quantum Trader", "estado": "activo"},
+                {"codigo": "biblioteca-inteligente", "nombre": "Biblioteca", "estado": "activo"},
+            ],
+            "proveedores": [
+                {
+                    "codigo": "alibaba", "nombre": "Alibaba", "tipo": "ia",
+                    "capacidades": ["conversar", "programar"], "estado": "saludable",
+                    "ultima_verificacion_en": "2026-09-09T00:00:00+00:00",
+                    "credencial_alias": "alibaba-dashscope", "gestor": "boveda",
+                    "estado_credencial": "activa",
+                }
+            ],
+            "referencias_locales": [
+                {
+                    "proveedor": "azure-vps", "alias": "azure-vps-api",
+                    "estado": "configuracion_presente", "requiere_prueba_real": True,
+                }
+            ],
+        },
     }
 
 
@@ -38,6 +60,12 @@ def test_equipa_un_ceo_fractal_sin_borrar_reglas_propias(tmp_path: Path):
     assert manifiesto["enrutamiento"]["pool_elastico"] is True
 
     assert (tmp_path / ".quantumhive" / "CONTRATO_CEO.md").is_file()
+    assert (tmp_path / ".quantumhive" / "federacion.json").is_file()
+    contexto = (tmp_path / "CONTEXTO_QUANTUMHIVE.md").read_text(encoding="utf-8")
+    assert "biblioteca-inteligente" in contexto
+    assert "alibaba-dashscope" in contexto
+    assert "azure-vps-api" in contexto
+    assert "DASHSCOPE_API_KEY" not in contexto
     assert (tmp_path / ".claude" / "skills" / "ceo-departamental" / "SKILL.md").is_file()
     assert (tmp_path / "herramientas" / "delegar_trabajo.py").is_file()
 

@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -34,7 +35,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import psycopg  # noqa: E402
 
-from herramientas.ceo_departamental import cargar_configuracion  # noqa: E402
+from herramientas.ceo_departamental import (  # noqa: E402
+    cargar_configuracion,
+    leer_variables_del_entorno,
+)
 from nucleo.orquestacion.contrato_ceo_departamental import (  # noqa: E402
     VERSION_CONTRATO_CEO,
     crear_manifiesto_departamental,
@@ -80,9 +84,143 @@ def contexto(codigo: str) -> dict:
             )
             datos = cursor.fetchone()[0] or {}
 
+            cursor.execute(
+                "select codigo, nombre, estado from quantumcore.departamentos "
+                "order by codigo"
+            )
+            departamentos = [
+                {"codigo": fila[0], "nombre": fila[1], "estado": fila[2]}
+                for fila in cursor.fetchall()
+            ]
+            cursor.execute(
+                """
+                select p.codigo, p.nombre, p.tipo, p.capacidades, p.estado,
+                       p.ultima_verificacion_en, r.codigo, r.gestor, r.estado
+                from quantumcore.proveedores p
+                left join quantumcore.referencias_credenciales r
+                  on r.id = p.referencia_credencial_id
+                order by p.codigo
+                """
+            )
+            proveedores = [
+                {
+                    "codigo": fila[0], "nombre": fila[1], "tipo": fila[2],
+                    "capacidades": fila[3] or [], "estado": fila[4],
+                    "ultima_verificacion_en": (
+                        fila[5].isoformat() if fila[5] is not None else None
+                    ),
+                    "credencial_alias": fila[6], "gestor": fila[7],
+                    "estado_credencial": fila[8],
+                }
+                for fila in cursor.fetchall()
+            ]
+
     datos.setdefault("departamento", {})["nombre"] = nombre
     datos["departamento"]["codigo"] = codigo
+    entorno = {**os.environ, **leer_variables_del_entorno()}
+    referencias_locales = []
+    for proveedor, alias, variables in (
+        ("azure-vps", "azure-vps-api", ("AZURE_VPS_API_KEY",)),
+        ("alibaba", "alibaba-dashscope", ("DASHSCOPE_API_KEY", "DASHSCOPE_URL")),
+        ("aws-bedrock", "aws-cadena-identidad", ("AWS_BEDROCK_REGION",)),
+    ):
+        if all((entorno.get(variable) or "").strip() for variable in variables):
+            referencias_locales.append(
+                {
+                    "proveedor": proveedor,
+                    "alias": alias,
+                    "estado": "configuracion_presente",
+                    "requiere_prueba_real": True,
+                }
+            )
+    datos["federacion"] = {
+        "dominus": "quantumcore",
+        "departamentos": departamentos,
+        "proveedores": proveedores,
+        "referencias_locales": referencias_locales,
+    }
     return datos
+
+
+def redactar_contexto_federado(codigo: str, datos: dict) -> str:
+    """Manual mínimo común: ubica al CEO sin filtrar secretos ni memoria ajena."""
+    federacion = datos.get("federacion") or {}
+    departamentos = federacion.get("departamentos") or []
+    proveedores = federacion.get("proveedores") or []
+    locales = federacion.get("referencias_locales") or []
+    sello = datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC")
+    lineas = [
+        "# Contexto operativo de QuantumHive",
+        "",
+        "> Generado por QuantumCore. No editar a mano. No contiene secretos.",
+        "",
+        f"Departamento actual: `{codigo}` · Dominus: `quantumcore` · Actualizado: {sello}",
+        "",
+        "## Dónde estás parado",
+        "",
+        "Sos el CEO de un departamento de QuantumHive, no una empresa aislada. "
+        "Gobernás sólo tu módulo; Dominus coordina objetivos y dependencias entre módulos.",
+        "Tu memoria detallada permanece local. Compartís con la federación únicamente "
+        "capacidades, bloqueos, decisiones interdepartamentales, hitos y métricas.",
+        "",
+        "## Departamentos conocidos",
+        "",
+    ]
+    lineas.extend(
+        f"- `{d['codigo']}` — {d['nombre']} (`{d['estado']}`)"
+        for d in departamentos
+    )
+    if not departamentos:
+        lineas.append("_El catálogo central no devolvió departamentos._")
+
+    lineas += ["", "## Recursos federados registrados", ""]
+    for proveedor in proveedores:
+        capacidades = ", ".join(proveedor.get("capacidades") or []) or "sin declarar"
+        verificacion = proveedor.get("ultima_verificacion_en") or "sin prueba reciente"
+        alias = proveedor.get("credencial_alias") or "sin referencia central"
+        lineas.append(
+            f"- `{proveedor['codigo']}` — {proveedor['nombre']}; estado "
+            f"`{proveedor['estado']}`; capacidades: {capacidades}; "
+            f"credencial: `{alias}`; última verificación: {verificacion}."
+        )
+    if not proveedores:
+        lineas.append("_Todavía no hay recursos registrados._")
+
+    lineas += [
+        "",
+        "## Suscripciones detectadas en este nodo",
+        "",
+        "Estas entradas indican configuración presente, no salud ni cuota confirmada.",
+    ]
+    lineas.extend(
+        f"- `{r['proveedor']}` mediante alias `{r['alias']}` — "
+        "requiere una prueba real antes de usar."
+        for r in locales
+    )
+    if not locales:
+        lineas.append("_Este nodo no declaró referencias locales conocidas._")
+
+    lineas += [
+        "",
+        "## Cómo trabaja un CEO dentro de QuantumHive",
+        "",
+        "1. Recuperá `MEMORIA.md`, este contexto, el contrato y el grafo local.",
+        "2. Pedí una capacidad (`programar`, `conversar`, `extraer`, etc.); no una clave.",
+        "3. QuantumCore elige proveedor y modelo por permisos, salud, cuota y costo.",
+        "4. La credencial llega al proceso por referencia y sólo durante el trabajo.",
+        "5. Validá el resultado real y registrá proveedor, modelo, consumo y evidencia.",
+        "6. Escalá a Dominus lo interdepartamental y a Sergio lo sensible o irreversible.",
+        "",
+        "## Reglas de credenciales",
+        "",
+        "- Nunca pedir, leer, copiar, imprimir o confirmar el valor de un secreto.",
+        "- Nunca guardar secretos en prompts, memoria, Graphify, logs, bases o commits.",
+        "- Usar alias. `configuracion_presente` no equivale a `saludable`.",
+        "- Si falta o venció una sesión, informar el alias y pedir intervención humana.",
+        "- Un CEO no accede por defecto a credenciales globales ni de otro departamento.",
+        "",
+    ]
+    return "\n".join(lineas)
 
 
 def redactar_memoria(codigo: str, datos: dict) -> str:
@@ -197,7 +335,7 @@ def redactar_bloque_agentes(codigo: str) -> str:
 
 Esta sesión dirige una miniempresa autónoma dentro de QuantumHive. El CEO
 planifica y delega; no se convierte en el worker. Antes de actuar lee
-`MEMORIA.md`, `.quantumhive/CONTRATO_CEO.md`,
+`MEMORIA.md`, `CONTEXTO_QUANTUMHIVE.md`, `.quantumhive/CONTRATO_CEO.md`,
 `.quantumhive/departamento.json` y consulta `graphify-out/`.
 
 - Crear trabajos pequeños con alcance, dependencias, aceptación y presupuesto.
@@ -291,6 +429,13 @@ def equipar_archivos(raiz: Path, codigo: str, datos: dict) -> None:
 
     carpeta = raiz / ".quantumhive"
     carpeta.mkdir(parents=True, exist_ok=True)
+    (raiz / "CONTEXTO_QUANTUMHIVE.md").write_text(
+        redactar_contexto_federado(codigo, datos), encoding="utf-8"
+    )
+    (carpeta / "federacion.json").write_text(
+        json.dumps(datos.get("federacion") or {}, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
     manifiesto_nuevo = crear_manifiesto_departamental(
         codigo=codigo,
         nombre=nombre,
@@ -347,7 +492,8 @@ def equipar_archivos(raiz: Path, codigo: str, datos: dict) -> None:
         "de este módulo.\n"
         "---\n\n"
         "# CEO departamental\n\n"
-        "Leer `MEMORIA.md`, `.quantumhive/CONTRATO_CEO.md` y el grafo local. "
+        "Leer `MEMORIA.md`, `CONTEXTO_QUANTUMHIVE.md`, "
+        "`.quantumhive/CONTRATO_CEO.md` y el grafo local. "
         "Aplicar el ciclo del contrato; delegar la implementación en workers "
         "acotados y elevar a Dominus sólo información globalmente relevante.\n",
         encoding="utf-8",
