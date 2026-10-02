@@ -35,3 +35,6 @@ bedrock-long-term-api-key.csv
 *-credentials.csv
 
 .superpowers/
+# --- basura regenerable (no commitear) - 2026-10-02 ---
+.tmp-opencode-config/
+.tmp-opencode-data/
