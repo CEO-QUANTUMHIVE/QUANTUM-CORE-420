@@ -35,3 +35,10 @@ bedrock-long-term-api-key.csv
 *-credentials.csv
 
 .superpowers/
+# --- basura regenerable (no commitear) - 2026-10-02 ---
+.capturas-*/
+.codex-smoke-*/
+.codex/worktrees/
+graphify-out/.graphify_incremental.json
+graphify-out/.graphify_old.json
+graphify-out/memory/
