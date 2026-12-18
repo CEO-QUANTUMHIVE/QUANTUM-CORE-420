@@ -17721,126 +17721,6 @@
       "_origin": "ast"
     },
     {
-      "id": "documentacion_contexto_federado",
-      "label": "CONTEXTO-FEDERADO.md",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "label": "Contexto del sistema federado QuantumHive",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_contexto_federado_en_una_frase",
-      "label": "En una frase",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L7",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_contexto_federado_qué_hace_dominus",
-      "label": "Qué hace Dominus",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_contexto_federado_módulos_con_repo_en_github_organización_ceo_quantumhive",
-      "label": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE)",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_contexto_federado_cómo_se_conectan",
-      "label": "Cómo se conectan",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_contexto_federado_dónde_está_la_documentación",
-      "label": "Dónde está la documentación",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_contexto_federado_estado_al_18_12_2026",
-      "label": "Estado al 18/12/2026",
-      "file_type": "document",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_cuentas_y_proyectos",
-      "label": "CUENTAS_Y_PROYECTOS.md",
-      "file_type": "document",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L1",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_cuentas_y_proyectos_cuentas_y_proyectos_fuentes_de_verdad",
-      "label": "Cuentas y proyectos — fuentes de verdad",
-      "file_type": "document",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L1",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_cuentas_y_proyectos_la_tabla_que_sergio_dejó_escrita",
-      "label": "La tabla que Sergio dejó escrita",
-      "file_type": "document",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_cuentas_y_proyectos_cruce_con_lo_que_dice_el_código_barrido_del_24_10",
-      "label": "Cruce con lo que dice el código (barrido del 24/10)",
-      "file_type": "document",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_cuentas_y_proyectos_discrepancia_a_resolver_antes_de_dar_de_alta_nada_de_reseñas",
-      "label": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "file_type": "document",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_cuentas_y_proyectos_pendiente_del_frente_1_reseñas_contexto_de_la_otra_sesión",
-      "label": "Pendiente del Frente 1 (reseñas) — contexto de la otra sesión",
-      "file_type": "document",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
-      "_origin": "ast"
-    },
-    {
-      "id": "documentacion_cuentas_y_proyectos_correos_institucionales_sin_secretos",
-      "label": "Correos institucionales (sin secretos)",
-      "file_type": "document",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "_origin": "ast"
-    },
-    {
       "id": "documentacion_despliegue_pool_ceos_oracle",
       "label": "DESPLIEGUE_POOL_CEOS_ORACLE.md",
       "file_type": "document",
@@ -20976,15 +20856,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_02f74fbdf9aab00ab11d",
-      "label": "@quantumcore.local",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_0304523efff53f243d76",
       "label": "Goal",
       "file_type": "concepto",
@@ -21273,15 +21144,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_0822ecc7c676be2a4a47",
-      "label": "quantum-asistente-trader",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_085154084c7427596104",
       "label": "tasks",
       "file_type": "concepto",
@@ -21566,15 +21428,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/RESUMEN_PARA_CHATGPT.md",
       "source_location": "L15",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_0f881601c870422c0bdf",
-      "label": "ceo@quantumhive.com.ar",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -21993,15 +21846,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_1876e773a421758df4ca",
-      "label": "github-webs-inteligentes@bubbly-stone-502214-u7.iam.gserviceaccount.com",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_196a5422169a7a184517",
       "label": "gcloud",
       "file_type": "concepto",
@@ -22308,15 +22152,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_231bbe5589e39c3bf77e",
-      "label": "INTELIGENCIA COMERCIAL SCRAP",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_23d9d058dfbccddb3b8e",
       "label": "§21 Fase 3",
       "file_type": "concepto",
@@ -22560,15 +22395,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_2b33bdaa4deb2870133a",
-      "label": "fabrica-de-webs",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_2b9530d722a7b24a771c",
       "label": "Fase 8",
       "file_type": "concepto",
@@ -22619,15 +22445,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/MAPA_PARA_CODEX.md",
       "source_location": "L89",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_2c9d87252101220b0208",
-      "label": "APP-BIBLIOTECA-INTELIGENTE",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -22754,15 +22571,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L289",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_2feeaec59ef574e912e1",
-      "label": "ciberseguridad@quantumhive.com",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23001,15 +22809,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_3521cb856e2cfe913781",
-      "label": "1134ea8",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_355f318d0f94a50903eb",
       "label": "Enrutamiento de modelos, proveedores y nubes",
       "file_type": "concepto",
@@ -23073,15 +22872,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_379f20b94a668567605d",
-      "label": "npm run verificar:rpc",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_37bc38acd84bd5960b67",
       "label": "QuantumCore - panel y plano de control",
       "file_type": "concepto",
@@ -23114,15 +22904,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L395",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_3872a8aae1532a7a73b8",
-      "label": "uaqzkvypgnxzddwrdorh",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23546,15 +23327,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L226",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_4107f2905b44c895ab3f",
-      "label": "paviigrgdumrwldegliy",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -23987,15 +23759,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L308",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_4a802778e1363d803cf7",
-      "label": "bcexirhurfigrehfarol",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -24527,15 +24290,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/FASE_4_ESTADO.md",
       "source_location": "L29",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_54f626bf7c43be4ae211",
-      "label": "delegar.py <codigo> \"<título>\" --objetivo ... --resultado ",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -25143,15 +24897,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_60e72a19cfb86db64fc6",
-      "label": "quantumcore-limpio",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_60f532c92cb020dab436",
       "label": "p_nodo_id = NULL",
       "file_type": "concepto",
@@ -25494,15 +25239,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_67089d36aab0e3b21b03",
-      "label": "ceo_departamental.py <codigo> \"<ruta>\" --agente CLASE:TIPO --un-ciclo",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_67524139a20cf891b53b",
       "label": "codigo",
       "file_type": "concepto",
@@ -25791,15 +25527,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_6d11d15d19447c70935f",
-      "label": "contacto@quantumhive.com",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_6d60846f43b450d7fcdb",
       "label": "P0-6",
       "file_type": "concepto",
@@ -26030,15 +25757,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/FASE_3_ESTADO.md",
       "source_location": "L46",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_7467392418f412f7ad58",
-      "label": "Dominus y los CEO",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -26903,15 +26621,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/AUDITORIA_BASE_HISTORICA.md",
       "source_location": "L13",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_8633f112062940be03fe",
-      "label": "SOLO-MOTOR-DE-VOZ",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -28446,15 +28155,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_ab46fc7f641e8168f3f6",
-      "label": "quantumcore-opencode-windows",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_ab55ceb1852ba950e37f",
       "label": "no puede",
       "file_type": "concepto",
@@ -29004,15 +28704,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_b86216cc6e2aafb60f84",
-      "label": "pagina-web-landing",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_b951327c37d8a1ed4d5e",
       "label": "AGENTS.md",
       "file_type": "concepto",
@@ -29310,15 +29001,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_bf3f90903b5e02cb9815",
-      "label": "ootpnlpjzkbztqhvugvl",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_bf4128436441e0db30ff",
       "label": "despliegue.completado",
       "file_type": "concepto",
@@ -29526,15 +29208,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_c3177a33d89e4d18306b",
-      "label": "Inteligencia Comercial a las Fábricas",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_c35bdc23e9ce5697ba24",
       "label": "36 s, costo 0",
       "file_type": "concepto",
@@ -29607,15 +29280,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_c4bcb50cb36ae21d7465",
-      "label": "fa578e5",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_c4bf106dec3e020dccfe",
       "label": "completar_trabajo",
       "file_type": "concepto",
@@ -29652,29 +29316,11 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_c51b0ac2561d76806da7",
-      "label": "gbngjsulhqcwgkqoxozy",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_c5392035e79975d75e79",
       "label": "gehaf1e9",
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L116",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_c60a1e1520be6a7e6d09",
-      "label": "catalogo-viivo",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -29756,15 +29402,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L249",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_c8e4c389de1998e56f55",
-      "label": "fabrica-de-avatares",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -29972,15 +29609,6 @@
       "file_type": "concepto",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/AUDITORIA_OPUS.md",
       "source_location": "L1",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_cd4d17efb7ee645c3375",
-      "label": "asistente-trader",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -30206,15 +29834,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/planes/2026-08-10-fase-5a-piloto-fabrica-web.md",
       "source_location": "L68",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_d1faa83a4787bd532928",
-      "label": "inteligencia-comercial",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -30579,15 +30198,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_da1928d55f438d787237",
-      "label": "FABRICA DE WEBS",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_da25480fb483e6ce3d30",
       "label": "rollback",
       "file_type": "concepto",
@@ -30602,15 +30212,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/planes/2026-08-19-memoria-evolutiva-plan.md",
       "source_location": "L816",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_da5a684c1809f2d46f06",
-      "label": "pagina-web-landing-quantumhive",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -31929,15 +31530,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_f9b2b31fe8737ba1ffa5",
-      "label": "ksfydwxyjhiqybamaahc",
-      "file_type": "concepto",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_f9d35d43770d39092a66",
       "label": "tools",
       "file_type": "concepto",
@@ -32127,15 +31719,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_concepto_fc9109d8434bb9bba372",
-      "label": "Avatares a Catálogo Vivo",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_concepto_fc9e20ba71f4881196fc",
       "label": "alibaba-creditos-2",
       "file_type": "concepto",
@@ -32285,15 +31868,6 @@
       "file_type": "concepto",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L486",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_concepto_fff72e9125ec29cac54f",
-      "label": "Arquitectura del proyecto entero",
-      "file_type": "concepto",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -32505,28 +32079,10 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_documento_623c6ad95f3fabd102af",
-      "label": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "file_type": "documento",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L1",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_documento_63224e6779dccfb33c18",
       "label": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
       "file_type": "documento",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
-      "source_location": "L1",
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_documento_66540981aff42098fc0f",
-      "label": "documentacion/CONTEXTO-FEDERADO.md",
-      "file_type": "documento",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
       "source_location": "L1",
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -33222,16 +32778,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_06ee697ce54a36bc9239",
-      "label": "Cuentas y proyectos — fuentes de verdad",
-      "file_type": "seccion",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L1",
-      "nivel": 1,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_071fc5b58a6896c30ff2",
       "label": "Eventos iniciales",
       "file_type": "seccion",
@@ -33247,16 +32793,6 @@
       "file_type": "seccion",
       "source_file": "CLAUDE.md",
       "source_location": "L5",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_0816c9b259c0b558d6aa",
-      "label": "Dónde está la documentación",
-      "file_type": "seccion",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -33492,16 +33028,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "label": "Correos institucionales (sin secretos",
-      "file_type": "seccion",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_0f357606d6f01ffb1caa",
       "label": "Estado real",
       "file_type": "seccion",
@@ -33682,16 +33208,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_1666dbaf669a99d95a77",
-      "label": "Cruce con lo que dice el código (barrido del 24/10",
-      "file_type": "seccion",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_16ce2c69bc776b4386d8",
       "label": "Límite real",
       "file_type": "seccion",
@@ -33708,16 +33224,6 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L744",
       "nivel": 3,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_17971b75fe08734c955f",
-      "label": "Pendiente del Frente 1 (reseñas) — contexto de la otra sesión",
-      "file_type": "seccion",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
-      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -35072,16 +34578,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_3be0960f0819d0bf6f56",
-      "label": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "file_type": "seccion",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_3d55801473bb79bccdf3",
       "label": "Organización",
       "file_type": "seccion",
@@ -35188,16 +34684,6 @@
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ARQUITECTURA.md",
       "source_location": "L73",
       "nivel": 3,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_3fddc8dd9c5b61968f90",
-      "label": "La tabla que Sergio dejó escrita",
-      "file_type": "seccion",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -38612,16 +38098,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_8fae19c10d280996aee6",
-      "label": "Cómo se conectan",
-      "file_type": "seccion",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_8fea10a14689b98b1b82",
       "label": "17.3 Confianza y sensibilidad",
       "file_type": "seccion",
@@ -39532,16 +39008,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_a88ee28ed4a54cdfa453",
-      "label": "En una frase",
-      "file_type": "seccion",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L7",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_a8a1c13ef678159db495",
       "label": "CEO departamental",
       "file_type": "seccion",
@@ -39567,16 +39033,6 @@
       "file_type": "seccion",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L496",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_a9d671f33946be666dbc",
-      "label": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "file_type": "seccion",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -40287,16 +39743,6 @@
       "file_type": "seccion",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L398",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_bc48cba73aeb4ea47d01",
-      "label": "Qué hace Dominus",
-      "file_type": "seccion",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
       "nivel": 2,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
@@ -42322,16 +41768,6 @@
       "extractor_version": "1.0.0"
     },
     {
-      "id": "sem_seccion_f0128901f3e75f53205f",
-      "label": "Estado al 18/12/2026",
-      "file_type": "seccion",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
       "id": "sem_seccion_f05068ba53def4fdf045",
       "label": "20. Arreglar el síntoma esconde la causa: el chat nunca guardó nada",
       "file_type": "seccion",
@@ -42878,16 +42314,6 @@
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L7",
       "nivel": 2,
-      "_origin": "semantico_local",
-      "extractor_version": "1.0.0"
-    },
-    {
-      "id": "sem_seccion_fbde9f762d8c7c2a8260",
-      "label": "Contexto del sistema federado QuantumHive",
-      "file_type": "seccion",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
-      "nivel": 1,
       "_origin": "semantico_local",
       "extractor_version": "1.0.0"
     },
@@ -83447,123 +82873,6 @@
       "weight": 1.0
     },
     {
-      "source": "documentacion_contexto_federado",
-      "target": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "target": "documentacion_contexto_federado_en_una_frase",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L7",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "target": "documentacion_contexto_federado_qué_hace_dominus",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "target": "documentacion_contexto_federado_módulos_con_repo_en_github_organización_ceo_quantumhive",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "target": "documentacion_contexto_federado_cómo_se_conectan",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "target": "documentacion_contexto_federado_dónde_está_la_documentación",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_contexto_federado_contexto_del_sistema_federado_quantumhive",
-      "target": "documentacion_contexto_federado_estado_al_18_12_2026",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_cuentas_y_proyectos",
-      "target": "documentacion_cuentas_y_proyectos_cuentas_y_proyectos_fuentes_de_verdad",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_cuentas_y_proyectos_cuentas_y_proyectos_fuentes_de_verdad",
-      "target": "documentacion_cuentas_y_proyectos_la_tabla_que_sergio_dejó_escrita",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_cuentas_y_proyectos_cuentas_y_proyectos_fuentes_de_verdad",
-      "target": "documentacion_cuentas_y_proyectos_cruce_con_lo_que_dice_el_código_barrido_del_24_10",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_cuentas_y_proyectos_cuentas_y_proyectos_fuentes_de_verdad",
-      "target": "documentacion_cuentas_y_proyectos_discrepancia_a_resolver_antes_de_dar_de_alta_nada_de_reseñas",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_cuentas_y_proyectos_cuentas_y_proyectos_fuentes_de_verdad",
-      "target": "documentacion_cuentas_y_proyectos_pendiente_del_frente_1_reseñas_contexto_de_la_otra_sesión",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
-      "weight": 1.0
-    },
-    {
-      "source": "documentacion_cuentas_y_proyectos_cuentas_y_proyectos_fuentes_de_verdad",
-      "target": "documentacion_cuentas_y_proyectos_correos_institucionales_sin_secretos",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0
-    },
-    {
       "source": "documentacion_despliegue_pool_ceos_oracle",
       "target": "documentacion_despliegue_pool_ceos_oracle_pool_persistente_de_ceo_opencode_en_oracle",
       "relation": "contains",
@@ -102173,61 +101482,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_02f74fbdf9aab00ab11d",
-      "target": "sem_concepto_0f881601c870422c0bdf",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_02f74fbdf9aab00ab11d",
-      "target": "sem_concepto_1645a130998fad986302",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_02f74fbdf9aab00ab11d",
-      "target": "sem_concepto_1876e773a421758df4ca",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_02f74fbdf9aab00ab11d",
-      "target": "sem_concepto_2feeaec59ef574e912e1",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_02f74fbdf9aab00ab11d",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_0304523efff53f243d76",
       "target": "sem_concepto_14f2108d0f38f8c5f242",
       "relation": "coaparece_con",
@@ -109704,61 +108958,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L558",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0822ecc7c676be2a4a47",
-      "target": "sem_concepto_231bbe5589e39c3bf77e",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0822ecc7c676be2a4a47",
-      "target": "sem_concepto_2b33bdaa4deb2870133a",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0822ecc7c676be2a4a47",
-      "target": "sem_concepto_2c9d87252101220b0208",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0822ecc7c676be2a4a47",
-      "target": "sem_concepto_2fe8f34e505c482d2d35",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0822ecc7c676be2a4a47",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -114890,28 +114089,6 @@
     },
     {
       "source": "sem_concepto_0d6e4079e36703ebd37c",
-      "target": "sem_concepto_3521cb856e2cfe913781",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0d6e4079e36703ebd37c",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0d6e4079e36703ebd37c",
       "target": "sem_concepto_4d7594e57f7d03f35ede",
       "relation": "coaparece_con",
       "context": "Reglas del proyecto",
@@ -115013,32 +114190,10 @@
       "source": "sem_concepto_0d6e4079e36703ebd37c",
       "target": "sem_concepto_aaef3928cdb8052e107b",
       "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0d6e4079e36703ebd37c",
-      "target": "sem_concepto_aaef3928cdb8052e107b",
-      "relation": "coaparece_con",
       "context": "Reglas del proyecto",
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L338",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0d6e4079e36703ebd37c",
-      "target": "sem_concepto_c4bcb50cb36ae21d7465",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -116183,50 +115338,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
       "source_location": "L15",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0f881601c870422c0bdf",
-      "target": "sem_concepto_1645a130998fad986302",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0f881601c870422c0bdf",
-      "target": "sem_concepto_1876e773a421758df4ca",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0f881601c870422c0bdf",
-      "target": "sem_concepto_2feeaec59ef574e912e1",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_0f881601c870422c0bdf",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -120896,17 +120007,6 @@
     },
     {
       "source": "sem_concepto_1645a130998fad986302",
-      "target": "sem_concepto_1876e773a421758df4ca",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1645a130998fad986302",
       "target": "sem_concepto_1a75b9283430e98d53a3",
       "relation": "coaparece_con",
       "context": "Implementado",
@@ -121298,17 +120398,6 @@
       "confidence": "INFERRED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L555",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1645a130998fad986302",
-      "target": "sem_concepto_2feeaec59ef574e912e1",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -121970,17 +121059,6 @@
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L1",
       "weight": 0.5,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1645a130998fad986302",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -125306,28 +124384,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_1876e773a421758df4ca",
-      "target": "sem_concepto_2feeaec59ef574e912e1",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_1876e773a421758df4ca",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_196a5422169a7a184517",
       "target": "sem_concepto_3171fd7f525d47830c7a",
       "relation": "coaparece_con",
@@ -128848,50 +127904,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_231bbe5589e39c3bf77e",
-      "target": "sem_concepto_2b33bdaa4deb2870133a",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_231bbe5589e39c3bf77e",
-      "target": "sem_concepto_2c9d87252101220b0208",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_231bbe5589e39c3bf77e",
-      "target": "sem_concepto_2fe8f34e505c482d2d35",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_231bbe5589e39c3bf77e",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_2408de61f159b1e423b2",
       "target": "sem_concepto_26ce006516b6c1a14c13",
       "relation": "coaparece_con",
@@ -130622,17 +129634,6 @@
       "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_36033babfb48ec64e197",
       "relation": "coaparece_con",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_26ce006516b6c1a14c13",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "coaparece_con",
       "context": "2. Tragarse las fallas del agente",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
@@ -131742,17 +130743,6 @@
     },
     {
       "source": "sem_concepto_26ce006516b6c1a14c13",
-      "target": "sem_concepto_bf3f90903b5e02cb9815",
-      "relation": "coaparece_con",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_26ce006516b6c1a14c13",
       "target": "sem_concepto_c1c1aecd14d0d7a31939",
       "relation": "coaparece_con",
       "context": "29. El nodo miraba si el ejecutor lanzó, no lo que informó",
@@ -131946,17 +130936,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L565",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_26ce006516b6c1a14c13",
-      "target": "sem_concepto_f9b2b31fe8737ba1ffa5",
-      "relation": "coaparece_con",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -132639,39 +131618,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L458",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_2b33bdaa4deb2870133a",
-      "target": "sem_concepto_2c9d87252101220b0208",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_2b33bdaa4deb2870133a",
-      "target": "sem_concepto_2fe8f34e505c482d2d35",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_2b33bdaa4deb2870133a",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -134113,28 +133059,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/MAPA_PARA_CODEX.md",
       "source_location": "L89",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_2c9d87252101220b0208",
-      "target": "sem_concepto_2fe8f34e505c482d2d35",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_2c9d87252101220b0208",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -135770,17 +134694,6 @@
       "source": "sem_concepto_2fe8f34e505c482d2d35",
       "target": "sem_concepto_36033babfb48ec64e197",
       "relation": "coaparece_con",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_2fe8f34e505c482d2d35",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "coaparece_con",
       "context": "5. Decisiones pendientes de Sergio",
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
@@ -135807,17 +134720,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L289",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_2feeaec59ef574e912e1",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -137813,39 +136715,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_3521cb856e2cfe913781",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3521cb856e2cfe913781",
-      "target": "sem_concepto_aaef3928cdb8052e107b",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3521cb856e2cfe913781",
-      "target": "sem_concepto_c4bcb50cb36ae21d7465",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_37db30bf225c79ca04f4",
       "relation": "coaparece_con",
@@ -137886,17 +136755,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L458",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_3872a8aae1532a7a73b8",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -138245,17 +137103,6 @@
       "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_3c1e68934eabc4efd6a3",
       "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
       "context": "2. Tragarse las fallas del agente",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
@@ -138436,17 +137283,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L233",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_4107f2905b44c895ab3f",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -138938,17 +137774,6 @@
       "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "coaparece_con",
       "context": "Delegar desde el chat",
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
@@ -139130,17 +137955,6 @@
       "source_file": "documentacion/RESUMEN_PARA_CHATGPT.md",
       "source_location": "L82",
       "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_4a802778e1363d803cf7",
-      "relation": "coaparece_con",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 0.5,
       "_origin": "semantico_local"
     },
     {
@@ -139387,17 +138201,6 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_535a264a0eca72b89d65",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_539d76247973b06f554c",
       "relation": "coaparece_con",
       "context": "Ítem 3 diferido: `capacidades` y `nodos",
@@ -139591,17 +138394,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L10",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_54f626bf7c43be4ae211",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -140014,17 +138806,6 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_67089d36aab0e3b21b03",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_6c6835edbe5eca11ce6d",
       "relation": "coaparece_con",
       "context": "Fase 5a — Piloto Fábrica Web: un trabajo completo de punta a punta",
@@ -140174,17 +138955,6 @@
       "confidence": "INFERRED",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/planes/2026-08-19-memoria-evolutiva.md",
       "source_location": "L86",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "coaparece_con",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -141048,17 +139818,6 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_bf3f90903b5e02cb9815",
-      "relation": "coaparece_con",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 0.5,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_c1c1aecd14d0d7a31939",
       "relation": "coaparece_con",
       "context": "25. Preguntas obligatorias para la auditoría de Opus",
@@ -141334,17 +140093,6 @@
     },
     {
       "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_f9b2b31fe8737ba1ffa5",
-      "relation": "coaparece_con",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
       "target": "sem_concepto_fa3e12cb91b3056009c0",
       "relation": "coaparece_con",
       "context": "Puerta de aceptación (§21 del plan maestro",
@@ -141494,17 +140242,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ARQUITECTURA.md",
       "source_location": "L79",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_36033babfb48ec64e197",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -141817,17 +140554,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_379f20b94a668567605d",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "coaparece_con",
-      "context": "Pendiente del Frente 1 (reseñas) — contexto de la otra sesión",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_37db30bf225c79ca04f4",
       "target": "sem_concepto_7bfdd2cfeeab5e8e30c9",
       "relation": "coaparece_con",
@@ -141868,50 +140594,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/MAPA_PARA_CODEX.md",
       "source_location": "L111",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3872a8aae1532a7a73b8",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3872a8aae1532a7a73b8",
-      "target": "sem_concepto_4107f2905b44c895ab3f",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3872a8aae1532a7a73b8",
-      "target": "sem_concepto_4a802778e1363d803cf7",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3872a8aae1532a7a73b8",
-      "target": "sem_concepto_535a264a0eca72b89d65",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -143562,17 +142244,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/FASE_3_ESTADO.md",
       "source_location": "L46",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_4107f2905b44c895ab3f",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -144339,17 +143010,6 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_474b069098d926c3c79b",
       "relation": "coaparece_con",
-      "context": "En una frase",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L7",
-      "weight": 0.5,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "coaparece_con",
       "context": "Delegar desde el chat",
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
@@ -144524,17 +143184,6 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_4a802778e1363d803cf7",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_4b8bf26256e0c9a742fc",
       "relation": "coaparece_con",
       "context": "8. Creerle a `row_to_json` sobre una función que devuelve un tipo compuesto",
@@ -144618,17 +143267,6 @@
       "confidence": "INFERRED",
       "source_file": "AGENTS.md",
       "source_location": "L44",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_4d5a670b28c556c4c65e",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -145268,17 +143906,6 @@
       "source_file": "documentacion/AUDITORIA_BASE_HISTORICA.md",
       "source_location": "L23",
       "weight": 0.5,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_535a264a0eca72b89d65",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -145965,17 +144592,6 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_7467392418f412f7ad58",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_752769b1d4b75b9978b0",
       "relation": "coaparece_con",
       "context": "Arquitectura federada",
@@ -146625,17 +145241,6 @@
     },
     {
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_8125de16d8813a9d1b15",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_8152d95ab0f7a70d9dbf",
       "relation": "coaparece_con",
       "context": "Router de cerebros",
@@ -146752,17 +145357,6 @@
       "confidence": "INFERRED",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
       "source_location": "L263",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_840f9bf83e18664c6da3",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -147573,17 +146167,6 @@
       "source": "sem_concepto_3c1e68934eabc4efd6a3",
       "target": "sem_concepto_aaef3928cdb8052e107b",
       "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_aaef3928cdb8052e107b",
-      "relation": "coaparece_con",
       "context": "panel en línea: https://quantumcore-panel-3eb2wgn6xa-uc.a.run.app",
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
@@ -148160,17 +146743,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L594",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_3c1e68934eabc4efd6a3",
-      "target": "sem_concepto_c4bcb50cb36ae21d7465",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -150144,28 +148716,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_4107f2905b44c895ab3f",
-      "target": "sem_concepto_4a802778e1363d803cf7",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_4107f2905b44c895ab3f",
-      "target": "sem_concepto_535a264a0eca72b89d65",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_419a7dacc61cc90f1f98",
       "target": "sem_concepto_429c699d479709fe9f4c",
       "relation": "coaparece_con",
@@ -153821,17 +152371,6 @@
       "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_4d5a670b28c556c4c65e",
       "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_4d5a670b28c556c4c65e",
-      "relation": "coaparece_con",
       "context": "7. Commits de esta sesión",
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
@@ -154325,17 +152864,6 @@
     },
     {
       "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_54f626bf7c43be4ae211",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_55a644b0c0bf9a0c2b15",
       "relation": "coaparece_con",
       "context": "Prueba final recomendada",
@@ -154441,17 +152969,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L1",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_5a831ea67cf5cf8703b0",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -154699,17 +153216,6 @@
     },
     {
       "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_67089d36aab0e3b21b03",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_6c6835edbe5eca11ce6d",
       "relation": "coaparece_con",
       "context": "Fase 5a — Piloto Fábrica Web: un trabajo completo de punta a punta",
@@ -154771,17 +153277,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L202",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_7467392418f412f7ad58",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -154914,17 +153409,6 @@
       "confidence": "INFERRED",
       "source_file": "README.md",
       "source_location": "L1",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -155260,17 +153744,6 @@
     },
     {
       "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_8125de16d8813a9d1b15",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_82f11c9c500fe287e5f6",
       "relation": "coaparece_con",
       "context": "Funcionalidad pendiente",
@@ -155321,17 +153794,6 @@
       "confidence": "INFERRED",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L981",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_840f9bf83e18664c6da3",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -155867,17 +154329,6 @@
       "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_b951327c37d8a1ed4d5e",
       "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_b951327c37d8a1ed4d5e",
-      "relation": "coaparece_con",
       "context": "31. Una sonda de modelo no es una sesión de trabajo",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
@@ -155926,17 +154377,6 @@
       "confidence": "INFERRED",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L1",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_bccc86317c281a19e56f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -156549,17 +154989,6 @@
       "source": "sem_concepto_474b069098d926c3c79b",
       "target": "sem_concepto_fc703d255d6b6035b986",
       "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "coaparece_con",
       "context": "7. Commits de esta sesión",
       "confidence": "INFERRED",
       "source_file": "documentacion/ESTADO_ACTUAL_Y_CONTINUIDAD.md",
@@ -156609,17 +155038,6 @@
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L74",
       "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_474b069098d926c3c79b",
-      "target": "sem_concepto_fff72e9125ec29cac54f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -157426,39 +155844,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_4a802778e1363d803cf7",
-      "target": "sem_concepto_535a264a0eca72b89d65",
-      "relation": "coaparece_con",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_4a802778e1363d803cf7",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "coaparece_con",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_4a802778e1363d803cf7",
-      "target": "sem_concepto_bf3f90903b5e02cb9815",
-      "relation": "coaparece_con",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_4b5a118aa4b02d722ed7",
       "target": "sem_concepto_6c43df135a998cf74c22",
       "relation": "coaparece_con",
@@ -157889,28 +156274,6 @@
     },
     {
       "source": "sem_concepto_4d5a670b28c556c4c65e",
-      "target": "sem_concepto_7467392418f412f7ad58",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_4d5a670b28c556c4c65e",
-      "target": "sem_concepto_8125de16d8813a9d1b15",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_4d5a670b28c556c4c65e",
       "target": "sem_concepto_840f9bf83e18664c6da3",
       "relation": "coaparece_con",
       "context": "Fase 5a - Piloto Fábrica Web, un trabajo",
@@ -157939,17 +156302,6 @@
       "confidence": "INFERRED",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L981",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_4d5a670b28c556c4c65e",
-      "target": "sem_concepto_840f9bf83e18664c6da3",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -162706,28 +161058,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_54f626bf7c43be4ae211",
-      "target": "sem_concepto_67089d36aab0e3b21b03",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_54f626bf7c43be4ae211",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_553c0e4c0066167b3460",
       "target": "sem_concepto_59f712ff0f9bdf03de2f",
       "relation": "coaparece_con",
@@ -163829,17 +162159,6 @@
     },
     {
       "source": "sem_concepto_5a831ea67cf5cf8703b0",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_5a831ea67cf5cf8703b0",
       "target": "sem_concepto_af5771e9dc481ba4da39",
       "relation": "coaparece_con",
       "context": "Auditoría de Opus sobre el plan maestro de QuantumCore",
@@ -163868,39 +162187,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/AUDITORIA_OPUS.md",
       "source_location": "L1",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_5a831ea67cf5cf8703b0",
-      "target": "sem_concepto_b951327c37d8a1ed4d5e",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_5a831ea67cf5cf8703b0",
-      "target": "sem_concepto_bccc86317c281a19e56f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_5a831ea67cf5cf8703b0",
-      "target": "sem_concepto_fff72e9125ec29cac54f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -165170,17 +163456,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_67089d36aab0e3b21b03",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "coaparece_con",
-      "context": "Qué hace Dominus",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_67ba9a7a922f30378145",
       "target": "sem_concepto_c6b9c79357cde34b262e",
       "relation": "coaparece_con",
@@ -165940,28 +164215,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_concepto_7467392418f412f7ad58",
-      "target": "sem_concepto_8125de16d8813a9d1b15",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_7467392418f412f7ad58",
-      "target": "sem_concepto_840f9bf83e18664c6da3",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_concepto_752769b1d4b75b9978b0",
       "target": "sem_concepto_74db0d5228f622dfaaa3",
       "relation": "se_relaciona_con",
@@ -166590,17 +164843,6 @@
     },
     {
       "source": "sem_concepto_7914bc576c564cf76048",
-      "target": "sem_concepto_9a881b9b9f2384947529",
-      "relation": "coaparece_con",
-      "context": "Contexto del sistema federado QuantumHive",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_7914bc576c564cf76048",
       "target": "sem_concepto_9f4fd430349593a5e320",
       "relation": "coaparece_con",
       "context": "Postergado sin tabla",
@@ -166867,43 +165109,10 @@
       "source": "sem_concepto_7914bc576c564cf76048",
       "target": "sem_concepto_b951327c37d8a1ed4d5e",
       "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_7914bc576c564cf76048",
-      "target": "sem_concepto_b951327c37d8a1ed4d5e",
-      "relation": "coaparece_con",
       "context": "Mapa de ejecución para Codex",
       "confidence": "INFERRED",
       "source_file": "documentacion/MAPA_PARA_CODEX.md",
       "source_location": "L1",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_7914bc576c564cf76048",
-      "target": "sem_concepto_bccc86317c281a19e56f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_7914bc576c564cf76048",
-      "target": "sem_concepto_bf3f90903b5e02cb9815",
-      "relation": "coaparece_con",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -167080,17 +165289,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/PLAN_SIMPLE_QUANTUMCORE.md",
       "source_location": "L7",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_7914bc576c564cf76048",
-      "target": "sem_concepto_fff72e9125ec29cac54f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -168488,17 +166686,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/planes/PLAN_OPERATIVO.md",
       "source_location": "L115",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_8125de16d8813a9d1b15",
-      "target": "sem_concepto_840f9bf83e18664c6da3",
-      "relation": "coaparece_con",
-      "context": "Cómo se conectan",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -173124,17 +171311,6 @@
     },
     {
       "source": "sem_concepto_aaef3928cdb8052e107b",
-      "target": "sem_concepto_c4bcb50cb36ae21d7465",
-      "relation": "coaparece_con",
-      "context": "Estado al 18/12/2026",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_aaef3928cdb8052e107b",
       "target": "sem_concepto_c9ac10f04a35704e9d61",
       "relation": "coaparece_con",
       "context": "B. Terminar el arreglo del npm del guion (delegado, pendiente",
@@ -173753,17 +171929,6 @@
       "source": "sem_concepto_b951327c37d8a1ed4d5e",
       "target": "sem_concepto_bccc86317c281a19e56f",
       "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_b951327c37d8a1ed4d5e",
-      "target": "sem_concepto_bccc86317c281a19e56f",
-      "relation": "coaparece_con",
       "context": "31. Una sonda de modelo no es una sesión de trabajo",
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
@@ -173845,17 +172010,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L275",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_b951327c37d8a1ed4d5e",
-      "target": "sem_concepto_fff72e9125ec29cac54f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -173955,17 +172109,6 @@
       "confidence": "INFERRED",
       "source_file": "documentacion/HILO_DE_CONTINUIDAD.md",
       "source_location": "L1",
-      "weight": 0.25,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_bccc86317c281a19e56f",
-      "target": "sem_concepto_fff72e9125ec29cac54f",
-      "relation": "coaparece_con",
-      "context": "Dónde está la documentación",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 0.25,
       "_origin": "semantico_local"
     },
@@ -174066,17 +172209,6 @@
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L99",
       "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_concepto_bf3f90903b5e02cb9815",
-      "target": "sem_concepto_f9b2b31fe8737ba1ffa5",
-      "relation": "coaparece_con",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "INFERRED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 0.25,
       "_origin": "semantico_local"
     },
     {
@@ -178524,72 +176656,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_documento_623c6ad95f3fabd102af",
-      "target": "sem_seccion_06ee697ce54a36bc9239",
-      "relation": "contiene",
-      "context": "Cuentas y proyectos — fuentes de verdad",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_623c6ad95f3fabd102af",
-      "target": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "relation": "contiene",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_623c6ad95f3fabd102af",
-      "target": "sem_seccion_1666dbaf669a99d95a77",
-      "relation": "contiene",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_623c6ad95f3fabd102af",
-      "target": "sem_seccion_17971b75fe08734c955f",
-      "relation": "contiene",
-      "context": "Pendiente del Frente 1 (reseñas) — contexto de la otra sesión",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_623c6ad95f3fabd102af",
-      "target": "sem_seccion_3fddc8dd9c5b61968f90",
-      "relation": "contiene",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_623c6ad95f3fabd102af",
-      "target": "sem_seccion_a9d671f33946be666dbc",
-      "relation": "contiene",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_documento_63224e6779dccfb33c18",
       "target": "sem_seccion_1a126d6e2cfff84cf5d0",
       "relation": "contiene",
@@ -178751,83 +176817,6 @@
       "confidence": "EXTRACTED",
       "source_file": ".claude/worktrees/quantumcore-fase-4-github-app-4566a3/documentacion/INSTRUCCION_AUDITORIA_OPUS.md",
       "source_location": "L179",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_66540981aff42098fc0f",
-      "target": "sem_seccion_0816c9b259c0b558d6aa",
-      "relation": "contiene",
-      "context": "Dónde está la documentación",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_66540981aff42098fc0f",
-      "target": "sem_seccion_3be0960f0819d0bf6f56",
-      "relation": "contiene",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_66540981aff42098fc0f",
-      "target": "sem_seccion_8fae19c10d280996aee6",
-      "relation": "contiene",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_66540981aff42098fc0f",
-      "target": "sem_seccion_a88ee28ed4a54cdfa453",
-      "relation": "contiene",
-      "context": "En una frase",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_66540981aff42098fc0f",
-      "target": "sem_seccion_bc48cba73aeb4ea47d01",
-      "relation": "contiene",
-      "context": "Qué hace Dominus",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_66540981aff42098fc0f",
-      "target": "sem_seccion_f0128901f3e75f53205f",
-      "relation": "contiene",
-      "context": "Estado al 18/12/2026",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_documento_66540981aff42098fc0f",
-      "target": "sem_seccion_fbde9f762d8c7c2a8260",
-      "relation": "contiene",
-      "context": "Contexto del sistema federado QuantumHive",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -189722,17 +187711,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_06ee697ce54a36bc9239",
-      "target": "sem_concepto_4d7594e57f7d03f35ede",
-      "relation": "menciona",
-      "context": "Cuentas y proyectos — fuentes de verdad",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_071fc5b58a6896c30ff2",
       "target": "sem_concepto_fc703d255d6b6035b986",
       "relation": "menciona",
@@ -189773,72 +187751,6 @@
       "confidence": "EXTRACTED",
       "source_file": "CLAUDE.md",
       "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0816c9b259c0b558d6aa",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "Dónde está la documentación",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0816c9b259c0b558d6aa",
-      "target": "sem_concepto_5a831ea67cf5cf8703b0",
-      "relation": "menciona",
-      "context": "Dónde está la documentación",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0816c9b259c0b558d6aa",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "Dónde está la documentación",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0816c9b259c0b558d6aa",
-      "target": "sem_concepto_b951327c37d8a1ed4d5e",
-      "relation": "menciona",
-      "context": "Dónde está la documentación",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0816c9b259c0b558d6aa",
-      "target": "sem_concepto_bccc86317c281a19e56f",
-      "relation": "menciona",
-      "context": "Dónde está la documentación",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0816c9b259c0b558d6aa",
-      "target": "sem_concepto_fff72e9125ec29cac54f",
-      "relation": "menciona",
-      "context": "Dónde está la documentación",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L59",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -191614,127 +189526,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_02f74fbdf9aab00ab11d",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_0f881601c870422c0bdf",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_1645a130998fad986302",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_1876e773a421758df4ca",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_2feeaec59ef574e912e1",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_6d11d15d19447c70935f",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_978b5ea1e08425a6ea0d",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_cab1a3a4d5493c44bdb4",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_0e927b3c47c6d3cb3b98",
-      "target": "sem_concepto_e52226005623e20d6861",
-      "relation": "menciona",
-      "context": "Correos institucionales (sin secretos",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_0f357606d6f01ffb1caa",
       "target": "sem_concepto_0ab2c12aa8d8cbbbedaa",
       "relation": "menciona",
@@ -193077,127 +190868,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_3872a8aae1532a7a73b8",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_4107f2905b44c895ab3f",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_4a802778e1363d803cf7",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_535a264a0eca72b89d65",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_bf3f90903b5e02cb9815",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_c51b0ac2561d76806da7",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_d28e40043fa55d05af28",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_1666dbaf669a99d95a77",
-      "target": "sem_concepto_f9b2b31fe8737ba1ffa5",
-      "relation": "menciona",
-      "context": "Cruce con lo que dice el código (barrido del 24/10",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_1761c5a2ec0f25d66af5",
       "target": "sem_concepto_e14eb284bfabd28992ab",
       "relation": "menciona",
@@ -193216,28 +190886,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/PLAN_MAESTRO_IMPLEMENTACION.md",
       "source_location": "L744",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_17971b75fe08734c955f",
-      "target": "sem_concepto_379f20b94a668567605d",
-      "relation": "menciona",
-      "context": "Pendiente del Frente 1 (reseñas) — contexto de la otra sesión",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_17971b75fe08734c955f",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "menciona",
-      "context": "Pendiente del Frente 1 (reseñas) — contexto de la otra sesión",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L38",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -203329,248 +200977,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_0822ecc7c676be2a4a47",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_231bbe5589e39c3bf77e",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_2b33bdaa4deb2870133a",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_2c9d87252101220b0208",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_2fe8f34e505c482d2d35",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_60e72a19cfb86db64fc6",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_80e0b40269e42746f2c1",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_8633f112062940be03fe",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_ab46fc7f641e8168f3f6",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_b86216cc6e2aafb60f84",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_c60a1e1520be6a7e6d09",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_c8e4c389de1998e56f55",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_cd4d17efb7ee645c3375",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_d1faa83a4787bd532928",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_da1928d55f438d787237",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_da5a684c1809f2d46f06",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_edfccc977c550a2d7cc5",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3be0960f0819d0bf6f56",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "menciona",
-      "context": "Módulos con repo en GitHub (organización CEO-QUANTUMHIVE",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_3d55801473bb79bccdf3",
       "target": "sem_concepto_36033babfb48ec64e197",
       "relation": "menciona",
@@ -204139,50 +201545,6 @@
       "confidence": "EXTRACTED",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ARQUITECTURA.md",
       "source_location": "L73",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3fddc8dd9c5b61968f90",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3fddc8dd9c5b61968f90",
-      "target": "sem_concepto_4a802778e1363d803cf7",
-      "relation": "menciona",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3fddc8dd9c5b61968f90",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_3fddc8dd9c5b61968f90",
-      "target": "sem_concepto_bf3f90903b5e02cb9815",
-      "relation": "menciona",
-      "context": "La tabla que Sergio dejó escrita",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L8",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -230433,105 +227795,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_4d5a670b28c556c4c65e",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_7467392418f412f7ad58",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_8125de16d8813a9d1b15",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_840f9bf83e18664c6da3",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_c3177a33d89e4d18306b",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_8fae19c10d280996aee6",
-      "target": "sem_concepto_fc9109d8434bb9bba372",
-      "relation": "menciona",
-      "context": "Cómo se conectan",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_90b3ebe250f9d8fbc274",
       "target": "sem_concepto_1645a130998fad986302",
       "relation": "menciona",
@@ -237286,28 +234549,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_a88ee28ed4a54cdfa453",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "En una frase",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_a88ee28ed4a54cdfa453",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "En una frase",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_a8a1c13ef678159db495",
       "target": "sem_concepto_4373a2c223004067a108",
       "relation": "menciona",
@@ -237590,50 +234831,6 @@
       "confidence": "EXTRACTED",
       "source_file": ".codex/worktrees/migracion-cloud-run-oracle/documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L496",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_a9d671f33946be666dbc",
-      "target": "sem_concepto_26ce006516b6c1a14c13",
-      "relation": "menciona",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_a9d671f33946be666dbc",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_a9d671f33946be666dbc",
-      "target": "sem_concepto_bf3f90903b5e02cb9815",
-      "relation": "menciona",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_a9d671f33946be666dbc",
-      "target": "sem_concepto_f9b2b31fe8737ba1ffa5",
-      "relation": "menciona",
-      "context": "Discrepancia a resolver antes de dar de alta nada de reseñas",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CUENTAS_Y_PROYECTOS.md",
-      "source_location": "L30",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -243145,61 +240342,6 @@
       "confidence": "EXTRACTED",
       "source_file": "documentacion/ERRORES_Y_TRAMPAS.md",
       "source_location": "L398",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_bc48cba73aeb4ea47d01",
-      "target": "sem_concepto_36033babfb48ec64e197",
-      "relation": "menciona",
-      "context": "Qué hace Dominus",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_bc48cba73aeb4ea47d01",
-      "target": "sem_concepto_474b069098d926c3c79b",
-      "relation": "menciona",
-      "context": "Qué hace Dominus",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_bc48cba73aeb4ea47d01",
-      "target": "sem_concepto_54f626bf7c43be4ae211",
-      "relation": "menciona",
-      "context": "Qué hace Dominus",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_bc48cba73aeb4ea47d01",
-      "target": "sem_concepto_67089d36aab0e3b21b03",
-      "relation": "menciona",
-      "context": "Qué hace Dominus",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_bc48cba73aeb4ea47d01",
-      "target": "sem_concepto_fc703d255d6b6035b986",
-      "relation": "menciona",
-      "context": "Qué hace Dominus",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L12",
       "weight": 1.0,
       "_origin": "semantico_local"
     },
@@ -257284,61 +254426,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_f0128901f3e75f53205f",
-      "target": "sem_concepto_0d6e4079e36703ebd37c",
-      "relation": "menciona",
-      "context": "Estado al 18/12/2026",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_f0128901f3e75f53205f",
-      "target": "sem_concepto_3521cb856e2cfe913781",
-      "relation": "menciona",
-      "context": "Estado al 18/12/2026",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_f0128901f3e75f53205f",
-      "target": "sem_concepto_3c1e68934eabc4efd6a3",
-      "relation": "menciona",
-      "context": "Estado al 18/12/2026",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_f0128901f3e75f53205f",
-      "target": "sem_concepto_aaef3928cdb8052e107b",
-      "relation": "menciona",
-      "context": "Estado al 18/12/2026",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_f0128901f3e75f53205f",
-      "target": "sem_concepto_c4bcb50cb36ae21d7465",
-      "relation": "menciona",
-      "context": "Estado al 18/12/2026",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L70",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_f05068ba53def4fdf045",
       "target": "sem_concepto_0268601667e2d61d41f0",
       "relation": "menciona",
@@ -263466,28 +260553,6 @@
       "_origin": "semantico_local"
     },
     {
-      "source": "sem_seccion_fbde9f762d8c7c2a8260",
-      "target": "sem_concepto_7914bc576c564cf76048",
-      "relation": "menciona",
-      "context": "Contexto del sistema federado QuantumHive",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
-      "source": "sem_seccion_fbde9f762d8c7c2a8260",
-      "target": "sem_concepto_9a881b9b9f2384947529",
-      "relation": "menciona",
-      "context": "Contexto del sistema federado QuantumHive",
-      "confidence": "EXTRACTED",
-      "source_file": "documentacion/CONTEXTO-FEDERADO.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "semantico_local"
-    },
-    {
       "source": "sem_seccion_fc07b1a8f12679e5aa4b",
       "target": "sem_concepto_04dc5b2136328a0dcb18",
       "relation": "menciona",
@@ -264800,7 +261865,7 @@
   "extraccion_semantica_local": {
     "motor": "python_local_sin_api",
     "version": "1.0.0",
-    "nodos": 2354,
-    "relaciones": 15148
+    "nodos": 2305,
+    "relaciones": 14944
   }
 }

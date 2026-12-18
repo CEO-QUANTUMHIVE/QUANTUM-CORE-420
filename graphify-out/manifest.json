@@ -1698,20 +1698,5 @@
     "mtime": 1788663919.972838,
     "ast_hash": "f3ad10d4b185c54682ae5aa4005b5794",
     "semantic_hash": ""
-  },
-  "interfaz/package-lock.respaldo.json": {
-    "mtime": 1792888966.570244,
-    "ast_hash": "929ca61988abf7712674ec9b8e8496d6",
-    "semantic_hash": ""
-  },
-  "documentacion/CONTEXTO-FEDERADO.md": {
-    "mtime": 1797630454.861424,
-    "ast_hash": "a067ebcb46b1c93cc5d2714371a00327",
-    "semantic_hash": ""
-  },
-  "documentacion/CUENTAS_Y_PROYECTOS.md": {
-    "mtime": 1792893477.634185,
-    "ast_hash": "d0c9e5a183756839fdad8d99214d52a6",
-    "semantic_hash": ""
   }
 }
