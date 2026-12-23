@@ -35,7 +35,7 @@ el pedido; `ceo_departamental.py <codigo> "<ruta>" --agente CLASE:TIPO --un-cicl
 | `INTELIGENCIA COMERCIAL SCRAP` | `inteligencia-comercial` | INTELIGENCIA-COMERCIAL-SCRAP | público | Busca e investiga negocios y sugiere qué venderles |
 | `SOLO-MOTOR-DE-VOZ` | `motor-de-voz` | SOLO-MOTOR-DE-VOZ- | público | Manual con código de referencia para voz; no es una dependencia |
 | `pagina-web-landing-quantumhive` | `pagina-web-landing` | pagina-web-landing-quantumhive | público | Landing de QuantumHive |
-| `APP-BIBLIOTECA-INTELIGENTE` | sin dar de alta | app-biblioteca-inteligente- | público | App web (PWA) de la Biblioteca |
+| `APP-BIBLIOTECA-INTELIGENTE` | `biblioteca-inteligente`, componente `app-pwa` (falta aplicar la migración y vincular) | app-biblioteca-inteligente- | público | App web (PWA) de la Biblioteca |
 
 Además hay departamentos en repos privados, entre ellos Biblioteca Inteligente
 (conocimiento externo) e Inteligencia Interna (registro de lo que QuantumHive hace).
@@ -46,6 +46,12 @@ pedile a Sergio el nombre y el acceso.
 
 - **Dominus y los CEO:** por la cola de trabajos en la base de QuantumCore. Cada
   departamento consulta hacia el centro; el centro no necesita llegar a él.
+- **Varios repositorios por departamento:** `herramientas/vincular_repositorio.py`
+  suma un componente con su repositorio a un departamento existente, sin tocar
+  su CEO ni su conexión principal (migración `20261223010000`). Los trabajos
+  delegados siguen yendo al repositorio principal; elegir componente al delegar
+  todavía no existe. `equipar_departamento.py` toma el repositorio del
+  `git remote` de la ruta o de `--repositorio`.
 - **`AdaptadorDeDepartamento`:** contrato para describir, consultar o accionar un
   módulo. Está en el código de QuantumCore, Biblioteca Inteligente e Inteligencia Interna.
 - **Inteligencia Comercial a las Fábricas:** entrega fichas de negocios. Fábrica de

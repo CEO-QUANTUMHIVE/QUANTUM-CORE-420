@@ -20,6 +20,13 @@ regenera y no se convierte en una segunda fuente de verdad.
 
     python herramientas/equipar_departamento.py fabrica-de-agentes "<ruta>"
     python herramientas/equipar_departamento.py <codigo> <ruta> --solo-memoria
+    python herramientas/equipar_departamento.py <codigo> <ruta> --repositorio dueño/nombre
+
+Un departamento puede tener varios repositorios (uno por componente). El
+repositorio a equipar sale de `--repositorio` o, si no se pasa, del
+`git remote` de la ruta. Si ese repositorio no está vinculado al
+departamento, se corta: equiparlo con la identidad de otro repositorio
+dejaría un manifiesto falso.
 """
 
 from __future__ import annotations
@@ -39,6 +46,7 @@ from herramientas.ceo_departamental import (  # noqa: E402
     cargar_configuracion,
     leer_variables_del_entorno,
 )
+from herramientas.federacion import _remoto_de, identificador_de_remoto  # noqa: E402
 from nucleo.orquestacion.contrato_ceo_departamental import (  # noqa: E402
     VERSION_CONTRATO_CEO,
     crear_manifiesto_departamental,
@@ -140,6 +148,36 @@ def contexto(codigo: str) -> dict:
         "referencias_locales": referencias_locales,
     }
     return datos
+
+
+def repositorios_del_departamento(datos: dict) -> list[dict]:
+    """Los repositorios conectados, del más antiguo al más nuevo.
+
+    Una base sin la migración de componentes sólo trae `repositorio`.
+    """
+    lista = [r for r in (datos.get("repositorios") or []) if r]
+    if not lista and datos.get("repositorio"):
+        lista = [datos["repositorio"]]
+    return lista
+
+
+def elegir_repositorio(codigo: str, datos: dict, identificador: str | None) -> dict:
+    """El repositorio que se equipa, o corta si no es del departamento.
+
+    Sin identificador (no se pasó y la ruta no tiene remoto de GitHub) se
+    usa el principal, como antes.
+    """
+    lista = repositorios_del_departamento(datos)
+    if not identificador:
+        return datos.get("repositorio") or (lista[0] if lista else {})
+    for repositorio in lista:
+        if (repositorio.get("identificador") or "").lower() == identificador.lower():
+            return repositorio
+    vinculados = ", ".join(r.get("identificador") or "?" for r in lista) or "ninguno"
+    raise SystemExit(
+        f"«{identificador}» no está vinculado a «{codigo}» (vinculados: {vinculados}). "
+        "Se vincula con herramientas/vincular_repositorio.py"
+    )
 
 
 def redactar_contexto_federado(codigo: str, datos: dict) -> str:
@@ -517,6 +555,9 @@ def main() -> None:
     analizador.add_argument("ruta", help="ruta local del repositorio")
     analizador.add_argument("--solo-memoria", action="store_true",
                             help="regenera MEMORIA.md y no toca nada más")
+    analizador.add_argument("--repositorio",
+                            help="dueño/nombre del repositorio a equipar; "
+                                 "por omisión, el remoto de git de la ruta")
     argumentos = analizador.parse_args()
 
     raiz = Path(argumentos.ruta)
@@ -524,6 +565,9 @@ def main() -> None:
         raise SystemExit(f"«{raiz}» no existe.")
 
     datos = contexto(argumentos.codigo)
+    identificador = argumentos.repositorio or identificador_de_remoto(_remoto_de(raiz))
+    datos["repositorio"] = elegir_repositorio(argumentos.codigo, datos, identificador)
+    print(f"  repositorio     {datos['repositorio'].get('identificador') or '(sin declarar)'}")
 
     memoria = raiz / "MEMORIA.md"
     memoria.write_text(redactar_memoria(argumentos.codigo, datos), encoding="utf-8")

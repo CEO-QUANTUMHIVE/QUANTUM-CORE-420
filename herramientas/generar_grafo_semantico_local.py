@@ -14,7 +14,11 @@ from pathlib import Path
 
 
 VERSION_EXTRACTOR = "1.0.0"
+# `.data` y `.cloudflare` guardan datos de ejecución de las apps (catálogos
+# de usuarios, estado local de Workers): nunca entran al grafo.
 CARPETAS_EXCLUIDAS = {
+    ".cloudflare",
+    ".data",
     ".git",
     ".vinext",
     ".next",

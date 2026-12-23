@@ -102,3 +102,22 @@ flowchart LR
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExclusionDeDatosPrivadosTest(unittest.TestCase):
+    def test_no_lee_markdown_de_datos_de_ejecucion(self) -> None:
+        from generar_grafo_semantico_local import archivos_markdown
+
+        with tempfile.TemporaryDirectory() as temporal:
+            raiz = Path(temporal)
+            (raiz / "README.md").write_text("# Público\n", encoding="utf-8")
+            for privada in (".data", ".cloudflare"):
+                carpeta = raiz / privada / "catalogo"
+                carpeta.mkdir(parents=True)
+                (carpeta / "biblioteca-de-un-usuario.md").write_text(
+                    "# Privado\n", encoding="utf-8"
+                )
+
+            nombres = [ruta.relative_to(raiz).as_posix() for ruta in archivos_markdown(raiz)]
+
+            self.assertEqual(nombres, ["README.md"])

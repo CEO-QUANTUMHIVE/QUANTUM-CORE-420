@@ -127,3 +127,44 @@ def test_conserva_configuracion_propia_y_agrega_nuevos_minimos(tmp_path: Path):
     assert manifiesto["enrutamiento"]["estrategia"] == "capacidad_costo_salud"
     assert manifiesto["enrutamiento"]["pool_elastico"] is True
     assert manifiesto["enrutamiento"]["maximo_workers"] is None
+
+
+def test_elige_el_repositorio_del_componente_por_su_identificador():
+    import pytest
+
+    from herramientas.equipar_departamento import elegir_repositorio
+
+    datos_con_dos = {
+        "repositorio": {"identificador": "CEO-QUANTUMHIVE/BIBLIOTECA-INTELIGENTE"},
+        "repositorios": [
+            {"identificador": "CEO-QUANTUMHIVE/BIBLIOTECA-INTELIGENTE", "componente": "repositorio"},
+            {"identificador": "CEO-QUANTUMHIVE/app-biblioteca-inteligente-", "componente": "app-pwa"},
+        ],
+    }
+
+    elegido = elegir_repositorio(
+        "biblioteca-inteligente", datos_con_dos, "ceo-quantumhive/APP-biblioteca-inteligente-"
+    )
+    assert elegido["componente"] == "app-pwa"
+
+    sin_identificador = elegir_repositorio("biblioteca-inteligente", datos_con_dos, None)
+    assert sin_identificador["identificador"] == "CEO-QUANTUMHIVE/BIBLIOTECA-INTELIGENTE"
+
+    with pytest.raises(SystemExit, match="no está vinculado"):
+        elegir_repositorio("biblioteca-inteligente", datos_con_dos, "CEO-QUANTUMHIVE/OTRO")
+
+
+def test_una_base_sin_componentes_no_equipa_otro_repositorio_con_la_identidad_del_principal():
+    import pytest
+
+    from herramientas.equipar_departamento import elegir_repositorio
+
+    datos_viejos = {"repositorio": {"identificador": "CEO-QUANTUMHIVE/BIBLIOTECA-INTELIGENTE"}}
+
+    assert elegir_repositorio(
+        "biblioteca-inteligente", datos_viejos, "CEO-QUANTUMHIVE/BIBLIOTECA-INTELIGENTE"
+    )["identificador"] == "CEO-QUANTUMHIVE/BIBLIOTECA-INTELIGENTE"
+    with pytest.raises(SystemExit):
+        elegir_repositorio(
+            "biblioteca-inteligente", datos_viejos, "CEO-QUANTUMHIVE/app-biblioteca-inteligente-"
+        )
